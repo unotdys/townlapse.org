@@ -915,17 +915,30 @@
   "lng": -122.6425374
  },
  {
-  "name": "Heebee Jeebee Fun Store",
-  "address": "address not listed",
-  "start": 2026,
+  "name": "Heebe Jeebe General Store",
+  "address": "46 Kentucky St",
+  "start": 1999,
   "end": null,
   "category": "retail",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (toys). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.233553,
-  "lng": -122.6408786
+  "note": "Novelty and gift shop selling humor cards, toys, home decor and Halloween items, opened in 1999 at 46 Kentucky St. It was still open at the same address in recent local gift guides.",
+  "lat": 38.2333537,
+  "lng": -122.6408153,
+  "links": [
+   {
+    "url": "https://cityofpetaluma.primegov.com/meeting/attachment/14174.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://bohemian.com/heebe-jeebe-general-store-at-20-1/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://bohemian.com/local-treasures-in-sonoma-napa/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Soft Shell - Skin and Spa",

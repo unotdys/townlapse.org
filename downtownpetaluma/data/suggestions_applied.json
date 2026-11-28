@@ -333,6 +333,22 @@
      "https://www.brodiestireandautomotive.com/About/News/ArticleID/43/The-Ultimate-Winter-Car-Maintenance-Guide"
     ]
    }
+  },
+  {
+   "target": "Heebee Jeebee Fun Store",
+   "target_address": "address not listed",
+   "fields": {
+    "name": "Heebe Jeebe General Store",
+    "address": "46 Kentucky St",
+    "note": "Novelty and gift shop selling humor cards, toys, home decor and Halloween items, opened in 1999 at 46 Kentucky St. It was still open at the same address in recent local gift guides.",
+    "start": 1999,
+    "approx": false,
+    "links": [
+     "https://bohemian.com/heebe-jeebe-general-store-at-20-1/",
+     "https://bohemian.com/local-treasures-in-sonoma-napa/",
+     "https://cityofpetaluma.primegov.com/meeting/attachment/14174.pdf"
+    ]
+   }
   }
  ]
 }
