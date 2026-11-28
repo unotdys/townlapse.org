@@ -1178,6 +1178,28 @@
   ]
  },
  {
+  "name": "Tea Caddy Antiques",
+  "address": "1060 Evelyn St",
+  "start": 2004,
+  "end": 2004,
+  "category": "retail",
+  "approx": true,
+  "note": "Antique shop that moved to Menlo Park after 22 years in Burlingame. It was at 1060 Evelyn St in 2004, the storefront the Book Rack had left in 1996.",
+  "lat": 37.4500689,
+  "lng": -122.1853148,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/morgue/news/1996_Apr_3.SHOP03.html",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.genealogybuff.com/ca/sanmateo/webbbs_config.pl/noframes/read/95",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
