@@ -1200,6 +1200,40 @@
   ]
  },
  {
+  "name": "Nak's Oriental Market",
+  "address": "1151 Chestnut St",
+  "start": 1968,
+  "end": 2015,
+  "category": "retail",
+  "approx": true,
+  "note": "Family grocery that opened in 1968 under the Nakamuras and was later run by the Kurose family. It sold Japanese and other Asian foods along with many Dutch imports, closed around 2015, and its space became Coffeebar in 2018.",
+  "lat": 37.4520576,
+  "lng": -122.1854682,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://inmenlo.com/2011/01/03/sam-kurose-revealing-the-secrets-of-naks-oriental-market/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kqed.org/bayareabites/93211/naks-oriental-market-this-mom-and-pop-offers-personalized-service-along-with-asian-and-dutch-ingredients",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/blogs/2018/01/10/coffeebar-opens-in-menlo-park/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/uncategorized/2009/05/15/a-small-world-after-all-3/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sanjose.com/2011/11/02/silicon_valley_japanese_markets/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,

@@ -658,6 +658,22 @@
     "https://www.genealogybuff.com/ca/sanmateo/webbbs_config.pl/noframes/read/95",
     "https://www.paloaltoonline.com/morgue/news/1996_Apr_3.SHOP03.html"
    ]
+  },
+  {
+   "name": "Nak's Oriental Market",
+   "address": "1151 Chestnut St",
+   "note": "Family grocery that opened in 1968 under the Nakamuras and was later run by the Kurose family. It sold Japanese and other Asian foods along with many Dutch imports, closed around 2015, and its space became Coffeebar in 2018.",
+   "start": 1968,
+   "end": 2015,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://inmenlo.com/2011/01/03/sam-kurose-revealing-the-secrets-of-naks-oriental-market/",
+    "https://www.kqed.org/bayareabites/93211/naks-oriental-market-this-mom-and-pop-offers-personalized-service-along-with-asian-and-dutch-ingredients",
+    "https://www.paloaltoonline.com/blogs/2018/01/10/coffeebar-opens-in-menlo-park/",
+    "https://www.paloaltoonline.com/uncategorized/2009/05/15/a-small-world-after-all-3/",
+    "https://www.sanjose.com/2011/11/02/silicon_valley_japanese_markets/"
+   ]
   }
  ],
  "corrections": [
