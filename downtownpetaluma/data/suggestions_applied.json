@@ -123,6 +123,23 @@
      "https://www.katiabidaurreta.com/you-ve-seen-the-empty-lots-in-downtown-petaluma-now-there-s-a-map-of-their-stories"
     ]
    }
+  },
+  {
+   "target": "CVS Pharmacy",
+   "target_address": "365 East Washington St",
+   "fields": {
+    "note": "This was a Longs Drugs store (registered by 2006) until CVS converted mainland Longs stores to the CVS banner in 2009. It is still open as a CVS Pharmacy.",
+    "start": 2009,
+    "category": "retail",
+    "approx": true,
+    "links": [
+     "https://benefitsexplorer.com/wic-store/california/petaluma",
+     "https://chaindrugreview.com/cvs-caremark-finishes-the-assimilation-of-longs/",
+     "https://npiregistry.cms.hhs.gov/api/?number=1821031667&version=2.1",
+     "https://www.cvs.com/content/longs",
+     "https://www.cvs.com/store-locator/details-directions/9480"
+    ]
+   }
   }
  ]
 }

@@ -326,15 +326,36 @@
  {
   "name": "CVS Pharmacy",
   "address": "365 East Washington St",
-  "start": 2026,
+  "start": 2009,
   "end": null,
-  "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "category": "retail",
+  "approx": true,
   "source": "osm",
-  "note": "Open today (pharmacy). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "This was a Longs Drugs store (registered by 2006) until CVS converted mainland Longs stores to the CVS banner in 2009. It is still open as a CVS Pharmacy.",
   "lat": 38.2386173,
-  "lng": -122.6377987
+  "lng": -122.6377987,
+  "links": [
+   {
+    "url": "https://npiregistry.cms.hhs.gov/api/?number=1821031667&version=2.1",
+    "kind": "History"
+   },
+   {
+    "url": "https://benefitsexplorer.com/wic-store/california/petaluma",
+    "kind": "Article"
+   },
+   {
+    "url": "https://chaindrugreview.com/cvs-caremark-finishes-the-assimilation-of-longs/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.cvs.com/content/longs",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.cvs.com/store-locator/details-directions/9480",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Aqus cafe",
