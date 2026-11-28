@@ -286,6 +286,22 @@
      "https://www.opentable.com/r/della-fattoria-petaluma"
     ]
    }
+  },
+  {
+   "target": "Sprouts Farmers Market",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "401 Kenilworth Dr",
+    "note": "Natural and organic grocery store that opened on May 29, 2013, as the first store in the East Washington Place shopping center. It is still open today.",
+    "start": 2013,
+    "approx": false,
+    "links": [
+     "https://benefitsexplorer.com/wic-store/california/petaluma",
+     "https://chainstoreage.com/news/new-normal-1",
+     "https://patch.com/california/petaluma/sprouts-market-opening-wednesday",
+     "https://www.sprouts.com/stores/ca/"
+    ]
+   }
   }
  ]
 }
