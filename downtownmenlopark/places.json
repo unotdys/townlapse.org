@@ -1883,17 +1883,38 @@
   "lng": -122.1857474
  },
  {
-  "name": "A Touch of Elegance",
+  "name": "A Touch of Elegance Nail Care",
   "address": "1150 Crane St",
-  "start": 2026,
+  "start": 1999,
   "end": null,
   "category": "services",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (beauty). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Nail salon offering manicures, pedicures, waxing and related services at 1150 Crane St. Business listings give 1999 as the year it was established, and it is still open.",
   "lat": 37.451628,
-  "lng": -122.185925
+  "lng": -122.185925,
+  "links": [
+   {
+    "url": "https://labormarketinfo.edd.ca.gov/aspdotnet/databrowsing/empDetails.aspx?menuChoice=emp&empid=455066381&geogArea=0604000081",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.congress.gov/congressional-record/volume-149/issue-125/extensions-of-remarks-section/article/E1778-3",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.checkbook.org/ca/menlo-park/salons/a-touch-of-elegance-nail-care/2qawt",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.mapquest.com/us/california/a-touch-of-elegance-nail-care-11722914",
+    "kind": "Listing"
+   },
+   {
+    "url": "https://www.yelp.com/biz/a-touch-of-elegance-nail-care-menlo-park",
+    "kind": "Listing"
+   }
+  ]
  },
  {
   "name": "Cafe Borrone",
