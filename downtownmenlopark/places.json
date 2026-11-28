@@ -814,6 +814,28 @@
   ]
  },
  {
+  "name": "Su Hong",
+  "address": "1039 El Camino Real",
+  "start": 1977,
+  "end": 2012,
+  "category": "food",
+  "approx": true,
+  "note": "Sit-down Chinese restaurant serving Mandarin- and Szechwan-style dishes. It opened in 1977 and closed in 2012 for remodeling, then never reopened; its space later became Yum Cha Palace.",
+  "lat": 37.4530903,
+  "lng": -122.182395,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/blogs/2015/09/28/su-hong-menlo-park-changes-hands-after-38-years/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/blogs/2017/01/29/yum-cha-palace-opens-in-menlo-park/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
