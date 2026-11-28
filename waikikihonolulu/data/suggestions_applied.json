@@ -2323,6 +2323,19 @@
     "https://www.travelweekly.com/Hawaii-Travel/Insights/White-Sands-Hotel-reopening-with-60s-vibe-Waikiki-Hawaii",
     "https://www.whitesandshotel.com/"
    ]
+  },
+  {
+   "name": "Hawaiian King Hotel",
+   "address": "417 Nohonani Street",
+   "note": "The Hawaiian King Hotel opened on Nohonani Street in October 1959 with suites on six floors around a courtyard pool. The 417 Nohonani Street building remains in use as condo-hotel lodging.",
+   "start": 1959,
+   "end": null,
+   "category": "hotel",
+   "approx": true,
+   "links": [
+    "https://alohastatedaily.com/2026/08/27/close-cover-before-striking-advertising-matchbooks-in-hawaii/",
+    "https://www.oahure.com/listings/details/417-nohonani-street-311-honolulu-96815-202615625.html"
+   ]
   }
  ],
  "corrections": [
