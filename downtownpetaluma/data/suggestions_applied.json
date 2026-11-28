@@ -365,6 +365,22 @@
      "https://cityofpetaluma.primegov.com/meeting/attachment/14174.pdf"
     ]
    }
+  },
+  {
+   "target": "Wild Goat",
+   "target_address": "address not listed",
+   "fields": {
+    "name": "Wild Goat Bistro",
+    "address": "6 Petaluma Blvd North",
+    "note": "Restaurant in the historic Great Petaluma Mill, opened in 2010 and still operating. New owners took it over in 2022.",
+    "start": 2010,
+    "approx": false,
+    "links": [
+     "https://sfbaytimes.com/wild-goat-bistro-in-petaluma-a-gluten-free-paradise-with-an-exquisite-cake-gaining-national-acclaim/",
+     "https://www.opentable.com/wild-goat-bistro-petaluma?corrid=be44e0ee-3afa-4b10-b2c5-36b9b3c10a11&avt=eyJ2IjoyLCJtIjoxLCJwIjowLCJzIjowLCJuIjowfQ",
+     "https://www.sonomamag.com/petalumas-wild-goat-bistro-is-a-hidden-treasure/"
+    ]
+   }
   }
  ]
 }
