@@ -2336,6 +2336,20 @@
     "https://alohastatedaily.com/2026/08/27/close-cover-before-striking-advertising-matchbooks-in-hawaii/",
     "https://www.oahure.com/listings/details/417-nohonani-street-311-honolulu-96815-202615625.html"
    ]
+  },
+  {
+   "name": "Gump's",
+   "address": "2200 Kalakaua Ave",
+   "note": "Antiques and home furnishings store that opened in February 1929 across from the Royal Hawaiian, one of Waikiki's first retail shops. It closed in February 1951 to settle the founder's estate, and its building, the Gump Building, still stands.",
+   "start": 1929,
+   "end": 1951,
+   "category": "retail",
+   "approx": false,
+   "links": [
+    "https://imagesofoldhawaii.com/gumps/",
+    "https://us.louisvuitton.com/eng-us/stores/USA",
+    "https://www.hawaiimagazine.com/remembering-gumps-treasure-house-of-the-pacific/"
+   ]
   }
  ],
  "corrections": [

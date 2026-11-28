@@ -4205,6 +4205,32 @@
   ]
  },
  {
+  "name": "Gump's",
+  "address": "2200 Kalakaua Ave",
+  "start": 1929,
+  "end": 1951,
+  "category": "retail",
+  "approx": false,
+  "note": "Antiques and home furnishings store that opened in February 1929 across from the Royal Hawaiian, one of Waikiki's first retail shops. It closed in February 1951 to settle the founder's estate, and its building, the Gump Building, still stands.",
+  "lat": 21.280003,
+  "lng": -157.829631,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://imagesofoldhawaii.com/gumps/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://us.louisvuitton.com/eng-us/stores/USA",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hawaiimagazine.com/remembering-gumps-treasure-house-of-the-pacific/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
