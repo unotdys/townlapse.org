@@ -359,16 +359,29 @@
  },
  {
   "name": "Aqus cafe",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "189 H St",
+  "start": 2006,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.2313227,
-  "lng": -122.631152
+  "note": "Community cafe at Foundry Wharf, at the corner of 2nd and H streets, known for hosting local gatherings and events. It was open by 2009 and is still open today.",
+  "lat": 38.2313461,
+  "lng": -122.631295,
+  "links": [
+   {
+    "url": "https://www.aquscafe.com/about",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.empathycircle.com/presentations/Petaluma-Conversations",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.metroactive.com/bohemian/03.11.09/feature-fraternals-0910.html",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Boulevard 14 Cinemas",

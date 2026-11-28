@@ -140,6 +140,21 @@
      "https://www.cvs.com/store-locator/details-directions/9480"
     ]
    }
+  },
+  {
+   "target": "Aqus cafe",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "189 H St",
+    "note": "Community cafe at Foundry Wharf, at the corner of 2nd and H streets, known for hosting local gatherings and events. It was open by 2009 and is still open today.",
+    "start": 2006,
+    "approx": true,
+    "links": [
+     "https://www.aquscafe.com/about",
+     "https://www.empathycircle.com/presentations/Petaluma-Conversations",
+     "https://www.metroactive.com/bohemian/03.11.09/feature-fraternals-0910.html"
+    ]
+   }
   }
  ]
 }
