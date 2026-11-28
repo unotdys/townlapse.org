@@ -30,6 +30,32 @@
   ]
  },
  {
+  "name": "Tall Toad",
+  "address": "43 Petaluma Blvd North",
+  "start": 1971,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "Tall Toad Music is a musical instrument store at 43 Petaluma Blvd North. Its Gibson dealer page says the business was founded in 1971, and the store's own site still lists it at this address.",
+  "lat": 38.2335127,
+  "lng": -122.6398268,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://www.talltoadmusic.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://legacy.gibson.com/Support/Dealers/North-America/United-States/California/Tall-Toad-Music.aspx",
+    "kind": "Article"
+   },
+   {
+    "url": "https://sunset.com/travel/california/time-travel-petaluma-0",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
@@ -1008,19 +1034,6 @@
     "kind": "Article"
    }
   ]
- },
- {
-  "name": "Tall Toad",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (musical instrument). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.2336972,
-  "lng": -122.6402321
  },
  {
   "name": "Cravin's Candy Emporium",

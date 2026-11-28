@@ -14,6 +14,20 @@
     "https://www.softshellpetaluma.com/single-post/soft-shell-day-spa-30-year-anniversary",
     "https://www.softshellpetaluma.com/single-post/soft-shell-spa-news-and-summer-sales"
    ]
+  },
+  {
+   "name": "Tall Toad",
+   "address": "43 Petaluma Blvd North",
+   "note": "Tall Toad Music is a musical instrument store at 43 Petaluma Blvd North. Its Gibson dealer page says the business was founded in 1971, and the store's own site still lists it at this address.",
+   "start": 1971,
+   "end": null,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "http://www.talltoadmusic.com/",
+    "https://legacy.gibson.com/Support/Dealers/North-America/United-States/California/Tall-Toad-Music.aspx",
+    "https://sunset.com/travel/california/time-travel-petaluma-0"
+   ]
   }
  ],
  "corrections": [
