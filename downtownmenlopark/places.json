@@ -836,6 +836,28 @@
   ]
  },
  {
+  "name": "Village Stationers",
+  "address": "719 Santa Cruz Ave",
+  "start": 1996,
+  "end": 2019,
+  "category": "retail",
+  "approx": true,
+  "note": "Family-run stationery and gift shop that moved to 719 Santa Cruz Ave in 1996. It closed in August 2019 after decades selling cards, gifts and office supplies in Menlo Park.",
+  "lat": 37.4516656,
+  "lng": -122.184321,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/news/2019/04/19/village-stationers-to-close-menlo-park-and-los-altos-locations/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/news/2019/08/08/village-people-prepare-to-close-up-shop/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
