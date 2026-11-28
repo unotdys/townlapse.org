@@ -818,15 +818,36 @@
  {
   "name": "Target",
   "address": "401 Kenilworth Dr",
-  "start": 2026,
+  "start": 2013,
   "end": null,
   "category": "retail",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (department store). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Department store that anchors the East Washington Place shopping center. It opened in late July 2013 as Petaluma's first Target and is still open.",
   "lat": 38.245373,
-  "lng": -122.626678
+  "lng": -122.626678,
+  "links": [
+   {
+    "url": "https://corporate.target.com/press/release/2012/02/target-to-open-new-store-in-petaluma",
+    "kind": "Article"
+   },
+   {
+    "url": "https://corporate.target.com/press/release/2012/02/target-to-open-new-store-in-petaluma,-calif-in-2013",
+    "kind": "Article"
+   },
+   {
+    "url": "https://patch.com/california/petaluma/petaluma-target-to-open-doors-to-shoppers-job-seekers",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.probuilder.com/home/article/55226020/location-location-location-and-aesthetics",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.target.com/sl/petaluma/2601",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Brodie's Tire & Brake Inc.",

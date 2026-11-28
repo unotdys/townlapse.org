@@ -302,6 +302,22 @@
      "https://www.sprouts.com/stores/ca/"
     ]
    }
+  },
+  {
+   "target": "Target",
+   "target_address": "401 Kenilworth Dr",
+   "fields": {
+    "note": "Department store that anchors the East Washington Place shopping center. It opened in late July 2013 as Petaluma's first Target and is still open.",
+    "start": 2013,
+    "approx": false,
+    "links": [
+     "https://corporate.target.com/press/release/2012/02/target-to-open-new-store-in-petaluma",
+     "https://corporate.target.com/press/release/2012/02/target-to-open-new-store-in-petaluma,-calif-in-2013",
+     "https://patch.com/california/petaluma/petaluma-target-to-open-doors-to-shoppers-job-seekers",
+     "https://www.probuilder.com/home/article/55226020/location-location-location-and-aesthetics",
+     "https://www.target.com/sl/petaluma/2601"
+    ]
+   }
   }
  ]
 }
