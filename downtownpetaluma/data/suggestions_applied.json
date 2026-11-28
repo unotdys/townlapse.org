@@ -270,6 +270,22 @@
      "https://www.sonomamag.com/?p=85941"
     ]
    }
+  },
+  {
+   "target": "Della Fattoria",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "143 Petaluma Blvd N",
+    "note": "Bakery and caf\u00e9 known for naturally leavened breads, opened downtown around 2003 as an offshoot of the family's farm bakery. It is still open.",
+    "start": 2003,
+    "end": null,
+    "approx": true,
+    "links": [
+     "https://abc13.com/post/enjoy-taste-cloud-9-petalumas-della-fattoria-caf/18757174/",
+     "https://www.dellafattoria.com/story",
+     "https://www.opentable.com/r/della-fattoria-petaluma"
+    ]
+   }
   }
  ]
 }

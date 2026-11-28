@@ -761,16 +761,29 @@
  },
  {
   "name": "Della Fattoria",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "143 Petaluma Blvd N",
+  "start": 2003,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.2349581,
-  "lng": -122.6409686
+  "note": "Bakery and café known for naturally leavened breads, opened downtown around 2003 as an offshoot of the family's farm bakery. It is still open.",
+  "lat": 38.2349794,
+  "lng": -122.6408516,
+  "links": [
+   {
+    "url": "https://abc13.com/post/enjoy-taste-cloud-9-petalumas-della-fattoria-caf/18757174/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.dellafattoria.com/story",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.opentable.com/r/della-fattoria-petaluma",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Sprouts Farmers Market",
