@@ -559,6 +559,21 @@
     "https://www.vallombrosa.org/his2/",
     "https://www.vallombrosa.org/wp-content/uploads/2011/11/History.pdf"
    ]
+  },
+  {
+   "name": "Corpus Christi Monastery",
+   "address": "215 Oak Grove Ave",
+   "note": "Cloistered monastery of Dominican nuns founded in 1921, with a Gothic-style chapel and bell tower. The nuns hold a public Mass each morning.",
+   "start": 1921,
+   "end": null,
+   "category": "worship",
+   "approx": true,
+   "links": [
+    "https://cdn.prod.website-files.com/616f8c032268449bd21c16fd/65a886368e43474778630153_Religious%20Row%20Walk%202023.pdf",
+    "https://cloisteredlife.com/directory/menlo-park",
+    "https://machronicle.com/meet-the-nuns-inside-menlo-parks-hidden-monastery/",
+    "https://www.opnunsmenlo.org/our-monastery"
+   ]
   }
  ],
  "corrections": [

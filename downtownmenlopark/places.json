@@ -1014,6 +1014,36 @@
   ]
  },
  {
+  "name": "Corpus Christi Monastery",
+  "address": "215 Oak Grove Ave",
+  "start": 1921,
+  "end": null,
+  "category": "worship",
+  "approx": true,
+  "note": "Cloistered monastery of Dominican nuns founded in 1921, with a Gothic-style chapel and bell tower. The nuns hold a public Mass each morning.",
+  "lat": 37.458893,
+  "lng": -122.1796289,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://cdn.prod.website-files.com/616f8c032268449bd21c16fd/65a886368e43474778630153_Religious%20Row%20Walk%202023.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://cloisteredlife.com/directory/menlo-park",
+    "kind": "Article"
+   },
+   {
+    "url": "https://machronicle.com/meet-the-nuns-inside-menlo-parks-hidden-monastery/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.opnunsmenlo.org/our-monastery",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
