@@ -71,13 +71,21 @@ ol.steps{padding-left:20px;display:grid;gap:12px}
 .done{border:1px solid var(--green);border-radius:14px;padding:22px;background:var(--panel)}
 .done h2{font:800 34px/1 var(--display);margin:0 0 10px;color:var(--green)}
 .leaflet-container{font:13px var(--body)}
+.who{margin-top:18px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.who h3{font:700 17px var(--body);margin:0}
+.who .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:560px){.who .two{grid-template-columns:1fr}}
+.pic{display:flex;align-items:center;gap:12px;margin-top:6px}
+.pic img{width:56px;height:56px;border-radius:50%;object-fit:cover;border:1px solid var(--line)}
+.vol{margin-top:30px;padding:14px 16px;border:1px dashed var(--line);border-radius:12px}
+.vol a{color:var(--yellow);font-weight:600}
 </style>
 </head>
 <body>
 <div class="wrap">
   <header><a class="home" href="/">Townlapse</a></header>
   <h1>Start your town</h1>
-  <p class="lede">Give your town a Townlapse: a free map of its shops, restaurants and places, year by year. No account needed. Today's places appear right away, then neighbors and AI researchers fill in the history.</p>
+  <p class="lede">Give your town a Townlapse: a free map of its shops, restaurants and places, year by year. It takes about 2 minutes and no account. Today's places appear within minutes, then your AI and your neighbors fill in the history. We recommend Muse, Meta's assistant: it's free and our best researcher so far.</p>
 
   <section class="step" id="s1">
     <h2><b>1</b> Find your town</h2>
@@ -115,6 +123,17 @@ ol.steps{padding-left:20px;display:grid;gap:12px}
       <label for="organizer">Your name <span>optional</span></label>
       <input type="text" id="organizer" maxlength="60" autocomplete="name">
       <label class="check" style="display:flex;gap:10px;font-weight:500;margin-top:10px"><input type="checkbox" id="creditCreator" checked style="width:auto;accent-color:var(--yellow)"> Credit me as this town's creator (your name is shown on the map)</label>
+      <div class="who" id="whoBox">
+        <h3>Show who started it <span class="hint" style="font-weight:400">optional</span></h3>
+        <p class="hint" style="margin:4px 0 0">Your photo and links appear on your town's page next to your name, after a quick check by us.</p>
+        <div class="two">
+          <div><label for="xHandle">X handle</label><input type="text" id="xHandle" maxlength="40" placeholder="@yourname" autocomplete="off"></div>
+          <div><label for="link">Your website <span>or LinkedIn, Instagram…</span></label><input type="text" id="link" maxlength="200" placeholder="yoursite.com" autocomplete="url"></div>
+        </div>
+        <label for="photo">Photo</label>
+        <div class="pic"><img id="photoPv" alt="" hidden><input type="file" id="photo" accept="image/jpeg,image/png,image/webp"><button type="button" class="ghost cp" id="photoClear" hidden>Remove</button></div>
+        <p class="hint" id="photoMsg" aria-live="polite"></p>
+      </div>
       <label for="email">Email <span>optional, never shown</span></label>
       <input type="email" id="email" maxlength="120" autocomplete="email">
       <label for="note">Anything we should know? <span>optional</span></label>
@@ -122,7 +141,7 @@ ol.steps{padding-left:20px;display:grid;gap:12px}
       <h2 style="font:800 30px/1 var(--display);margin:34px 0 6px"><b style="color:var(--yellow)">4</b> Power your town</h2>
       <p class="hint" style="margin:0 0 10px">Your town's history is researched by AI. Give it a little of your own AI's time, and your town grows every day. Every finding is checked before it goes on the map.</p>
       <div class="power" role="radiogroup" aria-label="Which AI powers your town">
-        <label><input type="radio" name="power" value="muse" checked><span><b>Muse</b><small>Meta's assistant · recommended: our best researcher so far</small></span></label>
+        <label><input type="radio" name="power" value="muse" checked><span><b>Muse</b><small>Meta's assistant · recommended: free, and our best researcher so far</small></span></label>
         <label><input type="radio" name="power" value="chatgpt"><span><b>ChatGPT</b><small>Works with scheduled tasks</small></span></label>
         <label><input type="radio" name="power" value="claude"><span><b>Claude</b><small>Run it whenever you like</small></span></label>
         <label><input type="radio" name="power" value="other"><span><b>Another AI</b><small>Any assistant with custom connectors (MCP)</small></span></label>
@@ -142,6 +161,7 @@ ol.steps{padding-left:20px;display:grid;gap:12px}
   </section>
 
   <section id="s4" hidden></section>
+  <div class="vol"><b>Not ready to start a town?</b> You can still help: maintainers, designers, researchers and organizers are welcome. <a href="/volunteer/">Volunteer</a></div>
   <p class="hint" style="margin-top:30px">Technical? You can also run your own copy from the <a href="https://github.com/unotdys/townlapse">open-source template</a> and still join Townlapse.</p>
 </div>
 
@@ -225,6 +245,22 @@ async function nearCheck() {
   } catch {}
 }
 
+// ---------- the starter's photo (shrunk to 320 px here, so it uploads fast)
+let photoData = "";
+$("photo").onchange = () => {
+  const file = $("photo").files[0]; photoData = ""; $("photoMsg").textContent = ""; $("photoMsg").className = "hint";
+  if (!file) return;
+  if (!/^image\/(jpeg|png|webp)$/.test(file.type)) { $("photoMsg").textContent = "Use a JPEG, PNG or WebP photo."; $("photoMsg").className = "hint err"; return; }
+  const img = new Image(); img.onload = () => {
+    const side = Math.min(img.width, img.height), c = document.createElement("canvas"); c.width = c.height = 320;
+    c.getContext("2d").drawImage(img, (img.width - side) / 2, (img.height - side) / 2, side, side, 0, 0, 320, 320);
+    photoData = c.toDataURL("image/jpeg", 0.85); $("photoPv").src = photoData; $("photoPv").hidden = false; $("photoClear").hidden = false; URL.revokeObjectURL(img.src);
+  };
+  img.onerror = () => { $("photoMsg").textContent = "That photo couldn't be read. Try another."; $("photoMsg").className = "hint err"; };
+  img.src = URL.createObjectURL(file);
+};
+$("photoClear").onclick = () => { photoData = ""; $("photo").value = ""; $("photoPv").hidden = true; $("photoClear").hidden = true; };
+
 // ---------- step 3: request
 $("reqForm").onsubmit = async e => {
   e.preventDefault();
@@ -235,7 +271,7 @@ $("reqForm").onsubmit = async e => {
     organizer: $("organizer").value, email: $("email").value, note: $("note").value, website: $("website").value, opened, confirm_nearby: $("confirmNearby").checked,
     dry_run: new URLSearchParams(location.search).has("demo"),
     power: document.querySelector("input[name=power]:checked").value, budget_per_day: +$("perDay").value, credit_creator: $("creditCreator").checked,
-    commit_days: +$("commit").value };
+    commit_days: +$("commit").value, x_handle: $("xHandle").value, link: $("link").value, photo: photoData };
   try {
     const r = await fetch(`${API}/towns`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
     const d = await r.json();
@@ -253,6 +289,7 @@ function onboarding(d) {
   const cp = (id, l) => `<button type="button" class="ghost cp" data-copy="${id}">${l}</button>`;
   let steps;
   if (d.power === "muse") steps = `
+    <li><b>Open Muse,</b> Meta's free assistant, on your phone or computer, and sign in.</li>
     <li><b>Ask Muse to add the Townlapse connector.</b> Paste this into Muse:<pre id="o1">Create a custom connector named "Townlapse" for a remote MCP server. URL: ${CONNECTOR} (streamable HTTP). Authentication: an API key sent in the request header x-townlapse-key.</pre>${cp("o1","Copy")}</li>
     <li><b>Click Connect</b> on the card Muse shows and paste your town key into its secure box (not into the chat):<div class="key" id="o2">${esc(key)}</div>${cp("o2","Copy key")} If Muse asks to share information with api.townlapse.org, choose <b>Always allow</b>.</li>
     <li><b>Start it,</b> then say <i>"make this a recurring task every day"</i>:<pre id="o3">${esc(start)}</pre>${cp("o3","Copy")}</li>`;
@@ -271,11 +308,19 @@ function onboarding(d) {
 function done(d) {
   ["s1", "s2", "s3"].forEach(id => $(id).hidden = true);
   const s = $("s4"); s.hidden = false;
-  s.innerHTML = `<div class="done"><h2>${esc(d.name)} is on its way</h2>
-    <p>We're loading today's places from OpenStreetMap and building the map. It usually takes about 10 minutes.</p>
+  const prof = d.profile_pending ? `<p class="hint">Your photo and links will show on the town's page once we've had a quick look, usually within a day.</p>` : "";
+  if (d.held) {
+    s.innerHTML = `<div class="done"><h2>${esc(d.name)} is in line</h2>
+      <p>${esc(d.message || "We take a quick look at some new towns before building them. Yours will be built as soon as it's checked, usually within a day.")}</p>${prof}
+      <p class="hint">You can set up your AI now, and it starts as soon as the map is up.</p>${onboarding(d)}</div>`;
+    s.querySelectorAll(".cp").forEach(b => b.onclick = async () => { try { await navigator.clipboard.writeText($(b.dataset.copy).textContent); b.textContent = "Copied!"; } catch { b.textContent = "Select and copy"; } });
+    s.scrollIntoView({ behavior: "smooth" }); return;
+  }
+  s.innerHTML = `<div class="done"><h2>${esc(d.name)} ${d.adopted ? "is yours now" : "is on its way"}</h2>
+    <p>${d.adopted ? "This town's map was waiting for a new starter, and you've taken it on. It's already live." : "We're loading today's places from OpenStreetMap and building the map. It usually takes about 10 minutes."}</p>${prof}
     <p class="hint" id="liveMsg" aria-live="polite">Waiting for the map…</p>
     <p style="margin-top:16px"><a href="${esc(d.url)}"><b>${esc(d.url.replace("https://", ""))}</b></a></p>
-    <p class="hint">Next: share it with neighbors, and use <b>Help research</b> on the map to start filling in its history.</p>${onboarding(d)}</div>`;
+    <p class="hint">Next: share it with neighbors, and use <b>Help research</b> on the map to start filling in its history. Know someone who'd like to help more? Send them to <a href="/volunteer/?town=${esc(d.slug)}">Volunteer</a>.</p>${onboarding(d)}</div>`;
   s.querySelectorAll(".cp").forEach(b => b.onclick = async () => { try { await navigator.clipboard.writeText($(b.dataset.copy).textContent); b.textContent = "Copied!"; } catch { b.textContent = "Select and copy"; } });
   if (d.sponsor_key && !d.demo) { const live = async () => { try { const r = await (await fetch(`${API.replace("/api/tl","")}/api/tl/d/me`, { headers: { "x-donor-key": d.sponsor_key } })).json();
         if (r.connected) { $("liveAI").textContent = r.assignments_completed ? `Working! ${r.assignments_completed} assignment(s) done.` : "Connected ✓ Your AI reached Townlapse."; $("liveAI").className = "hint ok"; if (r.assignments_completed) return; } } catch {}

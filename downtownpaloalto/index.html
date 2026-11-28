@@ -502,12 +502,17 @@ fetch("stores.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{ stores=d; re
 <script>
 fetch("https://api.townlapse.org/api/tl/credits?town=downtownpaloalto").then(r=>r.ok?r.json():null).then(c=>{
   if(!c) return; const e=t=>String(t).replace(/[&<>"]/g,x=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[x]));
-  const bits=[]; if(c.creator) bits.push("Created by <b>"+e(c.creator.name)+"</b>");
+  const bits=[]; if(c.creator){ const cr=c.creator; let h="";
+    if(cr.photo && /^https:\/\//.test(cr.photo)) h+='<img src="'+e(cr.photo)+'" alt="" width="20" height="20" style="width:20px;height:20px;border-radius:50%;object-fit:cover;vertical-align:middle;margin-right:5px">';
+    h+="Created by <b>"+e(cr.name)+"</b>";
+    if(cr.x) h+=' <a href="https://x.com/'+encodeURIComponent(cr.x)+'" target="_blank" rel="nofollow noopener" style="color:inherit">@'+e(cr.x)+"</a>";
+    if(cr.link && /^https?:\/\//.test(cr.link)) h+=' · <a href="'+e(cr.link)+'" target="_blank" rel="nofollow noopener ugc" style="color:inherit">'+e(cr.link.replace(/^https?:\/\/(www\.)?/,"").replace(/\/$/,"").slice(0,40))+"</a>";
+    bits.push(h); }
   const n=(c.contributors||[]).length; if(n) bits.push(n+" contributor"+(n>1?"s":""));
   if(c.ai_helpers && c.ai_helpers.length) bits.push("researched with "+c.ai_helpers.map(h=>e(h.name)).join(", "));
   const b=document.getElementById("aboutBtn"); if(!b||!bits.length) return;
   const d=document.createElement("div"); d.id="paCredits"; d.style.cssText="font-size:12px;color:var(--dim);margin-top:6px;width:100%";
-  d.innerHTML=bits.join(" · ")+' · <a href="/contribute/?town=downtownpaloalto" style="color:inherit">'+(c.accepted_total||0)+' findings added · Help research</a>';
+  d.innerHTML=bits.join(" · ")+' · <a href="/contribute/?town=downtownpaloalto" style="color:inherit">'+(c.accepted_total||0)+' findings added · Help research</a> · <a href="/volunteer/?town=downtownpaloalto" style="color:inherit">Volunteer</a>';
   b.parentElement.appendChild(d);
 }).catch(()=>{});
 </script>
