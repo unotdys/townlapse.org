@@ -674,6 +674,20 @@
     "https://www.paloaltoonline.com/uncategorized/2009/05/15/a-small-world-after-all-3/",
     "https://www.sanjose.com/2011/11/02/silicon_valley_japanese_markets/"
    ]
+  },
+  {
+   "name": "Absolutely Nails",
+   "address": "1149 Chestnut St",
+   "note": "Nail salon in downtown Menlo Park. City planning minutes in 2011 treat Absolutely Nails at 1149 Chestnut Street as an existing personal-services business, and a 2017 charity auction listing says it had provided services since 1999; the space was later remodeled for Coffeebar.",
+   "start": 1999,
+   "end": 2017,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://menlopark.gov/files/sharedassets/public/v/1/agendas-and-minutes/planning-commission/2011-meetings/20110502-planning-minutes.pdf",
+    "https://www.biddingforgood.com/auction/item/item.action?id=278374237",
+    "https://www.paloaltoonline.com/blogs/2018/01/10/coffeebar-opens-in-menlo-park/"
+   ]
   }
  ],
  "corrections": [
