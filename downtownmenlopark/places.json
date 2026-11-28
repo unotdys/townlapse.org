@@ -902,6 +902,44 @@
   ]
  },
  {
+  "name": "Junior League of Palo Alto-Mid Peninsula",
+  "address": "555 Ravenswood Ave",
+  "start": 1970,
+  "end": null,
+  "category": "community",
+  "approx": false,
+  "note": "Nonprofit women's volunteer group based since 1970 in the 1864 Barron-Latham-Hopkins Gatehouse, Menlo Park's oldest building. It became the sole tenant after a 1996 renovation and rents the space out for events.",
+  "lat": 37.4550957,
+  "lng": -122.1791969,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.menlopark.gov/files/sharedassets/public/v/1/agendas-and-minutes/city-council/2026-meetings/20260224/j1-20260224-cc-gatehouse-lease-direction.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.almanacnews.com/news/2015/10/07/local-junior-league-history-from-humble-beginnings/",
+    "kind": "History"
+   },
+   {
+    "url": "https://punchmagazine.com/the-gatehouse/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://theclio.com/entry/184917",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.thejuniorleague.org/?p=3375",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.thejuniorleague.org/rent-the-gatehouse/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
