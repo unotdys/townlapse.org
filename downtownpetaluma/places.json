@@ -1,5 +1,35 @@
 [
  {
+  "name": "Soft Shell - Skin and Spa",
+  "address": "18 Kentucky St",
+  "start": 1996,
+  "end": null,
+  "category": "services",
+  "approx": true,
+  "note": "Downtown Petaluma day spa and retail boutique offering facials, massage, waxing, makeup and skin-care products. Its own site says it was established in 1996 and lists 18 Kentucky Street; a 2026 anniversary post says it is celebrating 30 years.",
+  "lat": 38.2332192,
+  "lng": -122.6406798,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://cityofpetaluma.primegov.com/meeting/attachment/14174.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://softshellpetaluma.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.softshellpetaluma.com/single-post/soft-shell-day-spa-30-year-anniversary",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.softshellpetaluma.com/single-post/soft-shell-spa-news-and-summer-sales",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
@@ -939,19 +969,6 @@
     "kind": "Article"
    }
   ]
- },
- {
-  "name": "Soft Shell - Skin and Spa",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (cosmetics). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.2334396,
-  "lng": -122.6408155
  },
  {
   "name": "Blush",

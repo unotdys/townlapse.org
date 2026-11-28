@@ -1,5 +1,21 @@
 {
- "additions": [],
+ "additions": [
+  {
+   "name": "Soft Shell - Skin and Spa",
+   "address": "18 Kentucky St",
+   "note": "Downtown Petaluma day spa and retail boutique offering facials, massage, waxing, makeup and skin-care products. Its own site says it was established in 1996 and lists 18 Kentucky Street; a 2026 anniversary post says it is celebrating 30 years.",
+   "start": 1996,
+   "end": null,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://cityofpetaluma.primegov.com/meeting/attachment/14174.pdf",
+    "https://softshellpetaluma.com/",
+    "https://www.softshellpetaluma.com/single-post/soft-shell-day-spa-30-year-anniversary",
+    "https://www.softshellpetaluma.com/single-post/soft-shell-spa-news-and-summer-sales"
+   ]
+  }
+ ],
  "corrections": [
   {
    "target": "Congregational B'nai Israel",
