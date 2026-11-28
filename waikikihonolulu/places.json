@@ -4289,6 +4289,36 @@
   ]
  },
  {
+  "name": "Lau Yee Chai",
+  "address": "2040 Kuhio Ave",
+  "start": 1929,
+  "end": 1968,
+  "category": "food",
+  "approx": true,
+  "note": "Ornate Chinese restaurant near Kalākaua and Kūhiō Avenues, a major Waikiki dining spot for decades. It moved to new premises around 1968, and its original building was razed for the Ambassador Hotel.",
+  "lat": 21.2844948,
+  "lng": -157.831559,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://archives.starbulletin.com/2003/04/26/news/whatever.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://imagesofoldhawaii.com/lau-yee-chai/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hilton.com/en/hotels/wklahup-the-ambassador-hotel-of-waikiki/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.walltowall.com/news_posts/wall-to-wall-studios-delivers-rebranding-for-the-ambassador-hotel",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
