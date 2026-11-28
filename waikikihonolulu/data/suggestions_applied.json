@@ -5066,6 +5066,19 @@
      "https://www.royal-hawaiian.com/history-overview/"
     ]
    }
+  },
+  {
+   "target": "Halekulani Hotel",
+   "target_address": "2199 Kalia Rd",
+   "fields": {
+    "note": "Clifford and Juliet Kimball took over a small beachfront hotel here, earlier called the Hau Tree, and named it the Halekulani in 1917. Mitsui Fudosan bought it in 1981 and rebuilt it, keeping the historic Main Building, and it reopened in April 1984.",
+    "start": 1917,
+    "approx": false,
+    "links": [
+     "https://www.halekulani.com/halekulani-a-legacy-renewed/",
+     "https://www.halekulani.com/wp-content/uploads/2022/12/Fact-Sheet_Halekulani-20221110.pdf"
+    ]
+   }
   }
  ]
 }

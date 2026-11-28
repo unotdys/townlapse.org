@@ -11391,12 +11391,12 @@
  {
   "name": "Halekulani Hotel",
   "address": "2199 Kalia Rd",
-  "start": 1984,
+  "start": 1917,
   "end": null,
   "category": "hotel",
   "approx": false,
   "source": "osm",
-  "note": "Juliet and Clifford Kimball bought a hotel on this site and named it the Halekulani in 1917. Mitsui Fudosan bought it in 1981 and rebuilt it, keeping the historic Main Building, and the current hotel had its grand opening in 1984.",
+  "note": "Clifford and Juliet Kimball took over a small beachfront hotel here, earlier called the Hau Tree, and named it the Halekulani in 1917. Mitsui Fudosan bought it in 1981 and rebuilt it, keeping the historic Main Building, and it reopened in April 1984.",
   "lat": 21.2779707,
   "lng": -157.8319436,
   "links": [
@@ -11405,11 +11405,19 @@
     "kind": "Ad / newspaper"
    },
    {
+    "url": "https://www.halekulani.com/wp-content/uploads/2022/12/Fact-Sheet_Halekulani-20221110.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
     "url": "https://en.wikipedia.org/wiki/Halekulani_(hotel",
     "kind": "Article"
    },
    {
     "url": "https://www.mitsuifudosan.co.jp/english/corporate/news/2018/1023/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.halekulani.com/halekulani-a-legacy-renewed/",
     "kind": "Article"
    }
   ]
