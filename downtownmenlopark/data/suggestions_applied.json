@@ -617,6 +617,20 @@
     "https://www.paloaltoonline.com/morgue/real_estate/1997_Aug_22.building_permits.html",
     "https://www.paloaltoonline.com/uncategorized/2006/07/12/weekend-preview-22/"
    ]
+  },
+  {
+   "name": "Burgess Park",
+   "address": "701 Laurel St",
+   "note": "Public park on the Laurel Street civic center campus, on former Dibble Hospital land the city bought in 1948, and one of Menlo Park's first city-owned recreation areas. It has fields, courts, a skate park, a playground, picnic areas and walking paths, and is still open.",
+   "start": 1948,
+   "end": null,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "https://www.menlopark.gov/Community/City-profile",
+    "https://www.menlopark.gov/Parks/Burgess-Park",
+    "https://www.menlopark.gov/Parks/Burgess-Park?lang_update=638844852866613398"
+   ]
   }
  ],
  "corrections": [
