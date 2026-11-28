@@ -4564,15 +4564,24 @@
  {
   "name": "Trader Joe's",
   "address": "720 Menlo Ave",
-  "start": 2026,
+  "start": 1995,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (supermarket). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Grocery store, still open. A vegetarian guide from July 1995 already listed it at this address, so it opened in 1995 or earlier.",
   "lat": 37.4512668,
-  "lng": -122.1835596
+  "lng": -122.1835596,
+  "links": [
+   {
+    "url": "http://www.faqs.org/faqs/vegetarian/guide/california3/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://locations.traderjoes.com/ca/menlo-park/69/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Menlo Park Central Library",

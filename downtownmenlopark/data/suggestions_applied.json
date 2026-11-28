@@ -2542,6 +2542,19 @@
      "https://theradavist.com/vynl-bikes-road-racing-frames-made-in-the-usa"
     ]
    }
+  },
+  {
+   "target": "Trader Joe's",
+   "target_address": "720 Menlo Ave",
+   "fields": {
+    "note": "Grocery store, still open. A vegetarian guide from July 1995 already listed it at this address, so it opened in 1995 or earlier.",
+    "start": 1995,
+    "approx": true,
+    "links": [
+     "http://www.faqs.org/faqs/vegetarian/guide/california3/",
+     "https://locations.traderjoes.com/ca/menlo-park/69/"
+    ]
+   }
   }
  ]
 }
