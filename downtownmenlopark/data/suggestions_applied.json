@@ -435,6 +435,20 @@
     "https://myemail.constantcontact.com/November-13--2016-Newsletter.html?soid=1100678524940&aid=8fcv1cYDEzo",
     "https://www.7x7.com/modern-guide-to-menlo-park-2633201432/menlo-park-s-best-coffee-shops-bakeries-snacks"
    ]
+  },
+  {
+   "name": "Applewood Pizza",
+   "address": "1001 El Camino Real",
+   "note": "Pizza restaurant that opened in 1983 as the Applewood Inn and served Hungarian dishes such as goulash and langos alongside pizza and pasta. It closed at the end of December 2018, and Mountain Mike's Pizza later took over the space.",
+   "start": 1983,
+   "end": 2018,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://almanacnews.com/blogs/p/2019/01/11/applewood-pizza-closes-in-menlo-park",
+    "https://www.paloaltoonline.com/cover-story/2012/08/17/best-of-palo-alto-2012-winners-list/",
+    "https://www.paloaltoonline.com/peninsula-foodist/2019/01/11/applewood-pizza-closes-in-menlo-park/"
+   ]
   }
  ],
  "corrections": [

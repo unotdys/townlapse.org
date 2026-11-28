@@ -788,6 +788,32 @@
   ]
  },
  {
+  "name": "Applewood Pizza",
+  "address": "1001 El Camino Real",
+  "start": 1983,
+  "end": 2018,
+  "category": "food",
+  "approx": false,
+  "note": "Pizza restaurant that opened in 1983 as the Applewood Inn and served Hungarian dishes such as goulash and langos alongside pizza and pasta. It closed at the end of December 2018, and Mountain Mike's Pizza later took over the space.",
+  "lat": 37.4511812,
+  "lng": -122.1784979,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://almanacnews.com/blogs/p/2019/01/11/applewood-pizza-closes-in-menlo-park",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/cover-story/2012/08/17/best-of-palo-alto-2012-winners-list/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/peninsula-foodist/2019/01/11/applewood-pizza-closes-in-menlo-park/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
