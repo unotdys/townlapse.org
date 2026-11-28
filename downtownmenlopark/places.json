@@ -2962,15 +2962,32 @@
  {
   "name": "Bagel Street Cafe",
   "address": "746 Santa Cruz Ave",
-  "start": 2026,
+  "start": 2021,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Bagel and coffee cafe, part of a small Bay Area chain, listed at this address in Peninsula Restaurant Week coverage in May 2021. It is still open today, and it may have opened earlier.",
   "lat": 37.4514103,
-  "lng": -122.184911
+  "lng": -122.184911,
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/wp-content/uploads/2007/04/2007_04_06.paw_.section1.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://joe.coffee/companies/bagel-street-cafe/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/ae/2021/05/13/first-ever-peninsula-restaurant-week-features-specials-from-102-eateries/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://startpage.mapquest.com/us/california/bagel-street-cafe-11721484",
+    "kind": "Listing"
+   }
+  ]
  },
  {
   "name": "Rococo & Taupe",

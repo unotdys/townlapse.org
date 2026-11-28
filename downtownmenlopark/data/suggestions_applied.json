@@ -2513,6 +2513,21 @@
      "https://www.yelp.com/biz/a-touch-of-elegance-nail-care-menlo-park"
     ]
    }
+  },
+  {
+   "target": "Bagel Street Cafe",
+   "target_address": "746 Santa Cruz Ave",
+   "fields": {
+    "note": "Bagel and coffee cafe, part of a small Bay Area chain, listed at this address in Peninsula Restaurant Week coverage in May 2021. It is still open today, and it may have opened earlier.",
+    "start": 2021,
+    "approx": true,
+    "links": [
+     "https://joe.coffee/companies/bagel-street-cafe/",
+     "https://startpage.mapquest.com/us/california/bagel-street-cafe-11721484",
+     "https://www.paloaltoonline.com/ae/2021/05/13/first-ever-peninsula-restaurant-week-features-specials-from-102-eateries/",
+     "https://www.paloaltoonline.com/wp-content/uploads/2007/04/2007_04_06.paw_.section1.pdf"
+    ]
+   }
   }
  ]
 }
