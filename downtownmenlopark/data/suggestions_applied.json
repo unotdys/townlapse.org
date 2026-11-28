@@ -590,6 +590,19 @@
     "https://www.almanacnews.com/news/2019/07/27/mid-peninsula-animal-hospital-opens-new-facility-in-north-fair-oaks",
     "https://www.paloaltoonline.com/cover-story/2018/07/20/best-of-palo-alto-2018-winners/"
    ]
+  },
+  {
+   "name": "Crepes Cafe",
+   "address": "1195 Merrill St",
+   "note": "Crepe cafe in the Menlo Square building across from the Menlo Park Caltrain station. A January 2004 building-permit listing shows a tenant improvement for Crepes Delice Cafe at 1195 Merrill St, and a 2014 Palo Alto Online article reports Crepes Cafe at that address announced its closure that July.",
+   "start": 2004,
+   "end": 2014,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.paloaltoonline.com/blogs/2014/10/21/sneak-peek-bradleys-fine-diner-in-menlo-park/",
+    "https://www.paloaltoonline.com/morgue/2004/2004_01_30.permits30.shtml"
+   ]
   }
  ],
  "corrections": [

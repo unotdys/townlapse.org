@@ -1078,6 +1078,28 @@
   ]
  },
  {
+  "name": "Crepes Cafe",
+  "address": "1195 Merrill St",
+  "start": 2004,
+  "end": 2014,
+  "category": "food",
+  "approx": true,
+  "note": "Crepe cafe in the Menlo Square building across from the Menlo Park Caltrain station. A January 2004 building-permit listing shows a tenant improvement for Crepes Delice Cafe at 1195 Merrill St, and a 2014 Palo Alto Online article reports Crepes Cafe at that address announced its closure that July.",
+  "lat": 37.4551235,
+  "lng": -122.1835141,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/morgue/2004/2004_01_30.permits30.shtml",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/blogs/2014/10/21/sneak-peek-bradleys-fine-diner-in-menlo-park/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
