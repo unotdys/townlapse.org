@@ -4135,6 +4135,24 @@
   ]
  },
  {
+  "name": "The Breakers Hotel",
+  "address": "250 Beach Walk",
+  "start": 1954,
+  "end": null,
+  "category": "hotel",
+  "approx": true,
+  "note": "The Breakers Hotel is a two-story low-rise hotel at 250 Beach Walk in Waikiki. It opened in 1954 and remains in operation with six buildings around a pool deck.",
+  "lat": 21.2800407,
+  "lng": -157.8312151,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.oyster.com/oahu/hotels/breakers-hotel/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
@@ -11584,19 +11602,6 @@
   "note": "Open today (hotel). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 21.2749209,
   "lng": -157.8242079
- },
- {
-  "name": "The Breakers Hotel",
-  "address": "245 Saratoga Rd",
-  "start": 2026,
-  "end": null,
-  "category": "hotel",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (hotel). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 21.2801664,
-  "lng": -157.8315317
  },
  {
   "name": "Wyndham at Wahikiki Beach Walk",

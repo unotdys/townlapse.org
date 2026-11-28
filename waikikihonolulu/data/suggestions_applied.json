@@ -2297,6 +2297,18 @@
     "https://community.village.virginia.edu/greenbooks/content/hawaiiana-hotel/",
     "https://www.hawaiibusiness.com/native-hawaiian-hotel-ownership-tourism-industry-future/"
    ]
+  },
+  {
+   "name": "The Breakers Hotel",
+   "address": "250 Beach Walk",
+   "note": "The Breakers Hotel is a two-story low-rise hotel at 250 Beach Walk in Waikiki. It opened in 1954 and remains in operation with six buildings around a pool deck.",
+   "start": 1954,
+   "end": null,
+   "category": "hotel",
+   "approx": true,
+   "links": [
+    "https://www.oyster.com/oahu/hotels/breakers-hotel/"
+   ]
   }
  ],
  "corrections": [
