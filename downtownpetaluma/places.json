@@ -577,15 +577,32 @@
  {
   "name": "Avid Coffee",
   "address": "21 4th St",
-  "start": 2026,
+  "start": 2011,
   "end": null,
   "category": "food",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Downtown coffee shop and roaster that opened in 2011 as Acre Coffee. It took the Avid Coffee name in October 2021, about a year after a change of ownership.",
   "lat": 38.2329718,
-  "lng": -122.639941
+  "lng": -122.639941,
+  "links": [
+   {
+    "url": "https://www.oliversmarket.com/local-beans-local-brews-your-guide-to-buying-and-enjoying-great-local-coffee/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.pressdemocrat.com/north-bay-business-journal/article/article/acre-coffee-changes-name-to-avid-coffee-a-year-after-sale-to-new-local-owne/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomacounty.com/profiles/avid-coffee-downtown-petaluma",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/best-sonoma-county-coffee-shops/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Noah's Bagels",

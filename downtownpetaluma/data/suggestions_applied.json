@@ -224,6 +224,21 @@
      "https://www.shankennewsdaily.com/2013/08/19/6523/news-briefs-for-august-19-2013/"
     ]
    }
+  },
+  {
+   "target": "Avid Coffee",
+   "target_address": "21 4th St",
+   "fields": {
+    "note": "Downtown coffee shop and roaster that opened in 2011 as Acre Coffee. It took the Avid Coffee name in October 2021, about a year after a change of ownership.",
+    "start": 2011,
+    "approx": false,
+    "links": [
+     "https://www.oliversmarket.com/local-beans-local-brews-your-guide-to-buying-and-enjoying-great-local-coffee/",
+     "https://www.pressdemocrat.com/north-bay-business-journal/article/article/acre-coffee-changes-name-to-avid-coffee-a-year-after-sale-to-new-local-owne/",
+     "https://www.sonomacounty.com/profiles/avid-coffee-downtown-petaluma",
+     "https://www.sonomamag.com/best-sonoma-county-coffee-shops/"
+    ]
+   }
   }
  ]
 }
