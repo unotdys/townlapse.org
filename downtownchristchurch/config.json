@@ -1,0 +1,185 @@
+{
+  "title": "Downtown Christchurch",
+  "description": "Slide through time to see which shops, restaurants and theaters stood in Downtown Christchurch from 1900 to today.",
+  "startYear": 1900,
+  "geocodeSuffix": "Christchurch, England",
+  "area": {
+    "polygon": [
+      [
+        50.727714,
+        -1.789245
+      ],
+      [
+        50.727714,
+        -1.766535
+      ],
+      [
+        50.742086,
+        -1.766535
+      ],
+      [
+        50.742086,
+        -1.789245
+      ]
+    ]
+  },
+  "map": {
+    "bearing": 0,
+    "bottom": {
+      "name": "",
+      "point": [
+        50.727714,
+        -1.77789
+      ]
+    },
+    "top": {
+      "name": "",
+      "point": [
+        50.742086,
+        -1.77789
+      ]
+    },
+    "mainStreet": {
+      "name": "Stour Road",
+      "point": [
+        50.7349,
+        -1.77789
+      ]
+    },
+    "streetLabels": [
+      [
+        "Stour Road",
+        50.73298,
+        -1.78741
+      ],
+      [
+        "Barrack Road",
+        50.73697,
+        -1.78608
+      ],
+      [
+        "Christchurch Bypass",
+        50.73786,
+        -1.77337
+      ],
+      [
+        "Fountain Roundabout",
+        50.73586,
+        -1.7787
+      ],
+      [
+        "Wick Lane",
+        50.72965,
+        -1.78161
+      ],
+      [
+        "Sopers Lane",
+        50.7316,
+        -1.78223
+      ],
+      [
+        "Quay Road",
+        50.73167,
+        -1.77567
+      ],
+      [
+        "Willow Drive",
+        50.73115,
+        -1.78783
+      ],
+      [
+        "High Street",
+        50.73458,
+        -1.77731
+      ],
+      [
+        "Stony Lane",
+        50.73922,
+        -1.76895
+      ]
+    ]
+  },
+  "imagery": {
+    "_note": "Satellite/aerial tiles. Check the provider's terms for your use; swap in another XYZ tile URL if needed.",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+    "attribution": "Imagery &copy; Esri, Maxar, Earthstar Geographics",
+    "maxNativeZoom": 19
+  },
+  "api": {
+    "url": "https://api.townlapse.org/api/dpa",
+    "contact": false
+  },
+  "github": {
+    "repo": "unotdys/townlapse.org"
+  },
+  "hub": {
+    "name": "Townlapse",
+    "url": "https://townlapse.org/",
+    "slug": "downtownchristchurch"
+  },
+  "streets": [
+    "Stour Road",
+    "Barrack Road",
+    "Christchurch Bypass",
+    "Fountain Roundabout",
+    "Wick Lane",
+    "Sopers Lane",
+    "Quay Road",
+    "Willow Drive",
+    "High Street",
+    "Stony Lane",
+    "Bargates",
+    "Bridge Street",
+    "Avon Wharf",
+    "Wickfield Avenue",
+    "Church Street",
+    "Purewell Cross Road",
+    "Castle Street",
+    "Clarendon Road",
+    "Stony Lane South",
+    "Fairmile Road",
+    "Willow Way",
+    "The Meridians",
+    "Rossiters Quay",
+    "Willow Place",
+    "Orchard Close",
+    "Church Lane",
+    "Millhams Street",
+    "Monkswell Green",
+    "Whitehall",
+    "Saxon Square",
+    "Sherwood Close",
+    "Creedy Drive",
+    "Turnberry Close",
+    "Fairfield",
+    "Reid Street",
+    "Avenue Road",
+    "Stourbank Road",
+    "Douglas Avenue",
+    "Stour Roundabout",
+    "King's Avenue",
+    "Gleadowe Avenue",
+    "Manor Road",
+    "St. Margaret's Avenue",
+    "Riversdale Road",
+    "Rotterdam Drive",
+    "Amsterdam Square",
+    "St. John's Road",
+    "Portfield Road",
+    "Addiscombe Road",
+    "Grove Road East",
+    "Avon Road East",
+    "Grove Road West",
+    "Ducking Stool lane",
+    "Regent Way",
+    "Princess Avenue",
+    "Silver Street",
+    "Queen's Avenue",
+    "Wickfield Close",
+    "Arthur Road",
+    "Arthur Lane"
+  ],
+  "city": "Christchurch",
+  "region": "England",
+  "country": "United Kingdom"
+}

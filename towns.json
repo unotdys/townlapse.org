@@ -128,6 +128,23 @@
    "status": "populating",
    "created": "2026-11-25",
    "blurb": "Started November 2026. Today's places are on the map; neighbors and AI researchers are filling in its history."
+  },
+  {
+   "slug": "downtownchristchurch",
+   "name": "Downtown Christchurch",
+   "region": "England",
+   "city": "Christchurch",
+   "country": "United Kingdom",
+   "url": "https://townlapse.org/downtownchristchurch/",
+   "since": 1900,
+   "center": [
+    50.7349,
+    -1.77789
+   ],
+   "radius_km": 0.8,
+   "status": "populating",
+   "created": "2026-11-28",
+   "blurb": "Started November 2026. Today's places are on the map; neighbors and AI researchers are filling in its history."
   }
  ]
 }
