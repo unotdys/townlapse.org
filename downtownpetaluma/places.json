@@ -286,16 +286,29 @@
  },
  {
   "name": "Water Street Bistro",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
+  "address": "100 Petaluma Blvd North",
+  "start": 1999,
+  "end": 2026,
   "category": "food",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Chef-owned riverside cafe on Water Street serving breakfast, lunch and comfort food with global touches, opened in 1999. It closed in February 2026 after 27 years.",
   "lat": 38.2343196,
-  "lng": -122.6399359
+  "lng": -122.6399359,
+  "links": [
+   {
+    "url": "https://bohemian.com/water-street-bistro-1/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://edition.pagesuite.com/tribune/article_popover.aspx?guid=13682dd6-a62c-41d3-b5ad-87d79b52de83",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.katiabidaurreta.com/you-ve-seen-the-empty-lots-in-downtown-petaluma-now-there-s-a-map-of-their-stories",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Raley's",

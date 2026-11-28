@@ -107,6 +107,22 @@
      "https://www.visitpetaluma.com/?p=18792"
     ]
    }
+  },
+  {
+   "target": "Water Street Bistro",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "100 Petaluma Blvd North",
+    "note": "Chef-owned riverside cafe on Water Street serving breakfast, lunch and comfort food with global touches, opened in 1999. It closed in February 2026 after 27 years.",
+    "start": 1999,
+    "end": 2026,
+    "approx": false,
+    "links": [
+     "https://bohemian.com/water-street-bistro-1/",
+     "https://edition.pagesuite.com/tribune/article_popover.aspx?guid=13682dd6-a62c-41d3-b5ad-87d79b52de83",
+     "https://www.katiabidaurreta.com/you-ve-seen-the-empty-lots-in-downtown-petaluma-now-there-s-a-map-of-their-stories"
+    ]
+   }
   }
  ]
 }
