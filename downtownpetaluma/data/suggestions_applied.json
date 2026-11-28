@@ -318,6 +318,21 @@
      "https://www.target.com/sl/petaluma/2601"
     ]
    }
+  },
+  {
+   "target": "Brodie's Tire & Brake Inc.",
+   "target_address": "1276 Petaluma Blvd N",
+   "fields": {
+    "note": "Family-owned tire and car repair shop on Petaluma Boulevard North, also known as Brodie's Tire & Automotive. The business says it has served Petaluma drivers since 1981.",
+    "start": 1981,
+    "category": "services",
+    "approx": false,
+    "links": [
+     "https://d3p88895v66qfm.cloudfront.net/View/BRODIES-TIRE-AUTOMOTIVE-20598",
+     "https://www.brodiestireandautomotive.com/",
+     "https://www.brodiestireandautomotive.com/About/News/ArticleID/43/The-Ultimate-Winter-Car-Maintenance-Guide"
+    ]
+   }
   }
  ]
 }

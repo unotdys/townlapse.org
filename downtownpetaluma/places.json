@@ -852,15 +852,28 @@
  {
   "name": "Brodie's Tire & Brake Inc.",
   "address": "1276 Petaluma Blvd N",
-  "start": 2026,
+  "start": 1981,
   "end": null,
-  "category": "retail",
+  "category": "services",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (car repair). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Family-owned tire and car repair shop on Petaluma Boulevard North, also known as Brodie's Tire & Automotive. The business says it has served Petaluma drivers since 1981.",
   "lat": 38.2487706,
-  "lng": -122.64543
+  "lng": -122.64543,
+  "links": [
+   {
+    "url": "https://d3p88895v66qfm.cloudfront.net/View/BRODIES-TIRE-AUTOMOTIVE-20598",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.brodiestireandautomotive.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.brodiestireandautomotive.com/About/News/ArticleID/43/The-Ultimate-Winter-Car-Maintenance-Guide",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Peet's Coffee",
