@@ -1,1 +1,19 @@
-{"additions": [], "corrections": []}
+{
+ "additions": [],
+ "corrections": [
+  {
+   "target": "Congregational B'nai Israel",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "740 Western Ave",
+    "note": "Jewish congregation and community center, now called the B'nai Israel Center for Jewish Life. Its building on Western Avenue opened in August 1925 and is still in use.",
+    "start": 1925,
+    "approx": false,
+    "links": [
+     "https://images.shulcloud.com/13373/uploads/BIJCBrochure-FIXEDCompressed1-31-25.pdf",
+     "https://www.petalumavoice.org/5qs-with-bnai-israel-rabbi-shalom/"
+    ]
+   }
+  }
+ ]
+}
