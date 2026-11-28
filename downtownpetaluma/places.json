@@ -213,16 +213,33 @@
  },
  {
   "name": "Petaluma Pie Company",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "125 Petaluma Blvd North",
+  "start": 2010,
   "end": null,
   "category": "food",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Pie shop selling sweet and savory pies, which held its grand opening in December 2010 at 125 Petaluma Blvd North, behind Starbucks. It is still open under new owners.",
   "lat": 38.2346129,
-  "lng": -122.6410014
+  "lng": -122.6410014,
+  "links": [
+   {
+    "url": "https://gay.dothebay.com/p/best-pie-in-the-bay-area",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomacounty.com/profiles/petaluma-pie-company",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/petaluma-pie/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/where-to-celebrate-pi-day-in-sonoma-county/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Lala's Creamery",

@@ -74,6 +74,22 @@
      "https://www.petalumamuseum.com/about/"
     ]
    }
+  },
+  {
+   "target": "Petaluma Pie Company",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "125 Petaluma Blvd North",
+    "note": "Pie shop selling sweet and savory pies, which held its grand opening in December 2010 at 125 Petaluma Blvd North, behind Starbucks. It is still open under new owners.",
+    "start": 2010,
+    "approx": false,
+    "links": [
+     "https://gay.dothebay.com/p/best-pie-in-the-bay-area",
+     "https://www.sonomacounty.com/profiles/petaluma-pie-company",
+     "https://www.sonomamag.com/petaluma-pie/",
+     "https://www.sonomamag.com/where-to-celebrate-pi-day-in-sonoma-county/"
+    ]
+   }
   }
  ]
 }
