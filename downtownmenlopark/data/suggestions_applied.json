@@ -631,6 +631,20 @@
     "https://www.menlopark.gov/Parks/Burgess-Park",
     "https://www.menlopark.gov/Parks/Burgess-Park?lang_update=638844852866613398"
    ]
+  },
+  {
+   "name": "Nealon Park",
+   "address": "800 Middle Ave",
+   "note": "Nine-acre city park on Middle Avenue, once called Menlo Recreation Park, renamed by the city council in 1948 for youth sports backer James J. Nealon. It is still open, with a playground, ball field, tennis courts, a dog park and walking paths.",
+   "start": 1948,
+   "end": null,
+   "category": "community",
+   "approx": false,
+   "links": [
+    "https://menlopark.gov/Parks/Nealon-Park",
+    "https://menlopark.gov/files/sharedassets/public/v/1/agendas-and-minutes/city-council/2014-meetings/agenda/20140506-cc-agenda-full-packet.pdf",
+    "https://www.menlopark.gov/Parks?dlv_OC+CL+Public+Parks+Reserves+Listing=%28dd_OC+Park+Categories%3DPark%29"
+   ]
   }
  ],
  "corrections": [

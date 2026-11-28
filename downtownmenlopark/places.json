@@ -1152,6 +1152,32 @@
   ]
  },
  {
+  "name": "Nealon Park",
+  "address": "800 Middle Ave",
+  "start": 1948,
+  "end": null,
+  "category": "community",
+  "approx": false,
+  "note": "Nine-acre city park on Middle Avenue, once called Menlo Recreation Park, renamed by the city council in 1948 for youth sports backer James J. Nealon. It is still open, with a playground, ball field, tennis courts, a dog park and walking paths.",
+  "lat": 37.4487504,
+  "lng": -122.1806147,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://menlopark.gov/files/sharedassets/public/v/1/agendas-and-minutes/city-council/2014-meetings/agenda/20140506-cc-agenda-full-packet.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://menlopark.gov/Parks/Nealon-Park",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.menlopark.gov/Parks?dlv_OC+CL+Public+Parks+Reserves+Listing=%28dd_OC+Park+Categories%3DPark%29",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
