@@ -1100,6 +1100,32 @@
   ]
  },
  {
+  "name": "Glenwood Inn",
+  "address": "555 Glenwood Ave",
+  "start": 1997,
+  "end": 2013,
+  "category": "community",
+  "approx": true,
+  "note": "Retirement community on Glenwood Avenue, recorded at this address from at least 1997 and host to community events such as concerts. In 2013 the city approved converting the senior living center into the Residence Inn hotel that now occupies the site.",
+  "lat": 37.4564684,
+  "lng": -122.1863545,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/morgue/real_estate/1997_Aug_22.building_permits.html",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://ceqanet.lci.ca.gov/2009122048/4",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/uncategorized/2006/07/12/weekend-preview-22/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,

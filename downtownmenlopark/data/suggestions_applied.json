@@ -603,6 +603,20 @@
     "https://www.paloaltoonline.com/blogs/2014/10/21/sneak-peek-bradleys-fine-diner-in-menlo-park/",
     "https://www.paloaltoonline.com/morgue/2004/2004_01_30.permits30.shtml"
    ]
+  },
+  {
+   "name": "Glenwood Inn",
+   "address": "555 Glenwood Ave",
+   "note": "Retirement community on Glenwood Avenue, recorded at this address from at least 1997 and host to community events such as concerts. In 2013 the city approved converting the senior living center into the Residence Inn hotel that now occupies the site.",
+   "start": 1997,
+   "end": 2013,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "https://ceqanet.lci.ca.gov/2009122048/4",
+    "https://www.paloaltoonline.com/morgue/real_estate/1997_Aug_22.building_permits.html",
+    "https://www.paloaltoonline.com/uncategorized/2006/07/12/weekend-preview-22/"
+   ]
   }
  ],
  "corrections": [
