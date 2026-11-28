@@ -531,6 +531,20 @@
     "https://www.paloaltoonline.com/morgue/2004/2004_04_09.gamb.shtml",
     "https://www.paloaltoonline.com/morgue/restaurants/1999_Feb_12.mini_reviews.html"
    ]
+  },
+  {
+   "name": "Trattoria Buon Gusto",
+   "address": "651 Oak Grove Ave",
+   "note": "Family-run Sicilian trattoria at 651-H Oak Grove Ave, in a strip of shops on Maloney Lane behind the Menlo Park post office. Local reviews describe it from 1995 to 2007, and by 2009 another Italian restaurant, Brunello, was in the same space.",
+   "start": 1995,
+   "end": 2007,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://n2v.almanacnews.com/square/print/2009/07/16/brunellos-high-marks-for-food-ambience-service",
+    "https://www.paloaltoonline.com/morgue/restaurants/1999_Feb_12.mini_reviews.html",
+    "https://www.paloaltoonline.com/uncategorized/2007/02/02/elemental-italian/"
+   ]
   }
  ],
  "corrections": [
