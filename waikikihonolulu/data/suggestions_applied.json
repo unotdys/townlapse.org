@@ -2283,6 +2283,20 @@
     "https://en.wikipedia.org/wiki/Waikiki_Shell",
     "https://files.hawaii.gov/dbedt/erp/Doc_Library/2022-11-23-OA-FEA-Waikiki-Shell-Improvements.pdf"
    ]
+  },
+  {
+   "name": "Hawaiiana Hotel",
+   "address": "260 Beach Walk",
+   "note": "Low-rise hotel on Beach Walk designed by architect Edwin Bauer, which opened around 1955. It closed in late 2009 after about 54 years.",
+   "start": 1955,
+   "end": 2009,
+   "category": "hotel",
+   "approx": true,
+   "links": [
+    "https://archives.starbulletin.com/content/20091113_Aloha_to_the_Hawaiiana",
+    "https://community.village.virginia.edu/greenbooks/content/hawaiiana-hotel/",
+    "https://www.hawaiibusiness.com/native-hawaiian-hotel-ownership-tourism-industry-future/"
+   ]
   }
  ],
  "corrections": [
