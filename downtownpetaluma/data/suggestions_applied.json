@@ -193,6 +193,23 @@
      "https://www.petalumaartscenter.org/about/mission-and-history"
     ]
    }
+  },
+  {
+   "target": "Dempsey's Restaurant and Brewery",
+   "target_address": "50 East Washington St",
+   "fields": {
+    "note": "Riverfront brewpub in the Golden Eagle Shopping Center that brewed its own ales and served them with its food. It opened around 1991, closed during the COVID-19 pandemic around 2020, and the space became Luma Bar and Eatery in 2022.",
+    "start": 1991,
+    "end": 2020,
+    "approx": true,
+    "links": [
+     "https://bohemian.com/papers/sonoma/10.16.97/brewpub2-9742.html",
+     "https://mapdirections.app/place/dempseys-restaurant-brewery-AW2SaYFJvE99aEveiqVM",
+     "https://thebrewsherpa.com/2012/08/26/beer-safari-petaluma-california/",
+     "https://www.biddingforgood.com/auction/item/item.action?id=331396621",
+     "https://www.sonomamag.com/luma-bar-and-eatery-opens-in-petaluma/"
+    ]
+   }
   }
  ]
 }
