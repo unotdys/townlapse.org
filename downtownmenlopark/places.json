@@ -3837,15 +3837,28 @@
  {
   "name": "Red Lantern Cycles",
   "address": "883 Santa Cruz Ave",
-  "start": 2026,
+  "start": 2015,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (bicycle). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Road and gravel bicycle shop. It was trading in Menlo Park by 2015 and now lists 883 Santa Cruz Ave; its earlier street address is unconfirmed.",
   "lat": 37.449523,
-  "lng": -122.1857588
+  "lng": -122.1857588,
+  "links": [
+   {
+    "url": "http://www.redlanterncycles.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://parleecycles.com/pages/launch-dealer-red-lantern",
+    "kind": "Article"
+   },
+   {
+    "url": "https://theradavist.com/vynl-bikes-road-racing-frames-made-in-the-usa",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Little Sky Bakery",

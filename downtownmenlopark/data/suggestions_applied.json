@@ -2528,6 +2528,20 @@
      "https://www.paloaltoonline.com/wp-content/uploads/2007/04/2007_04_06.paw_.section1.pdf"
     ]
    }
+  },
+  {
+   "target": "Red Lantern Cycles",
+   "target_address": "883 Santa Cruz Ave",
+   "fields": {
+    "note": "Road and gravel bicycle shop. It was trading in Menlo Park by 2015 and now lists 883 Santa Cruz Ave; its earlier street address is unconfirmed.",
+    "start": 2015,
+    "approx": true,
+    "links": [
+     "http://www.redlanterncycles.com/",
+     "https://parleecycles.com/pages/launch-dealer-red-lantern",
+     "https://theradavist.com/vynl-bikes-road-racing-frames-made-in-the-usa"
+    ]
+   }
   }
  ]
 }
