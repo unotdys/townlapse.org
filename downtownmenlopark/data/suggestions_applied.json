@@ -574,6 +574,22 @@
     "https://machronicle.com/meet-the-nuns-inside-menlo-parks-hidden-monastery/",
     "https://www.opnunsmenlo.org/our-monastery"
    ]
+  },
+  {
+   "name": "Mid-Peninsula Animal Hospital",
+   "address": "1125 Merrill St",
+   "note": "Veterinary hospital across Merrill Street from the train station, built in 1962 by Dr. Cal Roper and opened in 1963. It expanded into the former Toyon Garage next door in 1998 and moved to North Fair Oaks around 2019 to make way for redevelopment of the site.",
+   "start": 1963,
+   "end": 2019,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://cdn.sanity.io/files/tyzdgphq/production/349fa2fbac3482d9cbacc32159936daf35b00ccf.pdf",
+    "https://sites.google.com/site/mphistorical/home/businesses-in-mp-50-yrs/mid-peninsula-animal",
+    "https://www.almanacnews.com/news/2017/08/29/menlo-park-animal-hospital-to-leave-town-mixed-use-development-planned",
+    "https://www.almanacnews.com/news/2019/07/27/mid-peninsula-animal-hospital-opens-new-facility-in-north-fair-oaks",
+    "https://www.paloaltoonline.com/cover-story/2018/07/20/best-of-palo-alto-2018-winners/"
+   ]
   }
  ],
  "corrections": [
