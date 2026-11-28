@@ -4271,6 +4271,24 @@
   ]
  },
  {
+  "name": "Kuhio Theatre",
+  "address": "2095 Kūhiō Avenue",
+  "start": 1945,
+  "end": 1995,
+  "category": "entertainment",
+  "approx": true,
+  "note": "Streamline-style movie theatre opened June 21, 1945 with 950 seats. It closed November 30, 1995 and was demolished in 1996.",
+  "lat": 21.2830808,
+  "lng": -157.8304507,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://cinematreasures.org/theaters/4847",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,

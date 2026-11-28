@@ -2375,6 +2375,18 @@
     "https://community.village.virginia.edu/greenbooks/content/waikiki-biltmore-hotel/",
     "https://www.watg.com/pete-re-petes-a-story-about-pete/"
    ]
+  },
+  {
+   "name": "Kuhio Theatre",
+   "address": "2095 K\u016bhi\u014d Avenue",
+   "note": "Streamline-style movie theatre opened June 21, 1945 with 950 seats. It closed November 30, 1995 and was demolished in 1996.",
+   "start": 1945,
+   "end": 1995,
+   "category": "entertainment",
+   "approx": true,
+   "links": [
+    "https://cinematreasures.org/theaters/4847"
+   ]
   }
  ],
  "corrections": [
