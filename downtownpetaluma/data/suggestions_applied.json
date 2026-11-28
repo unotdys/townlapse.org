@@ -255,6 +255,21 @@
      "https://www.hmdb.org/m.asp?m=85593"
     ]
    }
+  },
+  {
+   "target": "Central Market",
+   "target_address": "42 Petaluma Blvd North",
+   "fields": {
+    "note": "Restaurant serving rustic California-Mediterranean food, opened in 2003 by chef Tony Najiola in the 1918 Maclay building. It is still open today.",
+    "start": 2003,
+    "approx": false,
+    "links": [
+     "https://bohemian.com/first-bite-1-145/",
+     "https://bohemian.com/papers/sonoma/06.29.05/bite-0526.html",
+     "https://www.sonomacounty.com/profiles/central-market",
+     "https://www.sonomamag.com/?p=85941"
+    ]
+   }
   }
  ]
 }
