@@ -421,15 +421,28 @@
  {
   "name": "Worthy of Love",
   "address": "226 Petaluma Blvd North",
-  "start": 2026,
+  "start": 2012,
   "end": null,
   "category": "retail",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (furniture). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Recycled furniture and home furnishings store that opened in early October 2012 next to French Hen Antiques. The large Petaluma Chicken mural on the Water Street side of its building is a local landmark.",
   "lat": 38.2362063,
-  "lng": -122.6412433
+  "lng": -122.6412433,
+  "links": [
+   {
+    "url": "https://www.sonomacounty.com/things-to-do/10-things-do-teens-and-young-adults-sonoma-county/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/amazing-sonoma-county-murals-and-where-to-find-them/?gSlide=63",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.southernsonomacountrylife.com/blogs/shopping",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Petaluma Arts Center",
