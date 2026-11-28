@@ -4990,6 +4990,16 @@
      "https://www.coldwellbanker.com/hi/honolulu/2427-kuhio-ave--2207/lid-P00800000H8jTj8SpSeaLUxnjdJIj8gF4PHmUhof"
     ]
    }
+  },
+  {
+   "target": "Royal Hawaiian Hotel",
+   "target_address": "2259 Kalakaua Ave",
+   "fields": {
+    "note": "Beachfront hotel built by Matson Navigation Co. that opened on February 1, 1927, and is still operating. During World War II the Navy leased it as a rest and relaxation center, and it was restored to its prewar condition in 1947.",
+    "links": [
+     "https://www.royal-hawaiian.com/history-overview/"
+    ]
+   }
   }
  ]
 }

@@ -2461,13 +2461,17 @@
   "end": null,
   "category": "hotel",
   "approx": false,
-  "note": "Beachfront hotel on Kalakaua Avenue that opened on February 1, 1927, according to the Historic Hawai‘i Foundation. It is still operating.",
+  "note": "Beachfront hotel built by Matson Navigation Co. that opened on February 1, 1927, and is still operating. During World War II the Navy leased it as a rest and relaxation center, and it was restored to its prewar condition in 1947.",
   "lat": 21.2773331,
   "lng": -157.8289679,
   "source": "suggestion",
   "links": [
    {
     "url": "https://historichawaii.org/historic-property-oa/royal-hawaiian-hotel/",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.royal-hawaiian.com/history-overview/",
     "kind": "History"
    }
   ]
