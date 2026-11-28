@@ -880,6 +880,28 @@
   ]
  },
  {
+  "name": "McWhorter's Stationers",
+  "address": "643 Santa Cruz Ave",
+  "start": 1992,
+  "end": 2001,
+  "category": "retail",
+  "approx": true,
+  "note": "Stationery and office-supply store that moved to Santa Cruz Avenue around 1992. It closed in mid-2001, along with the chain's other California stores, after its parent company U.S. Office Products went into Chapter 11 bankruptcy.",
+  "lat": 37.452448,
+  "lng": -122.1836366,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/morgue/2001/2001_06_13.mpovernite13.html",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "http://www.emeraldlake.com/portfolio/060701.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
