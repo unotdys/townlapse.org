@@ -620,15 +620,36 @@
  {
   "name": "Rex Hardware and Country Store",
   "address": "313 B St",
-  "start": 2026,
+  "start": 1907,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (doityourself). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Hardware and country store that dates its founding to 1907 and was listed at 313 B St in the 1954-55 city directory. It burned in June 2006 and was rebuilt and reopened in 2007; it is unclear whether it was on B St from the start.",
   "lat": 38.2327887,
-  "lng": -122.6393506
+  "lng": -122.6393506,
+  "links": [
+   {
+    "url": "https://digital.sonomalibrary.org/Documents/Detail/rex-hardware-stores-at-311-b-street-petaluma-california-about-1970/63346",
+    "kind": "History"
+   },
+   {
+    "url": "http://www.sonic.net/~tdn/Rex.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://archive.org/stream/729268825/729268825_djvu.txt",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.acehardware.com/store-details/00918",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hmdb.org/m.asp?m=85593",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "tusean gardens",

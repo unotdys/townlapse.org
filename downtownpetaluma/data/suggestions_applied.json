@@ -239,6 +239,22 @@
      "https://www.sonomamag.com/best-sonoma-county-coffee-shops/"
     ]
    }
+  },
+  {
+   "target": "Rex Hardware and Country Store",
+   "target_address": "313 B St",
+   "fields": {
+    "note": "Hardware and country store that dates its founding to 1907 and was listed at 313 B St in the 1954-55 city directory. It burned in June 2006 and was rebuilt and reopened in 2007; it is unclear whether it was on B St from the start.",
+    "start": 1907,
+    "approx": true,
+    "links": [
+     "http://www.sonic.net/~tdn/Rex.html",
+     "https://archive.org/stream/729268825/729268825_djvu.txt",
+     "https://digital.sonomalibrary.org/Documents/Detail/rex-hardware-stores-at-311-b-street-petaluma-california-about-1970/63346",
+     "https://www.acehardware.com/store-details/00918",
+     "https://www.hmdb.org/m.asp?m=85593"
+    ]
+   }
   }
  ]
 }
