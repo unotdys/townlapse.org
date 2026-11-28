@@ -90,6 +90,23 @@
      "https://www.sonomamag.com/where-to-celebrate-pi-day-in-sonoma-county/"
     ]
    }
+  },
+  {
+   "target": "Lala's Creamery",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "134 Petaluma Blvd N",
+    "note": "Lala's Creamery opened in 2009 as an old-fashioned ice cream parlor on Petaluma Boulevard. New owners bought it in 2017 and renamed it Angela's Ice Cream.",
+    "start": 2009,
+    "end": 2017,
+    "approx": false,
+    "links": [
+     "https://En.wikivoyage.org/wiki/Petaluma",
+     "https://en.wikivoyage.org/wiki/Petaluma",
+     "https://marinbuzz.com/p/halloween-a-murder-mystery-and-an-extra-hour",
+     "https://www.visitpetaluma.com/?p=18792"
+    ]
+   }
   }
  ]
 }

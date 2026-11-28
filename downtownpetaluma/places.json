@@ -243,16 +243,33 @@
  },
  {
   "name": "Lala's Creamery",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
+  "address": "134 Petaluma Blvd N",
+  "start": 2009,
+  "end": 2017,
   "category": "food",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (ice cream). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Lala's Creamery opened in 2009 as an old-fashioned ice cream parlor on Petaluma Boulevard. New owners bought it in 2017 and renamed it Angela's Ice Cream.",
   "lat": 38.235046,
-  "lng": -122.640613
+  "lng": -122.640613,
+  "links": [
+   {
+    "url": "https://En.wikivoyage.org/wiki/Petaluma",
+    "kind": "Article"
+   },
+   {
+    "url": "https://en.wikivoyage.org/wiki/Petaluma",
+    "kind": "Article"
+   },
+   {
+    "url": "https://marinbuzz.com/p/halloween-a-murder-mystery-and-an-extra-hour",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.visitpetaluma.com/?p=18792",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Mi Pueblo El Centro",
