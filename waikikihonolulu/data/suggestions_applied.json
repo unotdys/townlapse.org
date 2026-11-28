@@ -2309,6 +2309,20 @@
    "links": [
     "https://www.oyster.com/oahu/hotels/breakers-hotel/"
    ]
+  },
+  {
+   "name": "White Sands Hotel",
+   "address": "431 Nohonani Street",
+   "note": "White Sands Hotel is a low-rise walk-up hotel at 431 Nohonani Street in Waikiki. It opened in 1957 and still operates after a mid-century styled renovation.",
+   "start": 1957,
+   "end": null,
+   "category": "hotel",
+   "approx": true,
+   "links": [
+    "https://www.hcareers.com:443/white-sands-hotel",
+    "https://www.travelweekly.com/Hawaii-Travel/Insights/White-Sands-Hotel-reopening-with-60s-vibe-Waikiki-Hawaii",
+    "https://www.whitesandshotel.com/"
+   ]
   }
  ],
  "corrections": [

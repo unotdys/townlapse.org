@@ -4153,6 +4153,32 @@
   ]
  },
  {
+  "name": "White Sands Hotel",
+  "address": "431 Nohonani Street",
+  "start": 1957,
+  "end": null,
+  "category": "hotel",
+  "approx": true,
+  "note": "White Sands Hotel is a low-rise walk-up hotel at 431 Nohonani Street in Waikiki. It opened in 1957 and still operates after a mid-century styled renovation.",
+  "lat": 21.2800825,
+  "lng": -157.825519,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.hcareers.com:443/white-sands-hotel",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.travelweekly.com/Hawaii-Travel/Insights/White-Sands-Hotel-reopening-with-60s-vibe-Waikiki-Hawaii",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.whitesandshotel.com/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
