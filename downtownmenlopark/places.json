@@ -988,6 +988,32 @@
   ]
  },
  {
+  "name": "Vallombrosa Center",
+  "address": "250 Oak Grove Ave",
+  "start": 1947,
+  "end": null,
+  "category": "worship",
+  "approx": false,
+  "note": "Catholic retreat and conference center on the 10-acre former estate of E.W. Hopkins. The Archdiocese of San Francisco bought it in 1947 as a women's retreat house, and its chapel and patio rooms were completed in 1964.",
+  "lat": 37.4599071,
+  "lng": -122.1811691,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.vallombrosa.org/wp-content/uploads/2011/11/History.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.vallombrosa.org/direct2/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.vallombrosa.org/his2/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,

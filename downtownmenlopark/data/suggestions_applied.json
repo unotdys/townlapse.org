@@ -545,6 +545,20 @@
     "https://www.paloaltoonline.com/morgue/restaurants/1999_Feb_12.mini_reviews.html",
     "https://www.paloaltoonline.com/uncategorized/2007/02/02/elemental-italian/"
    ]
+  },
+  {
+   "name": "Vallombrosa Center",
+   "address": "250 Oak Grove Ave",
+   "note": "Catholic retreat and conference center on the 10-acre former estate of E.W. Hopkins. The Archdiocese of San Francisco bought it in 1947 as a women's retreat house, and its chapel and patio rooms were completed in 1964.",
+   "start": 1947,
+   "end": null,
+   "category": "worship",
+   "approx": false,
+   "links": [
+    "https://www.vallombrosa.org/direct2/",
+    "https://www.vallombrosa.org/his2/",
+    "https://www.vallombrosa.org/wp-content/uploads/2011/11/History.pdf"
+   ]
   }
  ],
  "corrections": [
