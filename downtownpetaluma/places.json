@@ -83,16 +83,37 @@
  },
  {
   "name": "Petaluma Islamic Center",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "222 Bassett St",
+  "start": 2000,
   "end": null,
-  "category": "community",
-  "approx": false,
-  "start_unknown": true,
+  "category": "worship",
+  "approx": true,
   "source": "osm",
-  "note": "Open today (community centre). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.2303251,
-  "lng": -122.6456901
+  "note": "Mosque and Islamic community center on Bassett Street, still open today. Federal nonprofit records show tax-exempt status from November 2000.",
+  "lat": 38.2304318,
+  "lng": -122.6453271,
+  "links": [
+   {
+    "url": "http://www.islamiccenterofpetaluma.org/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://masjid4all.com/masjid/islamic-center-of-petaluma/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.taxexemptworld.com/organizations/petaluma_ca_94952.asp",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.zabihah.com/mosques/132e3dfe-776a-11ef-95ae-6045bdeb9f57",
+    "kind": "Article"
+   },
+   {
+    "url": "https://startpage.mapquest.com/us/california/islamic-center-of-petaluma-11962175",
+    "kind": "Listing"
+   }
+  ]
  },
  {
   "name": "First Christian Church",

@@ -31,6 +31,24 @@
      "https://www.elimpetaluma.org/uploads/5/5/2/1/55214603/2025-26_annual_congregational_report_draft.pdf"
     ]
    }
+  },
+  {
+   "target": "Petaluma Islamic Center",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "222 Bassett St",
+    "note": "Mosque and Islamic community center on Bassett Street, still open today. Federal nonprofit records show tax-exempt status from November 2000.",
+    "start": 2000,
+    "category": "worship",
+    "approx": true,
+    "links": [
+     "http://www.islamiccenterofpetaluma.org/",
+     "https://masjid4all.com/masjid/islamic-center-of-petaluma/",
+     "https://startpage.mapquest.com/us/california/islamic-center-of-petaluma-11962175",
+     "https://www.taxexemptworld.com/organizations/petaluma_ca_94952.asp",
+     "https://www.zabihah.com/mosques/132e3dfe-776a-11ef-95ae-6045bdeb9f57"
+    ]
+   }
   }
  ]
 }
