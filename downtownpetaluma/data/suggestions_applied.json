@@ -14,6 +14,23 @@
      "https://www.petalumavoice.org/5qs-with-bnai-israel-rabbi-shalom/"
     ]
    }
+  },
+  {
+   "target": "Elim Lutheran Church",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "504 Baker St",
+    "note": "Lutheran congregation organized in 1925. It worships at Baker and Stanley streets in the former St. Vincent's Catholic church building, which was taken apart and rebuilt on this site, and it marked 100 years in 2025.",
+    "start": 1925,
+    "approx": true,
+    "links": [
+     "https://archive.org/stream/729268825/729268825_djvu.txt",
+     "https://churcheslist.com/elim-lutheran-church-5",
+     "https://myemail.constantcontact.com/Sierra-Pacific-Synod-News---Events---May-15.html?soid=1102312378841&aid=F_dofdo1kXc",
+     "https://visitingchurches.blogspot.com/2011/02/elim-lutheran-church.html",
+     "https://www.elimpetaluma.org/uploads/5/5/2/1/55214603/2025-26_annual_congregational_report_draft.pdf"
+    ]
+   }
   }
  ]
 }

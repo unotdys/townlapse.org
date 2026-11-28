@@ -49,16 +49,37 @@
  },
  {
   "name": "Elim Lutheran Church",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "504 Baker St",
+  "start": 1925,
   "end": null,
   "category": "worship",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (place of worship). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.2322517,
-  "lng": -122.6482984
+  "note": "Lutheran congregation organized in 1925. It worships at Baker and Stanley streets in the former St. Vincent's Catholic church building, which was taken apart and rebuilt on this site, and it marked 100 years in 2025.",
+  "lat": 38.2322133,
+  "lng": -122.6485532,
+  "links": [
+   {
+    "url": "https://www.elimpetaluma.org/uploads/5/5/2/1/55214603/2025-26_annual_congregational_report_draft.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://archive.org/stream/729268825/729268825_djvu.txt",
+    "kind": "Article"
+   },
+   {
+    "url": "https://churcheslist.com/elim-lutheran-church-5",
+    "kind": "Article"
+   },
+   {
+    "url": "https://myemail.constantcontact.com/Sierra-Pacific-Synod-News---Events---May-15.html?soid=1102312378841&aid=F_dofdo1kXc",
+    "kind": "Article"
+   },
+   {
+    "url": "https://visitingchurches.blogspot.com/2011/02/elim-lutheran-church.html",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Petaluma Islamic Center",
