@@ -858,6 +858,28 @@
   ]
  },
  {
+  "name": "Flegel's Home Furnishings",
+  "address": "870 Santa Cruz Ave",
+  "start": 1954,
+  "end": 2020,
+  "category": "retail",
+  "approx": true,
+  "note": "Family furniture and interior-design store opened on Santa Cruz Avenue in 1954 and rebuilt at the same location after a 1983 fire. It left its longtime 870 Santa Cruz Ave showroom in March 2020 for a smaller El Camino Real location.",
+  "lat": 37.450473,
+  "lng": -122.1859504,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.mphistory.org/exhibits/historic-menlo-park-businesses/",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/ae/2020/03/17/shop-talk-palo-alto-says-goodbye-to-last-24-hour-restaurant/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
