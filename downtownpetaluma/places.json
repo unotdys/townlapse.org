@@ -386,15 +386,24 @@
  {
   "name": "Boulevard 14 Cinemas",
   "address": "200 C St",
-  "start": 2026,
+  "start": 2005,
   "end": null,
   "category": "entertainment",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cinema). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.2333435,
-  "lng": -122.6381123
+  "lng": -122.6381123,
+  "links": [
+   {
+    "url": "http://100movies100theaters.blogspot.com/2014/05/x-men-days-of-future-past.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://casarevista.com/9842/reviews/heading-to-the-big-screen-the-movie-theater-upgrades/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Food Mart",

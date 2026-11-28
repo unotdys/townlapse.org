@@ -155,6 +155,18 @@
      "https://www.metroactive.com/bohemian/03.11.09/feature-fraternals-0910.html"
     ]
    }
+  },
+  {
+   "target": "Boulevard 14 Cinemas",
+   "target_address": "200 C St",
+   "fields": {
+    "start": 2005,
+    "approx": true,
+    "links": [
+     "http://100movies100theaters.blogspot.com/2014/05/x-men-days-of-future-past.html",
+     "https://casarevista.com/9842/reviews/heading-to-the-big-screen-the-movie-theater-upgrades/"
+    ]
+   }
   }
  ]
 }
