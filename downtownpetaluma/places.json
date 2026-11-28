@@ -192,15 +192,24 @@
  {
   "name": "Petaluma Historical Museum and Library",
   "address": "20 4th St",
-  "start": 2026,
+  "start": 1978,
   "end": null,
   "category": "community",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (museum). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.2325833,
-  "lng": -122.640004
+  "lng": -122.640004,
+  "links": [
+   {
+    "url": "https://www.petalumamuseum.com/about/",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.hmdb.org/m.asp?m=17580",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Petaluma Pie Company",

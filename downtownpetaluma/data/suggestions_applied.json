@@ -62,6 +62,18 @@
      "https://petalumahistorian.com/category/theaters/"
     ]
    }
+  },
+  {
+   "target": "Petaluma Historical Museum and Library",
+   "target_address": "20 4th St",
+   "fields": {
+    "start": 1978,
+    "approx": true,
+    "links": [
+     "https://www.hmdb.org/m.asp?m=17580",
+     "https://www.petalumamuseum.com/about/"
+    ]
+   }
   }
  ]
 }
