@@ -170,15 +170,24 @@
  {
   "name": "Mcnear's Mystic Theatre",
   "address": "20 Petaluma Blvd North",
-  "start": 2026,
+  "start": 1912,
   "end": null,
   "category": "entertainment",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (theatre). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Opened as the Mystic Theater around 1912 in the McNear Building, which was completed in 1911, and later ran as the State Theatre. It was renovated as a live music venue in 1992 and is still open.",
   "lat": 38.2333643,
-  "lng": -122.6400918
+  "lng": -122.6400918,
+  "links": [
+   {
+    "url": "https://petalumahistorian.com/category/theaters/",
+    "kind": "History"
+   },
+   {
+    "url": "https://mystictheatre.com/about/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Petaluma Historical Museum and Library",

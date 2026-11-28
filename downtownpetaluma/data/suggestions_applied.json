@@ -49,6 +49,19 @@
      "https://www.zabihah.com/mosques/132e3dfe-776a-11ef-95ae-6045bdeb9f57"
     ]
    }
+  },
+  {
+   "target": "Mcnear's Mystic Theatre",
+   "target_address": "20 Petaluma Blvd North",
+   "fields": {
+    "note": "Opened as the Mystic Theater around 1912 in the McNear Building, which was completed in 1911, and later ran as the State Theatre. It was renovated as a live music venue in 1992 and is still open.",
+    "start": 1912,
+    "approx": true,
+    "links": [
+     "https://mystictheatre.com/about/",
+     "https://petalumahistorian.com/category/theaters/"
+    ]
+   }
   }
  ]
 }
