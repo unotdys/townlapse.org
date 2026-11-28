@@ -518,6 +518,19 @@
     "https://www.thejuniorleague.org/?p=3375",
     "https://www.thejuniorleague.org/rent-the-gatehouse/"
    ]
+  },
+  {
+   "name": "Gambardella's Ristorante Italiano",
+   "address": "561 Oak Grove Ave",
+   "note": "Italian restaurant that opened in Menlo Park in 1986, listed at 561 Oak Grove Ave in 1990s Palo Alto Online reviews. After about 15 years it moved to Burlingame, then returned to Menlo Park on Merrill Street in 2003.",
+   "start": 1986,
+   "end": 2001,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.paloaltoonline.com/morgue/2004/2004_04_09.gamb.shtml",
+    "https://www.paloaltoonline.com/morgue/restaurants/1999_Feb_12.mini_reviews.html"
+   ]
   }
  ],
  "corrections": [
