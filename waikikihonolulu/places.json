@@ -4231,6 +4231,24 @@
   ]
  },
  {
+  "name": "Waikiki Theatre",
+  "address": "2284 Kalākaua Avenue",
+  "start": 1936,
+  "end": 2002,
+  "category": "entertainment",
+  "approx": true,
+  "note": "Single-screen atmospheric movie theatre opened August 20, 1936 on Kalakaua Avenue. It closed in November 2002 and was demolished in 2005.",
+  "lat": 21.2785314,
+  "lng": -157.8280218,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://cinematreasures.org/theaters/838",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,

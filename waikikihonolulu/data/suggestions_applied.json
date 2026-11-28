@@ -2350,6 +2350,18 @@
     "https://us.louisvuitton.com/eng-us/stores/USA",
     "https://www.hawaiimagazine.com/remembering-gumps-treasure-house-of-the-pacific/"
    ]
+  },
+  {
+   "name": "Waikiki Theatre",
+   "address": "2284 Kal\u0101kaua Avenue",
+   "note": "Single-screen atmospheric movie theatre opened August 20, 1936 on Kalakaua Avenue. It closed in November 2002 and was demolished in 2005.",
+   "start": 1936,
+   "end": 2002,
+   "category": "entertainment",
+   "approx": true,
+   "links": [
+    "https://cinematreasures.org/theaters/838"
+   ]
   }
  ],
  "corrections": [
