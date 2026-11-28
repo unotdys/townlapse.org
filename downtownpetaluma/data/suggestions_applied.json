@@ -210,6 +210,20 @@
      "https://www.sonomamag.com/luma-bar-and-eatery-opens-in-petaluma/"
     ]
    }
+  },
+  {
+   "target": "BevMo!",
+   "target_address": "401 Kenilworth Dr",
+   "fields": {
+    "note": "Beverage and liquor store in the East Washington Place shopping center. The city approved its permits in February 2013, and the store opened in August 2013.",
+    "start": 2013,
+    "category": "retail",
+    "approx": false,
+    "links": [
+     "https://petaluma.granicus.com/MinutesViewer.php?clip_id=1434&doc_id=43c9aefb-d729-1030-9122-24b3144c4264&view_id=5",
+     "https://www.shankennewsdaily.com/2013/08/19/6523/news-briefs-for-august-19-2013/"
+    ]
+   }
   }
  ]
 }
