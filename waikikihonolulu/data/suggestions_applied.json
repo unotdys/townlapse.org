@@ -2402,6 +2402,20 @@
     "https://www.hilton.com/en/hotels/wklahup-the-ambassador-hotel-of-waikiki/",
     "https://www.walltowall.com/news_posts/wall-to-wall-studios-delivers-rebranding-for-the-ambassador-hotel"
    ]
+  },
+  {
+   "name": "Niumalu Hotel",
+   "address": "2005 Kalia Road",
+   "note": "Kalia beachfront hotel opened in 1928 on the site now occupied by Hilton Hawaiian Village. It was purchased in 1954 as the Hawaiian Village development began.",
+   "start": 1928,
+   "end": 1954,
+   "category": "hotel",
+   "approx": true,
+   "links": [
+    "https://community.village.virginia.edu/greenbooks/content/hawaiiana-village/",
+    "https://imagesofoldhawaii.com/pierpoint/",
+    "https://shophawaiianvillage.com/pages/history"
+   ]
   }
  ],
  "corrections": [

@@ -4319,6 +4319,32 @@
   ]
  },
  {
+  "name": "Niumalu Hotel",
+  "address": "2005 Kalia Road",
+  "start": 1928,
+  "end": 1954,
+  "category": "hotel",
+  "approx": true,
+  "note": "Kalia beachfront hotel opened in 1928 on the site now occupied by Hilton Hawaiian Village. It was purchased in 1954 as the Hawaiian Village development began.",
+  "lat": 21.2824394,
+  "lng": -157.836713,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://shophawaiianvillage.com/pages/history",
+    "kind": "History"
+   },
+   {
+    "url": "https://community.village.virginia.edu/greenbooks/content/hawaiiana-village/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://imagesofoldhawaii.com/pierpoint/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
