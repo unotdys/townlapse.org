@@ -4475,6 +4475,28 @@
   ]
  },
  {
+  "name": "Waikiki Natatorium War Memorial",
+  "address": "2815 Kalakaua Avenue",
+  "start": 1927,
+  "end": 1979,
+  "category": "landmark",
+  "approx": false,
+  "note": "Hawaii's World War I memorial, an ocean-water swimming pool designed by Lewis P. Hobart, opened on August 24, 1927. It closed to the public in 1979 because of disrepair and is listed on the State and National Registers of Historic Places.",
+  "lat": 21.263663,
+  "lng": -157.8207935,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://theclio.com/api/v1/entries/136811/export",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.legion.org/memorials/united-states/hawaii/united-states-hawaii-war-memorial-natatorium",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
