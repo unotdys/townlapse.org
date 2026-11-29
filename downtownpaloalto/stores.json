@@ -578,6 +578,40 @@
   ]
  },
  {
+  "name": "Richard Sumner Frames and Prints",
+  "address": "628 Emerson St",
+  "start": 1984,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "source": "osm",
+  "note": "Custom frame shop and print gallery, earlier known as Richard Sumner Gallery. An artist's 1984 solo show there and the city's 1988 historic buildings inventory place it at 628 Emerson St. It is still open.",
+  "lat": 37.443424,
+  "lng": -122.1612343,
+  "links": [
+   {
+    "url": "https://www.cityofpaloalto.org/files/assets/public/v/1/agendas-minutes-reports/agendas-minutes/planning-and-transportation-commission/00-archived-agendas-minutes-and-reports/2013-agendas-minutes-staff-reports/id3532_emersonrezone.pdf",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.pastheritage.org/inv/invE/Emerson624.html",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/cover-story/2021/07/23/2021-best-of-winners-on-the-road-to-recovery/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/morgue/listings/1994_Jan_21.entertainment.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.margueritefletcher.com/about",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "The Cowper Inn",
   "address": "705 Cowper St",
   "start": 1986,
@@ -789,28 +823,6 @@
    },
    {
     "url": "https://www.duxiana.com/stores/1255/duxiana-california-palo-alto/",
-    "kind": "Article"
-   }
-  ]
- },
- {
-  "name": "Richard Sumner Frames and Prints",
-  "address": "628 Emerson St",
-  "start": 1994,
-  "end": null,
-  "category": "retail",
-  "approx": true,
-  "source": "osm",
-  "note": "Custom frame shop and print gallery, listed in the Palo Alto Weekly in January 1994 and still open. In 2021 the Weekly described it as having served downtown for more than 30 years, so it may have opened before 1994.",
-  "lat": 37.443424,
-  "lng": -122.1612343,
-  "links": [
-   {
-    "url": "https://www.paloaltoonline.com/cover-story/2021/07/23/2021-best-of-winners-on-the-road-to-recovery/",
-    "kind": "Article"
-   },
-   {
-    "url": "https://www.paloaltoonline.com/morgue/listings/1994_Jan_21.entertainment.html",
     "kind": "Article"
    }
   ]
@@ -6446,6 +6458,24 @@
   "note": "Coffee shop. Palo Alto Online's Peninsula Foodist reported it opening in 2015. Later status unknown."
  },
  {
+  "name": "Gong Cha",
+  "address": "429 Waverley St",
+  "start": 2015,
+  "end": 2015,
+  "category": "food",
+  "approx": true,
+  "source": "news",
+  "lat": 37.4476333,
+  "lng": -122.1610727,
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/peninsula-foodist/2015/01/06/another-milk-tea-chain-setting-up-shop-in-palo-alto/",
+    "kind": "Article"
+   }
+  ],
+  "note": "Milk tea shop. Palo Alto Online's Peninsula Foodist reported it opening in 2015. Later status unknown."
+ },
+ {
   "name": "B+B",
   "address": "420 Ramona St",
   "start": 2015,
@@ -9639,24 +9669,6 @@
   ]
  },
  {
-  "name": "Gong Cha",
-  "address": "439 Waverley St",
-  "start": 2015,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "source": "osm",
-  "note": "Open today (cafe). Listed in OpenStreetMap; first mapped in 2017, which is roughly when it opened. Palo Alto Online's Peninsula Foodist reported it opening in 2015.",
-  "lat": 37.4477131,
-  "lng": -122.1607332,
-  "links": [
-   {
-    "url": "https://www.paloaltoonline.com/peninsula-foodist/2015/01/06/another-milk-tea-chain-setting-up-shop-in-palo-alto/",
-    "kind": "Article"
-   }
-  ]
- },
- {
   "name": "Cielo",
   "address": "477 University Ave",
   "start": 2015,
@@ -9829,6 +9841,18 @@
   "note": "Open today (restaurant). Listed in OpenStreetMap; first mapped in 2017, which is roughly when it opened.",
   "lat": 37.4458038,
   "lng": -122.1621102
+ },
+ {
+  "name": "Gong Cha",
+  "address": "439 Waverley St",
+  "start": 2017,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "source": "osm",
+  "note": "Open today (cafe). Listed in OpenStreetMap; first mapped in 2017, which is roughly when it opened.",
+  "lat": 37.4477131,
+  "lng": -122.1607332
  },
  {
   "name": "The Patio",

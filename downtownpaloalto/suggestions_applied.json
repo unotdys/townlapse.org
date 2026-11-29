@@ -3449,6 +3449,20 @@
      "https://www.cityofpaloalto.org/files/assets/public/v/1/agendas-minutes-reports/agendas-minutes/architectural-review-board/2019/233-university-id-9879.pdf"
     ]
    }
+  },
+  {
+   "target": "Richard Sumner Frames and Prints",
+   "target_address": "628 Emerson St",
+   "fields": {
+    "note": "Custom frame shop and print gallery, earlier known as Richard Sumner Gallery. An artist's 1984 solo show there and the city's 1988 historic buildings inventory place it at 628 Emerson St. It is still open.",
+    "start": 1984,
+    "approx": true,
+    "links": [
+     "https://www.cityofpaloalto.org/files/assets/public/v/1/agendas-minutes-reports/agendas-minutes/planning-and-transportation-commission/00-archived-agendas-minutes-and-reports/2013-agendas-minutes-staff-reports/id3532_emersonrezone.pdf",
+     "https://www.margueritefletcher.com/about",
+     "https://www.pastheritage.org/inv/invE/Emerson624.html"
+    ]
+   }
   }
  ]
 }
