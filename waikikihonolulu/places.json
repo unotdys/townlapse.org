@@ -4345,6 +4345,32 @@
   ]
  },
  {
+  "name": "Islander Hotel",
+  "address": "400 Seaside Avenue",
+  "start": 1947,
+  "end": 1966,
+  "category": "hotel",
+  "approx": true,
+  "note": "A five-story, 50-room hotel opened in 1947, described as Waikiki's first new hotel in about 20 years and aimed at middle-income travelers. It was still listed in 1966 and the building has since been demolished.",
+  "lat": 21.281195,
+  "lng": -157.826223,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://news.outrigger.com/2015/09/10/outrigger-resorts-toasts-its-68-year-history-with-worldwide-founders-day-celebration/",
+    "kind": "History"
+   },
+   {
+    "url": "https://community.village.virginia.edu/greenbooks/content/islander-hotel",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hawaiibusiness.com/kelley-family-and-outrigger-timeline/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,

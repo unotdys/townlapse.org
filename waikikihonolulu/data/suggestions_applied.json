@@ -2416,6 +2416,20 @@
     "https://imagesofoldhawaii.com/pierpoint/",
     "https://shophawaiianvillage.com/pages/history"
    ]
+  },
+  {
+   "name": "Islander Hotel",
+   "address": "400 Seaside Avenue",
+   "note": "A five-story, 50-room hotel opened in 1947, described as Waikiki's first new hotel in about 20 years and aimed at middle-income travelers. It was still listed in 1966 and the building has since been demolished.",
+   "start": 1947,
+   "end": 1966,
+   "category": "hotel",
+   "approx": true,
+   "links": [
+    "https://community.village.virginia.edu/greenbooks/content/islander-hotel",
+    "https://news.outrigger.com/2015/09/10/outrigger-resorts-toasts-its-68-year-history-with-worldwide-founders-day-celebration/",
+    "https://www.hawaiibusiness.com/kelley-family-and-outrigger-timeline/"
+   ]
   }
  ],
  "corrections": [
