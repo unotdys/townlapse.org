@@ -2211,6 +2211,22 @@
    "links": [
     "https://www.pastheritage.org/inv/invE/Emerson624.html"
    ]
+  },
+  {
+   "name": "Melody Lane",
+   "address": "532 Ramona St",
+   "note": "Sheet music store, listed as a tenant at 532 Ramona in the 1980s. Palo Alto Weekly reported that the long-running downtown store closed in 2000.",
+   "start": 1985,
+   "end": 2000,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://singers.com/music-stores.html",
+    "https://www.paloalto.gov/files/assets/public/v/1/planning-amp-development-services/historic-preservation/historic-inventory/dpr-forms_n-s.pdf",
+    "https://www.paloaltoonline.com/morgue/2005/2005_04_08.sidebar8mb.shtml",
+    "https://www.paloaltoonline.com/wp-content/uploads/2024/02/2005_04_08.paw_.section1.pdf",
+    "https://www.pastheritage.org/inv/invR/Ramona532.html"
+   ]
   }
  ],
  "corrections": [
