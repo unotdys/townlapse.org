@@ -4427,6 +4427,32 @@
   ]
  },
  {
+  "name": "Liberty House Waikiki",
+  "address": "2300 Kalakaua Ave",
+  "start": 1937,
+  "end": 1969,
+  "category": "retail",
+  "approx": true,
+  "note": "Liberty House department store on the mauka side of Kalakaua Avenue next to the Waikiki Theatre, opened around 1937 and given a second level in 1958. It was demolished in 1969, and the Waikiki Beachcomber hotel was built on the site.",
+  "lat": 21.2783218,
+  "lng": -157.8273216,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://alohastatedaily.com/2026/10/22/what-happened-to-waikiki/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://oldphotogallery.com/places-people/118-the-old-liberty-house-waikiki-department-store-on-the-mauka-inland-side-of-kalakaua-avenue-across-from-the-royal-hawaiian-hotel-1950s/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.bygonely.com/waikiki-1950s/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
