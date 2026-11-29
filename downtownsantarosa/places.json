@@ -241,15 +241,24 @@
  {
   "name": "Mac's Deli & Cafe",
   "address": "630 4th St",
-  "start": 2026,
+  "start": 1952,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4408244,
-  "lng": -122.7129234
+  "lng": -122.7129234,
+  "links": [
+   {
+    "url": "https://macsdeliandcafe.com/about/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.visitsantarosa.com/blog/dining-through-time-five-santa-rosa-restaurants-that-have-stood-the-test-of-time/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Positively Fourth Street",

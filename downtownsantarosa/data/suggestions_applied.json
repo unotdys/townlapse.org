@@ -26,6 +26,18 @@
      "https://www.sonomamag.com/el-coqui/"
     ]
    }
+  },
+  {
+   "target": "Mac's Deli & Cafe",
+   "target_address": "630 4th St",
+   "fields": {
+    "start": 1952,
+    "approx": true,
+    "links": [
+     "https://macsdeliandcafe.com/about/",
+     "https://www.visitsantarosa.com/blog/dining-through-time-five-santa-rosa-restaurants-that-have-stood-the-test-of-time/"
+    ]
+   }
   }
  ]
 }
