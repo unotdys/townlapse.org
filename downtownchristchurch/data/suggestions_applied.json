@@ -1,1 +1,18 @@
-{"additions": [], "corrections": []}
+{
+ "additions": [],
+ "corrections": [
+  {
+   "target": "The Snug",
+   "target_address": "10 Church St",
+   "fields": {
+    "start": 2020,
+    "approx": true,
+    "links": [
+     "http://www.10thesnug.co.uk/",
+     "https://eastdorset.camra.org.uk/East%20Dorset%20CAMRA%20Real%20Ale%20Pubs%20open%20as%20at%2006%20September%202020.pdf",
+     "https://ratings.food.gov.uk/business/1352101"
+    ]
+   }
+  }
+ ]
+}

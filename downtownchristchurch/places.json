@@ -574,15 +574,28 @@
  {
   "name": "The Snug",
   "address": "10 Church St",
-  "start": 2026,
+  "start": 2020,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (bar). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 50.7331806,
-  "lng": -1.7753651
+  "lng": -1.7753651,
+  "links": [
+   {
+    "url": "https://eastdorset.camra.org.uk/East%20Dorset%20CAMRA%20Real%20Ale%20Pubs%20open%20as%20at%2006%20September%202020.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "http://www.10thesnug.co.uk/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://ratings.food.gov.uk/business/1352101",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "The Railway",
