@@ -2281,6 +2281,32 @@
   ]
  },
  {
+  "name": "Cardinal French Laundry",
+  "address": "260 Homer Ave",
+  "start": 1931,
+  "end": 1989,
+  "category": "services",
+  "approx": false,
+  "note": "Commercial laundry in a 1931 building with a stepped parapet, tile roof and skylights, part of the laundry businesses in this part of downtown. The laundry operated here until 1989, and the building has since been renovated.",
+  "lat": 37.4430256,
+  "lng": -122.1580013,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://homeravenue.org/Walk_Tour.htm",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.cityofpaloalto.org/files/assets/public/v/1/planning-amp-development-services/historic-preservation/historic-inventory/homerave_260.pdf",
+    "kind": "History"
+   },
+   {
+    "url": "http://junehymas.blogspot.com/2009/02/cardinal-french-laundry.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Palo Alto Medical Clinic",
   "address": "300 Homer Ave",
   "start": 1932,
@@ -6331,6 +6357,24 @@
   "note": "Coffee shop. Palo Alto Online's Peninsula Foodist reported it opening in 2015. Later status unknown."
  },
  {
+  "name": "Gong Cha",
+  "address": "429 Waverley St",
+  "start": 2015,
+  "end": 2015,
+  "category": "food",
+  "approx": true,
+  "source": "news",
+  "lat": 37.4476333,
+  "lng": -122.1610727,
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/peninsula-foodist/2015/01/06/another-milk-tea-chain-setting-up-shop-in-palo-alto/",
+    "kind": "Article"
+   }
+  ],
+  "note": "Milk tea shop. Palo Alto Online's Peninsula Foodist reported it opening in 2015. Later status unknown."
+ },
+ {
   "name": "B+B",
   "address": "420 Ramona St",
   "start": 2015,
@@ -9524,24 +9568,6 @@
   ]
  },
  {
-  "name": "Gong Cha",
-  "address": "439 Waverley St",
-  "start": 2015,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "source": "osm",
-  "note": "Open today (cafe). Listed in OpenStreetMap; first mapped in 2017, which is roughly when it opened. Palo Alto Online's Peninsula Foodist reported it opening in 2015.",
-  "lat": 37.4477131,
-  "lng": -122.1607332,
-  "links": [
-   {
-    "url": "https://www.paloaltoonline.com/peninsula-foodist/2015/01/06/another-milk-tea-chain-setting-up-shop-in-palo-alto/",
-    "kind": "Article"
-   }
-  ]
- },
- {
   "name": "Cielo",
   "address": "477 University Ave",
   "start": 2015,
@@ -9714,6 +9740,18 @@
   "note": "Open today (restaurant). Listed in OpenStreetMap; first mapped in 2017, which is roughly when it opened.",
   "lat": 37.4458038,
   "lng": -122.1621102
+ },
+ {
+  "name": "Gong Cha",
+  "address": "439 Waverley St",
+  "start": 2017,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "source": "osm",
+  "note": "Open today (cafe). Listed in OpenStreetMap; first mapped in 2017, which is roughly when it opened.",
+  "lat": 37.4477131,
+  "lng": -122.1607332
  },
  {
   "name": "The Patio",

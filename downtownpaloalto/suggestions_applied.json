@@ -2141,6 +2141,20 @@
     "https://www.cityofpaloalto.org/files/assets/public/v/1/planning-amp-development-services/historic-preservation/historic-inventory/dpr-forms_g-m.pdf",
     "https://www.pastheritage.org/inv/invH/High790.html"
    ]
+  },
+  {
+   "name": "Cardinal French Laundry",
+   "address": "260 Homer Ave",
+   "note": "Commercial laundry in a 1931 building with a stepped parapet, tile roof and skylights, part of the laundry businesses in this part of downtown. The laundry operated here until 1989, and the building has since been renovated.",
+   "start": 1931,
+   "end": 1989,
+   "category": "services",
+   "approx": false,
+   "links": [
+    "http://homeravenue.org/Walk_Tour.htm",
+    "http://junehymas.blogspot.com/2009/02/cardinal-french-laundry.html",
+    "https://www.cityofpaloalto.org/files/assets/public/v/1/planning-amp-development-services/historic-preservation/historic-inventory/homerave_260.pdf"
+   ]
   }
  ],
  "corrections": [
