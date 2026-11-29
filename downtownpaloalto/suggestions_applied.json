@@ -2227,6 +2227,23 @@
     "https://www.paloaltoonline.com/wp-content/uploads/2024/02/2005_04_08.paw_.section1.pdf",
     "https://www.pastheritage.org/inv/invR/Ramona532.html"
    ]
+  },
+  {
+   "name": "Cardinal Hotel",
+   "address": "235 Hamilton Ave",
+   "note": "Hotel at the corner of Hamilton Ave and Ramona St, built in 1923\u201324 to a design by architect William H. Weeks. It was Palo Alto's first non-frame hotel, is part of the Ramona Street Architectural District and is still open today.",
+   "start": 1924,
+   "end": null,
+   "category": "hotel",
+   "approx": false,
+   "links": [
+    "https://en.wikipedia.org/wiki/Ramona_Street_Architectural_District",
+    "https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86000592.pdf",
+    "https://pcad.lib.washington.edu/building/16549",
+    "https://www.cityofpaloalto.org/civicax/filebank/documents/76588",
+    "https://www.nps.gov/places/ramona-street-architectural-district.htm",
+    "https://www.paloalto.gov/files/assets/public/agendas-minutes-reports/agendas-minutes/historic-resources-board/2020/hrb-5-14-20-draft-minutes.pdf"
+   ]
   }
  ],
  "corrections": [
