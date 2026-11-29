@@ -2127,6 +2127,20 @@
     "https://www.paloaltoonline.com/news/2013/05/23/congdon-and-crome-to-close-after-109-years/",
     "https://www.sfgate.com/business/article/staying-alive-amid-office-superstores-3003066.php"
    ]
+  },
+  {
+   "name": "Athletic Shoe Factory",
+   "address": "790 High St",
+   "note": "Athletic shoe store, recorded at this address in 1985 in the Palo Alto historic buildings inventory. The building was originally a 1936 auto dealership, and actual opening and closing years are unknown.",
+   "start": 1985,
+   "end": 1985,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://beta.cityofpaloalto.org/files/assets/public/v/1/agendas-minutes-reports/agendas-minutes/city-council-agendas-minutes/00-archive/2017/02-13-2017-ccm-final-transcript.pdf",
+    "https://www.cityofpaloalto.org/files/assets/public/v/1/planning-amp-development-services/historic-preservation/historic-inventory/dpr-forms_g-m.pdf",
+    "https://www.pastheritage.org/inv/invH/High790.html"
+   ]
   }
  ],
  "corrections": [
