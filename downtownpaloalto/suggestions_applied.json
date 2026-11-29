@@ -2168,6 +2168,20 @@
     "https://www.jingjinggourmet.com/our-story",
     "https://www.mv-voice.com/food/2024/05/16/serving-food-since-the-80s-palo-alto-chinese-restaurant-set-to-close-its-doors/"
    ]
+  },
+  {
+   "name": "The Bagel Works",
+   "address": "642 Ramona St",
+   "note": "Bagel bakery called Palo Alto's original bagel store, founded in the mid-1970s and voted the city's best bagels for three years in a row in the early 1990s. It was at this Ramona St address by about 1989 and closed around 1999-2000 when its owner retired.",
+   "start": 1989,
+   "end": 2000,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://stanfordpolitics.org/wp-content/uploads/2018/01/Stanford_Daily_19891206_0001.pdf",
+    "https://www.paloaltoonline.com/morgue/cover/1994_Oct_12.BESTOF94.html",
+    "https://www.paloaltoonline.com/morgue/monthly/2000_May_31.BAGEL.html"
+   ]
   }
  ],
  "corrections": [
