@@ -3475,6 +3475,20 @@
      "https://www.pastheritage.org/inv/invE/Emerson624.html"
     ]
    }
+  },
+  {
+   "target": "Mansoor Fine Jewelers",
+   "target_address": "530 Ramona St",
+   "fields": {
+    "note": "Family jewelry and antiques business in the Las Bovedas building, listed here in 1980 as Edmond Mansoor Antiques & Jewelry and later called Mansoor and Gore. The family says it has been in the Ramona district since 1963, and it is still open at this address.",
+    "start": 1980,
+    "approx": true,
+    "links": [
+     "https://stanfordpolitics.org/wp-content/uploads/2018/01/Stanford_Daily_19841112_0001.pdf",
+     "https://www.mansoorfinejewelers.com/about",
+     "https://www.pastheritage.org/inv/invR/Ramona530.html"
+    ]
+   }
   }
  ]
 }
