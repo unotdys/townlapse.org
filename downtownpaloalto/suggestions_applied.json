@@ -2244,6 +2244,21 @@
     "https://www.nps.gov/places/ramona-street-architectural-district.htm",
     "https://www.paloalto.gov/files/assets/public/agendas-minutes-reports/agendas-minutes/historic-resources-board/2020/hrb-5-14-20-draft-minutes.pdf"
    ]
+  },
+  {
+   "name": "Liddicoat's Market",
+   "address": "340 University Ave",
+   "note": "The Liddicoat family's longtime grocery was turned into a food arcade of independent ethnic food counters around 1976\u201377; Mrs. Fields' first cookie outlet opened there in 1977. The last tenants left in the mid-1990s to make way for Z Gallerie.",
+   "start": 1977,
+   "end": 1995,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://pcad.lib.washington.edu/building/25742/",
+    "https://www.cityofpaloalto.org/files/assets/public/v/1/agendas-minutes-reports/agendas-minutes/architectural-review-board/archive-table-layout-2011-and-newer/2011/340-university.pdf",
+    "https://www.paloaltoonline.com/morgue/news/1994_Jan_19.LIDICOTS.html",
+    "https://www.sfgate.com/news/article/Downtown-Palo-Alto-s-Last-Cheap-Meal-3037119.php"
+   ]
   }
  ],
  "corrections": [
