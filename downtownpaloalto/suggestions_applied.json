@@ -2274,6 +2274,19 @@
     "https://www.paloaltoonline.com/morgue/news/1995_Apr_7.LIDDICOT.html",
     "https://www.sfgate.com/news/article/Downtown-Palo-Alto-s-Last-Cheap-Meal-3037119.php"
    ]
+  },
+  {
+   "name": "Exclusive French Laundry",
+   "address": "865 High St",
+   "note": "French laundry founded in 1928 by Jacques Salabert and his wife, who moved it into this new building at High St and Channing Ave in 1931. It stayed here until the mid-1970s, and the building was remodeled in 1984.",
+   "start": 1931,
+   "end": 1975,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://www.cityofpaloalto.org/files/assets/public/v/1/planning-amp-development-services/historic-preservation/historic-inventory/dpr-forms_g-m.pdf",
+    "https://www.pastheritage.org/inv/invH/High865.html"
+   ]
   }
  ],
  "corrections": [
