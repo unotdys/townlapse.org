@@ -2259,6 +2259,21 @@
     "https://www.paloaltoonline.com/morgue/news/1994_Jan_19.LIDICOTS.html",
     "https://www.sfgate.com/news/article/Downtown-Palo-Alto-s-Last-Cheap-Meal-3037119.php"
    ]
+  },
+  {
+   "name": "Bon Appetit Greek Restaurant",
+   "address": "340 University Ave",
+   "note": "Greek and Mediterranean food counter run by Mustafa Kasim in the front space of the Liddicoat's food arcade from about 1979. It closed when the arcade shut down in April 1995 to make way for Z Gallerie.",
+   "start": 1979,
+   "end": 1995,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.cityofpaloalto.org/files/assets/public/v/1/agendas-minutes-reports/agendas-minutes/architectural-review-board/archive-table-layout-2011-and-newer/2011/340-university.pdf",
+    "https://www.paloaltoonline.com/morgue/news/1994_Jan_19.LIDICOTS.html",
+    "https://www.paloaltoonline.com/morgue/news/1995_Apr_7.LIDDICOT.html",
+    "https://www.sfgate.com/news/article/Downtown-Palo-Alto-s-Last-Cheap-Meal-3037119.php"
+   ]
   }
  ],
  "corrections": [
