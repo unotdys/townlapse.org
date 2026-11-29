@@ -4497,6 +4497,28 @@
   ]
  },
  {
+  "name": "St. Augustine School",
+  "address": "130 Ohua Ave",
+  "start": 1929,
+  "end": 1980,
+  "category": "community",
+  "approx": true,
+  "note": "St. Augustine by-the-Sea parish opened this school in 1929 in a building next to the church, then moved it to a site further down Ohua Avenue where it taught up to grade 8. It closed in 1980 because enrollment fell and costs rose.",
+  "lat": 21.2736884,
+  "lng": -157.8231816,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.staugustinebythesea.com/history-1",
+    "kind": "History"
+   },
+   {
+    "url": "https://hawaiicatholicherald.com/2014/08/01/parish-by-the-sea-celebrating-160-years-with-royal-hawaiian-gala/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,

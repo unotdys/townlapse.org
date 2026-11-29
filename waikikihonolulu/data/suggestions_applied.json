@@ -2499,6 +2499,19 @@
     "https://theclio.com/api/v1/entries/136811/export",
     "https://www.legion.org/memorials/united-states/hawaii/united-states-hawaii-war-memorial-natatorium"
    ]
+  },
+  {
+   "name": "St. Augustine School",
+   "address": "130 Ohua Ave",
+   "note": "St. Augustine by-the-Sea parish opened this school in 1929 in a building next to the church, then moved it to a site further down Ohua Avenue where it taught up to grade 8. It closed in 1980 because enrollment fell and costs rose.",
+   "start": 1929,
+   "end": 1980,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "https://hawaiicatholicherald.com/2014/08/01/parish-by-the-sea-celebrating-160-years-with-royal-hawaiian-gala/",
+    "https://www.staugustinebythesea.com/history-1"
+   ]
   }
  ],
  "corrections": [
