@@ -22,6 +22,28 @@
   ]
  },
  {
+  "name": "Cafe Des Croissants",
+  "address": "990 Sonoma Ave",
+  "start": 2025,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Bakery cafe serving croissants, bagels, coffee and breakfast items. It took over the former Pharmacy cafe space at 990 Sonoma Avenue in 2025, after that cafe closed in November 2024, and current listings show it operating at that address.",
+  "lat": 38.439156,
+  "lng": -122.7013341,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://excelleraterealestate.com/blog/top-sonoma-county-spots-for-your-morning-coffee-1",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/cafe-des-croissants-will-open-new-location-in-the-former-pharmacy-in-santa-rosa/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,

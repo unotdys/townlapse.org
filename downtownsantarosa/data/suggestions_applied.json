@@ -12,6 +12,19 @@
     "http://www.tinghau.com/",
     "https://www.downtownsantarosa.org/go/ting-hau"
    ]
+  },
+  {
+   "name": "Cafe Des Croissants",
+   "address": "990 Sonoma Ave",
+   "note": "Bakery cafe serving croissants, bagels, coffee and breakfast items. It took over the former Pharmacy cafe space at 990 Sonoma Avenue in 2025, after that cafe closed in November 2024, and current listings show it operating at that address.",
+   "start": 2025,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://excelleraterealestate.com/blog/top-sonoma-county-spots-for-your-morning-coffee-1",
+    "https://www.sonomamag.com/cafe-des-croissants-will-open-new-location-in-the-former-pharmacy-in-santa-rosa/"
+   ]
   }
  ],
  "corrections": [
