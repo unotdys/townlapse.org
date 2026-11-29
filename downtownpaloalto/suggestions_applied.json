@@ -2155,6 +2155,19 @@
     "http://junehymas.blogspot.com/2009/02/cardinal-french-laundry.html",
     "https://www.cityofpaloalto.org/files/assets/public/v/1/planning-amp-development-services/historic-preservation/historic-inventory/homerave_260.pdf"
    ]
+  },
+  {
+   "name": "Jing Jing Gourmet",
+   "address": "443 Emerson St",
+   "note": "Jing Jing Gourmet served Szechwan, Hunan, and Mandarin cuisine beginning in 1986. The restaurant closed in May 2024.",
+   "start": 1986,
+   "end": 2024,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.jingjinggourmet.com/our-story",
+    "https://www.mv-voice.com/food/2024/05/16/serving-food-since-the-80s-palo-alto-chinese-restaurant-set-to-close-its-doors/"
+   ]
   }
  ],
  "corrections": [

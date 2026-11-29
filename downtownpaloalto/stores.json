@@ -3633,6 +3633,28 @@
   ]
  },
  {
+  "name": "Jing Jing Gourmet",
+  "address": "443 Emerson St",
+  "start": 1986,
+  "end": 2024,
+  "category": "food",
+  "approx": true,
+  "note": "Jing Jing Gourmet served Szechwan, Hunan, and Mandarin cuisine beginning in 1986. The restaurant closed in May 2024.",
+  "lat": 37.4451742,
+  "lng": -122.1631236,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.jingjinggourmet.com/our-story",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.mv-voice.com/food/2024/05/16/serving-food-since-the-80s-palo-alto-chinese-restaurant-set-to-close-its-doors/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Fran's Market",
   "address": "499 Lytton Ave",
   "start": 1987,
