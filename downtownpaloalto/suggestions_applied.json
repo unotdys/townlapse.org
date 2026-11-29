@@ -2182,6 +2182,23 @@
     "https://www.paloaltoonline.com/morgue/cover/1994_Oct_12.BESTOF94.html",
     "https://www.paloaltoonline.com/morgue/monthly/2000_May_31.BAGEL.html"
    ]
+  },
+  {
+   "name": "Palo Alto Sport Shop & Toy World",
+   "address": "526 Waverley St",
+   "note": "Family-owned sporting goods and toy store run by the Hoffacker family in a 1927 Spanish Colonial Revival building they had built for the shop. It served customers from about 1930 until it closed in April 2017, and its bicycle department grew into Palo Alto Bicycles.",
+   "start": 1930,
+   "end": 2017,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://abc7news.com/post/palo-alto-toy-shop-closing-down-after-nearly-90-years/1874029/",
+    "https://peninsulapress.com/2017/04/30/palo-alto-sport-shop-and-toy-world-closes-doors/",
+    "https://www.cityofpaloalto.org/files/assets/public/agendas-minutes-reports/agendas-minutes/historic-resources-board/2018/id-8841-526-waverley.pdf",
+    "https://www.cityofpaloalto.org/files/assets/public/v/1/agendas-minutes-reports/agendas-minutes/historic-resources-board/2020/hrb-2.13-historic-inventory.pdf",
+    "https://www.paloaltoonline.com/news/2017/01/20/well-known-sports-and-toy-store-to-move/",
+    "https://www.pastheritage.org/inv/invWave/Waverley526.html"
+   ]
   }
  ],
  "corrections": [
