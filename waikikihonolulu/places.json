@@ -4371,6 +4371,40 @@
   ]
  },
  {
+  "name": "Royal Grove Hotel",
+  "address": "151 Uluniu Ave",
+  "start": 1948,
+  "end": null,
+  "category": "hotel",
+  "approx": false,
+  "note": "Small 14-room walk-up hotel opened in 1948 by Joseph and Annalie Tatibouet. It later became the first property managed by the company that grew into Aston Hotels. The hotel still operates on Uluniu Avenue as the Royal Grove Waikiki.",
+  "lat": 21.2762616,
+  "lng": -157.8236142,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://aquaaston.com/about-us/our-history",
+    "kind": "History"
+   },
+   {
+    "url": "https://petergreenberg.com/2018/02/21/family-run-hotels-hawaii/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://reviews.birdeye.com/royal-grove-hotel-147153394791342",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.honolulumagazine.com/honolulu-city-signs/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.travelagewest.com/Travel/Hotels/Aston-Hotels-Thrives-at-Sixty-Five",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
