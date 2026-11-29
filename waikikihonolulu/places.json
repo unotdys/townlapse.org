@@ -4405,6 +4405,28 @@
   ]
  },
  {
+  "name": "Unity Church of Truth of Honolulu",
+  "address": "240 Lewers St",
+  "start": 1939,
+  "end": 1962,
+  "category": "worship",
+  "approx": true,
+  "note": "The Unity congregation moved its services here in 1939 and soon bought the property. It sold the site to a hotel developer around 1962 and later moved to Diamond Head Circle.",
+  "lat": 21.2792918,
+  "lng": -157.8309666,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://s3.amazonaws.com/truthunity/assets/organizations/uwm/yearbooks/1956-unity-ministers-assoc-yearbook.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.unityhawaii.org/our-history",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,

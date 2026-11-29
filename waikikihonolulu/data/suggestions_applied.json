@@ -2446,6 +2446,19 @@
     "https://www.honolulumagazine.com/honolulu-city-signs/",
     "https://www.travelagewest.com/Travel/Hotels/Aston-Hotels-Thrives-at-Sixty-Five"
    ]
+  },
+  {
+   "name": "Unity Church of Truth of Honolulu",
+   "address": "240 Lewers St",
+   "note": "The Unity congregation moved its services here in 1939 and soon bought the property. It sold the site to a hotel developer around 1962 and later moved to Diamond Head Circle.",
+   "start": 1939,
+   "end": 1962,
+   "category": "worship",
+   "approx": true,
+   "links": [
+    "https://s3.amazonaws.com/truthunity/assets/organizations/uwm/yearbooks/1956-unity-ministers-assoc-yearbook.pdf",
+    "https://www.unityhawaii.org/our-history"
+   ]
   }
  ],
  "corrections": [
