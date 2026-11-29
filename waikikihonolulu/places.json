@@ -4453,6 +4453,28 @@
   ]
  },
  {
+  "name": "Gump's Waikiki",
+  "address": "2200 Kalakaua Ave",
+  "start": 1929,
+  "end": 1951,
+  "category": "retail",
+  "approx": false,
+  "note": "Branch of the Gump's antiques and home furnishings store, opened February 19, 1929 across Kalākaua Avenue from the Royal Hawaiian Hotel, with Honolulu's first neon sign lit for the opening. It closed in 1951, and the Gump Building later held a McDonald's and, from 1992, a Louis Vuitton boutique.",
+  "lat": 21.280003,
+  "lng": -157.829631,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://imagesofoldhawaii.com/gumps/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.honolulumagazine.com/on-the-blink/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
