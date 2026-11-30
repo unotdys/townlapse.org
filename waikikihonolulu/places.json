@@ -4741,6 +4741,32 @@
   ]
  },
  {
+  "name": "Cajun Crab Waikiki",
+  "address": "226 Lewers St",
+  "start": 2025,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Seafood boil restaurant on the 2nd floor (Suite L215) of Waikiki Beach Walk at 226 Lewers St; opened in April 2025.",
+  "lat": 21.2792772,
+  "lng": -157.8309822,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://cajuncrabwaikiki.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://oahutravelguidehi.com/waikiki-beach-walk/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.honolulucoupon.com/post/new-restaurants-in-hawaii-april-2025/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,

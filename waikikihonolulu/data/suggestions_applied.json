@@ -2634,6 +2634,20 @@
     "https://waikikibeachsidehostel.com/aloha-eats-hi-shack-now-open-at-waikiki-beachside-hostel/",
     "https://www.booking.com/hotel/us/waikiki-beachside-hostel.html?aid=813494"
    ]
+  },
+  {
+   "name": "Cajun Crab Waikiki",
+   "address": "226 Lewers St",
+   "note": "Seafood boil restaurant on the 2nd floor (Suite L215) of Waikiki Beach Walk at 226 Lewers St; opened in April 2025.",
+   "start": 2025,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://cajuncrabwaikiki.com/",
+    "https://oahutravelguidehi.com/waikiki-beach-walk/",
+    "https://www.honolulucoupon.com/post/new-restaurants-in-hawaii-april-2025/"
+   ]
   }
  ],
  "corrections": [
