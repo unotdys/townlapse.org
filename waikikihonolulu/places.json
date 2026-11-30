@@ -4939,6 +4939,32 @@
   ]
  },
  {
+  "name": "Mini Monster Cafe",
+  "address": "2233 Kalākaua Ave",
+  "start": 2024,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Waikiki branch of a Southern California cafe chain known for coffee drinks, milk teas, boba and handmade macarons, in the Royal Hawaiian Center food court. It opened around 2024.",
+  "lat": 21.2784652,
+  "lng": -157.8293796,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://joe.coffee/locations/hi/honolulu/mini-monster-cafe-honolulu-d0068a29-75fb-4e6a-8856-08063be507b2",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.honolulucoupon.com/post/monthly-update-march-2024-cafe-and-restaurant-openings-in-hawaii/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.royalhawaiiancenter.com/mini-monster",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
