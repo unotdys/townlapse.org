@@ -171,6 +171,18 @@
      "https://www.sonoma.com/businesses?category=Restaurants&tags=santa-rosa"
     ]
    }
+  },
+  {
+   "target": "The Dungeon",
+   "target_address": "452 B St",
+   "fields": {
+    "start": 2006,
+    "approx": true,
+    "links": [
+     "https://edms.srcity.org/WebLink/DocView.aspx?id=3734866&dbid=0&repo=LaserficheInternal",
+     "https://www.downtownsantarosa.org/explore/shop/clothing-and-accessories"
+    ]
+   }
   }
  ]
 }

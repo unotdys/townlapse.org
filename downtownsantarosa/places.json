@@ -622,15 +622,24 @@
  {
   "name": "The Dungeon",
   "address": "452 B St",
-  "start": 2026,
+  "start": 2006,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (gift). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4418416,
-  "lng": -122.7169273
+  "lng": -122.7169273,
+  "links": [
+   {
+    "url": "https://edms.srcity.org/WebLink/DocView.aspx?id=3734866&dbid=0&repo=LaserficheInternal",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.downtownsantarosa.org/explore/shop/clothing-and-accessories",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Han Bul",
