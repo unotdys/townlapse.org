@@ -688,6 +688,21 @@
     "https://www.biddingforgood.com/auction/item/item.action?id=278374237",
     "https://www.paloaltoonline.com/blogs/2018/01/10/coffeebar-opens-in-menlo-park/"
    ]
+  },
+  {
+   "name": "Starship Salon",
+   "address": "1140 University Dr",
+   "note": "Hair salon led by celebrity hairstylists Brandon Liberati and Vicki Casciola, by appointment only. The Almanac reported it opened in Menlo Park on Sept. 12, 2025.",
+   "start": 2025,
+   "end": null,
+   "category": "services",
+   "approx": false,
+   "lat": 37.4501222,
+   "lng": -122.1864242,
+   "links": [
+    "https://www.starshipsalon.org/",
+    "https://www.almanacnews.com/menlo-park/2025/09/17/celebrity-hair-stylists-bring-star-power-with-new-peninsula-salon/"
+   ]
   }
  ],
  "corrections": [
@@ -1992,7 +2007,7 @@
    }
   },
   {
-   "target": "Caf\u00e9 Vivant",
+   "target": "Café Vivant",
    "target_address": "720 Santa Cruz Ave",
    "fields": {
     "note": "Restaurant known for heritage-breed chicken and aged wines, with the Somm Cellars wine shop next door. It opened Oct. 28, 2025, in the former Le Boulanger space.",
