@@ -3737,6 +3737,21 @@
      "https://www.yelp.com/biz/gong-cha-palo-alto"
     ]
    }
+  },
+  {
+   "target": "Lou & Herbert's",
+   "target_address": "488 University Ave",
+   "fields": {
+    "note": "Ground-floor cafe and bar in the Graduate hotel, the former Hotel President, named for Herbert and Lou Henry Hoover. It opened with the hotel in January 2023 and serves coffee and breakfast by day and dinner and cocktails in the evening.",
+    "start": 2023,
+    "end": null,
+    "approx": false,
+    "links": [
+     "https://www.hotel-online.com/news/graduate-palo-alto-opens-close-to-stanford-university-within-iconic-former-hotel-president/",
+     "https://www.louandherberts.com/",
+     "https://www.paloaltoonline.com/ae/2023/03/09/inside-the-new-graduate-hotel-home-to-palo-altos-first-rooftop-bar/"
+    ]
+   }
   }
  ]
 }

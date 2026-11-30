@@ -269,6 +269,36 @@
   "note": "Bay Area sandwich chain. Its owner took over the former John's Cafe lease in 2015, but city approvals delayed the opening until November 27, 2018."
  },
  {
+  "name": "Lou & Herbert's",
+  "address": "488 University Ave",
+  "start": 2023,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "source": "news",
+  "lat": 37.4479991,
+  "lng": -122.1592594,
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/peninsula-foodist/2022/11/11/revamped-former-president-hotel-in-palo-alto-to-offer-rooftop-bar-and-cafe/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hotel-online.com/news/graduate-palo-alto-opens-close-to-stanford-university-within-iconic-former-hotel-president/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.louandherberts.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/ae/2023/03/09/inside-the-new-graduate-hotel-home-to-palo-altos-first-rooftop-bar/",
+    "kind": "Article"
+   }
+  ],
+  "note": "Ground-floor cafe and bar in the Graduate hotel, the former Hotel President, named for Herbert and Lou Henry Hoover. It opened with the hotel in January 2023 and serves coffee and breakfast by day and dinner and cocktails in the evening."
+ },
+ {
   "name": "Indian Bowl",
   "address": "735 Emerson St",
   "start": 1941,
@@ -7608,9 +7638,9 @@
   "name": "The Redwood by Chef Julien",
   "address": "450 Bryant St",
   "start": 2022,
-  "end": 2026,
+  "end": 2022,
   "category": "food",
-  "approx": false,
+  "approx": true,
   "source": "news",
   "lat": 37.4461771,
   "lng": -122.1624215,
@@ -7620,7 +7650,7 @@
     "kind": "Article"
    }
   ],
-  "note": "French cafe. Palo Alto Online's Peninsula Foodist reported it opening in 2022."
+  "note": "French cafe. Palo Alto Online's Peninsula Foodist reported it opening in 2022. Later status unknown."
  },
  {
   "name": "Lima Ruby",
@@ -7639,24 +7669,6 @@
    }
   ],
   "note": "Peruvian restaurant. Palo Alto Online's Peninsula Foodist reported it opening in 2022."
- },
- {
-  "name": "Lou & Herbert's",
-  "address": "488 University Ave",
-  "start": 2022,
-  "end": 2022,
-  "category": "food",
-  "approx": true,
-  "source": "news",
-  "lat": 37.4479991,
-  "lng": -122.1592594,
-  "links": [
-   {
-    "url": "https://www.paloaltoonline.com/peninsula-foodist/2022/11/11/revamped-former-president-hotel-in-palo-alto-to-offer-rooftop-bar-and-cafe/",
-    "kind": "Article"
-   }
-  ],
-  "note": "All-day cafe. Palo Alto Online's Peninsula Foodist reported it opening in 2022. Later status unknown."
  },
  {
   "name": "President's Terrace",
@@ -8041,14 +8053,14 @@
  },
  {
   "name": "La Comida",
-  "address": "450 Bryant St",
+  "address": "429 Bryant St",
   "start": 2026,
   "end": 2026,
   "category": "food",
   "approx": false,
   "source": "news",
-  "lat": 37.4461771,
-  "lng": -122.1624215,
+  "lat": 37.4465596,
+  "lng": -122.162491,
   "links": [
    {
     "url": "https://www.paloaltoonline.com/palo-alto/2026/08/26/avenidas-and-la-comida-to-host-foodie-fundraiser-to-support-older-adults/",
@@ -10434,24 +10446,6 @@
   "lng": -122.1623028
  },
  {
-  "name": "Joe & The Juice",
-  "address": "240 Hamilton Ave",
-  "start": 2018,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "source": "osm",
-  "note": "Open today (cafe). Listed in OpenStreetMap; first mapped in 2019, which is roughly when it opened. Palo Alto Online's Peninsula Foodist reported it opening in 2018.",
-  "lat": 37.4443528,
-  "lng": -122.1609464,
-  "links": [
-   {
-    "url": "https://www.paloaltoonline.com/peninsula-foodist/2017/08/03/joe-the-juice-is-headed-to-palo-alto/",
-    "kind": "Article"
-   }
-  ]
- },
- {
   "name": "Salt & Straw",
   "address": "250 University Ave",
   "start": 2018,
@@ -10510,6 +10504,24 @@
   "note": "Open today (bank). Listed in OpenStreetMap; first mapped in 2018, which is roughly when it opened.",
   "lat": 37.4487526,
   "lng": -122.1601494
+ },
+ {
+  "name": "Joe & The Juice",
+  "address": "508 University Ave",
+  "start": 2018,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "source": "osm",
+  "note": "Open today (cafe). Listed in OpenStreetMap; first mapped in 2019, which is roughly when it opened. Palo Alto Online's Peninsula Foodist reported it opening in 2018.",
+  "lat": 37.4484574,
+  "lng": -122.1588997,
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/peninsula-foodist/2017/08/03/joe-the-juice-is-headed-to-palo-alto/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Mangosteen",
@@ -10639,15 +10651,15 @@
  },
  {
   "name": "Joe & The Juice",
-  "address": "508 University Ave",
+  "address": "240 Hamilton Ave",
   "start": 2019,
   "end": null,
   "category": "food",
   "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; first mapped in 2019, which is roughly when it opened.",
-  "lat": 37.4484574,
-  "lng": -122.1588997
+  "lat": 37.4443528,
+  "lng": -122.1609464
  },
  {
   "name": "Salvaje",
