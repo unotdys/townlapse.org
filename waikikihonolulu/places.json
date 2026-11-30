@@ -5047,6 +5047,32 @@
   ]
  },
  {
+  "name": "Ramen Go",
+  "address": "342 Lewers St",
+  "start": 2024,
+  "end": 2025,
+  "category": "food",
+  "approx": true,
+  "note": "Ramen counter in the Pineapple County Market food court on Lewers Street, opened around 2024. Business listings now show it as permanently closed.",
+  "lat": 21.281154,
+  "lng": -157.829006,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.honolulucoupon.com/post/new-hawaii-cafes-and-restaurant-openings-in-september-2024/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://startpage.mapquest.com/us/hawaii/pineapple-county-market-12316932",
+    "kind": "Listing"
+   },
+   {
+    "url": "https://startpage.mapquest.com/us/hawaii/ramen-go-708186635",
+    "kind": "Listing"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
