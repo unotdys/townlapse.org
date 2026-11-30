@@ -206,7 +206,7 @@ function connectorSteps(ai, key, b) {
   const url = `${CONNECTOR}/${key}`;
   const copy = (id, label) => `<button type="button" class="ghost cp" data-copy="${id}">${label}</button>`;
   if (ai === "muse") return `
-    <li><b>Watch how</b> (optional, about a minute): <a href="/start/video/muse.mp4#t=41" target="_blank" rel="noopener">Muse setup video</a>.</li>
+    <li><b>Watch how</b> (optional, about a minute): <a href="/start/video/muse-ai.mp4" target="_blank" rel="noopener">Muse setup video</a>.</li>
     <li><b>Ask Muse to add the Townlapse connector.</b> Paste this into Muse:
       <pre id="m1">Create a custom connector named "Townlapse" for a remote MCP server. URL: ${CONNECTOR} (streamable HTTP). Authentication: an API key sent in the request header x-townlapse-key.</pre>${copy("m1","Copy")}</li>
     <li><b>Click Connect</b> on the card Muse shows, and paste your key into its secure box (not into the chat):

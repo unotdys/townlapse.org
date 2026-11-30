@@ -320,7 +320,7 @@ function onboarding(d) {
   }
   return `<h2 style="font:800 30px/1 var(--display);margin:22px 0 8px;color:var(--ink)">Power ${esc(d.name)} with ${d.power === "muse" ? "Muse" : d.power === "chatgpt" ? "ChatGPT" : d.power === "claude" ? "Claude" : "your AI"}</h2>
     <p class="hint">Your town key ${demo ? "(demo: not a real key)" : "is shown once; keep it private. Lost it? Set up again from the donate page."}</p>
-    ${["muse","chatgpt","claude"].includes(d.power) ? `<div class="vid"><video controls playsinline preload="metadata" poster="/start/video/${d.power}.jpg" src="/start/video/${d.power}.mp4#t=41" aria-label="Setup video"></video><p class="hint">Watch it once, then follow the steps below.</p></div>` : ""}
+    ${["muse","chatgpt","claude"].includes(d.power) ? `<div class="vid"><video controls playsinline preload="metadata" poster="/start/video/${d.power}.jpg" src="/start/video/${d.power}-ai.mp4" aria-label="Setup video"></video><p class="hint">Watch it once, then follow the steps below.</p></div>` : ""}
     <ol class="steps">${steps}<li><span id="liveAI" class="hint">${demo ? "Demo mode: no live check." : "Waiting for your AI to connect…"}</span></li></ol>`;
 }
 function done(d) {
