@@ -5355,6 +5355,36 @@
   ]
  },
  {
+  "name": "Agaru",
+  "address": "355 Royal Hawaiian Ave",
+  "start": 2022,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Chef Chris Kajioka's modern izakaya opened upstairs here in December 2022, with a sushi counter and a dining room serving prix fixe and a la carte menus. It was later reported closed, but the closing date isn't known.",
+  "lat": 21.2805261,
+  "lng": -157.8278182,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://eatricehawaii.blogspot.com/2023/01/izakaya-agaru.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://jeffsetter.com/blog/an-incredible-izakaya-experience-at-agaru/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://media.gohawaii.com/2023-q1-news-updates-and-aloha-oahu",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hawaiimomblog.com/2023/01/agaru-honolulus-newest-izakaya.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
