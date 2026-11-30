@@ -447,15 +447,24 @@
  {
   "name": "JoJo Restaurant and Sushi Bar",
   "address": "645 4th St",
-  "start": 2026,
+  "start": 2006,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4412655,
-  "lng": -122.7126732
+  "lng": -122.7126732,
+  "links": [
+   {
+    "url": "https://www.metroactive.com/archives/dining/sonoma/santa-rosa.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/sushi-smackdown/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Grateful Bagel",

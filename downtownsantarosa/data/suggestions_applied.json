@@ -111,6 +111,18 @@
      "https://www.sonomamag.com/best-restaurants-for-middle-eastern-food-in-sonoma-county/"
     ]
    }
+  },
+  {
+   "target": "JoJo Restaurant and Sushi Bar",
+   "target_address": "645 4th St",
+   "fields": {
+    "start": 2006,
+    "approx": true,
+    "links": [
+     "https://www.metroactive.com/archives/dining/sonoma/santa-rosa.html",
+     "https://www.sonomamag.com/sushi-smackdown/"
+    ]
+   }
   }
  ]
 }
