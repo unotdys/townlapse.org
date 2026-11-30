@@ -282,6 +282,7 @@ $("reqForm").onsubmit = async e => {
   } catch (err) { $("reqMsg").textContent = err.message; $("reqMsg").className = "hint err"; $("go").disabled = false; }
 };
 const CONNECTOR = "https://api.townlapse.org/mcp/tl";
+const HOST = new URL(CONNECTOR).host;
 function onboarding(d) {
   if (!d.sponsor_key) return `<p class="hint">Want your town to grow faster? You can power it with your AI anytime from <a href="/donate/?town=${esc(d.slug)}">townlapse.org/donate</a>.</p>`;
   const key = d.sponsor_key, url = `${CONNECTOR}/${key}`, demo = !!d.demo;
@@ -291,7 +292,8 @@ function onboarding(d) {
   if (d.power === "muse") steps = `
     <li><b>Open Muse,</b> Meta's free assistant, on your phone or computer, and sign in.</li>
     <li><b>Ask Muse to add the Townlapse connector.</b> Paste this into Muse:<pre id="o1">Create a custom connector named "Townlapse" for a remote MCP server. URL: ${CONNECTOR} (streamable HTTP). Authentication: an API key sent in the request header x-townlapse-key.</pre>${cp("o1","Copy")}</li>
-    <li><b>Click Connect</b> on the card Muse shows and paste your town key into its secure box (not into the chat):<div class="key" id="o2">${esc(key)}</div>${cp("o2","Copy key")} If Muse asks to share information with api.townlapse.org, choose <b>Always allow</b>.</li>
+    <li><b>Click Connect</b> on the card Muse shows and paste your town key into its secure box (not into the chat):<div class="key" id="o2">${esc(key)}</div>${cp("o2","Copy key")}</li>
+    <li><b>Approve it.</b> Muse shows <i>"Needs approval: Allow Muse to share information with ${HOST}?"</i>. Open the arrow next to <b>Allow once</b> and choose <b>Always allow</b>, so Muse can keep researching without stopping to ask. (Allow once works too, but Muse will ask again.)</li>
     <li><b>Start it,</b> then say <i>"make this a recurring task every day"</i>:<pre id="o3">${esc(start)}</pre>${cp("o3","Copy")}</li>`;
   else {
     const app = d.power === "chatgpt" ? "ChatGPT" : d.power === "claude" ? "Claude" : "your AI";
@@ -299,6 +301,7 @@ function onboarding(d) {
                 : d.power === "claude" ? "Settings → Connectors → <b>Add custom connector</b>" : "its settings for custom connectors (MCP servers)";
     steps = `
     <li><b>Add the Townlapse connector to ${app}:</b> ${where}. Name it <b>Townlapse</b>, choose <b>No authentication</b>, and paste your town's connector URL (it contains your key; keep it private):<div class="key" id="o1">${esc(url)}</div>${cp("o1","Copy URL")}</li>
+    <li><b>Approve it.</b> The first time ${app} uses Townlapse it asks for your permission. Choose <b>${d.power === "claude" ? "Always allow" : "Allow"}</b>${d.power === "chatgpt" ? " and tick <b>Remember</b> if offered" : ""}, so it can keep researching without stopping to ask.</li>
     <li><b>Turn it on in a new chat and paste:</b><pre id="o2">${esc(start)}</pre>${cp("o2","Copy")}${d.power === "chatgpt" ? ` Then ask ChatGPT to <i>"run this every day"</i>.` : ""}</li>`;
   }
   return `<h2 style="font:800 30px/1 var(--display);margin:22px 0 8px;color:var(--ink)">Power ${esc(d.name)} with ${d.power === "muse" ? "Muse" : d.power === "chatgpt" ? "ChatGPT" : d.power === "claude" ? "Claude" : "your AI"}</h2>
