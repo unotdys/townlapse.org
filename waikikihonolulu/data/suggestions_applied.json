@@ -2525,6 +2525,18 @@
     "https://imagesofoldhawaii.com/ainahau-hotel/",
     "https://www.wikipedia.org/wiki/Ainahau"
    ]
+  },
+  {
+   "name": "Honolulu Zoo",
+   "address": "151 Kapahulu Avenue",
+   "note": "Honolulu's zoo began in 1914 when parks administrator Ben Hollinger started collecting animals for exhibit in Kapiolani Park, including lion cubs, a monkey, a honey bear, and the elephant Daisy in 1916.",
+   "start": 1914,
+   "end": null,
+   "category": "entertainment",
+   "approx": true,
+   "links": [
+    "http://waikiki.com/zoo.html"
+   ]
   }
  ],
  "corrections": [
