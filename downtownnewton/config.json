@@ -1,0 +1,185 @@
+{
+  "title": "Downtown Newton",
+  "description": "Slide through time to see which shops, restaurants and theaters stood in Downtown Newton from 1800 to today.",
+  "startYear": 1800,
+  "geocodeSuffix": "Newton, Massachusetts",
+  "area": {
+    "polygon": [
+      [
+        42.322854,
+        -71.204581
+      ],
+      [
+        42.322854,
+        -71.185139
+      ],
+      [
+        42.337226,
+        -71.185139
+      ],
+      [
+        42.337226,
+        -71.204581
+      ]
+    ]
+  },
+  "map": {
+    "bearing": 0,
+    "bottom": {
+      "name": "",
+      "point": [
+        42.322854,
+        -71.19486
+      ]
+    },
+    "top": {
+      "name": "",
+      "point": [
+        42.337226,
+        -71.19486
+      ]
+    },
+    "mainStreet": {
+      "name": "Centre Street",
+      "point": [
+        42.33004,
+        -71.19486
+      ]
+    },
+    "streetLabels": [
+      [
+        "Centre Street",
+        42.33143,
+        -71.19502
+      ],
+      [
+        "Commonwealth Avenue",
+        42.33638,
+        -71.1907
+      ],
+      [
+        "Beacon Street",
+        42.33048,
+        -71.19338
+      ],
+      [
+        "Langley Road",
+        42.32921,
+        -71.19113
+      ],
+      [
+        "Grant Avenue",
+        42.33605,
+        -71.18584
+      ],
+      [
+        "Lake Avenue",
+        42.32752,
+        -71.20183
+      ],
+      [
+        "Sumner Street",
+        42.33339,
+        -71.19181
+      ],
+      [
+        "Grafton Street",
+        42.33563,
+        -71.19494
+      ],
+      [
+        "Herrick Road",
+        42.32889,
+        -71.19324
+      ],
+      [
+        "Centre Green",
+        42.33171,
+        -71.19407
+      ]
+    ]
+  },
+  "imagery": {
+    "_note": "Satellite/aerial tiles. Check the provider's terms for your use; swap in another XYZ tile URL if needed.",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+    "attribution": "Imagery &copy; Esri, Maxar, Earthstar Geographics",
+    "maxNativeZoom": 19
+  },
+  "api": {
+    "url": "https://api.townlapse.org/api/dpa",
+    "contact": false
+  },
+  "github": {
+    "repo": "unotdys/townlapse.org"
+  },
+  "hub": {
+    "name": "Townlapse",
+    "url": "https://townlapse.org/",
+    "slug": "downtownnewton"
+  },
+  "streets": [
+    "Centre Street",
+    "Commonwealth Avenue",
+    "Beacon Street",
+    "Langley Road",
+    "Grant Avenue",
+    "Lake Avenue",
+    "Sumner Street",
+    "Grafton Street",
+    "Herrick Road",
+    "Centre Green",
+    "Cypress Street",
+    "Hyde Street",
+    "Crescent Avenue",
+    "Rogers Street",
+    "Tyler Terrace",
+    "Lyman Street",
+    "Allerton Road",
+    "Trinity Terrace",
+    "Crystal Street",
+    "Braeland Avenue",
+    "Westminster Road",
+    "Everett Street",
+    "Warren Street",
+    "Nathan Road",
+    "Ashton Avenue",
+    "Gray Cliff Road",
+    "Orient Avenue",
+    "Irving Street",
+    "Willow Street",
+    "Gibbs Street",
+    "Union Street",
+    "Pleasant Street",
+    "Newbury Terrace",
+    "Montvale Road",
+    "Eastbourne Road",
+    "Devon Terrace",
+    "Newbury Street",
+    "Carlisle Street",
+    "Cedar Street",
+    "Ripley Street",
+    "Bow Road",
+    "Wessex Road",
+    "Old Rogers Road",
+    "Bartlett Terrace",
+    "Rice Street",
+    "Cotswold Terrace",
+    "Langley Path",
+    "Laurel Street",
+    "Rotherwood Road",
+    "Devon Road",
+    "Fenno Road",
+    "Stiles Terrace",
+    "Ridge Avenue",
+    "Norman Road",
+    "Glen Avenue Branch",
+    "Kenmore Street",
+    "Manemet Road",
+    "Cushing Street",
+    "Oxford Road",
+    "Leeson Lane"
+  ],
+  "city": "Newton",
+  "region": "Massachusetts",
+  "country": "United States"
+}
