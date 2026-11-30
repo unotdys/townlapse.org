@@ -4563,6 +4563,24 @@
   ]
  },
  {
+  "name": "Waikiki Aquarium",
+  "address": "2777 Kalakaua Ave",
+  "start": 1904,
+  "end": null,
+  "category": "landmark",
+  "approx": false,
+  "note": "Opened March 19, 1904 as the Honolulu Aquarium, a venture of the Honolulu Rapid Transit and Land Company, and later run by the University of Hawaiʻi. Its current building opened in 1955 about 100 yards from the original site on the Kapiʻolani Park shoreline.",
+  "lat": 21.2656733,
+  "lng": -157.8217238,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.waikikiaquarium.org/about/history/",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
