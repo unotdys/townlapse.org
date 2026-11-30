@@ -2444,6 +2444,21 @@
     "https://www.almanacnews.com/news/2021/08/06/as-delta-variant-spreads-how-safe-are-nursing-homes/",
     "https://www.cityofpaloalto.org/files/assets/public/v/2/community-services/human-services/programs-resources/family-resources-full-kiosk.pdf"
    ]
+  },
+  {
+   "name": "Maum (pantry shop)",
+   "address": "322 University Ave",
+   "note": "During the 2020 pandemic, the Michelin-starred Korean restaurant Maum turned to retail, selling Korean pantry staples, meal kits and produce from its farm. Later it lent its kitchen to local bakers, and it put all operations on hold in September 2020.",
+   "start": 2020,
+   "end": 2020,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://sf.eater.com/2020/6/15/21291813/maum-palo-alto-korean-fine-dining-closing-pantry-pivot-coronavirus",
+    "https://www.almanacnews.com/uncategorized/2020/08/21/restaurant-roundup-macarthur-park-restarts-takeout-italian-eatery-ends-dine-in-service-and-chefs-leave-maum/",
+    "https://www.mv-voice.com/uncategorized/2020/09/09/650-restaurant-roundup-sf-udon-hotspot-brings-its-noodles-to-mountain-view/",
+    "https://www.paloaltoonline.com/peninsula-foodist/2019/06/03/palo-alto-korean-restaurant-maum-snags-first-michelin-star/"
+   ]
   }
  ],
  "corrections": [
