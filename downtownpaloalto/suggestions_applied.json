@@ -3854,6 +3854,20 @@
      "https://www.sfchronicle.com/food/restaurants/article/ethels-fancy-new-peninsula-17486928.php"
     ]
    }
+  },
+  {
+   "target": "Sephora",
+   "target_address": "200 Hamilton Ave",
+   "fields": {
+    "note": "Cosmetics retailer in the former Fraiche frozen yogurt storefront at Emerson and Hamilton (also given as 597 Emerson St), which was being renovated for Sephora in early 2020. Still open.",
+    "start": 2020,
+    "approx": true,
+    "links": [
+     "https://n2v.paloaltoonline.com/blogs/p/2019/12/18/palo-alto-frozen-yogurt-shop-fraiche-closes-but-will-reopen-in-new-location",
+     "https://www.paloaltoonline.com/ae/2020/02/20/shop-talk-sephora-to-open-downtown-umami-burger-shutters-2/",
+     "https://www.sephora.com/happening/stores/downtown-palo-alto"
+    ]
+   }
   }
  ]
 }
