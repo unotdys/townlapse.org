@@ -256,6 +256,18 @@
      "https://threebestrated.com/cafe-in-santa-rosa-ca"
     ]
    }
+  },
+  {
+   "target": "Thai Time",
+   "target_address": "402 Mendocino Ave",
+   "fields": {
+    "start": 2011,
+    "approx": true,
+    "links": [
+     "https://bohemian.com/new-and-notable-1/",
+     "https://www.bark.com/en/us/company/thai-time-asian-bistro/Ko0zE/"
+    ]
+   }
   }
  ]
 }

@@ -867,15 +867,24 @@
  {
   "name": "Thai Time",
   "address": "402 Mendocino Ave",
-  "start": 2026,
+  "start": 2011,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4413052,
-  "lng": -122.714482
+  "lng": -122.714482,
+  "links": [
+   {
+    "url": "https://bohemian.com/new-and-notable-1/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.bark.com/en/us/company/thai-time-asian-bistro/Ko0zE/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Ausiello's Bar & Grill",
