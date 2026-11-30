@@ -495,15 +495,24 @@
  {
   "name": "Exclusive Spa",
   "address": "address not listed",
-  "start": 2026,
+  "start": 2013,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (beauty). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4408421,
-  "lng": -122.714119
+  "lng": -122.714119,
+  "links": [
+   {
+    "url": "https://threebestrated.com/spas-in-santa-rosa-ca",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.exclusivespasr.com/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "YogaOne",

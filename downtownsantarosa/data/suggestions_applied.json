@@ -123,6 +123,18 @@
      "https://www.sonomamag.com/sushi-smackdown/"
     ]
    }
+  },
+  {
+   "target": "Exclusive Spa",
+   "target_address": "address not listed",
+   "fields": {
+    "start": 2013,
+    "approx": true,
+    "links": [
+     "https://threebestrated.com/spas-in-santa-rosa-ca",
+     "https://www.exclusivespasr.com/"
+    ]
+   }
   }
  ]
 }
