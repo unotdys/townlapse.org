@@ -2975,6 +2975,20 @@
     "https://media.gohawaii.com/2023-q1-news-updates-and-aloha-oahu",
     "https://www.hawaiimomblog.com/2023/01/agaru-honolulus-newest-izakaya.html"
    ]
+  },
+  {
+   "name": "Aloha Steak House",
+   "address": "364 Seaside Ave",
+   "note": "Zetton Group steak house that opened on Lewers Street in 2019 and moved in 2022 to the ground floor of the Marine Surf Waikiki on Seaside Avenue, the former Matteo's site.",
+   "start": 2022,
+   "end": null,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://dining.staradvertiser.com/digital/2022/0717/files/basic-html/page3.html",
+    "https://www.hawaiimomblog.com/2019/06/new-in-waikiki-aloha-steak-house.html",
+    "https://www.hawaiimomblog.com/2022/05/aloha-steak-house-now-open-in-new.html"
+   ]
   }
  ],
  "corrections": [

@@ -5385,6 +5385,32 @@
   ]
  },
  {
+  "name": "Aloha Steak House",
+  "address": "364 Seaside Ave",
+  "start": 2022,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Zetton Group steak house that opened on Lewers Street in 2019 and moved in 2022 to the ground floor of the Marine Surf Waikiki on Seaside Avenue, the former Matteo's site.",
+  "lat": 21.2801685,
+  "lng": -157.8275229,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://dining.staradvertiser.com/digital/2022/0717/files/basic-html/page3.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hawaiimomblog.com/2019/06/new-in-waikiki-aloha-steak-house.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hawaiimomblog.com/2022/05/aloha-steak-house-now-open-in-new.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
