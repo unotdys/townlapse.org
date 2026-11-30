@@ -4581,6 +4581,32 @@
   ]
  },
  {
+  "name": "Perry's Smorgy",
+  "address": "2380 Kuhio Ave",
+  "start": 1990,
+  "end": 2010,
+  "category": "food",
+  "approx": true,
+  "note": "All-you-can-eat buffet restaurant serving breakfast, lunch and dinner at the corner of Kuhio Avenue and Kanekapolei Street. It closed in August 2010 and was the last Hawaii location of the Perry's Smorgasbord chain.",
+  "lat": 21.278464,
+  "lng": -157.8244616,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://alohafood.com/American.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://sandinmyluggage.com/20-legendary-hawaii-spots-that-are-gone-forever/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://staradvertiser.com/?p=244865",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
