@@ -4629,6 +4629,40 @@
   ]
  },
  {
+  "name": "Sunshine & Pineapple",
+  "address": "415 Kapahulu Ave",
+  "start": 2025,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Family-run breakfast and brunch cafe with a pineapple theme, operating at 415 Kapahulu Ave by mid-2025. Later listings place it at 208 Kapuni St, so it may have moved.",
+  "lat": 21.2743712,
+  "lng": -157.815901,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://maps.apple.com/place?place-id=I40EE53D408E3441A",
+    "kind": "Article"
+   },
+   {
+    "url": "https://toast.app/r/sunshine-pineapple-415-kapahulu-avenue",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.honolulucoupon.com/post/june-2025-new-cafes-restaurants-in-hawaii/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://startpage.mapquest.com/us/hawaii/sunshine-pineapple-778296526",
+    "kind": "Listing"
+   },
+   {
+    "url": "https://www.yelp.com/biz/sunshine-and-pineapple-honolulu",
+    "kind": "Listing"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
