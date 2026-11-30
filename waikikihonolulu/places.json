@@ -5225,6 +5225,28 @@
   ]
  },
  {
+  "name": "The Pupu House",
+  "address": "310 Lewers St",
+  "start": 2023,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Retro tiki restaurant and bar by Uncle Bo Pathammavong that opened May 16, 2023 in the former Moose McGillycuddy space, with Kikis Tiki Bar upstairs.",
+  "lat": 21.2805042,
+  "lng": -157.8294645,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.einpresswire.com/article-print/634012942/the-pupu-house-and-kiki-s-tiki-bar-open-in-the-heart-of-waikiki",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.honolulucoupon.com/post/hawaii-restaurant-information-for-may-2023-poke-and-sushi-including-hand-rolls-are-the-rage-in-hawaii/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
