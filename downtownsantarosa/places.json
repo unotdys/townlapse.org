@@ -530,15 +530,24 @@
  {
   "name": "Tone Pilates-Dance-Yoga",
   "address": "545 Ross St",
-  "start": 2026,
+  "start": 2015,
   "end": null,
   "category": "fitness",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (fitness centre). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4418527,
-  "lng": -122.7162475
+  "lng": -122.7162475,
+  "links": [
+   {
+    "url": "https://bohemian.com/chapter-i-recreation-1/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://online.flipbuilder.com/opcf/jdgw/files/basic-html/page57.html",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Kafal Restaurant",
