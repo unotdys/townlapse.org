@@ -2287,6 +2287,20 @@
     "https://www.cityofpaloalto.org/files/assets/public/v/1/planning-amp-development-services/historic-preservation/historic-inventory/dpr-forms_g-m.pdf",
     "https://www.pastheritage.org/inv/invH/High865.html"
    ]
+  },
+  {
+   "name": "Cogswell Plaza",
+   "address": "264 Lytton Ave",
+   "note": "Public park that opened in 1924 as City Hall Park. It was redesigned in 1955 and renamed for Elinor Cogswell, editor of the Palo Alto Times from 1938 to 1954.",
+   "start": 1955,
+   "end": null,
+   "category": "civic",
+   "approx": false,
+   "links": [
+    "https://www.cityofpaloalto.org/files/assets/public/v/1/agendas-minutes-reports/agendas-minutes/parks-and-recreation-commission/agendas-minutes/2015-agendas-and-minutes/prc-staff-report-3-24-15-parks-and-recreation-master-plan-complete-3-17-15-by-d.a.pdf",
+    "https://www.paloalto.gov/Departments/Community-Services/Parks-Open-Space-Golf-Division/Neighborhood-Parks/Cogswell-Park",
+    "https://www.paloaltoonline.com/square/2011/12/14/palo-alto-eyes-major-changes-to-cogswell-plaza"
+   ]
   }
  ],
  "corrections": [
