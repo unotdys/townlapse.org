@@ -552,15 +552,24 @@
  {
   "name": "Kafal Restaurant",
   "address": "535 Ross St",
-  "start": 2026,
+  "start": 2022,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4418453,
-  "lng": -122.7164654
+  "lng": -122.7164654,
+  "links": [
+   {
+    "url": "https://kafal.co/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.doordash.com/store/1280510/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Happy Health Spa",

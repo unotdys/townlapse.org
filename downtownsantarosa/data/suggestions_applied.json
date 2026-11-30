@@ -147,6 +147,18 @@
      "https://online.flipbuilder.com/opcf/jdgw/files/basic-html/page57.html"
     ]
    }
+  },
+  {
+   "target": "Kafal Restaurant",
+   "target_address": "535 Ross St",
+   "fields": {
+    "start": 2022,
+    "approx": true,
+    "links": [
+     "https://kafal.co/",
+     "https://www.doordash.com/store/1280510/"
+    ]
+   }
   }
  ]
 }
