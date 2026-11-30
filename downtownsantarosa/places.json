@@ -911,15 +911,24 @@
  {
   "name": "Savory Spice Shop",
   "address": "317 D St",
-  "start": 2026,
+  "start": 2010,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (spices). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4416616,
-  "lng": -122.712921
+  "lng": -122.712921,
+  "links": [
+   {
+    "url": "https://www.sonomamag.com/bay-area-chef-cookbooks-2014/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/healthy-2011/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Flower + Bone",

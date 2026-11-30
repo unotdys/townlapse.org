@@ -280,6 +280,18 @@
      "https://www.santarosametrochamber.com/directory/ausiellos-5th-street-bar-grill/"
     ]
    }
+  },
+  {
+   "target": "Savory Spice Shop",
+   "target_address": "317 D St",
+   "fields": {
+    "start": 2010,
+    "approx": true,
+    "links": [
+     "https://www.sonomamag.com/bay-area-chef-cookbooks-2014/",
+     "https://www.sonomamag.com/healthy-2011/"
+    ]
+   }
   }
  ]
 }
