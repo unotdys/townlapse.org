@@ -3752,6 +3752,23 @@
      "https://www.paloaltoonline.com/ae/2023/03/09/inside-the-new-graduate-hotel-home-to-palo-altos-first-rooftop-bar/"
     ]
    }
+  },
+  {
+   "target": "Ethel's Fancy",
+   "target_address": "550 Waverley St",
+   "fields": {
+    "note": "Californian restaurant with Japanese and Hawaiian influences, in the former Prolific Oven bakery space. Palo Alto Online reported it opening in September 2022 after delays, and it is listed as still operating.",
+    "start": 2022,
+    "end": null,
+    "approx": false,
+    "links": [
+     "https://guide.michelin.com/en/california/palo-alto/restaurant/ethel-s-fancy",
+     "https://localpaloalto.com/business/ethel-s-fancy/",
+     "https://www.opentable.com/r/ethels-fancy-palo-alto?corrid=4792702f-931b-41a6-8506-2e7f78250b9d",
+     "https://www.paloaltoonline.com/blogs/2022/08/31/ethels-fancy-opening-in-palo-alto-over-labor-day-weekend/",
+     "https://www.paloaltoonline.com/peninsula-foodist/2020/01/10/french-laundry-chez-tj-alum-to-give-new-life-to-prolific-oven-space-in-palo-alto/"
+    ]
+   }
   }
  ]
 }
