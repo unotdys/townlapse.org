@@ -5121,6 +5121,36 @@
   ]
  },
  {
+  "name": "Earls Kitchen + Bar",
+  "address": "2280 Kalakaua Ave",
+  "start": 2025,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "The first Hawaii location of the Canadian restaurant chain Earls opened on Kalakaua Avenue on October 8, 2025. It is still open.",
+  "lat": 21.278465,
+  "lng": -157.8281058,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://alohastatedaily.com/2025/08/13/canadian-restaurant-chain-set-to-open-its-first-hawaii-location",
+    "kind": "Article"
+   },
+   {
+    "url": "https://alohastatedaily.com/2025/10/08/earls-kitchen-bar-is-opening-today/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.gohawaii.com/listing/earls-kitchen-bar/121206",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hawaiinewsnow.com/2025/10/27/whats-cooking-earls-kitchen-waikiki-serves-up-weekend-brunch-vibrant-atmosphere/?outputType=amp",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
