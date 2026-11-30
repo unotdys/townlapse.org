@@ -231,6 +231,19 @@
      "https://www.yelp.com/biz/the-gentlemens-parlor-santa-rosa-2?hrid=xV-HQTD6yQvaYc8CHrqD6w&osq=Hair+Cuts"
     ]
    }
+  },
+  {
+   "target": "Tudor Rose English Tea Room",
+   "target_address": "733 4th St",
+   "fields": {
+    "start": 2013,
+    "end": 2023,
+    "approx": true,
+    "links": [
+     "https://mystictearoom.com/w/index.php?title=California_Tea_Rooms&diff=11741&oldid=7421",
+     "https://www.sonomamag.com/high-time-for-high-tea-takeout-at-sonoma-county-tea-rooms/"
+    ]
+   }
   }
  ]
 }

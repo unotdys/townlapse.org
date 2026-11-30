@@ -784,15 +784,24 @@
  {
   "name": "Tudor Rose English Tea Room",
   "address": "733 4th St",
-  "start": 2026,
-  "end": null,
+  "start": 2013,
+  "end": 2023,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (tea). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4417992,
-  "lng": -122.7114179
+  "lng": -122.7114179,
+  "links": [
+   {
+    "url": "https://mystictearoom.com/w/index.php?title=California_Tea_Rooms&diff=11741&oldid=7421",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/high-time-for-high-tea-takeout-at-sonoma-county-tea-rooms/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Crooks Coffee",
