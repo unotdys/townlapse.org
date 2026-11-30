@@ -2301,6 +2301,21 @@
     "https://www.paloalto.gov/Departments/Community-Services/Parks-Open-Space-Golf-Division/Neighborhood-Parks/Cogswell-Park",
     "https://www.paloaltoonline.com/square/2011/12/14/palo-alto-eyes-major-changes-to-cogswell-plaza"
    ]
+  },
+  {
+   "name": "Palo Alto Times",
+   "address": "245 Lytton Ave",
+   "note": "Offices of Palo Alto's daily newspaper, founded in 1893. It merged with the Redwood City Tribune in March 1979 to form the Peninsula Times Tribune, and the site was later redeveloped as an office building in the mid-1990s. When the paper first moved to this address is not documented.",
+   "start": 1973,
+   "end": 1979,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://en.wikipedia.org/wiki/Peninsula_Times_Tribune",
+    "https://paloalto.org/history/newspapers/",
+    "https://www.paloaltopopos.org/popos-spaces/shirow-49tmr",
+    "https://www.sourisseauacademy.org/Publications/historicaldirectory.pdf"
+   ]
   }
  ],
  "corrections": [
