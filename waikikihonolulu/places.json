@@ -4715,6 +4715,32 @@
   ]
  },
  {
+  "name": "Hi.Shack",
+  "address": "2556 Lemon Rd",
+  "start": 2025,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Walk-up eatery at Waikiki Beachside Hostel serving a mix of Hawaiian, Filipino and American dishes such as cheesesteaks, birria tacos and lechon kawali. It opened in March 2025 and grew out of a Waikiki food truck.",
+  "lat": 21.2728075,
+  "lng": -157.8218705,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://nateeatshawaii.com/hi-shack-waikiki",
+    "kind": "Article"
+   },
+   {
+    "url": "https://waikikibeachsidehostel.com/aloha-eats-hi-shack-now-open-at-waikiki-beachside-hostel/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.booking.com/hotel/us/waikiki-beachside-hostel.html?aid=813494",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
