@@ -806,15 +806,24 @@
  {
   "name": "Crooks Coffee",
   "address": "404 Mendocino Ave",
-  "start": 2026,
+  "start": 2017,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4415222,
-  "lng": -122.7146034
+  "lng": -122.7146034,
+  "links": [
+   {
+    "url": "https://bohemian.com/writers-picks-food-drink-1-4/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://threebestrated.com/cafe-in-santa-rosa-ca",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Starbucks",

@@ -244,6 +244,18 @@
      "https://www.sonomamag.com/high-time-for-high-tea-takeout-at-sonoma-county-tea-rooms/"
     ]
    }
+  },
+  {
+   "target": "Crooks Coffee",
+   "target_address": "404 Mendocino Ave",
+   "fields": {
+    "start": 2017,
+    "approx": true,
+    "links": [
+     "https://bohemian.com/writers-picks-food-drink-1-4/",
+     "https://threebestrated.com/cafe-in-santa-rosa-ca"
+    ]
+   }
   }
  ]
 }
