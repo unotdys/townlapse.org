@@ -6310,6 +6310,36 @@
   ]
  },
  {
+  "name": "Pok\u00e9 One",
+  "address": "407 Lytton Ave",
+  "start": 2024,
+  "end": 2025,
+  "category": "food",
+  "approx": true,
+  "note": "Pok\u00e9 and Japanese restaurant that soft-opened at Lytton and Waverley in January 2024. It was replaced by Bistro Demiya around the start of 2026.",
+  "lat": 37.4481658,
+  "lng": -122.1616802,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://stgencep.sccgov.org/sccdineout/INSPECTIONREPORT_DAO8IBBGL.pdf",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.downtownpaloaltorestaurants.com/Rants%2BRaves/Entries/2024/1/14_One_Born",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.downtownpaloaltorestaurants.com/Rants%2BRaves/Entries/2024/1/14_One_Born,_One_Moved,_Two_Deceased.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://startpage.mapquest.com/us/california/poke-one-649690020",
+    "kind": "Listing"
+   }
+  ]
+ },
+ {
   "name": "Molly Tea",
   "address": "318 University Ave",
   "start": 2025,
