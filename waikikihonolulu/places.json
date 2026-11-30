@@ -5247,6 +5247,36 @@
   ]
  },
  {
+  "name": "El Cielo",
+  "address": "346 Lewers St",
+  "start": 2023,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Spanish tapas and wine restaurant run by chef Masa Arnaldo Gushiken, opened in 2023. HONOLULU Magazine editors named it Best New Restaurant in the 2024 Hale 'Aina Awards.",
+  "lat": 21.2812462,
+  "lng": -157.8289092,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://staradvertiser.com/2023/05/24/food/top-notch-tapas",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.honolulucoupon.com/post/hawaii-restaurant-information-for-may-2023-poke-and-sushi-including-hand-rolls-are-the-rage-in-hawaii/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.honolulumagazine.com/hale-aina-best-new-restaurant-el-cielo/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.opentable.com/r/el-cielo-honolulu",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
