@@ -75,6 +75,18 @@
      "https://www.diningandcooking.com/2123040/the-best-middle-eastern-food-in-sonoma-county/"
     ]
    }
+  },
+  {
+   "target": "Beer Baron",
+   "target_address": "614 4th St",
+   "fields": {
+    "start": 2017,
+    "approx": true,
+    "links": [
+     "https://www.northbaybiz.com/2020/03/05/beer-baron-bar-and-kitchen/",
+     "https://www.sonomamag.com/whiskey-fries-and-a-helluva-view-at-santa-rosas-beer-baron/"
+    ]
+   }
   }
  ]
 }

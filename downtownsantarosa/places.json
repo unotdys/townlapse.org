@@ -355,15 +355,24 @@
  {
   "name": "Beer Baron",
   "address": "614 4th St",
-  "start": 2026,
+  "start": 2017,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (bar). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4406527,
-  "lng": -122.7133191
+  "lng": -122.7133191,
+  "links": [
+   {
+    "url": "https://www.northbaybiz.com/2020/03/05/beer-baron-bar-and-kitchen/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/whiskey-fries-and-a-helluva-view-at-santa-rosas-beer-baron/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Perch + Plow",
