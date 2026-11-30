@@ -3652,6 +3652,19 @@
      "https://www.pastheritage.org/inv/invR/Ramona530.html"
     ]
    }
+  },
+  {
+   "target": "Qualia Contemporary Art",
+   "target_address": "229 Hamilton Ave",
+   "fields": {
+    "note": "Contemporary art gallery that moved here from University Ave into the former Pace Gallery space on the Cardinal Hotel's ground floor. Its first show at this address opened in November 2023, and it is still open.",
+    "start": 2023,
+    "approx": false,
+    "links": [
+     "https://issuu.com/qualiacontemporaryart/docs/the_edge_of_days_catalog",
+     "https://www.qualiacontemporaryart.com/Past-show.php?id=23"
+    ]
+   }
   }
  ]
 }
