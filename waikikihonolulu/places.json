@@ -4663,6 +4663,32 @@
   ]
  },
  {
+  "name": "Walking Bean Cafe",
+  "address": "567 Kapahulu Ave",
+  "start": 2025,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Cafe and dessert shop in Unit 4 at 567 Kapahulu Ave that opened in early 2025. It is known for matcha lattes, shave ice and cheesecakes.",
+  "lat": 21.2780034,
+  "lng": -157.8137737,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://alohastatedaily.com/2025/04/16/this-dessert-shop-has-new-dubai-inspired-treats",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.honolulucoupon.com/post/new-cafe-and-restaurant-openings-in-hawaii-february-2025/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://startpage.mapquest.com/us/hawaii/walking-bean-cafe-776661479",
+    "kind": "Listing"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
