@@ -5169,6 +5169,32 @@
   ]
  },
  {
+  "name": "Betty's Burgers",
+  "address": "2239 Waikolu Way",
+  "start": 2024,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Waikiki branch of the smash-burger shop that started on University Avenue near UH Mānoa. It is a walk-up window in the Royal Hawaiian Dining Plaza food-stall area and opened around 2024.",
+  "lat": 21.2800199,
+  "lng": -157.8280182,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://waikikitrolley.com/en-hawaii-burger-list/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.cheeseburgerguru.com/burger-breakdown/bacon-deluxe-with-cheese-bettys-burgers/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.honolulucoupon.com/post/monthly-update-march-2024-cafe-and-restaurant-openings-in-hawaii/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
