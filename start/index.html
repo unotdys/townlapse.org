@@ -79,6 +79,7 @@ ol.steps{padding-left:20px;display:grid;gap:12px}
 .pic img{width:56px;height:56px;border-radius:50%;object-fit:cover;border:1px solid var(--line)}
 .vol{margin-top:30px;padding:14px 16px;border:1px dashed var(--line);border-radius:12px}
 .vol a{color:var(--yellow);font-weight:600}
+.vid{margin:12px 0 6px}.vid video{width:100%;display:block;border-radius:12px;border:1px solid var(--line);background:#000}.vid .hint{margin-top:6px}
 </style>
 </head>
 <body>
@@ -148,6 +149,8 @@ ol.steps{padding-left:20px;display:grid;gap:12px}
         <label><input type="radio" name="power" value="other"><span><b>Another AI</b><small>Any assistant with custom connectors (MCP)</small></span></label>
         <label><input type="radio" name="power" value="skip"><span><b>Skip for now</b><small>Today's places only; the history grows from volunteers</small></span></label>
       </div>
+      <div class="vid" id="powerVid"><video controls playsinline preload="none" poster="/start/video/muse.jpg" src="/start/video/muse.mp4" aria-label="How to set up Muse for your town, about 1.5 minutes"></video>
+        <p class="hint">How setup works with Muse (about 1.5 minutes). Using another AI? Watch the <a href="/start/video/chatgpt.mp4" target="_blank" rel="noopener">ChatGPT</a> or <a href="/start/video/claude.mp4" target="_blank" rel="noopener">Claude</a> setup.</p></div>
       <div id="budgetBox">
         <label for="commit">Founding commitment <span>how long your AI powers the town's first push</span></label>
         <select id="commit" style="width:100%;max-width:420px;font:16px var(--body);color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:11px 13px">
@@ -293,7 +296,7 @@ $("reqForm").onsubmit = async e => {
   } catch (err) { $("reqMsg").textContent = err.message; $("reqMsg").className = "hint err"; $("go").disabled = false; }
 };
 const CONNECTOR = "https://api.townlapse.org/mcp/tl";
-const HOST = new URL(CONNECTOR).host;
+const HOST = new URL(CONNECTOR).host.split(".").slice(-2).join(".");
 function onboarding(d) {
   if (!d.sponsor_key) return `<p class="hint">Want your town to grow faster? You can power it with your AI anytime from <a href="/donate/?town=${esc(d.slug)}">townlapse.org/donate</a>.</p>`;
   const key = d.sponsor_key, url = `${CONNECTOR}/${key}`, demo = !!d.demo;
@@ -304,7 +307,7 @@ function onboarding(d) {
     <li><b>Open Muse,</b> Meta's free assistant, on your phone or computer, and sign in.</li>
     <li><b>Ask Muse to add the Townlapse connector.</b> Paste this into Muse:<pre id="o1">Create a custom connector named "Townlapse" for a remote MCP server. URL: ${CONNECTOR} (streamable HTTP). Authentication: an API key sent in the request header x-townlapse-key.</pre>${cp("o1","Copy")}</li>
     <li><b>Click Connect</b> on the card Muse shows and paste your town key into its secure box (not into the chat):<div class="key" id="o2">${esc(key)}</div>${cp("o2","Copy key")}</li>
-    <li><b>Approve it.</b> Muse shows <i>"Needs approval: Allow Muse to share information with ${HOST}?"</i>. Open the arrow next to <b>Allow once</b> and choose <b>Always allow</b>, so Muse can keep researching without stopping to ask. (Allow once works too, but Muse will ask again.)</li>
+    <li><b>Approve it.</b> Muse shows <i>"Needs approval: Allow Muse to share information with ${HOST}?"</i> (it may use the name you gave your Muse). Open the arrow next to <b>Allow once</b> and choose <b>Always allow</b>, so Muse can keep researching without stopping to ask. (Allow once works too, but Muse will ask again.)</li>
     <li><b>Start it,</b> then say <i>"make this a recurring task every day"</i>:<pre id="o3">${esc(start)}</pre>${cp("o3","Copy")}</li>`;
   else {
     const app = d.power === "chatgpt" ? "ChatGPT" : d.power === "claude" ? "Claude" : "your AI";
@@ -317,6 +320,7 @@ function onboarding(d) {
   }
   return `<h2 style="font:800 30px/1 var(--display);margin:22px 0 8px;color:var(--ink)">Power ${esc(d.name)} with ${d.power === "muse" ? "Muse" : d.power === "chatgpt" ? "ChatGPT" : d.power === "claude" ? "Claude" : "your AI"}</h2>
     <p class="hint">Your town key ${demo ? "(demo: not a real key)" : "is shown once; keep it private. Lost it? Set up again from the donate page."}</p>
+    ${["muse","chatgpt","claude"].includes(d.power) ? `<div class="vid"><video controls playsinline preload="metadata" poster="/start/video/${d.power}.jpg" src="/start/video/${d.power}.mp4#t=41" aria-label="Setup video"></video><p class="hint">Watch it once, then follow the steps below.</p></div>` : ""}
     <ol class="steps">${steps}<li><span id="liveAI" class="hint">${demo ? "Demo mode: no live check." : "Waiting for your AI to connect…"}</span></li></ol>`;
 }
 function done(d) {
