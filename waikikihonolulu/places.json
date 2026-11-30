@@ -5021,6 +5021,32 @@
   ]
  },
  {
+  "name": "Il Gelato Waikiki Beach Walk",
+  "address": "227 Lewers St",
+  "start": 2024,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Gelato shop at Waikiki Beach Walk, opened on February 26, 2024 as the local Il Gelato chain's seventh location on Oahu.",
+  "lat": 21.2790315,
+  "lng": -157.830914,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://waikikibeachwalk.com/Blog/February-2024/How-to-Enjoy-the-Sweet-Life-in-Waikiki.htm",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.honolulucoupon.com/post/monthly-update-march-2024-cafe-and-restaurant-openings-in-hawaii/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.toasttab.com/local/order/il-gelato-hawaii-lewers-st",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
@@ -10179,32 +10205,6 @@
   "note": "Open today (jewelry). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 21.2789446,
   "lng": -157.83099
- },
- {
-  "name": "Il Gelato",
-  "address": "227 Lewers St",
-  "start": 2024,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "source": "osm",
-  "note": "Gelato shop at Waikiki Beach Walk that opened on February 26, 2024, as the local Il Gelato chain's seventh Oahu location. It is still open.",
-  "lat": 21.2791617,
-  "lng": -157.8307951,
-  "links": [
-   {
-    "url": "https://waikikibeachwalk.com/Blog/February-2024/How-to-Enjoy-the-Sweet-Life-in-Waikiki.htm",
-    "kind": "Article"
-   },
-   {
-    "url": "https://www.toasttab.com/local/order/il-gelato-hawaii-lewers-st",
-    "kind": "Article"
-   },
-   {
-    "url": "https://www.waikikibeachwalk.com/Dining/Il-Gelato.htm",
-    "kind": "Article"
-   }
-  ]
  },
  {
   "name": "Blue Ginger",
