@@ -4607,6 +4607,28 @@
   ]
  },
  {
+  "name": "Thai Craft Curry",
+  "address": "415 Kapahulu Ave",
+  "start": 2025,
+  "end": 2025,
+  "category": "food",
+  "approx": true,
+  "note": "Thai curry restaurant on Kapahulu Avenue next to a First Hawaiian Bank branch, which opened in early 2025. Business listings now show it as permanently closed, but the exact closing date isn't known.",
+  "lat": 21.2743712,
+  "lng": -157.815901,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.honolulucoupon.com/post/new-cafe-and-restaurant-openings-in-hawaii-february-2025/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://startpage.mapquest.com/us/hawaii/thai-craft-curry-776590888",
+    "kind": "Listing"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
