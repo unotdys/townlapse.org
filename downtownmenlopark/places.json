@@ -5316,5 +5316,27 @@
     "kind": "Article"
    }
   ]
+ },
+ {
+  "name": "Starship Salon",
+  "address": "1140 University Dr",
+  "start": 2025,
+  "end": null,
+  "category": "services",
+  "approx": false,
+  "note": "Hair salon led by celebrity hairstylists Brandon Liberati and Vicki Casciola, by appointment only. The Almanac reported it opened in Menlo Park on Sept. 12, 2025.",
+  "lat": 37.4501222,
+  "lng": -122.1864242,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.starshipsalon.org/",
+    "kind": "Website"
+   },
+   {
+    "url": "https://www.almanacnews.com/menlo-park/2025/09/17/celebrity-hair-stylists-bring-star-power-with-new-peninsula-salon/",
+    "kind": "Article"
+   }
+  ]
  }
 ]
