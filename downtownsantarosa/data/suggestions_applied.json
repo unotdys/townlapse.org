@@ -292,6 +292,18 @@
      "https://www.sonomamag.com/healthy-2011/"
     ]
    }
+  },
+  {
+   "target": "Flower + Bone",
+   "target_address": "640 5th St",
+   "fields": {
+    "start": 2017,
+    "approx": true,
+    "links": [
+     "https://www.sonomamag.com/a-journey-and-a-destination-at-santa-rosas-flower-and-bone-restaurant/",
+     "https://www.sonomamag.com/biggest-sonoma-county-restaurant-openings-closings-of-2017/"
+    ]
+   }
   }
  ]
 }

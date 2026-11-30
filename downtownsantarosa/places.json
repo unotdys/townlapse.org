@@ -933,15 +933,24 @@
  {
   "name": "Flower + Bone",
   "address": "640 5th St",
-  "start": 2026,
+  "start": 2017,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4416185,
-  "lng": -122.7130826
+  "lng": -122.7130826,
+  "links": [
+   {
+    "url": "https://www.sonomamag.com/a-journey-and-a-destination-at-santa-rosas-flower-and-bone-restaurant/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/biggest-sonoma-county-restaurant-openings-closings-of-2017/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Look by Courtney Paige",
