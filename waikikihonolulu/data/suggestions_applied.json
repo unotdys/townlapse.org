@@ -3005,6 +3005,18 @@
     "https://www.honolulucoupon.com/post/new-eatery-openings-in-august-2022-part-1-a-ramen-izakaya-full-service-sushi-restaurant-a-hollywood-celebrity-owned-burger-shop-and-13-other-spots-worthy-of-mention/",
     "https://www.opentable.com/r/the-seaside-honolulu"
    ]
+  },
+  {
+   "name": "Upstairs Waikiki",
+   "address": "280 Beach Walk",
+   "note": "Second-floor restaurant and sake bar in the former Bills Hawaii space that opened October 1, 2021, featuring dishes from Sushi Sho and Yakitori Hachibei alongside its own kitchen.",
+   "start": 2021,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.honolulumagazine.com/upstairs-waikiki-pairs-two-of-japans-best-under-one-roof/"
+   ]
   }
  ],
  "corrections": [
