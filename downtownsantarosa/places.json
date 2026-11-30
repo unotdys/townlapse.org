@@ -377,15 +377,24 @@
  {
   "name": "Perch + Plow",
   "address": "90 Old Courthouse Square",
-  "start": 2026,
+  "start": 2018,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4404285,
-  "lng": -122.7131549
+  "lng": -122.7131549,
+  "links": [
+   {
+    "url": "https://www.northbaybiz.com/2018/06/29/perch-and-plow/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/perch-plow-a-tiny-santa-rosa-kitchen-is-cooking-up-big-flavors/?gSlide=9",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "U.S. Bank",

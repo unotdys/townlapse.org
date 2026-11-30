@@ -87,6 +87,18 @@
      "https://www.sonomamag.com/whiskey-fries-and-a-helluva-view-at-santa-rosas-beer-baron/"
     ]
    }
+  },
+  {
+   "target": "Perch + Plow",
+   "target_address": "90 Old Courthouse Square",
+   "fields": {
+    "start": 2018,
+    "approx": true,
+    "links": [
+     "https://www.northbaybiz.com/2018/06/29/perch-and-plow/",
+     "https://www.sonomamag.com/perch-plow-a-tiny-santa-rosa-kitchen-is-cooking-up-big-flavors/?gSlide=9"
+    ]
+   }
   }
  ]
 }
