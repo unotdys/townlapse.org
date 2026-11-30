@@ -159,6 +159,18 @@
      "https://www.doordash.com/store/1280510/"
     ]
    }
+  },
+  {
+   "target": "Haku Sushi",
+   "target_address": "518 7th St",
+   "fields": {
+    "start": 2013,
+    "approx": true,
+    "links": [
+     "https://threebestrated.com/sushi-in-santa-rosa-ca",
+     "https://www.sonoma.com/businesses?category=Restaurants&tags=santa-rosa"
+    ]
+   }
   }
  ]
 }
