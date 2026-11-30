@@ -172,15 +172,24 @@
  {
   "name": "Revive Hair Collective",
   "address": "address not listed",
-  "start": 2026,
+  "start": 2016,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (hairdresser). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4415662,
-  "lng": -122.7119063
+  "lng": -122.7119063,
+  "links": [
+   {
+    "url": "https://www.biddingforgood.com/auction/item/item.action?id=292603004",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.yelp.com/not_recommended_reviews/l-squared-salon-santa-rosa",
+    "kind": "Listing"
+   }
+  ]
  },
  {
   "name": "Supercuts",
