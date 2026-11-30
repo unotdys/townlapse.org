@@ -63,6 +63,18 @@
      "https://www.yelp.com/not_recommended_reviews/l-squared-salon-santa-rosa"
     ]
    }
+  },
+  {
+   "target": "Falafel Hut Santa Rosa",
+   "target_address": "701 4th St",
+   "fields": {
+    "start": 2021,
+    "approx": true,
+    "links": [
+     "https://restaurantjump.com/falafel-hut-santa-rosa-95404/",
+     "https://www.diningandcooking.com/2123040/the-best-middle-eastern-food-in-sonoma-county/"
+    ]
+   }
   }
  ]
 }

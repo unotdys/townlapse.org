@@ -207,15 +207,24 @@
  {
   "name": "Falafel Hut Santa Rosa",
   "address": "701 4th St",
-  "start": 2026,
+  "start": 2021,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4414101,
-  "lng": -122.7123212
+  "lng": -122.7123212,
+  "links": [
+   {
+    "url": "https://restaurantjump.com/falafel-hut-santa-rosa-95404/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.diningandcooking.com/2123040/the-best-middle-eastern-food-in-sonoma-county/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "FedEx Office",
