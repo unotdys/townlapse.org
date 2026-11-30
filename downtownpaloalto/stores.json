@@ -6262,6 +6262,43 @@
   ]
  },
  {
+  "name": "Graduate by Hilton Palo Alto",
+  "address": "488 University Ave",
+  "start": 2022,
+  "end": null,
+  "category": "hotel",
+  "approx": false,
+  "note": "100-room boutique hotel that opened in January 2023 in the 1929 Birge Clark\u2013designed former Hotel President, which had been apartments since 1968. It has a lobby caf\u00e9 and a rooftop bar, and it became part of Hilton when Hilton bought Graduate Hotels in 2024.",
+  "lat": 37.4479991,
+  "lng": -122.1592594,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://stories.hilton.com/releases/travelers-invited-to-graduate-with-honors-as-graduate-by-hilton-joins-the-hilton-honors-program",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hilton.com/en/hotels/paogpgu-graduate-palo-alto/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hotel-online.com/news/graduate-palo-alto-opens-close-to-stanford-university-within-iconic-former-hotel-president",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/square/print/2023/03/09/inside-the-new-graduate-hotel-home-to-palo-altos-first-rooftop-bar",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/peninsula-foodist/2022/11/11/revamped-former-president-hotel-in-palo-alto-to-offer-rooftop-bar-and-cafe/",
+    "kind": "Article"
+   }
+  ],
+  "merged_from": [
+   "Graduate Palo Alto"
+  ]
+ },
+ {
   "name": "Molly Tea",
   "address": "318 University Ave",
   "start": 2025,
@@ -7417,9 +7454,9 @@
   "name": "The Redwood by Chef Julien",
   "address": "450 Bryant St",
   "start": 2022,
-  "end": 2022,
+  "end": 2026,
   "category": "food",
-  "approx": true,
+  "approx": false,
   "source": "news",
   "lat": 37.4461771,
   "lng": -122.1624215,
@@ -7429,7 +7466,7 @@
     "kind": "Article"
    }
   ],
-  "note": "French cafe. Palo Alto Online's Peninsula Foodist reported it opening in 2022. Later status unknown."
+  "note": "French cafe. Palo Alto Online's Peninsula Foodist reported it opening in 2022."
  },
  {
   "name": "Lima Ruby",
@@ -7850,14 +7887,14 @@
  },
  {
   "name": "La Comida",
-  "address": "429 Bryant St",
+  "address": "450 Bryant St",
   "start": 2026,
   "end": 2026,
   "category": "food",
   "approx": false,
   "source": "news",
-  "lat": 37.4465596,
-  "lng": -122.162491,
+  "lat": 37.4461771,
+  "lng": -122.1624215,
   "links": [
    {
     "url": "https://www.paloaltoonline.com/palo-alto/2026/08/26/avenidas-and-la-comida-to-host-foodie-fundraiser-to-support-older-adults/",
@@ -10273,6 +10310,24 @@
   "lng": -122.1623028
  },
  {
+  "name": "Joe & The Juice",
+  "address": "240 Hamilton Ave",
+  "start": 2018,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "source": "osm",
+  "note": "Open today (cafe). Listed in OpenStreetMap; first mapped in 2019, which is roughly when it opened. Palo Alto Online's Peninsula Foodist reported it opening in 2018.",
+  "lat": 37.4443528,
+  "lng": -122.1609464,
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/peninsula-foodist/2017/08/03/joe-the-juice-is-headed-to-palo-alto/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Salt & Straw",
   "address": "250 University Ave",
   "start": 2018,
@@ -10331,24 +10386,6 @@
   "note": "Open today (bank). Listed in OpenStreetMap; first mapped in 2018, which is roughly when it opened.",
   "lat": 37.4487526,
   "lng": -122.1601494
- },
- {
-  "name": "Joe & The Juice",
-  "address": "508 University Ave",
-  "start": 2018,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "source": "osm",
-  "note": "Open today (cafe). Listed in OpenStreetMap; first mapped in 2019, which is roughly when it opened. Palo Alto Online's Peninsula Foodist reported it opening in 2018.",
-  "lat": 37.4484574,
-  "lng": -122.1588997,
-  "links": [
-   {
-    "url": "https://www.paloaltoonline.com/peninsula-foodist/2017/08/03/joe-the-juice-is-headed-to-palo-alto/",
-    "kind": "Article"
-   }
-  ]
  },
  {
   "name": "Mangosteen",
@@ -10478,15 +10515,15 @@
  },
  {
   "name": "Joe & The Juice",
-  "address": "240 Hamilton Ave",
+  "address": "508 University Ave",
   "start": 2019,
   "end": null,
   "category": "food",
   "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; first mapped in 2019, which is roughly when it opened.",
-  "lat": 37.4443528,
-  "lng": -122.1609464
+  "lat": 37.4484574,
+  "lng": -122.1588997
  },
  {
   "name": "Salvaje",
@@ -13253,24 +13290,6 @@
   "links": [
    {
     "url": "https://www.paloaltoonline.com/peninsula-foodist/2019/07/29/singapores-oldest-cafe-to-bring-imported-coffee-kaya-toast-to-palo-alto/",
-    "kind": "Article"
-   }
-  ]
- },
- {
-  "name": "Graduate Palo Alto",
-  "address": "488 University Ave",
-  "lat": 37.4479767,
-  "lng": -122.1592213,
-  "start": 2022,
-  "end": 2024,
-  "approx": false,
-  "source": "osm-history",
-  "note": "Hotel. On OpenStreetMap 2023\u20132024; actual years open may differ. Palo Alto Online's Peninsula Foodist reported it opening in 2022.",
-  "category": "hotel",
-  "links": [
-   {
-    "url": "https://www.paloaltoonline.com/peninsula-foodist/2022/11/11/revamped-former-president-hotel-in-palo-alto-to-offer-rooftop-bar-and-cafe/",
     "kind": "Article"
    }
   ]
