@@ -679,15 +679,24 @@
  {
   "name": "Townes Restaurant & Bar",
   "address": "address not listed",
-  "start": 2026,
+  "start": 2023,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.439823,
-  "lng": -122.712606
+  "lng": -122.712606,
+  "links": [
+   {
+    "url": "https://www.doordash.com/store/26343419/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.fb101.com/new-townes-restaurant-bar-adds-life-to-downtown-santa-rosa",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "La Fondita Downtown",

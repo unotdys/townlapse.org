@@ -195,6 +195,18 @@
      "https://www.sonomamag.com/sonoma-county-restaurants-you-need-to-visit-right-now-nov-2019/"
     ]
    }
+  },
+  {
+   "target": "Townes Restaurant & Bar",
+   "target_address": "address not listed",
+   "fields": {
+    "start": 2023,
+    "approx": true,
+    "links": [
+     "https://www.doordash.com/store/26343419/",
+     "https://www.fb101.com/new-townes-restaurant-bar-adds-life-to-downtown-santa-rosa"
+    ]
+   }
   }
  ]
 }
