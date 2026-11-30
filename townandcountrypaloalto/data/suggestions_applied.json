@@ -13,7 +13,9 @@
     "https://www.paloaltoonline.com/uncategorized/2010/03/19/shop-talk-68/",
     "https://www.ruti.com/pages/stores",
     "https://yespress.io/ruti-inc"
-   ]
+   ],
+   "lat": 37.4383926,
+   "lng": -122.160116
   },
   {
    "name": "Sweet 55",
@@ -26,7 +28,9 @@
    "links": [
     "https://www.paloaltoonline.com/blogs/2022/06/14/award-winning-chocolatier-sweet55-comes-home-to-palo-alto/",
     "https://www.thesanfranciscopeninsula.com/blog/stories/post/making-holiday-shopping-easy/"
-   ]
+   ],
+   "lat": 37.438703,
+   "lng": -122.158922
   },
   {
    "name": "Coyuchi",
@@ -40,7 +44,10 @@
     "https://resource.stopwaste.org/items/textiles-good-conditionsize?page=1",
     "https://www.coyuchi.com/pages/palo-alto-store-press-release",
     "https://www.paloaltoonline.com/news/2023/03/23/five-new-shops-open-at-town-country-village/"
-   ]
+   ],
+   "lat": 37.4386014,
+   "lng": -122.1590478,
+   "pin_approx": true
   },
   {
    "name": "Sushi House",
@@ -53,7 +60,9 @@
    "links": [
     "https://paloalto.org/directory/restaurants/sushi-house/",
     "https://palyvoice.com/105690/features/paly-students-favorite-restaurants-2014-2015/"
-   ]
+   ],
+   "lat": 37.4391591,
+   "lng": -122.1582567
   },
   {
    "name": "The Penny Ice Creamery",
@@ -67,7 +76,9 @@
     "https://www.paloaltoonline.com/ae/2023/02/16/tin-pot-creamery-closes-its-storefronts-a-new-bakery-heads-to-palo-alto-and-more-culinary-updates/",
     "https://www.paloaltoonline.com/ae/2023/08/15/10-spots-on-the-peninsula-to-get-your-ice-cream-fix/",
     "https://www.thepennyicecreamery.com/jobs"
-   ]
+   ],
+   "lat": 37.4386882,
+   "lng": -122.15897
   },
   {
    "name": "Gott's Roadside",
@@ -80,12 +91,14 @@
    "links": [
     "https://paloalto.org/directory/quick-bites/gotts-roadside/",
     "https://www.paloaltoonline.com/uncategorized/2013/10/11/shop-talk-142/"
-   ]
+   ],
+   "lat": 37.4378837,
+   "lng": -122.1598878
   },
   {
-   "name": "Oren\u2019s Hummus Express",
+   "name": "Oren’s Hummus Express",
    "address": "855 El Camino Real",
-   "note": "Quick-service Israeli restaurant in Town & Country Village. Palo Alto Online reported the prototype Oren\u2019s Hummus Express would open May 8, 2019 at Town & Country Village Suite 162; a current Palo Alto directory still lists the Express at 855 El Camino Real Suite 162 as a separate location.",
+   "note": "Quick-service Israeli restaurant in Town & Country Village. Palo Alto Online reported the prototype Oren’s Hummus Express would open May 8, 2019 at Town & Country Village Suite 162; a current Palo Alto directory still lists the Express at 855 El Camino Real Suite 162 as a separate location.",
    "start": 2019,
    "end": null,
    "category": "food",
@@ -93,12 +106,14 @@
    "links": [
     "https://paloalto.org/directory/restaurants/orens-hummus-shop/",
     "https://www.paloaltoonline.com/blogs/2019/05/07/orens-hummus-takes-first-step-toward-national-expansion-with-new-location/"
-   ]
+   ],
+   "lat": 37.4391096,
+   "lng": -122.15815
   },
   {
    "name": "Poke House",
    "address": "855 El Camino Real",
-   "note": "Poke restaurant in Town & Country Village that replaced pok\u00e9LOVE. Palo Alto Online reported it soft-opened in January 2019 and held a grand opening on January 27, 2019.",
+   "note": "Poke restaurant in Town & Country Village that replaced pokéLOVE. Palo Alto Online reported it soft-opened in January 2019 and held a grand opening on January 27, 2019.",
    "start": 2019,
    "end": null,
    "category": "food",
@@ -106,7 +121,10 @@
    "links": [
     "https://poke.house/locations/ca/palo-alto/855-el-camino-real-9",
     "https://www.paloaltoonline.com/blogs/2019/01/21/poke-house-replaces-poklove-at-town-country-village/"
-   ]
+   ],
+   "lat": 37.4384913,
+   "lng": -122.158983,
+   "pin_approx": true
   },
   {
    "name": "Serena & Lily",
@@ -120,7 +138,10 @@
     "https://tandcvillage.com/event-promotion/serena-lily-now-open/",
     "https://tandcvillage.com/event-promotion/the-spring-design-event-at-serena-lily-is-on/",
     "https://www.serenaandlily.com/stores-palo-alto"
-   ]
+   ],
+   "lat": 37.4385557,
+   "lng": -122.1591649,
+   "pin_approx": true
   },
   {
    "name": "Marine Layer",
@@ -133,7 +154,9 @@
    "links": [
     "https://paloalto.org/shopping/menswear/",
     "https://www.californiaentertainmentpress.com/article/627431138-celebrating-70-years-town-country-village-attracts-influx-of-new-brands"
-   ]
+   ],
+   "lat": 37.4386384,
+   "lng": -122.160001
   },
   {
    "name": "Manresa Bread",
@@ -146,7 +169,9 @@
    "links": [
     "https://paloalto.org/plan-your-trip/foodie-weekend/",
     "https://www.paloaltoonline.com/ae/2022/04/14/manresa-bread-brings-its-carefully-crafted-breads-and-flaky-pastries-to-palo-alto-2/"
-   ]
+   ],
+   "lat": 37.4382629,
+   "lng": -122.1585754
   },
   {
    "name": "Boba Guys",
@@ -159,7 +184,9 @@
    "links": [
     "https://www.paloaltoonline.com/best-of/2026/07/31/best-of-2026-food-drink/",
     "https://www.paloaltoonline.com/peninsula-foodist/2019/01/08/boba-guys-soft-opens-in-palo-alto/"
-   ]
+   ],
+   "lat": 37.4386082,
+   "lng": -122.1589506
   },
   {
    "name": "Wildseed",
@@ -173,7 +200,9 @@
     "https://www.opentable.com/r/wildseed-palo-alto",
     "https://www.opentable.com/r/wildseed-palo-alto?corrid=0866fa15-75dc-46bb-98b2-18b64dd01bb7&avt=eyJ2IjoyLCJtIjoxLCJwIjowLCJzIjowLCJuIjowfQ",
     "https://www.paloaltoonline.com/peninsula-foodist/2022/03/09/wildseed-vegan-restaurant-puts-down-roots-in-palo-alto/"
-   ]
+   ],
+   "lat": 37.4382331,
+   "lng": -122.1587493
   },
   {
    "name": "Boichik Bagels",
@@ -186,7 +215,9 @@
    "links": [
     "https://paloalto.org/plan-your-trip/foodie-weekend/",
     "https://www.paloaltoonline.com/ae/2022/12/02/comings-and-goings-cocoa-butter-and-wahlburgers-shutter-tootsies-reopens-and-more/"
-   ]
+   ],
+   "lat": 37.4383169,
+   "lng": -122.1588544
   },
   {
    "name": "Antoine's Cookie Shop",
@@ -200,7 +231,9 @@
     "http://www.antoinescookieshop.com/",
     "https://tandcvillage.com/tenant/antoines-cookie-shop/",
     "https://www.paloaltoonline.com/blogs/2020/12/28/antoines-cookie-shop-to-bring-warm-chocolate-chip-cookies-to-palo-alto/"
-   ]
+   ],
+   "lat": 37.4385816,
+   "lng": -122.1602006
   },
   {
    "name": "Roost & Roast",
@@ -213,12 +246,14 @@
    "links": [
     "https://paloalto.org/food-and-drink/thai/",
     "https://www.paloaltoonline.com/peninsula-foodist/2021/07/01/birds-of-a-feather-familys-thai-fried-chicken-eatery-roosts-in-palo-alto-2/"
-   ]
+   ],
+   "lat": 37.4391794,
+   "lng": -122.1582949
   },
   {
    "name": "Palmetto Superfoods",
    "address": "855 El Camino Real",
-   "note": "A\u00e7a\u00ed bowl and smoothie shop at Town & Country Village that opened in April 2023. The center's directory still lists it in Building 5, Suite 160.",
+   "note": "Açaí bowl and smoothie shop at Town & Country Village that opened in April 2023. The center's directory still lists it in Building 5, Suite 160.",
    "start": 2023,
    "end": null,
    "category": "food",
@@ -227,7 +262,9 @@
     "https://machronicle.com/bear-bites-palmetto-superfoods/",
     "https://tandcvillage.com/tenant/palmetto-superfoods/",
     "https://www.workstream.us/j/be8ec0cb/palmetto-superfoods/palo-alto-173463/bowl-barista-palo-alto-9bc4ac6c?locale=en"
-   ]
+   ],
+   "lat": 37.4391428,
+   "lng": -122.1582171
   },
   {
    "name": "Hudson Grace",
@@ -240,12 +277,14 @@
    "links": [
     "https://hudsongracesf.com/pages/hudson-grace-palo-alto-store",
     "https://www.paloaltoonline.com/real-estate/2015/03/27/building-permits-375/"
-   ]
+   ],
+   "lat": 37.4382866,
+   "lng": -122.1584476
   },
   {
    "name": "El Merkat",
    "address": "855 El Camino Real",
-   "note": "Spanish market attached to Telef\u00e8ric Barcelona at Town & Country Village, selling imported Spanish foods such as cheeses, cured meats and olive oils. It opened with the restaurant in October 2019 at Suite 130, and a current Spanish-foods directory still lists it there.",
+   "note": "Spanish market attached to Telefèric Barcelona at Town & Country Village, selling imported Spanish foods such as cheeses, cured meats and olive oils. It opened with the restaurant in October 2019 at Suite 130, and a current Spanish-foods directory still lists it there.",
    "start": 2019,
    "end": null,
    "category": "retail",
@@ -254,7 +293,9 @@
     "https://www.foodswinesfromspain.com/en/certified-colmados-from-spain/list-of-certified-colmados-from-spain/cuadricula/e/el-merkat-paloalto",
     "https://www.paloaltoonline.com/sports/2019/10/09/squid-ink-paella-patatas-bravas-barcelona-natives-bring-real-deal-spanish-tapas-to-palo-alto/",
     "https://www.telefericbarcelona.com/palo-alto"
-   ]
+   ],
+   "lat": 37.4383307,
+   "lng": -122.1582619
   },
   {
    "name": "Trader Joe's",
@@ -268,7 +309,9 @@
     "https://tandcvillage.com/tenant-type/food-restaurants/page/2/",
     "https://www.mapquest.com/us/california/trader-joes-264565048",
     "https://www.paloaltoonline.com/news/2009/12/03/trader-joes-opens-at-town-and-country-village-today/"
-   ]
+   ],
+   "lat": 37.4384803,
+   "lng": -122.1576888
   },
   {
    "name": "Calafia Cafe",
@@ -281,7 +324,10 @@
    "links": [
     "https://www.paloaltoonline.com/blogs/2018/08/26/calafia-closes-in-palo-alto-the-costs-were-greater-than-the-take/",
     "https://www.paloaltoonline.com/news/2008/12/19/shop-talk-51/"
-   ]
+   ],
+   "lat": 37.4386131,
+   "lng": -122.1589401,
+   "pin_approx": true
   },
   {
    "name": "Village Cheese House",
@@ -295,7 +341,10 @@
     "https://www.paloaltoonline.com/ae/2014/01/17/dining-the-rebirth-of-town-country/",
     "https://www.paloaltoonline.com/blogs/2019/12/31/after-six-decades-palo-alto-sandwich-standby-village-cheese-house-closes/",
     "https://www.paloaltoonline.com/peninsula-foodist/2019/12/31/after-six-decades-palo-alto-sandwich-standby-village-cheese-house-closes/"
-   ]
+   ],
+   "lat": 37.4384288,
+   "lng": -122.1590742,
+   "pin_approx": true
   },
   {
    "name": "Howie's Artisan Pizza",
@@ -310,7 +359,9 @@
     "https://ww2.kqed.org/bayareabites/8300/burb-burps-howies-artisan-pizza",
     "https://www.foodgal.com/2009/12/howies-artisan-pizza-delivers-on-the-crust/print",
     "https://www.paloaltoonline.com/ae/2014/01/17/dining-the-rebirth-of-town-country/"
-   ]
+   ],
+   "lat": 37.4379709,
+   "lng": -122.1601367
   },
   {
    "name": "Asian Box",
@@ -323,7 +374,9 @@
    "links": [
     "https://paloalto.org/food-and-drink/vietnamese/",
     "https://www.gayot.com/restaurants/sanfrancisconews/archive-march-2012.html"
-   ]
+   ],
+   "lat": 37.4387259,
+   "lng": -122.1598407
   },
   {
    "name": "Tava Kitchen",
@@ -338,7 +391,10 @@
     "https://www.paloaltoonline.com/ae/2014/01/17/dining-the-rebirth-of-town-country/",
     "https://www.paloaltoonline.com/blogs/2017/01/17/tava-kitchen-shutters-in-palo-alto/",
     "https://www.paloaltoonline.com/peninsula-foodist/2017/01/17/tava-kitchen-shutters-in-palo-alto/"
-   ]
+   ],
+   "lat": 37.4386589,
+   "lng": -122.159137,
+   "pin_approx": true
   },
   {
    "name": "Bryn Walker",
@@ -364,7 +420,10 @@
    "links": [
     "https://www.paloaltoonline.com/ae/2020/01/30/finding-a-toy-store-is-about-to-get-harder-ambassador-toys-is-closing/",
     "https://www.paloaltoonline.com/ae/2020/02/06/shop-talk-ambassador-toys-calls-it-quits-chocolate-shop-on-its-way-2/"
-   ]
+   ],
+   "lat": 37.4385105,
+   "lng": -122.1588744,
+   "pin_approx": true
   },
   {
    "name": "Halo Blow Dry Bar",
@@ -377,7 +436,10 @@
    "links": [
     "https://www.paloaltoonline.com/ae/2017/12/21/shop-talk-halo-la-morenita-to-close-verve-coffee-to-open/",
     "https://www.paloaltoonline.com/news/2012/09/02/shop-talk-beauty-boom-in-midtown/"
-   ]
+   ],
+   "lat": 37.4384772,
+   "lng": -122.1592182,
+   "pin_approx": true
   },
   {
    "name": "Korean BBQ",
@@ -390,7 +452,10 @@
    "links": [
     "https://palyvoice.com/40785/opinion/editorial/editiorial-town-and-country-new-but-not-improved/",
     "https://www.paloaltoonline.com/cover-story/2014/01/17/the-rebirth-of-town-country/"
-   ]
+   ],
+   "lat": 37.4386994,
+   "lng": -122.1589779,
+   "pin_approx": true
   },
   {
    "name": "CVS Pharmacy",
@@ -405,7 +470,9 @@
     "https://www.paloaltoonline.com/cover-story/2008/08/27/decision-2008-the-best-of-palo-alto-2/",
     "https://www.paloaltoonline.com/news/2009/08/28/to-the-mall-and-beyond-retail-shopping/",
     "https://www.paloaltoonline.com/uncategorized/2009/10/02/shop-talk-59/"
-   ]
+   ],
+   "lat": 37.4385084,
+   "lng": -122.15863
   },
   {
    "name": "Peet's Coffee",
@@ -418,10 +485,12 @@
    "links": [
     "https://www.paloaltoonline.com/morgue/2001/2001_06_01.towncountry01.html",
     "https://www.peets.com/pages/store/town-country"
-   ]
+   ],
+   "lat": 37.4380578,
+   "lng": -122.1592693
   },
   {
-   "name": "Telef\u00e8ric Barcelona",
+   "name": "Telefèric Barcelona",
    "address": "855 El Camino Real",
    "note": "Spanish tapas restaurant from Barcelona that opened for dinner at Town & Country Village on October 8, 2019, in Suite 130, the former Calafia Cafe space. The restaurant's website still lists hours for its Palo Alto location.",
    "start": 2019,
@@ -431,7 +500,9 @@
    "links": [
     "https://www.paloaltoonline.com/blogs/2019/10/08/squid-ink-paella-patatas-bravas-barcelona-natives-bring-spanish-tapas-to-palo-alto/",
     "https://www.telefericbarcelona.com/palo-alto"
-   ]
+   ],
+   "lat": 37.4383076,
+   "lng": -122.1583665
   },
   {
    "name": "Douce France",
@@ -444,7 +515,9 @@
    "links": [
     "https://www.modernluxury.com/best-bakery-silicon-valley/",
     "https://www.paloaltoonline.com/best-of/2018/07/20/best-of-2018-food-drink/"
-   ]
+   ],
+   "lat": 37.438945,
+   "lng": -122.1588623
   },
   {
    "name": "Kara's Cupcakes",
@@ -459,7 +532,9 @@
     "https://happycow.net/reviews/karas-cupcakes-palo-alto-446118",
     "https://www.foodgal.com/2008/06/cupcake-craze/comment-page-1/",
     "https://www.foodgal.com/2008/09/can-you-stand-another-cupcake-photo/"
-   ]
+   ],
+   "lat": 37.4382408,
+   "lng": -122.1603973
   },
   {
    "name": "Mamahuhu",
@@ -472,7 +547,9 @@
    "links": [
     "https://eatmamahuhu.com/pages/restaurants",
     "https://www.paloaltoonline.com/palo-alto/2025/10/06/michelin-starred-chef-opens-fast-casual-chinese-american-restaurant-in-palo-altos-town-country-village/"
-   ]
+   ],
+   "lat": 37.4380184,
+   "lng": -122.1593744
   },
   {
    "name": "bluemercury",
@@ -485,10 +562,12 @@
    "links": [
     "https://www.modernluxury.com/best-shops-town-and-country-village/",
     "https://www.paloaltoonline.com/best-of/2025-best-of/2025/07/19/best-of-2025-retail/"
-   ]
+   ],
+   "lat": 37.4386625,
+   "lng": -122.159925
   },
   {
-   "name": "18 | 8 Fine Men\u2019s Salons",
+   "name": "18 | 8 Fine Men’s Salons",
    "address": "855 El Camino Real",
    "note": "Men's salon that opened at Town & Country Village on February 10, 2018; its Palo Alto page still lists 855 El Camino Real.",
    "start": 2018,
@@ -498,7 +577,10 @@
    "links": [
     "https://www.188paloalto.com/about/",
     "https://www.paloaltoonline.com/uncategorized/2018/02/09/shop-talk-228/"
-   ]
+   ],
+   "lat": 37.43839,
+   "lng": -122.1589659,
+   "pin_approx": true
   },
   {
    "name": "The UPS Store",
@@ -512,7 +594,9 @@
     "https://locations.theupsstore.com/ca/palo-alto/855-el-camino-real",
     "https://tandcvillage.com/tenant/the-ups-store/",
     "https://www.paloaltoonline.com/media/reports/1363294032.pdf"
-   ]
+   ],
+   "lat": 37.4385427,
+   "lng": -122.1603401
   },
   {
    "name": "Pact",
@@ -526,7 +610,9 @@
     "https://www.cartogiraffe.com/united+states/california/santa+clara+county/palo+alto/el+camino+real/",
     "https://www.paloaltoonline.com/news/2023/03/23/five-new-shops-open-at-town-country-village/",
     "https://www.prnewswire.com/news-releases/pact-opens-shop-in-palo-alto-301704793.html"
-   ]
+   ],
+   "lat": 37.4385075,
+   "lng": -122.1604719
   },
   {
    "name": "Sprout San Francisco",
@@ -543,7 +629,9 @@
     "https://www.cartogiraffe.com/united+states/california/santa+clara+county/palo+alto/el+camino+real/",
     "https://www.mapquest.com/us/california/sprout-san-francisco-416602695",
     "https://www.yelp.com/biz/sprout-palo-alto"
-   ]
+   ],
+   "lat": 37.4385532,
+   "lng": -122.1603945
   },
   {
    "name": "Marigold Row",
@@ -556,7 +644,9 @@
    "links": [
     "https://tandcvillage.com/tenant/page/2/",
     "https://www.einpresswire.com/article-print/674926357/town-country-village-in-palo-alto-welcomes-four-exciting-new-stores"
-   ]
+   ],
+   "lat": 37.4386209,
+   "lng": -122.1600585
   },
   {
    "name": "Howard's Shoes for Children",
@@ -570,7 +660,9 @@
     "https://christysellshome.com/blog/the-front-of-town-and-country-village-is-getting-louder-the-back-might-get-taller",
     "https://www.atly.com/location/Howard's-Shoes-for-Children",
     "https://www.paloaltoonline.com/ae/2019/04/04/shop-talk-howards-shoes-relocates-sushi-bar-expands-2/"
-   ]
+   ],
+   "lat": 37.4386797,
+   "lng": -122.159872
   },
   {
    "name": "Fillmore & 5th",
@@ -584,7 +676,9 @@
     "https://crossroadstrading.com/page/107/?search",
     "https://www.clyouththeatre.org/where-to-score-secondhand-fashion-in-the-peninsulas-booming-scene.html",
     "https://www.paloaltoonline.com/best-of/2026/07/31/best-of-2026-retail/"
-   ]
+   ],
+   "lat": 37.4387623,
+   "lng": -122.159531
   },
   {
    "name": "Jamba",
@@ -599,7 +693,9 @@
     "https://realmo.com/listing/855-el-camino-real-palo-alto-ca-94301/13043363",
     "https://www.paloaltoonline.com/morgue/news/1996_Aug_16.FIRE.html",
     "https://www.paloaltoonline.com/morgue/news/1997_Apr_23.around_town.html"
-   ]
+   ],
+   "lat": 37.4387449,
+   "lng": -122.159604
   },
   {
    "name": "Tennis Town & Country",
@@ -612,7 +708,9 @@
    "links": [
     "https://www.insidetennis.com/2009/11/peninsula-november-2009/",
     "https://www.paloaltotennisshop.com/services"
-   ]
+   ],
+   "lat": 37.4388952,
+   "lng": -122.1590356
   },
   {
    "name": "Wilby Optical",
@@ -627,7 +725,9 @@
     "https://tandcvillage.com/tenant/alexander-daas-opticians/",
     "https://www.genealogybuff.com/ca/sanmateo/webbbs_config.pl/noframes/read/95",
     "https://www.paloaltoonline.com/business/2025/03/12/luxury-eyewear-brand-to-open-in-town-country/"
-   ]
+   ],
+   "lat": 37.4389265,
+   "lng": -122.1589256
   },
   {
    "name": "Chase",
@@ -641,7 +741,9 @@
     "https://www.bankbranchlocator.com/chase-bank-town-and-country-palo-alto-branch.html",
     "https://www.bankswd.com/ohio/columbus-banks/jpmorgan-chase-bank_628/552036.html",
     "https://www.paloaltoonline.com/ae/2014/03/07/shop-talk-california-yoga-center-calling-it-quits-new-chase-bank/"
-   ]
+   ],
+   "lat": 37.4379341,
+   "lng": -122.1596244
   },
   {
    "name": "Books Inc",
@@ -655,7 +757,9 @@
     "https://archivenews.bookweb.org/news/palo-alto-books-inc-changes-location.html",
     "https://www.booksinc.com/pages/locations",
     "https://www.paloaltoonline.com/uncategorized/2007/07/04/book-talk-21/"
-   ]
+   ],
+   "lat": 37.4379618,
+   "lng": -122.1595374
   },
   {
    "name": "For Eyes",
@@ -669,7 +773,9 @@
     "https://tandcvillage.com/tenant-type/health-wellness/",
     "https://www.paloaltoonline.com/cover-story/2006/08/30/2006-winner-snapshot/",
     "https://www.yellowpages.com/palo-alto-ca/mip/for-eyes-optical-455081512"
-   ]
+   ],
+   "lat": 37.4381159,
+   "lng": -122.1593009
   },
   {
    "name": "Diptyque",
@@ -684,7 +790,9 @@
     "https://tandcvillage.com/tenant/diptyque/",
     "https://www.coyuchi.com/palo-alto-store-press-release",
     "https://www.tripadvisor.co.uk/ShowUserReviews-g32849-d7736826-r700415931-Town_Country_Village-Palo_Alto_California.html"
-   ]
+   ],
+   "lat": 37.4384448,
+   "lng": -122.159448
   },
   {
    "name": "LaBelle Day Spa & Salon",
@@ -698,7 +806,10 @@
     "https://tandcvillage.com/tenant/labelle-hair-salon/",
     "https://www.paloaltoonline.com/best-of/2005/08/31/best-of-2005/",
     "https://www.paloaltoonline.com/news/2013/08/30/best-service-businesses/"
-   ]
+   ],
+   "lat": 37.4386233,
+   "lng": -122.1592517,
+   "pin_approx": true
   },
   {
    "name": "J. McLaughlin",
@@ -711,7 +822,9 @@
    "links": [
     "https://directory.yext.com/en/j-mclaughlin-484392487",
     "https://www.paloaltoonline.com/news/2014/06/09/shop-talk-moniques-chocolates-to-close-new-boutiques-open/"
-   ]
+   ],
+   "lat": 37.4385261,
+   "lng": -122.159621
   },
   {
    "name": "Faherty",
@@ -723,7 +836,9 @@
    "approx": true,
    "links": [
     "https://www.paloaltoonline.com/news/2023/03/23/five-new-shops-open-at-town-country-village/"
-   ]
+   ],
+   "lat": 37.4385162,
+   "lng": -122.1596765
   },
   {
    "name": "Athleta",
@@ -736,7 +851,9 @@
    "links": [
     "https://athleta.gap.com/stores/ca/paloalto/athleta-4895.html",
     "https://ir.lifetime.life/news-events/press-releases/detail/252/life-time-athleta-esprit-de-she-race-series-debuts-in-california-on-aug-1-with-5k-run-registration-still-open"
-   ]
+   ],
+   "lat": 37.438486,
+   "lng": -122.15979
   },
   {
    "name": "Evereve",
@@ -748,7 +865,9 @@
    "approx": true,
    "links": [
     "https://www.paloaltoonline.com/news/2023/03/23/five-new-shops-open-at-town-country-village/"
-   ]
+   ],
+   "lat": 37.4384521,
+   "lng": -122.159922
   },
   {
    "name": "Margaret O'Leary",
@@ -763,7 +882,9 @@
     "https://preview-prod.w.sfchronicle.com/travel/article/Palo-Alto-s-tony-Town-Country-Village-worth-a-6266270.php",
     "https://tandcvillage.com/tenant-type/apparel-shoes/",
     "https://tandcvillage.com/tenant/margaret-oleary/"
-   ]
+   ],
+   "lat": 37.4384159,
+   "lng": -122.16004
   },
   {
    "name": "Lulu's",
@@ -778,7 +899,9 @@
     "https://www.hercampus.com/school/stanford/omnomnom-lulus-0/",
     "https://www.paloaltoonline.com/cover-story/2014/01/17/the-rebirth-of-town-country/",
     "https://www.paloaltoonline.com/news/2008/11/28/shop-talk-50/"
-   ]
+   ],
+   "lat": 37.4383001,
+   "lng": -122.1603352
   },
   {
    "name": "Paper Source",
@@ -791,7 +914,9 @@
    "links": [
     "https://www.paloaltoonline.com/news/2009/08/28/to-the-mall-and-beyond-retail-shopping/",
     "https://www.papersource.com/locator"
-   ]
+   ],
+   "lat": 37.4378761,
+   "lng": -122.1600241
   },
   {
    "name": "Opportunity Center",
@@ -860,7 +985,10 @@
     "https://patch.com/california/paloalto/popular-palo-alto-eatery-ends-11-year-run-amid-pandemic-repor",
     "https://www.foodgal.com/2009/02/page/4/",
     "https://www.paloaltoonline.com/blogs/2020/07/28/palo-altos-mayfield-bakery-cafe-permanently-closes-after-11-year-run/"
-   ]
+   ],
+   "lat": 37.4386034,
+   "lng": -122.1588234,
+   "pin_approx": true
   },
   {
    "name": "Hobee's California Restaurant",
@@ -873,7 +1001,10 @@
    "links": [
     "https://n2v.almanacnews.com/square/2012/09/28/hobees-at-town--country-to-close",
     "https://www.paloaltoonline.com/news/2012/09/27/hobees-at-town-country-to-close/"
-   ]
+   ],
+   "lat": 37.4383794,
+   "lng": -122.1591705,
+   "pin_approx": true
   },
   {
    "name": "Kirk's Steakburgers",
@@ -886,7 +1017,10 @@
    "links": [
     "https://palyvoice.com/178420/news/kirks-to-move-to-midtown/",
     "https://www.paloaltoonline.com/morgue/2004/2004_10_29.digest29.shtml"
-   ]
+   ],
+   "lat": 37.4387445,
+   "lng": -122.1591023,
+   "pin_approx": true
   },
   {
    "name": "Honeys and Heroes",
@@ -898,7 +1032,10 @@
    "approx": true,
    "links": [
     "https://www.paloaltoonline.com/news/2007/11/14/shop-talk-34/"
-   ]
+   ],
+   "lat": 37.4384275,
+   "lng": -122.1588327,
+   "pin_approx": true
   },
   {
    "name": "Cook Book Restaurant",
@@ -911,7 +1048,10 @@
    "links": [
     "https://www.paloaltoonline.com/cover-story/2014/01/17/the-rebirth-of-town-country/",
     "https://www.paloaltoonline.com/news/2005/07/18/cookbook-served-with-30-day-notice/"
-   ]
+   ],
+   "lat": 37.4385198,
+   "lng": -122.1593171,
+   "pin_approx": true
   },
   {
    "name": "Scott's Seafood",
@@ -924,7 +1064,10 @@
    "links": [
     "https://www.paloaltoonline.com/blogs/2015/02/03/scotts-seafood-palo-alto-closing-in-march/",
     "https://www.paloaltoonline.com/morgue/2001/2001_11_28.t_c.html"
-   ]
+   ],
+   "lat": 37.4387174,
+   "lng": -122.1588674,
+   "pin_approx": true
   },
   {
    "name": "Longs Drugs",
@@ -937,7 +1080,10 @@
    "links": [
     "https://www.paloaltoonline.com/morgue/2001/2001_11_28.t_c.html",
     "https://www.paloaltoonline.com/news/2007/11/14/shop-talk-34/"
-   ]
+   ],
+   "lat": 37.438319,
+   "lng": -122.1590359,
+   "pin_approx": true
   },
   {
    "name": "Ole's Car Shop",
@@ -956,7 +1102,7 @@
   {
    "name": "Stickney's Hick'ry House",
    "address": "855 El Camino Real",
-   "note": "Long-running family restaurant at the north corner of Town & Country Village, also known as Stickney's Family Restaurant. A 1994 review said it had served locals for more than 40 years, and local recollections say it closed around 1999\u20132000.",
+   "note": "Long-running family restaurant at the north corner of Town & Country Village, also known as Stickney's Family Restaurant. A 1994 review said it had served locals for more than 40 years, and local recollections say it closed around 1999–2000.",
    "start": 1953,
    "end": 1999,
    "category": "food",
@@ -966,7 +1112,10 @@
     "https://n2v.paloaltoonline.com/square/print/2020/04/11/former-restaurant-on-embarcadero-next-to-mings",
     "https://www.paloaltohistory.org/restaurant-row.php",
     "https://www.paloaltoonline.com/morgue/restaurants/1994_Nov_4.EATOUT04.html"
-   ]
+   ],
+   "lat": 37.438714,
+   "lng": -122.1592565,
+   "pin_approx": true
   },
   {
    "name": "Garner's Pro Bicycle Shop",
@@ -979,7 +1128,10 @@
    "links": [
     "https://www.paloaltoonline.com/morgue/2002/2002_05_24.garners24.html",
     "https://www.paloaltoonline.com/morgue/news/1996_Sep_25.SHOP25.html"
-   ]
+   ],
+   "lat": 37.4385364,
+   "lng": -122.1587445,
+   "pin_approx": true
   },
   {
    "name": "Union Auto Repair",
@@ -1019,7 +1171,10 @@
    "links": [
     "https://www.paloaltoonline.com/morgue/news/1996_Aug_16.FIRE.html",
     "https://www.paloaltoonline.com/morgue/restaurants/1996_Jul_17.mini_reviews.html"
-   ]
+   ],
+   "lat": 37.4383892,
+   "lng": -122.1592866,
+   "pin_approx": true
   },
   {
    "name": "Rojoz",
@@ -1032,7 +1187,10 @@
    "links": [
     "https://www.paloaltoonline.com/morgue/news/1996_Aug_16.FIRE.html",
     "https://www.paloaltoonline.com/uncategorized/2009/12/04/shop-talk-63/"
-   ]
+   ],
+   "lat": 37.4387981,
+   "lng": -122.1590054,
+   "pin_approx": true
   },
   {
    "name": "Addison Elementary School",
@@ -1101,7 +1259,10 @@
    "links": [
     "https://www.paloaltoonline.com/news/2007/08/08/shop-talk-29/",
     "https://www.paloaltoonline.com/news/2020/09/10/mens-apparel-brand-closes-top-store-in-palo-alto-after-more-than-40-years/"
-   ]
+   ],
+   "lat": 37.4383353,
+   "lng": -122.1588618,
+   "pin_approx": true
   },
   {
    "name": "Channing Market",
@@ -1202,7 +1363,7 @@
    }
   },
   {
-   "target": "Saint Michael\u2019s Alley",
+   "target": "Saint Michael’s Alley",
    "target_address": "140 Homer Ave",
    "fields": {
     "note": "Californian restaurant with a bar that opened here in 2009, when the business moved around the corner from Emerson St. It traces its roots to a coffeehouse that opened on University Ave in 1959.",

@@ -24,39 +24,29 @@
     ]
   },
   "map": {
-    "bearing": 0,
+    "bearing": 47.8,
     "bottom": {
-      "name": "",
+      "name": "El Camino Real",
       "point": [
-        37.436405,
-        -122.1592
+        37.437473,
+        -122.16054
       ]
     },
     "top": {
       "name": "",
       "point": [
-        37.441795,
-        -122.1592
+        37.439622,
+        -122.157555
       ]
     },
     "mainStreet": {
       "name": "Embarcadero Road",
       "point": [
-        37.4391,
-        -122.1592
+        37.43772,
+        -122.15855
       ]
     },
     "streetLabels": [
-      [
-        "Embarcadero Road",
-        37.43794,
-        -122.15771
-      ],
-      [
-        "El Camino Real",
-        37.43796,
-        -122.16094
-      ],
       [
         "Alma Street",
         37.43959,

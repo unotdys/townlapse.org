@@ -7,8 +7,8 @@
   "category": "retail",
   "approx": false,
   "note": "Women's clothing boutique from Israel, open in Town & Country Village since November 2009. The store is still listed at 855 El Camino Real #45.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4383926,
+  "lng": -122.160116,
   "source": "suggestion",
   "links": [
    {
@@ -37,8 +37,8 @@
   "category": "food",
   "approx": true,
   "note": "Swiss chocolate shop at Town & Country Village. Palo Alto Online reported a June 17, 2022 grand opening for the Palo Alto store at 855 El Camino Real Suite 123, and a November 2026 Peninsula shopping guide still lists SWEET55 at Town & Country Village.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.438703,
+  "lng": -122.158922,
   "source": "suggestion",
   "links": [
    {
@@ -59,8 +59,8 @@
   "category": "retail",
   "approx": false,
   "note": "Organic bedding and home-goods store at Town & Country Village, opened in November 2022. A current listing still places it at 855 El Camino Real, Suite 5.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4386014,
+  "lng": -122.1590478,
   "source": "suggestion",
   "links": [
    {
@@ -75,7 +75,8 @@
     "url": "https://www.paloaltoonline.com/news/2023/03/23/five-new-shops-open-at-town-country-village/",
     "kind": "Article"
    }
-  ]
+  ],
+  "pin_approx": true
  },
  {
   "name": "Sushi House",
@@ -85,8 +86,8 @@
   "category": "food",
   "approx": true,
   "note": "Japanese restaurant in Town & Country Village. A current Palo Alto directory lists Sushi House at 855 El Camino Real Suite 158 and dates it to 1988 at the same address; a 2015 student restaurant guide also says it opened in 1988.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4391591,
+  "lng": -122.1582567,
   "source": "suggestion",
   "links": [
    {
@@ -107,8 +108,8 @@
   "category": "food",
   "approx": true,
   "note": "Ice cream shop in Town & Country Village. Palo Alto Online reported in February 2023 that The Penny Ice Creamery was expected to open that April at 855 El Camino Real #121, and its August 2023 ice-cream guide listed the Palo Alto shop operating there; the creamery's site still lists Palo Alto hours.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4386882,
+  "lng": -122.15897,
   "source": "suggestion",
   "links": [
    {
@@ -133,8 +134,8 @@
   "category": "food",
   "approx": true,
   "note": "Burger restaurant in Town & Country Village. Palo Alto Online's October 11, 2013 Shop Talk said Gott's Roadside had opened the previous month in Town & Country Village; a current Palo Alto directory lists it at 855 El Camino Real Suite 65 and says it has served there since 2013.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4378837,
+  "lng": -122.1598878,
   "source": "suggestion",
   "links": [
    {
@@ -155,8 +156,8 @@
   "category": "food",
   "approx": true,
   "note": "Quick-service Israeli restaurant in Town & Country Village. Palo Alto Online reported the prototype Oren’s Hummus Express would open May 8, 2019 at Town & Country Village Suite 162; a current Palo Alto directory still lists the Express at 855 El Camino Real Suite 162 as a separate location.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4391096,
+  "lng": -122.15815,
   "source": "suggestion",
   "links": [
    {
@@ -177,8 +178,8 @@
   "category": "food",
   "approx": false,
   "note": "Poke restaurant in Town & Country Village that replaced pokéLOVE. Palo Alto Online reported it soft-opened in January 2019 and held a grand opening on January 27, 2019.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4384913,
+  "lng": -122.158983,
   "source": "suggestion",
   "links": [
    {
@@ -189,7 +190,8 @@
     "url": "https://www.paloaltoonline.com/blogs/2019/01/21/poke-house-replaces-poklove-at-town-country-village/",
     "kind": "Article"
    }
-  ]
+  ],
+  "pin_approx": true
  },
  {
   "name": "Serena & Lily",
@@ -199,8 +201,8 @@
   "category": "retail",
   "approx": false,
   "note": "Home furnishings design shop at Town & Country Village that opened November 11, 2023. Its about 3,200-square-foot showroom sells furniture, bedding and home accessories.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4385557,
+  "lng": -122.1591649,
   "source": "suggestion",
   "links": [
    {
@@ -215,7 +217,8 @@
     "url": "https://www.serenaandlily.com/stores-palo-alto",
     "kind": "Article"
    }
-  ]
+  ],
+  "pin_approx": true
  },
  {
   "name": "Marine Layer",
@@ -225,8 +228,8 @@
   "category": "retail",
   "approx": false,
   "note": "Casual clothing store at Town & Country Village that opened in 2015 and doubled to about 1,800 square feet in December 2022. A current Palo Alto shopping guide still lists it in Building 1 of the center.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4386384,
+  "lng": -122.160001,
   "source": "suggestion",
   "links": [
    {
@@ -247,8 +250,8 @@
   "category": "food",
   "approx": false,
   "note": "Bakery in Town & Country Village that opened April 15, 2022 in a space of about 1,700 square feet at 855 El Camino Real, Suite 138. A current Palo Alto visitor guide still lists it there, open daily.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4382629,
+  "lng": -122.1585754,
   "source": "suggestion",
   "links": [
    {
@@ -269,8 +272,8 @@
   "category": "food",
   "approx": false,
   "note": "Milk tea shop in Town & Country Village that soft-opened January 8, 2019, with a grand opening planned for February 2. Palo Alto Weekly's Best of 2026 still lists it at 855 El Camino Real #120.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4386082,
+  "lng": -122.1589506,
   "source": "suggestion",
   "links": [
    {
@@ -291,8 +294,8 @@
   "category": "food",
   "approx": false,
   "note": "Plant-based restaurant from San Francisco that opened its second location at Town & Country Village on March 10, 2022, in the former Mayfield Bakery space. Its reservation listing still shows it operating at 855 El Camino Real.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4382331,
+  "lng": -122.1587493,
   "source": "suggestion",
   "links": [
    {
@@ -317,8 +320,8 @@
   "category": "food",
   "approx": false,
   "note": "New York-style bagel shop that opened its Palo Alto outpost at Town & Country Village in November 2022, between CVS and Wildseed. A current Palo Alto visitor guide still lists it there, open daily.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4383169,
+  "lng": -122.1588544,
   "source": "suggestion",
   "links": [
    {
@@ -339,8 +342,8 @@
   "category": "food",
   "approx": false,
   "note": "Cookie shop from San Mateo that opened its second location at Town & Country Village on January 15, 2021, in the former Babka by Ayelet space. The center's directory still lists it in Building 1, Suite 15.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4385816,
+  "lng": -122.1602006,
   "source": "suggestion",
   "links": [
    {
@@ -365,8 +368,8 @@
   "category": "food",
   "approx": true,
   "note": "Thai-inspired chicken restaurant at Town and Country Village that opened in Palo Alto in June 2021 at 855 El Camino Real. A Palo Alto guide published in October 2026 still lists Roost and Roast operating there.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4391794,
+  "lng": -122.1582949,
   "source": "suggestion",
   "links": [
    {
@@ -387,8 +390,8 @@
   "category": "food",
   "approx": false,
   "note": "Açaí bowl and smoothie shop at Town & Country Village that opened in April 2023. The center's directory still lists it in Building 5, Suite 160.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4391428,
+  "lng": -122.1582171,
   "source": "suggestion",
   "links": [
    {
@@ -413,8 +416,8 @@
   "category": "retail",
   "approx": true,
   "note": "Home decor and entertaining shop at Town & Country Village selling ceramics, serveware, candles and linens. A March 2015 building-permit listing shows a tenant improvement for Hudson Grace in Suite 135 at 855 El Camino Real, and the store remains open there.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4382866,
+  "lng": -122.1584476,
   "source": "suggestion",
   "links": [
    {
@@ -435,8 +438,8 @@
   "category": "retail",
   "approx": false,
   "note": "Spanish market attached to Telefèric Barcelona at Town & Country Village, selling imported Spanish foods such as cheeses, cured meats and olive oils. It opened with the restaurant in October 2019 at Suite 130, and a current Spanish-foods directory still lists it there.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4383307,
+  "lng": -122.1582619,
   "source": "suggestion",
   "links": [
    {
@@ -461,8 +464,8 @@
   "category": "retail",
   "approx": false,
   "note": "Grocery store at Town & Country Village that opened December 4, 2009, after years of requests from Palo Alto residents. The center's directory still lists it among its food tenants.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4384803,
+  "lng": -122.1576888,
   "source": "suggestion",
   "links": [
    {
@@ -487,8 +490,8 @@
   "category": "food",
   "approx": false,
   "note": "Restaurant started by former Google chef Charlie Ayers, with an adjoining takeout shop called Market a-Go-Go, on the Embarcadero Road side of Town & Country Village. It opened in January 2009 and closed in August 2018 after about nine years.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4386131,
+  "lng": -122.1589401,
   "source": "suggestion",
   "links": [
    {
@@ -499,7 +502,8 @@
     "url": "https://www.paloaltoonline.com/news/2008/12/19/shop-talk-51/",
     "kind": "Article"
    }
-  ]
+  ],
+  "pin_approx": true
  },
  {
   "name": "Village Cheese House",
@@ -509,8 +513,8 @@
   "category": "food",
   "approx": false,
   "note": "Deli at Town & Country Village from 1959, known for its housemade spreads, imported cheeses and large sandwiches. It closed on December 31, 2019, after about six decades.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4384288,
+  "lng": -122.1590742,
   "source": "suggestion",
   "links": [
    {
@@ -525,7 +529,8 @@
     "url": "https://www.paloaltoonline.com/peninsula-foodist/2019/12/31/after-six-decades-palo-alto-sandwich-standby-village-cheese-house-closes/",
     "kind": "Article"
    }
-  ]
+  ],
+  "pin_approx": true
  },
  {
   "name": "Howie's Artisan Pizza",
@@ -535,8 +540,8 @@
   "category": "food",
   "approx": false,
   "note": "Pizza restaurant at Town & Country Village opened in November 2009 by chef Howard Bulka, serving hand-tossed pizza, handmade pasta and focaccia sandwiches. A current Palo Alto visitor guide still lists it there, open daily.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4379709,
+  "lng": -122.1601367,
   "source": "suggestion",
   "links": [
    {
@@ -565,8 +570,8 @@
   "category": "food",
   "approx": true,
   "note": "Fast-casual counter at Town & Country Village serving customizable gluten-free Vietnamese-style boxes with rice, noodles, salads and proteins. It opened in March 2012 and remains open.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4387259,
+  "lng": -122.1598407,
   "source": "suggestion",
   "links": [
    {
@@ -587,8 +592,8 @@
   "category": "food",
   "approx": false,
   "note": "Fast-casual Indian restaurant at the back of Town & Country Village. It opened in February 2012 as Tava Indian Kitchen, was renamed Tava Kitchen in 2016, and closed on January 16, 2017 when its five-year lease ended.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4386589,
+  "lng": -122.159137,
   "source": "suggestion",
   "links": [
    {
@@ -607,7 +612,8 @@
     "url": "https://www.paloaltoonline.com/peninsula-foodist/2017/01/17/tava-kitchen-shutters-in-palo-alto/",
     "kind": "Article"
    }
-  ]
+  ],
+  "pin_approx": true
  },
  {
   "name": "Bryn Walker",
@@ -639,8 +645,8 @@
   "category": "retail",
   "approx": true,
   "note": "Toy store at Town & Country Village, a branch of a San Francisco toy business founded in 1997, that opened in Palo Alto in 2008. Palo Alto Online reported in early 2020 that it was closing as its owner retired.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4385105,
+  "lng": -122.1588744,
   "source": "suggestion",
   "links": [
    {
@@ -651,7 +657,8 @@
     "url": "https://www.paloaltoonline.com/ae/2020/02/06/shop-talk-ambassador-toys-calls-it-quits-chocolate-shop-on-its-way-2/",
     "kind": "Article"
    }
-  ]
+  ],
+  "pin_approx": true
  },
  {
   "name": "Halo Blow Dry Bar",
@@ -661,8 +668,8 @@
   "category": "services",
   "approx": false,
   "note": "Blow-dry salon that opened at Town & Country Village around 2010 as the chain's first location. It moved from a small space facing Embarcadero Road into the center's interior in late 2012 and closed on December 31, 2017.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4384772,
+  "lng": -122.1592182,
   "source": "suggestion",
   "links": [
    {
@@ -673,7 +680,8 @@
     "url": "https://www.paloaltoonline.com/news/2012/09/02/shop-talk-beauty-boom-in-midtown/",
     "kind": "Article"
    }
-  ]
+  ],
+  "pin_approx": true
  },
  {
   "name": "Korean BBQ",
@@ -683,8 +691,8 @@
   "category": "food",
   "approx": false,
   "note": "Small family-owned Korean restaurant in Town & Country Village, popular for lunch. It opened in 1991 and closed in August 2012 after years on a month-to-month lease.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4386994,
+  "lng": -122.1589779,
   "source": "suggestion",
   "links": [
    {
@@ -695,7 +703,8 @@
     "url": "https://www.paloaltoonline.com/cover-story/2014/01/17/the-rebirth-of-town-country/",
     "kind": "Article"
    }
-  ]
+  ],
+  "pin_approx": true
  },
  {
   "name": "CVS Pharmacy",
@@ -705,8 +714,8 @@
   "category": "retail",
   "approx": true,
   "note": "Drugstore in Town & Country Village that took over the Longs Drugs store after CVS bought the Longs chain, and was listed as CVS/pharmacy at 855 El Camino Real by August 2009. CVS still lists a store at this address.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4385084,
+  "lng": -122.15863,
   "source": "suggestion",
   "links": [
    {
@@ -735,8 +744,8 @@
   "category": "food",
   "approx": true,
   "note": "Palo Alto Online called Peet's a newer Town and Country development in June 2001, the first source showing it there; Peet's still lists its Town & Country store at 855 El Camino Real.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4380578,
+  "lng": -122.1592693,
   "source": "suggestion",
   "links": [
    {
@@ -757,8 +766,8 @@
   "category": "food",
   "approx": false,
   "note": "Spanish tapas restaurant from Barcelona that opened for dinner at Town & Country Village on October 8, 2019, in Suite 130, the former Calafia Cafe space. The restaurant's website still lists hours for its Palo Alto location.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4383076,
+  "lng": -122.1583665,
   "source": "suggestion",
   "links": [
    {
@@ -779,8 +788,8 @@
   "category": "food",
   "approx": true,
   "note": "French bakery at Town & Country Village that opened in 1981; Palo Alto Online's Best Of confirms the Town and Country address.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.438945,
+  "lng": -122.1588623,
   "source": "suggestion",
   "links": [
    {
@@ -801,8 +810,8 @@
   "category": "food",
   "approx": false,
   "note": "Cupcake bakery at Town & Country Village that opened in September 2008. Listings still place it at 855 El Camino Real Suite 50.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4382408,
+  "lng": -122.1603973,
   "source": "suggestion",
   "links": [
    {
@@ -831,8 +840,8 @@
   "category": "food",
   "approx": false,
   "note": "Fast-casual Chinese-American restaurant from the founders of San Francisco's Mister Jiu's, which opened in Town & Country Village in fall 2025 at 855 El Camino Real, Suite 75. The restaurant's own site still lists the Palo Alto location.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4380184,
+  "lng": -122.1593744,
   "source": "suggestion",
   "links": [
    {
@@ -853,8 +862,8 @@
   "category": "retail",
   "approx": true,
   "note": "Beauty retailer described as recently opened at Town & Country Village in June 2022; Palo Alto Online Best of 2025 still lists it there.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4386625,
+  "lng": -122.159925,
   "source": "suggestion",
   "links": [
    {
@@ -875,8 +884,8 @@
   "category": "services",
   "approx": true,
   "note": "Men's salon that opened at Town & Country Village on February 10, 2018; its Palo Alto page still lists 855 El Camino Real.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.43839,
+  "lng": -122.1589659,
   "source": "suggestion",
   "links": [
    {
@@ -887,7 +896,8 @@
     "url": "https://www.paloaltoonline.com/uncategorized/2018/02/09/shop-talk-228/",
     "kind": "Article"
    }
-  ]
+  ],
+  "pin_approx": true
  },
  {
   "name": "The UPS Store",
@@ -897,8 +907,8 @@
   "category": "services",
   "approx": true,
   "note": "Shipping, printing and mailbox center in Town & Country Village. Current listings place store #6105 at 855 El Camino Real, Suite 13A, but its opening year has not been confirmed.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4385427,
+  "lng": -122.1603401,
   "source": "suggestion",
   "links": [
    {
@@ -924,8 +934,8 @@
   "category": "retail",
   "approx": false,
   "note": "Organic cotton clothing shop at Town & Country Village. It opened in December 2022 as the brand's second Bay Area store.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4385075,
+  "lng": -122.1604719,
   "source": "suggestion",
   "links": [
    {
@@ -950,8 +960,8 @@
   "category": "retail",
   "approx": true,
   "note": "Palo Alto branch of a San Francisco children's boutique selling natural and organic baby clothing, toys and gear, in Town & Country Village around 2018. Business listings now mark the store closed, and the exact closing date is unknown.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4385532,
+  "lng": -122.1603945,
   "source": "suggestion",
   "links": [
    {
@@ -988,8 +998,8 @@
   "category": "retail",
   "approx": false,
   "note": "Women's clothing store at Town & Country Village selling handcrafted natural-fabric pieces that blend Indian craft with Western styling. It was one of four new stores announced in December 2023, and the center's directory still lists it.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4386209,
+  "lng": -122.1600585,
   "source": "suggestion",
   "links": [
    {
@@ -1010,8 +1020,8 @@
   "category": "retail",
   "approx": false,
   "note": "Family-run children's shoe store, founded in 1962, that moved from Stanford Shopping Center to Town & Country Village and held its grand opening there on April 1, 2019. Recent listings still place it at the center.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4386797,
+  "lng": -122.159872,
   "source": "suggestion",
   "links": [
    {
@@ -1036,8 +1046,8 @@
   "category": "retail",
   "approx": true,
   "note": "Secondhand fashion shop at Town & Country Village whose opening dates to 2012; still listed there in 2026.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4387623,
+  "lng": -122.159531,
   "source": "suggestion",
   "links": [
    {
@@ -1062,8 +1072,8 @@
   "category": "food",
   "approx": false,
   "note": "Smoothie and juice shop at Town & Country Village. It was first called Juice Club, was damaged in a June 1996 fire that started at the neighboring Hobee's, and reopened as Jamba Juice in April 1997; current listings still place it at Suite 85.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4387449,
+  "lng": -122.159604,
   "source": "suggestion",
   "links": [
    {
@@ -1092,8 +1102,8 @@
   "category": "retail",
   "approx": false,
   "note": "Family-run tennis shop at Town & Country Village that opened October 2, 2009. It sells rackets, apparel and shoes and offers racket stringing.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4388952,
+  "lng": -122.1590356,
   "source": "suggestion",
   "links": [
    {
@@ -1114,8 +1124,8 @@
   "category": "retail",
   "approx": true,
   "note": "Eyewear shop at Town & Country Village, founded in 1957 and now at Suite 103. In January 2025 the luxury eyewear brand Alexander Daas acquired it and renamed it Wilby Optical by Alexander Daas.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4389265,
+  "lng": -122.1589256,
   "source": "suggestion",
   "links": [
    {
@@ -1144,8 +1154,8 @@
   "category": "services",
   "approx": false,
   "note": "Chase bank branch at Town & Country Village, the bank's fourth in Palo Alto, which FDIC records date to April 2, 2014. Branch directories still list it in Building 2, Suite 67.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4379341,
+  "lng": -122.1596244,
   "source": "suggestion",
   "links": [
    {
@@ -1170,8 +1180,8 @@
   "category": "retail",
   "approx": false,
   "note": "Independent bookstore that moved from Stanford Shopping Center and opened its Town & Country Village store on February 1, 2008, in a space of about 4,000 square feet. It is still listed at the center, in unit 74.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4379618,
+  "lng": -122.1595374,
   "source": "suggestion",
   "links": [
    {
@@ -1196,8 +1206,8 @@
   "category": "retail",
   "approx": true,
   "note": "Optical shop selling eyeglasses and offering eye exams at Town & Country Village, Suite 83. Palo Alto Weekly named it a Best Of winner for eyewear in 2006, and the center's directory still lists it.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4381159,
+  "lng": -122.1593009,
   "source": "suggestion",
   "links": [
    {
@@ -1222,8 +1232,8 @@
   "category": "retail",
   "approx": true,
   "note": "Boutique of the Paris fragrance and candle house in Town & Country Village. The brand's store locator and the center's directory list it at 855 El Camino Real, Building 2, Suite 34.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4384448,
+  "lng": -122.159448,
   "source": "suggestion",
   "links": [
    {
@@ -1253,8 +1263,8 @@
   "category": "services",
   "approx": true,
   "note": "Day spa and hair salon at Town & Country Village, part of a Bay Area chain founded in 1976. Palo Alto Online's Best Of lists named it in 2005 and 2013, and the center's directory still lists it in Building 2, offering hair, skin, nail and medspa services.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4386233,
+  "lng": -122.1592517,
   "source": "suggestion",
   "links": [
    {
@@ -1269,7 +1279,8 @@
     "url": "https://www.paloaltoonline.com/news/2013/08/30/best-service-businesses/",
     "kind": "Article"
    }
-  ]
+  ],
+  "pin_approx": true
  },
  {
   "name": "J. McLaughlin",
@@ -1279,8 +1290,8 @@
   "category": "retail",
   "approx": false,
   "note": "Clothing boutique at Town & Country Village, scheduled to open June 13, 2014 in the former Crimson Mim space. A current directory listing still places it at 855 El Camino Real.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4385261,
+  "lng": -122.159621,
   "source": "suggestion",
   "links": [
    {
@@ -1301,8 +1312,8 @@
   "category": "retail",
   "approx": true,
   "note": "Clothing shop at Town & Country Village that opened February 24, 2023.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4385162,
+  "lng": -122.1596765,
   "source": "suggestion",
   "links": [
    {
@@ -1319,8 +1330,8 @@
   "category": "retail",
   "approx": true,
   "note": "Women's athletic apparel store in Town & Country Village, hosting race events there by July 2013. Athleta's store locator still lists it at 855 El Camino Real, Suite 37.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.438486,
+  "lng": -122.15979,
   "source": "suggestion",
   "links": [
    {
@@ -1341,8 +1352,8 @@
   "category": "retail",
   "approx": true,
   "note": "Women's clothing shop that opened at Town & Country Village in March 2023, next to Athleta.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4384521,
+  "lng": -122.159922,
   "source": "suggestion",
   "links": [
    {
@@ -1359,8 +1370,8 @@
   "category": "retail",
   "approx": false,
   "note": "Knitwear and clothing boutique from the Bay Area designer, opened at Town & Country Village in April 2015 in a space that once held a cobbler. The center's directory still lists it in Building 2, Suite 43, next to Ruti.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4384159,
+  "lng": -122.16004,
   "source": "suggestion",
   "links": [
    {
@@ -1389,8 +1400,8 @@
   "category": "food",
   "approx": true,
   "note": "Mexican taqueria run by a local family, a branch of Lulu's in Menlo Park. It signed for a space next to Kara's Cupcakes in late 2008, was serving by 2009, and the restaurant still lists this location at 855 El Camino Real #49.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4383001,
+  "lng": -122.1603352,
   "source": "suggestion",
   "links": [
    {
@@ -1419,8 +1430,8 @@
   "category": "retail",
   "approx": false,
   "note": "Stationery and paper-goods shop in Town & Country Village at 855 El Camino Real #63, opened in 2009. Palo Alto Online's 2009 Best Of named it the year's best new retail business.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4378761,
+  "lng": -122.1600241,
   "source": "suggestion",
   "links": [
    {
@@ -1541,8 +1552,8 @@
   "category": "food",
   "approx": false,
   "note": "Bakery and restaurant at Town & Country Village opened in 2009 by Bacchus Management Group, the owners of the Village Pub. It closed permanently in late July 2020 amid the pandemic, and Wildseed later took over its large corner space.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4386034,
+  "lng": -122.1588234,
   "source": "suggestion",
   "links": [
    {
@@ -1557,7 +1568,8 @@
     "url": "https://www.paloaltoonline.com/blogs/2020/07/28/palo-altos-mayfield-bakery-cafe-permanently-closes-after-11-year-run/",
     "kind": "Article"
    }
-  ]
+  ],
+  "pin_approx": true
  },
  {
   "name": "Hobee's California Restaurant",
@@ -1567,8 +1579,8 @@
   "category": "food",
   "approx": false,
   "note": "Location of a local restaurant chain known for its blueberry coffee cake, open at Town & Country Village from 1984. It closed in January 2013 after lease talks tied to the center's renovation, and Gott's Roadside later moved into its building.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4383794,
+  "lng": -122.1591705,
   "source": "suggestion",
   "links": [
    {
@@ -1579,7 +1591,8 @@
     "url": "https://www.paloaltoonline.com/news/2012/09/27/hobees-at-town-country-to-close/",
     "kind": "Article"
    }
-  ]
+  ],
+  "pin_approx": true
  },
  {
   "name": "Kirk's Steakburgers",
@@ -1589,8 +1602,8 @@
   "category": "food",
   "approx": true,
   "note": "Burger restaurant that moved to Town and Country Village around 2002 after losing its lease on California Avenue. Under new owners, it left in September 2024 for a larger space at 2680 Middlefield Road in Midtown.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4387445,
+  "lng": -122.1591023,
   "source": "suggestion",
   "links": [
    {
@@ -1601,7 +1614,8 @@
     "url": "https://palyvoice.com/178420/news/kirks-to-move-to-midtown/",
     "kind": "Article"
    }
-  ]
+  ],
+  "pin_approx": true
  },
  {
   "name": "Honeys and Heroes",
@@ -1611,15 +1625,16 @@
   "category": "retail",
   "approx": true,
   "note": "Children's boutique that opened in early November 2007 in a corner space next to Long's Drugs at Town & Country Village. Its closing date is not known.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4384275,
+  "lng": -122.1588327,
   "source": "suggestion",
   "links": [
    {
     "url": "https://www.paloaltoonline.com/news/2007/11/14/shop-talk-34/",
     "kind": "Article"
    }
-  ]
+  ],
+  "pin_approx": true
  },
  {
   "name": "Cook Book Restaurant",
@@ -1629,8 +1644,8 @@
   "category": "food",
   "approx": false,
   "note": "Breakfast and lunch restaurant at the back of Town & Country Village that opened in 1980. It closed on July 31, 2005, after the center's new owners ended its month-to-month lease, which set off a community outcry.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4385198,
+  "lng": -122.1593171,
   "source": "suggestion",
   "links": [
    {
@@ -1641,7 +1656,8 @@
     "url": "https://www.paloaltoonline.com/news/2005/07/18/cookbook-served-with-30-day-notice/",
     "kind": "Article"
    }
-  ]
+  ],
+  "pin_approx": true
  },
  {
   "name": "Scott's Seafood",
@@ -1651,8 +1667,8 @@
   "category": "food",
   "approx": true,
   "note": "Seafood restaurant that opened at Town and Country Village in February 2002 in the former Stickney's space. It closed on March 8, 2015.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4387174,
+  "lng": -122.1588674,
   "source": "suggestion",
   "links": [
    {
@@ -1663,7 +1679,8 @@
     "url": "https://www.paloaltoonline.com/blogs/2015/02/03/scotts-seafood-palo-alto-closing-in-march/",
     "kind": "Article"
    }
-  ]
+  ],
+  "pin_approx": true
  },
  {
   "name": "Longs Drugs",
@@ -1673,8 +1690,8 @@
   "category": "retail",
   "approx": true,
   "note": "Drugstore that took over the former John's Market space of about 14,000 square feet at Town & Country Village around 2002. It was still operating in 2007 and later became a CVS after CVS bought the Longs chain in 2008.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.438319,
+  "lng": -122.1590359,
   "source": "suggestion",
   "links": [
    {
@@ -1685,7 +1702,8 @@
     "url": "https://www.paloaltoonline.com/news/2007/11/14/shop-talk-34/",
     "kind": "Article"
    }
-  ]
+  ],
+  "pin_approx": true
  },
  {
   "name": "Ole's Car Shop",
@@ -1721,8 +1739,8 @@
   "category": "food",
   "approx": true,
   "note": "Long-running family restaurant at the north corner of Town & Country Village, also known as Stickney's Family Restaurant. A 1994 review said it had served locals for more than 40 years, and local recollections say it closed around 1999–2000.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.438714,
+  "lng": -122.1592565,
   "source": "suggestion",
   "links": [
    {
@@ -1741,7 +1759,8 @@
     "url": "https://n2v.paloaltoonline.com/square/print/2020/04/11/former-restaurant-on-embarcadero-next-to-mings",
     "kind": "Article"
    }
-  ]
+  ],
+  "pin_approx": true
  },
  {
   "name": "Garner's Pro Bicycle Shop",
@@ -1751,8 +1770,8 @@
   "category": "retail",
   "approx": true,
   "note": "Bicycle shop in Town & Country Village that moved there from Alma Plaza in the mid-1990s and reopened after a fire in October 1996. It closed in late May 2002, while its Redwood City store stayed open.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4385364,
+  "lng": -122.1587445,
   "source": "suggestion",
   "links": [
    {
@@ -1763,7 +1782,8 @@
     "url": "https://www.paloaltoonline.com/morgue/news/1996_Sep_25.SHOP25.html",
     "kind": "Ad / newspaper"
    }
-  ]
+  ],
+  "pin_approx": true
  },
  {
   "name": "Union Auto Repair",
@@ -1821,8 +1841,8 @@
   "category": "food",
   "approx": true,
   "note": "Family-friendly rotisserie at No. 73 Town & Country Village serving spit-roasted chicken and homey side dishes. It was reviewed in January 1992 and was still open in August 1996, after a nearby fire hurt its sales.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4383892,
+  "lng": -122.1592866,
   "source": "suggestion",
   "links": [
    {
@@ -1833,7 +1853,8 @@
     "url": "https://www.paloaltoonline.com/morgue/restaurants/1996_Jul_17.mini_reviews.html",
     "kind": "Ad / newspaper"
    }
-  ]
+  ],
+  "pin_approx": true
  },
  {
   "name": "Rojoz",
@@ -1843,8 +1864,8 @@
   "category": "food",
   "approx": true,
   "note": "Restaurant at Town & Country Village, formerly called Rock 'N Tacos, that was announced in 1996 as a new tenant next to Garner's bike shop. It left the center about a year before reopening at Charleston Shopping Center in November 2009.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4387981,
+  "lng": -122.1590054,
   "source": "suggestion",
   "links": [
    {
@@ -1855,7 +1876,8 @@
     "url": "https://www.paloaltoonline.com/uncategorized/2009/12/04/shop-talk-63/",
     "kind": "Article"
    }
-  ]
+  ],
+  "pin_approx": true
  },
  {
   "name": "Addison Elementary School",
@@ -1969,8 +1991,8 @@
   "category": "retail",
   "approx": true,
   "note": "Men's clothing store in Town & Country Village for more than 40 years, which moved to a smaller space within the center around 2008. It announced its closure in September 2020.",
-  "lat": 37.4384554,
-  "lng": -122.1576876,
+  "lat": 37.4383353,
+  "lng": -122.1588618,
   "source": "suggestion",
   "links": [
    {
@@ -1981,7 +2003,8 @@
     "url": "https://www.paloaltoonline.com/news/2020/09/10/mens-apparel-brand-closes-top-store-in-palo-alto-after-more-than-40-years/",
     "kind": "Article"
    }
-  ]
+  ],
+  "pin_approx": true
  },
  {
   "name": "Channing Market",
@@ -2004,32 +2027,6 @@
     "kind": "History"
    }
   ]
- },
- {
-  "name": "Peet's Coffee",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 37.4380578,
-  "lng": -122.1592693
- },
- {
-  "name": "bluemercury",
-  "address": "855 Town and Country Village",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (cosmetics). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 37.4386625,
-  "lng": -122.159925
  },
  {
   "name": "18 | 8 Fine Men’s Salons",
@@ -2058,32 +2055,6 @@
   "lng": -122.1603079
  },
  {
-  "name": "The UPS Store",
-  "address": "855 Town and Country Village",
-  "start": 2026,
-  "end": null,
-  "category": "civic",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (post office). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 37.4385427,
-  "lng": -122.1603401
- },
- {
-  "name": "Pact",
-  "address": "855 Town and Country Village",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 37.4385075,
-  "lng": -122.1604719
- },
- {
   "name": "Sprout",
   "address": "Town and Country Village",
   "start": 2026,
@@ -2095,71 +2066,6 @@
   "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 37.4385532,
   "lng": -122.1603945
- },
- {
-  "name": "Asian Box",
-  "address": "Town and Country Village",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (fast food). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 37.4387259,
-  "lng": -122.1598407
- },
- {
-  "name": "Marigold Row",
-  "address": "855 Town and Country Village",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 37.4386209,
-  "lng": -122.1600585
- },
- {
-  "name": "Howard’s Shoes for Children",
-  "address": "855 Town and Country Village",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (shoes). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 37.4386797,
-  "lng": -122.159872
- },
- {
-  "name": "Fillmore & 5th",
-  "address": "855 Town and Country Village",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 37.4387623,
-  "lng": -122.159531
- },
- {
-  "name": "Jamba",
-  "address": "855 Town and Country Village",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (fast food). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 37.4387449,
-  "lng": -122.159604
  },
  {
   "name": "LaBelle Day Spas and Salons",
@@ -2201,58 +2107,6 @@
   "lng": -122.158656
  },
  {
-  "name": "Chase",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
-  "category": "services",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (bank). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 37.4379341,
-  "lng": -122.1596244
- },
- {
-  "name": "Books Inc",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (books). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 37.4379618,
-  "lng": -122.1595374
- },
- {
-  "name": "For Eyes",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
-  "category": "services",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (optician). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 37.4381159,
-  "lng": -122.1593009
- },
- {
-  "name": "Diptyque'",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (perfumery). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 37.4384448,
-  "lng": -122.159448
- },
- {
   "name": "LaBelle Hair Salon",
   "address": "address not listed",
   "start": 2026,
@@ -2264,58 +2118,6 @@
   "note": "Open today (hairdresser). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 37.4385216,
   "lng": -122.1595052
- },
- {
-  "name": "J. McLaughlin",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 37.4385261,
-  "lng": -122.159621
- },
- {
-  "name": "Faherty",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 37.4385162,
-  "lng": -122.1596765
- },
- {
-  "name": "Athleta",
-  "address": "855 Encina Ave",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 37.438486,
-  "lng": -122.15979
- },
- {
-  "name": "Evereve",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 37.4384521,
-  "lng": -122.159922
  },
  {
   "name": "Sur La Table",
@@ -2370,19 +2172,6 @@
   "lng": -122.158894
  },
  {
-  "name": "Gott's Roadside",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (fast food). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 37.4378837,
-  "lng": -122.1598878
- },
- {
   "name": "Poké House",
   "address": "Town and Country Village",
   "start": 2026,
@@ -2407,19 +2196,6 @@
   "note": "Open today (houseware). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 37.4384364,
   "lng": -122.1608252
- },
- {
-  "name": "Marine Layer",
-  "address": "Town and Country Village",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 37.4386384,
-  "lng": -122.160001
  },
  {
   "name": "Rocket Salon",
