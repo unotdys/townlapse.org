@@ -4849,6 +4849,40 @@
   ]
  },
  {
+  "name": "Waikiki Brewing Company Beer Garden",
+  "address": "2155 Kalakaua Ave",
+  "start": 2024,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Outdoor beer garden run by Waikīkī Brewing Co. in the former Aloha Beer Waikiki pub space, open by October 2024. The company's original Waikiki pub is at 1945 Kalākaua Ave.",
+  "lat": 21.2804556,
+  "lng": -157.8304498,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.honolulucoupon.com/post/new-cafe-and-restaurant-openings-in-hawaii-in-october-2024/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.honolulumagazine.com/?p=735599",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.honolulumagazine.com/?p=748571",
+    "kind": "Article"
+   },
+   {
+    "url": "https://startpage.mapquest.com/us/hawaii/aloha-beer-waikiki-456784372",
+    "kind": "Listing"
+   },
+   {
+    "url": "https://startpage.mapquest.com/us/hawaii/waikiki-brew-775224959",
+    "kind": "Listing"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
