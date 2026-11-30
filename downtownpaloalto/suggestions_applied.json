@@ -2487,6 +2487,21 @@
     "https://www.ikiomakasepaloalto.com/",
     "https://www.paloaltoonline.com/menlo-park/2025/06/12/a-new-omakase-restaurant-by-a-former-chef-at-san-franciscos-omakase-opens-in-menlo-park/"
    ]
+  },
+  {
+   "name": "First Citizens Bank",
+   "address": "420 Cowper St",
+   "note": "Bank branch in the former SVB Private office, the earlier home of Mid-Peninsula Bank. It became a First Citizens Bank branch around 2024, when former SVB branches were rebranded.",
+   "start": 2024,
+   "end": null,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://bankerandtradesman.com/all-boston-area-svb-private-to-rebrand/",
+    "https://locations.firstcitizens.com/ca/palo-alto/420-cowper-street",
+    "https://www.firstcitizens.com/m-a/svb-private",
+    "https://www.svb.com/locations/california/420-cowper-st-palo-alto-94301/"
+   ]
   }
  ],
  "corrections": [
