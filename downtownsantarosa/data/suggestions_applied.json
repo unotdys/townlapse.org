@@ -268,6 +268,18 @@
      "https://www.bark.com/en/us/company/thai-time-asian-bistro/Ko0zE/"
     ]
    }
+  },
+  {
+   "target": "Ausiello's Bar & Grill",
+   "target_address": "609 5th St",
+   "fields": {
+    "start": 2000,
+    "approx": true,
+    "links": [
+     "https://ausiellos5thstreetgrill.com/about",
+     "https://www.santarosametrochamber.com/directory/ausiellos-5th-street-bar-grill/"
+    ]
+   }
   }
  ]
 }

@@ -889,15 +889,24 @@
  {
   "name": "Ausiello's Bar & Grill",
   "address": "609 5th St",
-  "start": 2026,
+  "start": 2000,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (bar). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4413524,
-  "lng": -122.7142125
+  "lng": -122.7142125,
+  "links": [
+   {
+    "url": "https://ausiellos5thstreetgrill.com/about",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.santarosametrochamber.com/directory/ausiellos-5th-street-bar-grill/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Savory Spice Shop",
