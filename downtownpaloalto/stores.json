@@ -1660,6 +1660,36 @@
   ]
  },
  {
+  "name": "Epiphany Hotel",
+  "address": "180 Hamilton Ave",
+  "start": 2014,
+  "end": 2017,
+  "category": "hotel",
+  "approx": false,
+  "source": "osm",
+  "note": "Boutique hotel on Hamilton Avenue, reported by Palo Alto Online's Peninsula Foodist as opening in 2014. Nobu Hospitality took over management and renamed it Nobu Hotel Epiphany on October 2, 2017; it was later renovated and reopened as Nobu Hotel Palo Alto.",
+  "lat": 37.4436147,
+  "lng": -122.1615331,
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/peninsula-foodist/2014/03/16/lure-till-opens-in-downtown-palo-alto/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://hoteldesigns.net/industry-news/rebrand-of-the-epiphany-hotel-in-palo-alto-to-nobu-property/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.bisnow.com/news/san-jose/hotel/nobu-hotel-unveiled-in-silicon-valley-amid-hospitality-continued-struggles-106299",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.prnewswire.com/news-releases/nobu-hospitality-to-rebrand-the-epiphany-hotel-palo-alto-300495485.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Starbucks",
   "address": "151 University Ave",
   "start": 2023,
@@ -9935,24 +9965,6 @@
   "links": [
    {
     "url": "https://www.paloaltoonline.com/peninsula-foodist/2015/01/06/another-milk-tea-chain-setting-up-shop-in-palo-alto/",
-    "kind": "Article"
-   }
-  ]
- },
- {
-  "name": "Epiphany Hotel",
-  "address": "180 Hamilton Ave",
-  "start": 2014,
-  "end": null,
-  "category": "hotel",
-  "approx": false,
-  "source": "osm",
-  "note": "Open today (hotel). Listed in OpenStreetMap; first mapped in 2018, which is roughly when it opened. Palo Alto Online's Peninsula Foodist reported it opening in 2014.",
-  "lat": 37.4436147,
-  "lng": -122.1615331,
-  "links": [
-   {
-    "url": "https://www.paloaltoonline.com/peninsula-foodist/2014/03/16/lure-till-opens-in-downtown-palo-alto/",
     "kind": "Article"
    }
   ]
