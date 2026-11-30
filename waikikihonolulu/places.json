@@ -4909,6 +4909,36 @@
   ]
  },
  {
+  "name": "Go Go Curry",
+  "address": "2330 Kalakaua Ave",
+  "start": 2024,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Kanazawa-style Japanese curry counter that opened on September 20, 2024, in the Mitsuwa Marketplace food court on the second level of International Market Place. It was the chain's first Hawaii location.",
+  "lat": 21.2783385,
+  "lng": -157.8260782,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://gogocurry.com/en/blogs/news/20240920",
+    "kind": "Article"
+   },
+   {
+    "url": "https://gourmet.watch.impress.co.jp/docs/news/1626020.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.honolulucoupon.com/post/new-hawaii-cafes-and-restaurant-openings-in-september-2024/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.honolulumagazine.com/?p=678825",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
