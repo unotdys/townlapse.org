@@ -5277,6 +5277,28 @@
   ]
  },
  {
+  "name": "Dave's Ice Cream Waikiki",
+  "address": "334 Seaside Ave",
+  "start": 2023,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Waikiki shop of Dave's Ice Cream, a local Oahu ice cream chain, on Seaside Avenue. It opened around 2023 and was listed at this address by mid-2024.",
+  "lat": 21.2796322,
+  "lng": -157.8280245,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://aol.com/highest-rated-ice-cream-shops-172908834.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.honolulucoupon.com/post/march-2023-new-and-relocated-establishments-in-hawaii/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
