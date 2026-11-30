@@ -968,15 +968,24 @@
  {
   "name": "The Jade Room",
   "address": "643 4th St",
-  "start": 2026,
+  "start": 2019,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (bar). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4412417,
-  "lng": -122.7127391
+  "lng": -122.7127391,
+  "links": [
+   {
+    "url": "https://www.sonomamag.com/open-this-fall-new-sonoma-county-restaurants-we-cant-wait-to-try/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/so-san-francisco-new-santa-rosa-spots-add-a-touch-of-urban-chic-to-sonoma-county/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Gina Michelle Hair Studio",

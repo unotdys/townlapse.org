@@ -304,6 +304,18 @@
      "https://www.sonomamag.com/biggest-sonoma-county-restaurant-openings-closings-of-2017/"
     ]
    }
+  },
+  {
+   "target": "The Jade Room",
+   "target_address": "643 4th St",
+   "fields": {
+    "start": 2019,
+    "approx": true,
+    "links": [
+     "https://www.sonomamag.com/open-this-fall-new-sonoma-county-restaurants-we-cant-wait-to-try/",
+     "https://www.sonomamag.com/so-san-francisco-new-santa-rosa-spots-add-a-touch-of-urban-chic-to-sonoma-county/"
+    ]
+   }
   }
  ]
 }
