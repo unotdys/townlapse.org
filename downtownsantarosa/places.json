@@ -1103,15 +1103,28 @@
  {
   "name": "Darbar Kitchen",
   "address": "615 4th St",
-  "start": 2026,
+  "start": 2025,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4408531,
-  "lng": -122.7135495
+  "lng": -122.7135495,
+  "links": [
+   {
+    "url": "https://www.instagram.com/p/DGwT3G9PPnG/",
+    "kind": "Photo"
+   },
+   {
+    "url": "https://darbarkitchensr.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://stacker.com/stories/california/santa-rosa/recently-opened-restaurants-santa-rosa-area",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Two Women Doing Hair",

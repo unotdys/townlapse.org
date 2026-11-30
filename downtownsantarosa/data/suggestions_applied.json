@@ -328,6 +328,19 @@
      "https://dfpi.ca.gov/wp-content/uploads/sites/337/2019/07/05-19Summary.pdf"
     ]
    }
+  },
+  {
+   "target": "Darbar Kitchen",
+   "target_address": "615 4th St",
+   "fields": {
+    "start": 2025,
+    "approx": true,
+    "links": [
+     "https://darbarkitchensr.com/",
+     "https://stacker.com/stories/california/santa-rosa/recently-opened-restaurants-santa-rosa-area",
+     "https://www.instagram.com/p/DGwT3G9PPnG/"
+    ]
+   }
   }
  ]
 }
