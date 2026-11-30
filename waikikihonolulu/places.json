@@ -4991,6 +4991,36 @@
   ]
  },
  {
+  "name": "The Blue Fish Waikiki",
+  "address": "226 Lewers St",
+  "start": 2023,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Sushi and Japanese-Korean restaurant on the second floor of Waikiki Beach Walk, the Hawaii branch of a Texas-based chain. It soft-opened on November 20, 2023.",
+  "lat": 21.2792772,
+  "lng": -157.8309822,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.aaa.com/tripcanvas/restaurant/the-blue-fish-waikiki-AA50409",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.honolulucoupon.com/post/january-2024-new-cafe-and-restaurant-openings-in-hawaii/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.opentable.com/r/the-blue-fish-waikiki-honolulu",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.waikikibeachwalk.com/Press-Room/2023/The-Blue-Fish-Now-Open-at-Waikiki-Beach-Walk.htm",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
