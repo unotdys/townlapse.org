@@ -5214,6 +5214,17 @@
      "https://www.halekulani.com/wp-content/uploads/2022/12/Fact-Sheet_Halekulani-20221110.pdf"
     ]
    }
+  },
+  {
+   "target": "Moana Surfrider",
+   "target_address": "2365 Kalakaua Avenue, Honolulu, HI 96815",
+   "fields": {
+    "note": "Opened on March 11, 1901 as the Moana Hotel, the first hotel on Waikiki Beach. It was developed by Walter C. Peacock's Moana Hotel Company and designed by architect Oliver G. Traphagen, and it still operates today as the Moana Surfrider.",
+    "approx": false,
+    "links": [
+     "https://www.historichotels.org/us/hotels-resorts/moana-surfrider-a-westin-resort-and-spa/history"
+    ]
+   }
   }
  ]
 }
