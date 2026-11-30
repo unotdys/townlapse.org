@@ -4815,6 +4815,40 @@
   ]
  },
  {
+  "name": "WESTMAN Cafe + Lounge",
+  "address": "280 Beach Walk",
+  "start": 2022,
+  "end": 2024,
+  "category": "food",
+  "approx": false,
+  "note": "Brunch cafe known for soufflé pancakes that opened in late 2022 in the former Bills space at 280 Beach Walk. It closed its Waikiki location in January 2024 and later reopened at Ward Village in Kakaako.",
+  "lat": 21.2809178,
+  "lng": -157.830803,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://alohastatedaily.com/2026/03/21/westman-cafe-is-open-for-brunch-in-kakaako/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://alohastatedaily.com/2026/09/26/side-street-inns-new-location-is-open/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://eatricehawaii.blogspot.com/2022/12/westman-cafe-lounge.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.honolulucoupon.com/post/new-store-openings-and-relocations-in-hawaii-for-november-2022/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.staradvertiser.com/?p=1205370",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
