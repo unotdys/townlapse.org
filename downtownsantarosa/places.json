@@ -644,15 +644,24 @@
  {
   "name": "Han Bul",
   "address": "522 7th St",
-  "start": 2026,
+  "start": 2019,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4422219,
-  "lng": -122.7165175
+  "lng": -122.7165175,
+  "links": [
+   {
+    "url": "https://www.sonomamag.com/favorite-restaurants-that-are-open-late-in-sonoma-county/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/sonoma-county-restaurants-you-need-to-visit-right-now-nov-2019/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Mariscos El Patron",

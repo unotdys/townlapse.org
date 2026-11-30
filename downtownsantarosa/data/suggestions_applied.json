@@ -183,6 +183,18 @@
      "https://www.downtownsantarosa.org/explore/shop/clothing-and-accessories"
     ]
    }
+  },
+  {
+   "target": "Han Bul",
+   "target_address": "522 7th St",
+   "fields": {
+    "start": 2019,
+    "approx": true,
+    "links": [
+     "https://www.sonomamag.com/favorite-restaurants-that-are-open-late-in-sonoma-county/",
+     "https://www.sonomamag.com/sonoma-county-restaurants-you-need-to-visit-right-now-nov-2019/"
+    ]
+   }
   }
  ]
 }
