@@ -2430,6 +2430,20 @@
     "https://www.hotel-online.com/news/el-prado-hotel-opens-in-downtown-palo-alto-california/",
     "https://www.paloaltoonline.com/news/2021/03/12/end-of-an-era-garden-court-hotel-now-el-prado-hotel-2/"
    ]
+  },
+  {
+   "name": "Webster House Health Center",
+   "address": "437 Webster St",
+   "note": "Palo Alto\u2019s January 2021 resource guide lists skilled nursing at this address under Lytton Gardens. The Webster House Health Center name is documented by August 2021, and California\u2019s facility registry lists Webster House at 437 Webster Street.",
+   "start": 2021,
+   "end": null,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://hcai.ca.gov/facility/webster-house/",
+    "https://www.almanacnews.com/news/2021/08/06/as-delta-variant-spreads-how-safe-are-nursing-homes/",
+    "https://www.cityofpaloalto.org/files/assets/public/v/2/community-services/human-services/programs-resources/family-resources-full-kiosk.pdf"
+   ]
   }
  ],
  "corrections": [
