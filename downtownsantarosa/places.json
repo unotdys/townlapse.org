@@ -1016,15 +1016,24 @@
  {
   "name": "Beneficial State Bank",
   "address": "804 4th St",
-  "start": 2026,
+  "start": 2019,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (bank). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4419705,
-  "lng": -122.7103155
+  "lng": -122.7103155,
+  "links": [
+   {
+    "url": "https://dfpi.ca.gov/wp-content/uploads/sites/337/2019/07/05-19Summary.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://beneficialstate.org/perspectives/santa-rosa-beneficial-state-bank-grand-opening-2019/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "The Beauty Spot",

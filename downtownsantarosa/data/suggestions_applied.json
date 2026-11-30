@@ -316,6 +316,18 @@
      "https://www.sonomamag.com/so-san-francisco-new-santa-rosa-spots-add-a-touch-of-urban-chic-to-sonoma-county/"
     ]
    }
+  },
+  {
+   "target": "Beneficial State Bank",
+   "target_address": "804 4th St",
+   "fields": {
+    "start": 2019,
+    "approx": true,
+    "links": [
+     "https://beneficialstate.org/perspectives/santa-rosa-beneficial-state-bank-grand-opening-2019/",
+     "https://dfpi.ca.gov/wp-content/uploads/sites/337/2019/07/05-19Summary.pdf"
+    ]
+   }
   }
  ]
 }
