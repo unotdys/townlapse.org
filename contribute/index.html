@@ -125,7 +125,7 @@ const CATS = [["food","Food & drink"],["retail","Shop"],["services","Services"],
   if (slug !== "downtownpaloalto") try {
     const g = await (await fetch(`${API}/progress?town=${encodeURIComponent(slug)}`)).json();
     if (g.goal_jobs) { $("prog").hidden = false; $("progBar").style.width = g.percent + "%";
-      $("progTxt").textContent = g.founded ? `Founded! ${g.done_jobs} jobs done. Thank you.` : `Founding: ${g.done_jobs} of ${g.goal_jobs} jobs (${g.percent}%)${g.waiting_for_review ? ` · ${g.waiting_for_review} findings waiting for review` : ""}${g.pledge ? ` · creator's AI pledged ${g.pledge.per_day} a day for ${g.pledge.days} days` : ""}`; }
+      $("progTxt").textContent = g.founded ? `Founded! ${g.done_jobs} jobs done${g.open_jobs ? `, ${g.open_jobs} still open` : ""}. New jobs open every year. Thank you.` : `Founding: ${g.done_jobs} of ${g.goal_jobs} jobs (${g.percent}%)${(g.total_jobs||0) > g.goal_jobs ? ` · ${g.total_jobs} in all` : ""}${g.waiting_for_review ? ` · ${g.waiting_for_review} findings waiting for review` : ""}${g.pledge ? ` · creator's AI pledged ${g.pledge.per_day} a day for ${g.pledge.days} days` : ""}`; }
   } catch {}
   try {
     const c = await (await fetch(`${API}/credits?town=${encodeURIComponent(slug)}`)).json();
