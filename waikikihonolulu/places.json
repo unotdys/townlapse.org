@@ -5411,6 +5411,40 @@
   ]
  },
  {
+  "name": "The Seaside",
+  "address": "364 Seaside Ave",
+  "start": 2022,
+  "end": 2023,
+  "category": "food",
+  "approx": true,
+  "note": "Zetton Group seafood restaurant and oyster bar that opened in 2022 in the Marine Surf building, next to Aloha Steak House. Press coverage ran into mid-2023, and it is now listed as permanently closed; the closing date is uncertain.",
+  "lat": 21.2801685,
+  "lng": -157.8275229,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://dining.staradvertiser.com/2023/06/columns/a-la-carte/satisfying-seafood-options-here/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://dining.staradvertiser.com/?p=44126",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hawaiimomblog.com/2022/10/fresh-oysters-and-more-at-seaside.html?m=1",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.honolulucoupon.com/post/new-eatery-openings-in-august-2022-part-1-a-ramen-izakaya-full-service-sushi-restaurant-a-hollywood-celebrity-owned-burger-shop-and-13-other-spots-worthy-of-mention/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.opentable.com/r/the-seaside-honolulu",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
