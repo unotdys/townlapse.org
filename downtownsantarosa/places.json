@@ -412,15 +412,24 @@
  {
   "name": "4th Street Deli",
   "address": "300 Mendocino Ave",
-  "start": 2026,
+  "start": 1995,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (deli). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4406643,
-  "lng": -122.7139877
+  "lng": -122.7139877,
+  "links": [
+   {
+    "url": "https://www.colabconnect.com/local-area-guide/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/best-restaurants-for-middle-eastern-food-in-sonoma-county/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Timothy Patrick Jewelers",

@@ -99,6 +99,18 @@
      "https://www.sonomamag.com/perch-plow-a-tiny-santa-rosa-kitchen-is-cooking-up-big-flavors/?gSlide=9"
     ]
    }
+  },
+  {
+   "target": "4th Street Deli",
+   "target_address": "300 Mendocino Ave",
+   "fields": {
+    "start": 1995,
+    "approx": true,
+    "links": [
+     "https://www.colabconnect.com/local-area-guide/",
+     "https://www.sonomamag.com/best-restaurants-for-middle-eastern-food-in-sonoma-county/"
+    ]
+   }
   }
  ]
 }
