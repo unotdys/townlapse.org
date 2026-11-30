@@ -207,6 +207,18 @@
      "https://www.fb101.com/new-townes-restaurant-bar-adds-life-to-downtown-santa-rosa"
     ]
    }
+  },
+  {
+   "target": "La Fondita Downtown",
+   "target_address": "address not listed",
+   "fields": {
+    "start": 2022,
+    "approx": true,
+    "links": [
+     "https://www.sonomamag.com/la-fondita-brings-the-fiesta-to-downtown-santa-rosa/",
+     "https://www.sonomamag.com/popular-mexican-restaurant-la-fondita-coming-to-downtown-santa-rosa/"
+    ]
+   }
   }
  ]
 }
