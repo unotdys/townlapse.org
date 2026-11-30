@@ -3722,6 +3722,21 @@
      "https://www.yelp.com/questions/son-and-garden-palo-alto-just-found-out-son-and-garden-palo-alto-is-closed-forever-do-you-have-a/xS0uYn4hE7wwTN8V6gndJA"
     ]
    }
+  },
+  {
+   "target": "Gong Cha",
+   "target_address": "439 Waverley St",
+   "fields": {
+    "note": "Milk tea shop, likely the one local press reported opening on Waverley Street in 2015. Business listings mark it permanently closed, and delivery listings show it closed by October 2024.",
+    "end": 2024,
+    "approx": true,
+    "links": [
+     "https://wanderlog.com/place/details/3807655/gong-cha",
+     "https://www.mapquest.com/us/california/gong-cha--365226371",
+     "https://www.ubereats.com/store/gong-cha-palo-alto/vZDph0H9TYmwIU0zhvCfSw",
+     "https://www.yelp.com/biz/gong-cha-palo-alto"
+    ]
+   }
   }
  ]
 }
