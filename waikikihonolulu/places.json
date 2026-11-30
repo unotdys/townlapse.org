@@ -5329,6 +5329,32 @@
   ]
  },
  {
+  "name": "Krazy Dogs",
+  "address": "2290 Kalakaua Ave",
+  "start": 2022,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Hot dog stand in the Dukes Lane Marketplace (Stall 83), serving quarter-pound all-beef dogs in classic, Chicago, LA street and banh mi styles. It opened around 2022.",
+  "lat": 21.2784255,
+  "lng": -157.828059,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://marketspread.com/vendor/81657/krazy-dogs",
+    "kind": "Article"
+   },
+   {
+    "url": "https://staradvertiser.com/?p=1178423",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.honolulucoupon.com/post/new-eatery-openings-in-august-2022-part-1-a-ramen-izakaya-full-service-sushi-restaurant-a-hollywood-celebrity-owned-burger-shop-and-13-other-spots-worthy-of-mention/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
