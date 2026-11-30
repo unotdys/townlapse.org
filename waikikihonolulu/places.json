@@ -5299,6 +5299,36 @@
   ]
  },
  {
+  "name": "The Happy Hawaiian Cafe",
+  "address": "2239 Waikolu Way",
+  "start": 2023,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Breakfast and baked-goods counter in the Royal Hawaiian Dining Plaza food-stall area that grew out of a Hyatt farmers market stall known for cookies and malasadas. It opened around November 2023 and is still listed as open.",
+  "lat": 21.2800199,
+  "lng": -157.8280182,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://frankiapp.com/business/The-Happy-Hawaiian-Cafe-Honolulu-760991",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.doordash.com/en/store/the-happy-hawaiian-honolulu-26222058/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.honolulucoupon.com/post/new-or-relocated-restaurants-cafes-in-hawaii-that-opened-in-november-2023/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.tripadvisor.com/Restaurant_Review-g60982-d27871615-Reviews-The_Happy_Hawaiian_Cafe-Honolulu_Oahu_Hawaii.html",
+    "kind": "Listing"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
