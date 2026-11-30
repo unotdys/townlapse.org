@@ -209,7 +209,7 @@ function renderTask() {
     ${known.length ? `<p class="known"><b>Already on the map:</b> ${known.map(k => esc(k.name)).join(", ")}${(task.already_on_map || []).length > 12 ? "…" : ""}</p>` : `<p class="known">Nothing on the map here yet.</p>`}
     <div class="aibox"><b>Use your AI assistant</b>
       <ol><li><button type="button" class="ghost" id="copyAi">Copy the assignment as a prompt</button> <span class="msg" id="copyMsg"></span></li>
-      <li>Paste it into ChatGPT, Claude, Grok, Gemini or another assistant with web search.</li>
+      <li>Paste it into Muse (Meta's assistant: free, and our best researcher so far), ChatGPT, Claude, Grok, Gemini or another assistant with web search.</li>
       <li>Paste its whole answer here, and the form fills itself in:
         <textarea id="aiAnswer" placeholder="Paste your assistant's answer…" aria-label="Your AI assistant's answer"></textarea>
         <button type="button" id="aiFill">Fill the form</button> <span class="msg" id="aiMsg" aria-live="polite"></span></li></ol></div>

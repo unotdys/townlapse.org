@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Volunteer · Townlapse</title>
+<meta name="description" content="Give Townlapse some of your time: maintainers, designers, researchers, organizers, writers and translators are welcome.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2218%22 fill=%22%231C2629%22/><rect x=%2218%22 y=%2260%22 width=%2214%22 height=%2222%22 fill=%22%23EBC55A%22/><rect x=%2243%22 y=%2240%22 width=%2214%22 height=%2242%22 fill=%22%23E58C8C%22/><rect x=%2268%22 y=%2224%22 width=%2214%22 height=%2258%22 fill=%22%239DB8E0%22/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#F3EEE3;--dim:#B9B3A6;--bg:#1C2629;--panel:#243135;--line:#3A4A4F;--yellow:#EBC55A;--pink:#E58C8C;--blue:#9DB8E0;--green:#8FD1A8;
+  --display:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif;--body:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:dark}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;color:var(--ink);font:400 17px/1.55 var(--body);padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+a{color:inherit;text-underline-offset:4px}
+.wrap{max-width:820px;margin:0 auto;padding:0 22px 80px}
+header{padding:40px 0 10px}
+.home{font:800 22px var(--display);text-decoration:none;letter-spacing:.02em}
+h1{font:800 clamp(44px,8vw,72px)/.9 var(--display);margin:26px 0 10px}
+.lede{color:var(--dim);margin:0 0 26px;max-width:36em}
+label{display:block;font-weight:600;margin:16px 0 6px}
+label span{font-weight:400;color:var(--dim);font-size:14px;margin-left:6px}
+input[type=text],input[type=email],input[type=number],textarea{width:100%;font:16px var(--body);color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+textarea{min-height:90px;resize:vertical}
+input:focus-visible,textarea:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--yellow);outline-offset:2px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:560px){.two{grid-template-columns:1fr}}
+.roles{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.roles label{margin:0;font-weight:500}
+.roles input{position:absolute;opacity:0;pointer-events:none}
+.roles span.k{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer}
+.roles input:checked+span.k{background:var(--yellow);color:var(--bg);border-color:var(--yellow)}
+.roles input:focus-visible+span.k{outline:2px solid var(--yellow);outline-offset:2px}
+button{font:600 15px var(--body);color:var(--bg);background:var(--yellow);border:0;border-radius:999px;padding:12px 20px;cursor:pointer}
+button:disabled{opacity:.5;cursor:default}
+.hint{font-size:14px;color:var(--dim);margin:8px 0 0}
+.err{color:var(--pink)}
+.hp{position:absolute;left:-9999px}
+.done{border:1px solid var(--green);border-radius:14px;padding:22px;background:var(--panel)}
+.done h2{font:800 34px/1 var(--display);margin:0 0 10px;color:var(--green)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><a class="home" href="/">Townlapse</a></header>
+  <h1>Volunteer</h1>
+  <p class="lede">Townlapse is a free, open-source map of how towns change. It grows because people give it a little time. Tell us how you'd like to help, and we'll reach out with a first thing to do.</p>
+
+  <form id="f" novalidate>
+    <label>How would you like to help? <span>pick any</span></label>
+    <div class="roles" id="roles" role="group" aria-label="Ways to help">
+      <label><input type="checkbox" value="maintainer"><span class="k">Maintainer (code and site)</span></label>
+      <label><input type="checkbox" value="designer"><span class="k">Designer</span></label>
+      <label><input type="checkbox" value="researcher"><span class="k">Researcher</span></label>
+      <label><input type="checkbox" value="organizer"><span class="k">Town organizer</span></label>
+      <label><input type="checkbox" value="writer"><span class="k">Writer or editor</span></label>
+      <label><input type="checkbox" value="outreach"><span class="k">Outreach and social</span></label>
+      <label><input type="checkbox" value="developer"><span class="k">Developer (apps, MCP)</span></label>
+      <label><input type="checkbox" value="translator"><span class="k">Translator</span></label>
+      <label><input type="checkbox" value="other"><span class="k">Something else</span></label>
+    </div>
+    <div class="two">
+      <div><label for="name">Your name</label><input type="text" id="name" maxlength="60" autocomplete="name" required></div>
+      <div><label for="town">Your town <span>optional</span></label><input type="text" id="town" maxlength="60" placeholder="e.g. downtownpetaluma"></div>
+    </div>
+    <div class="two">
+      <div><label for="email">Email <span>never shown</span></label><input type="email" id="email" maxlength="120" autocomplete="email"></div>
+      <div><label for="x">or X handle</label><input type="text" id="x" maxlength="40" placeholder="@yourname" autocomplete="off"></div>
+    </div>
+    <label for="hours">Hours a month you might give <span>a guess is fine</span></label>
+    <input type="number" id="hours" min="0" max="40" value="2" style="max-width:140px">
+    <label for="note">Anything else? <span>optional</span></label>
+    <textarea id="note" maxlength="1000" placeholder="e.g. I'm a UX designer and know Petaluma well"></textarea>
+    <label class="hp" aria-hidden="true">Website <input name="website" id="website" tabindex="-1" autocomplete="off"></label>
+    <div style="margin-top:20px;display:flex;gap:12px;align-items:center"><button type="submit" id="go">Count me in</button><span id="msg" class="hint" style="margin:0" aria-live="polite"></span></div>
+    <p class="hint">We only use your contact details to reach you about Townlapse.</p>
+  </form>
+  <section id="ok" hidden></section>
+</div>
+<script>
+const API = "https://api.townlapse.org/api/tl";
+const $ = id => document.getElementById(id);
+const esc = t => String(t ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const opened = Date.now();
+const qs = new URLSearchParams(location.search);
+if (qs.get("town")) $("town").value = qs.get("town");
+(qs.get("role") || "").split(",").forEach(r => { const b = document.querySelector(`#roles input[value="${CSS.escape(r)}"]`); if (b) b.checked = true; });
+$("f").onsubmit = async e => {
+  e.preventDefault();
+  const roles = [...document.querySelectorAll("#roles input:checked")].map(b => b.value);
+  const say = (t, bad) => { $("msg").textContent = t; $("msg").className = "hint" + (bad ? " err" : ""); };
+  if (!roles.length) return say("Pick at least one way you'd like to help.", true);
+  if (!$("name").value.trim()) return say("Add your name.", true);
+  if (!$("email").value.trim() && !$("x").value.trim()) return say("Add an email or X handle so we can reach you.", true);
+  $("go").disabled = true; say("Sending…");
+  try {
+    const r = await fetch(`${API}/volunteers`, { method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ roles, name: $("name").value, email: $("email").value, x: $("x").value, town: $("town").value, hours: +$("hours").value, note: $("note").value, website: $("website").value, opened }) });
+    const d = await r.json();
+    if (!r.ok) throw new Error(d.error || "Something went wrong. Try again in a minute.");
+    $("f").hidden = true; $("ok").hidden = false;
+    $("ok").innerHTML = `<div class="done"><h2>Thank you, ${esc($("name").value.trim().split(" ")[0])}!</h2><p>${esc(d.message || "We'll be in touch soon.")}</p>
+      <p class="hint">While you wait: <a href="/start/">start a town</a>, or <a href="/contribute/">help research one</a> right now.</p></div>`;
+  } catch (err) { say(err.message, true); $("go").disabled = false; }
+};
+</script>
+<script src="/feedback.js" defer></script>
+</body>
+</html>
