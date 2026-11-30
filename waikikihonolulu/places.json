@@ -5195,6 +5195,36 @@
   ]
  },
  {
+  "name": "Nalu Health Bar & Cafe",
+  "address": "226 Lewers St",
+  "start": 2023,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Health-food cafe known for acai bowls, founded in Kailua, that held the grand opening of its first Waikiki location at Waikiki Beach Walk on April 28, 2023. It was the chain's fourth location.",
+  "lat": 21.2792772,
+  "lng": -157.8309822,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.honolulucoupon.com/post/april-2023-new-eateries-in-hawaii-celebrity-chef-vikram-garg-opens-umi-nalu-health-bar-cafe-now-in-waikiki-and-cha-chaan-teng-and-sushi-spots-trend/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.waikikibeachwalk.com/Press-Room/2022/Nalu-Health-Bar-Cafe-Coming-to-Waikiki-Beach-Walk.htm",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.waikikibeachwalk.com/Press-Room/2023/Waikiki-Beach-Walk-Welcomes-New-Stores-and-More.htm",
+    "kind": "Article"
+   },
+   {
+    "url": "https://startpage.mapquest.com/us/hawaii/nalu-health-bar-cafe-528679866",
+    "kind": "Listing"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
