@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Town and Country Palo Alto, 1950 to today</title>
-<meta name="description" content="Slide through time to see which shops, restaurants and theaters stood in Town and Country Palo Alto from 1950 to today.">
+<title>Town and Country Palo Alto, 1953 to today</title>
+<meta name="description" content="Slide through time to see which shops, restaurants and theaters stood in Town and Country Palo Alto from 1953 to today.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🗺️</text></svg>">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -132,7 +132,7 @@ textarea.field{resize:vertical;min-height:80px}
     <button id="play" aria-label="Play through the years">Play</button>
     <div class="scale">
       <canvas id="hist" aria-hidden="true"></canvas>
-      <input id="slider" type="range" min="1950" max="2026" step="1" value="1950" aria-label="Year">
+      <input id="slider" type="range" min="1953" max="2026" step="1" value="1953" aria-label="Year">
       <div class="ticks" id="ticks"></div>
     </div>
   </div>
@@ -205,7 +205,7 @@ textarea.field{resize:vertical;min-height:80px}
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/leaflet-rotate@0.6.2/dist/leaflet-rotate-src.js"></script>
 <script>
-const SITE = {"title": "Town and Country Palo Alto", "description": "Slide through time to see which shops, restaurants and theaters stood in Town and Country Palo Alto from 1950 to today.", "startYear": 1950, "geocodeSuffix": "Palo Alto, California", "area": {"polygon": [[37.436405, -122.162594], [37.436405, -122.155806], [37.441795, -122.155806], [37.441795, -122.162594]]}, "map": {"bearing": 47.8, "bottom": {"name": "El Camino Real", "point": [37.437473, -122.16054]}, "top": {"name": "", "point": [37.439622, -122.157555]}, "mainStreet": {"name": "Embarcadero Road", "point": [37.43772, -122.15855]}, "streetLabels": [["Alma Street", 37.43959, -122.15788], ["Galvez Street", 37.43696, -122.16091], ["Channing Avenue", 37.44114, -122.15824], ["High Street", 37.44111, -122.15868], ["Homer Avenue", 37.44146, -122.15992], ["West El Camino Real", 37.43665, -122.15921], ["Encina Avenue", 37.43936, -122.15995], ["Addison Avenue", 37.44074, -122.15661]]}, "imagery": {"_note": "Satellite/aerial tiles. Check the provider's terms for your use; swap in another XYZ tile URL if needed.", "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", "attribution": "Imagery &copy; Esri, Maxar, Earthstar Geographics", "maxNativeZoom": 19}, "api": {"url": "https://api.townlapse.org/api/dpa", "contact": false}, "github": {"repo": "unotdys/townlapse.org"}, "hub": {"name": "Townlapse", "url": "https://townlapse.org/", "slug": "townandcountrypaloalto"}, "streets": ["Embarcadero Road", "El Camino Real", "Alma Street", "Galvez Street", "Channing Avenue", "High Street", "Homer Avenue", "West El Camino Real", "Encina Avenue", "Addison Avenue", "Lincoln Avenue", "Ramona Street", "Emerson Street", "Urban Lane", "Wells Avenue"], "city": "Palo Alto", "region": "California", "country": "United States"};
+const SITE = {"title": "Town and Country Palo Alto", "description": "Slide through time to see which shops, restaurants and theaters stood in Town and Country Palo Alto from 1953 to today.", "startYear": 1953, "geocodeSuffix": "Palo Alto, California", "area": {"polygon": [[37.436405, -122.162594], [37.436405, -122.155806], [37.441795, -122.155806], [37.441795, -122.162594]]}, "map": {"bearing": 47.8, "bottom": {"name": "El Camino Real", "point": [37.437473, -122.16054]}, "top": {"name": "", "point": [37.439622, -122.157555]}, "mainStreet": {"name": "Embarcadero Road", "point": [37.43772, -122.15855]}, "streetLabels": [["Alma Street", 37.43959, -122.15788], ["Galvez Street", 37.43696, -122.16091], ["Channing Avenue", 37.44114, -122.15824], ["High Street", 37.44111, -122.15868], ["Homer Avenue", 37.44146, -122.15992], ["West El Camino Real", 37.43665, -122.15921], ["Encina Avenue", 37.43936, -122.15995], ["Addison Avenue", 37.44074, -122.15661]]}, "imagery": {"_note": "Satellite/aerial tiles. Check the provider's terms for your use; swap in another XYZ tile URL if needed.", "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", "attribution": "Imagery &copy; Esri, Maxar, Earthstar Geographics", "maxNativeZoom": 19}, "api": {"url": "https://api.townlapse.org/api/dpa", "contact": false}, "github": {"repo": "unotdys/townlapse.org"}, "hub": {"name": "Townlapse", "url": "https://townlapse.org/", "slug": "townandcountrypaloalto"}, "streets": ["Embarcadero Road", "El Camino Real", "Alma Street", "Galvez Street", "Channing Avenue", "High Street", "Homer Avenue", "West El Camino Real", "Encina Avenue", "Addison Avenue", "Lincoln Avenue", "Ramona Street", "Emerson Street", "Urban Lane", "Wells Avenue"], "city": "Palo Alto", "region": "California", "country": "United States"};
 const NOW = new Date().getFullYear();
 const START = SITE.startYear || 1900;
 const API = (SITE.api && SITE.api.url || "").replace(/\/$/,"");
