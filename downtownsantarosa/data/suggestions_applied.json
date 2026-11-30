@@ -219,6 +219,18 @@
      "https://www.sonomamag.com/popular-mexican-restaurant-la-fondita-coming-to-downtown-santa-rosa/"
     ]
    }
+  },
+  {
+   "target": "The Gentlemen's Parlor",
+   "target_address": "601B Mendocino Ave",
+   "fields": {
+    "start": 2015,
+    "approx": true,
+    "links": [
+     "https://www.fresha.com/lp/en/tt/beard-trims/in/us-santa-rosa/historic-railroad-square",
+     "https://www.yelp.com/biz/the-gentlemens-parlor-santa-rosa-2?hrid=xV-HQTD6yQvaYc8CHrqD6w&osq=Hair+Cuts"
+    ]
+   }
   }
  ]
 }

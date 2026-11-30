@@ -749,15 +749,24 @@
  {
   "name": "The Gentlemen's Parlor",
   "address": "601B Mendocino Ave",
-  "start": 2026,
+  "start": 2015,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (hairdresser). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4447562,
-  "lng": -122.7173396
+  "lng": -122.7173396,
+  "links": [
+   {
+    "url": "https://www.fresha.com/lp/en/tt/beard-trims/in/us-santa-rosa/historic-railroad-square",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.yelp.com/biz/the-gentlemens-parlor-santa-rosa-2?hrid=xV-HQTD6yQvaYc8CHrqD6w&osq=Hair+Cuts",
+    "kind": "Listing"
+   }
+  ]
  },
  {
   "name": "A Touch of Class Bridal & The Tuxedo Gallery",
