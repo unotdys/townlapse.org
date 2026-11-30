@@ -2416,6 +2416,20 @@
     "https://www.paloaltoonline.com/blogs/2021/05/25/craft-cocktails-without-pretension-bar-zola-says-they-have-the-recipe/",
     "https://www.zolapaloalto.com/"
    ]
+  },
+  {
+   "name": "el PRADO Hotel",
+   "address": "520 Cowper St",
+   "note": "The Garden Court Hotel at 520 Cowper St was rebranded and reopened as el PRADO Hotel in October 2021 after a renovation. It remains in operation as a boutique hotel.",
+   "start": 2021,
+   "end": null,
+   "category": "hotel",
+   "approx": true,
+   "links": [
+    "https://paloalto.org/where-to-stay/el-prado/",
+    "https://www.hotel-online.com/news/el-prado-hotel-opens-in-downtown-palo-alto-california/",
+    "https://www.paloaltoonline.com/news/2021/03/12/end-of-an-era-garden-court-hotel-now-el-prado-hotel-2/"
+   ]
   }
  ],
  "corrections": [
