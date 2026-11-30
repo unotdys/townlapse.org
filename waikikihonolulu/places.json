@@ -5103,6 +5103,24 @@
   ]
  },
  {
+  "name": "Ohana Tattoo Company",
+  "address": "339 Saratoga Road",
+  "start": 2024,
+  "end": null,
+  "category": "services",
+  "approx": true,
+  "note": "Veteran-owned tattoo and piercing studio opened at 339 Saratoga Road in Waikiki in 2024.",
+  "lat": 21.2813035,
+  "lng": -157.8312563,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://markets.financialcontent.com/pentictonherald/article/abnewswire-2025-12-26-ohana-tattoo-company-brings-professional-piercings-waikiki-and-body-art-services-to-honolulus-growing-creative-scene",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
