@@ -3135,6 +3135,23 @@
     "https://www.staradvertiser.com/2017/10/17/hawaii-news/herringbone-restaurant-reopens-after-illnesses-led-to-closure/",
     "https://www.travelweekly.com/Hawaii-Travel/Herringbone-set-to-open-in-Waikiki"
    ]
+  },
+  {
+   "name": "Tony Roma's",
+   "address": "1972 Kalakaua Ave",
+   "note": "The first Tony Roma's in Hawaii, a ribs and steak restaurant that opened on Kalakaua Avenue in 1980. It closed in October 2020 as the chain's last Hawaii location.",
+   "start": 1980,
+   "end": 2020,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://dining.staradvertiser.com/2012/05/digest/tony-romas/",
+    "https://dining.staradvertiser.com/?p=4640",
+    "https://locations.dennys.com/hi/honolulu/9682-breakfast",
+    "https://my.trip.com/restaurant/united-states/honolulu/detail/tony-romas-17676736/",
+    "https://staradvertiser.com/2020/10/26/breaking-news/tony-romas-last-hawaii-location-is-closing",
+    "https://www.facebook.com/waikikibeachstays/posts/pfbid023mExbFjSXAsK6J1VSGoZbEWmGRbXzgfoKMrody47A9JNQRDYrFpZkvvU5t77aUoTl"
+   ]
   }
  ],
  "corrections": [

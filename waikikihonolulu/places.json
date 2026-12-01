@@ -5696,6 +5696,40 @@
   ]
  },
  {
+  "name": "Tony Roma's",
+  "address": "1972 Kalakaua Ave",
+  "start": 1980,
+  "end": 2020,
+  "category": "food",
+  "approx": false,
+  "note": "The first Tony Roma's in Hawaii, a ribs and steak restaurant that opened on Kalakaua Avenue in 1980. It closed in October 2020 as the chain's last Hawaii location.",
+  "lat": 21.2854718,
+  "lng": -157.8326025,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://dining.staradvertiser.com/2012/05/digest/tony-romas/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://dining.staradvertiser.com/?p=4640",
+    "kind": "Article"
+   },
+   {
+    "url": "https://locations.dennys.com/hi/honolulu/9682-breakfast",
+    "kind": "Article"
+   },
+   {
+    "url": "https://my.trip.com/restaurant/united-states/honolulu/detail/tony-romas-17676736/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://staradvertiser.com/2020/10/26/breaking-news/tony-romas-last-hawaii-location-is-closing",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
