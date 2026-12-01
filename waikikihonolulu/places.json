@@ -5662,6 +5662,40 @@
   ]
  },
  {
+  "name": "Herringbone Waikiki",
+  "address": "2330 Kalakaua Ave",
+  "start": 2017,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Seafood restaurant from chef Brian Malarkey and Hakkasan Group on the third-floor Grand Lanai of International Market Place, opened August 2, 2017. It closed during the COVID-19 pandemic and reopened in November 2021 under the Aoki Group.",
+  "lat": 21.2783385,
+  "lng": -157.8260782,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.hawaiimomblog.com/2021/11/herringbone-waikiki-reopens-wednesday.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.honolulumagazine.com/?p=533491",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.honolulumagazine.com/Newcomers-Guide/Dining/page/12/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.staradvertiser.com/2017/10/17/hawaii-news/herringbone-restaurant-reopens-after-illnesses-led-to-closure/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.travelweekly.com/Hawaii-Travel/Herringbone-set-to-open-in-Waikiki",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
