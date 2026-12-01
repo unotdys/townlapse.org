@@ -5545,6 +5545,36 @@
   ]
  },
  {
+  "name": "Wicked Maine Lobster",
+  "address": "2201 Kalakaua Ave",
+  "start": 2021,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "A lobster roll shop from a Southern California chain that started as a farmers market vendor. It opened its first Hawaii location in the Pā'ina Lānai food court on Level 2 of Royal Hawaiian Center, reportedly in November 2021.",
+  "lat": 21.2783485,
+  "lng": -157.8286924,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.hawaiimomblog.com/2022/04/wicked-maine-lobster.html?m=1",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.honolulucoupon.com/post/tis-the-sea-son-for-lobster-rolls/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.honolulumagazine.com/?p=535659",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.royalhawaiiancenter.com/press-releases/wicked-maine-lobster-opens-first-hawaii-location-at-royal-hawaiian-center",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
