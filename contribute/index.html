@@ -54,6 +54,7 @@ ul.people li b{color:var(--yellow);margin-left:6px;font-weight:600}
 .aibox ol{margin:8px 0 0;padding-left:20px;display:grid;gap:10px}
 .aibox textarea{margin:8px 0;min-height:90px;background:var(--bg)}
 @media (max-width:600px){.grid2{grid-template-columns:1fr}}
+.townpick{list-style:none;padding:0;margin:12px 0;columns:2;column-gap:24px}.townpick li{margin:0 0 8px;break-inside:avoid}.townpick .muted{opacity:.65;font-size:.9em}@media(max-width:520px){.townpick{columns:1}}
 </style>
 </head>
 <body>
@@ -115,10 +116,18 @@ let town = null, task = null, submitted = 0;
 const CATS = [["food","Food & drink"],["retail","Shop"],["services","Services"],["entertainment","Theater or venue"],["hotel","Hotel"],["fitness","Fitness"],["civic","Civic (post office, fire, library)"],["worship","Place of worship"],["community","Club, lodge or museum"],["landmark","Landmark"]];
 
 (async function init() {
+  let towns = [];
   try {
     const reg = await (await fetch("/towns.json", { cache: "no-cache" })).json();
-    town = (reg.towns || []).find(t => t.slug === slug);
+    towns = reg.towns || []; town = towns.find(t => t.slug === slug);
   } catch {}
+  if (!town && !slug && towns.length) {   // no town picked: list the towns to choose from
+    document.title = "Help research a town · Townlapse";
+    $("title").textContent = "Help research a town"; $("getTask").hidden = true;
+    $("lede").textContent = "Pick a town, take a small assignment, look it up online and add what you find. Every entry is checked against its sources before it goes on the map. No account needed.";
+    $("lede").insertAdjacentHTML("afterend", '<ul class="townpick">' + towns.map(t => `<li><a href="?town=${encodeURIComponent(t.slug)}">${esc(t.name)}</a>${t.region ? ` <span class="muted">${esc(t.city && t.city !== t.name ? t.city + ", " : "")}${esc(t.region)}</span>` : ""}</li>`).join("") + '</ul><p>Don\u2019t see your town? <a href="/start/">Start it</a>.</p>');
+    return;
+  }
   if (!town) { $("title").textContent = "Town not found"; $("lede").innerHTML = 'That town isn\u2019t on Townlapse yet. <a href="/start/">Start it</a> or <a href="/">see all towns</a>.'; $("getTask").hidden = true; return; }
   document.title = `Help research ${town.name} · Townlapse`;
   $("title").textContent = `Help research ${town.name}`; $("mapLink").href = town.url;
