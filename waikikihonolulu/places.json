@@ -5575,6 +5575,24 @@
   ]
  },
  {
+  "name": "Poke Fix",
+  "address": "334 Seaside Ave",
+  "start": 2021,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Small local-style poke counter opened in late 2021 by owner Scott Akashi, serving small-batch poke bowls.",
+  "lat": 21.2796322,
+  "lng": -157.8280245,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.honolulumagazine.com/youll-find-legit-local-style-poke-bowls-at-this-waikiki-hidden-gem/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
@@ -6648,28 +6666,6 @@
   "note": "Open today (travel agency). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 21.2792522,
   "lng": -157.8278383
- },
- {
-  "name": "Kai Poke",
-  "address": "333 Seaside Ave",
-  "start": 2023,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "source": "osm",
-  "note": "Build-your-own poke shop on Seaside Avenue, near Ross Dress for Less. It opened in April 2023.",
-  "lat": 21.2795754,
-  "lng": -157.8275102,
-  "links": [
-   {
-    "url": "https://www.honolulumagazine.com/oahus-newest-poke-shops/",
-    "kind": "Article"
-   },
-   {
-    "url": "https://startpage.mapquest.com/us/hawaii/kai-poke-waikiki-529645354",
-    "kind": "Listing"
-   }
-  ]
  },
  {
   "name": "Affordable Tours",
