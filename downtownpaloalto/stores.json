@@ -3502,6 +3502,32 @@
   ]
  },
  {
+  "name": "Henry's",
+  "address": "482 University Ave",
+  "start": 1971,
+  "end": 1995,
+  "category": "food",
+  "approx": true,
+  "note": "Bar and restaurant in the lobby of the former Hotel President, remembered as the place that served Palo Alto's first legal drink in 1971. It closed in 1995 and Pluto's later took over the space.",
+  "lat": 37.4480275,
+  "lng": -122.1593591,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://chappiearchives.org/lib/exe/fetch.php/pdf%3Av083n1.pdf#page=11",
+    "kind": "Article"
+   },
+   {
+    "url": "https://stanfordmag.org/contents/our-town",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sfgate.com/news/article/Palo-Alto-s-Downtown-Loses-Landmark-A-Homey-Bar-3024640.php",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Festival Cinema",
   "address": "475 Hamilton Ave",
   "start": 1972,
@@ -8155,9 +8181,9 @@
   "name": "The Redwood by Chef Julien",
   "address": "450 Bryant St",
   "start": 2022,
-  "end": 2022,
+  "end": 2026,
   "category": "food",
-  "approx": true,
+  "approx": false,
   "source": "news",
   "lat": 37.4461771,
   "lng": -122.1624215,
@@ -8167,7 +8193,7 @@
     "kind": "Article"
    }
   ],
-  "note": "French cafe. Palo Alto Online's Peninsula Foodist reported it opening in 2022. Later status unknown."
+  "note": "French cafe. Palo Alto Online's Peninsula Foodist reported it opening in 2022."
  },
  {
   "name": "Lima Ruby",
@@ -8570,14 +8596,14 @@
  },
  {
   "name": "La Comida",
-  "address": "429 Bryant St",
+  "address": "450 Bryant St",
   "start": 2026,
   "end": 2026,
   "category": "food",
   "approx": false,
   "source": "news",
-  "lat": 37.4465596,
-  "lng": -122.162491,
+  "lat": 37.4461771,
+  "lng": -122.1624215,
   "links": [
    {
     "url": "https://www.paloaltoonline.com/palo-alto/2026/08/26/avenidas-and-la-comida-to-host-foodie-fundraiser-to-support-older-adults/",

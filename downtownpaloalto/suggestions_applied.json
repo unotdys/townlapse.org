@@ -2630,6 +2630,20 @@
    "links": [
     "https://www.pastheritage.org/inv/invU/415Univ.html"
    ]
+  },
+  {
+   "name": "Henry's",
+   "address": "482 University Ave",
+   "note": "Bar and restaurant in the lobby of the former Hotel President, remembered as the place that served Palo Alto's first legal drink in 1971. It closed in 1995 and Pluto's later took over the space.",
+   "start": 1971,
+   "end": 1995,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://chappiearchives.org/lib/exe/fetch.php/pdf%3Av083n1.pdf#page=11",
+    "https://stanfordmag.org/contents/our-town",
+    "https://www.sfgate.com/news/article/Palo-Alto-s-Downtown-Loses-Landmark-A-Homey-Bar-3024640.php"
+   ]
   }
  ],
  "corrections": [
