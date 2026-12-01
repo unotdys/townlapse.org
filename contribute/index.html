@@ -116,11 +116,12 @@ let town = null, task = null, submitted = 0;
 const CATS = [["food","Food & drink"],["retail","Shop"],["services","Services"],["entertainment","Theater or venue"],["hotel","Hotel"],["fitness","Fitness"],["civic","Civic (post office, fire, library)"],["worship","Place of worship"],["community","Club, lodge or museum"],["landmark","Landmark"]];
 
 (async function init() {
-  let towns = [];
+  let towns = [], regOk = false;
   try {
     const reg = await (await fetch("/towns.json", { cache: "no-cache" })).json();
-    towns = reg.towns || []; town = towns.find(t => t.slug === slug);
+    towns = reg.towns || []; town = towns.find(t => t.slug === slug); regOk = true;
   } catch {}
+  if (!regOk) { $("title").textContent = "Couldn\u2019t load the towns"; $("lede").innerHTML = 'Something went wrong loading the town list. <a href="">Try again</a>.'; $("getTask").hidden = true; return; }
   if (!town && !slug && towns.length) {   // no town picked: list the towns to choose from
     document.title = "Help research a town · Townlapse";
     $("title").textContent = "Help research a town"; $("getTask").hidden = true;
