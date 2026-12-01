@@ -5463,6 +5463,32 @@
   ]
  },
  {
+  "name": "Kealopiko",
+  "address": "3127 B Monsarrat Ave",
+  "start": 2021,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "Boutique for the Molokaʻi-founded aloha wear brand Kealopiko (started 2006), in a yellow house on Monsarrat Avenue. It moved here around the early 2020s after an earlier Oʻahu shop at Ward Village.",
+  "lat": 21.269962,
+  "lng": -157.8214623,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://wanderlog.com/place/details/4005218/kealopiko",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.honolulumagazine.com/?p=531879",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.honolulumagazine.com/category/local-businesses/page/7/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
