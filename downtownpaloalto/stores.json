@@ -1726,7 +1726,7 @@
  {
   "name": "Gong Cha",
   "address": "439 Waverley St",
-  "start": 2017,
+  "start": 2015,
   "end": 2024,
   "category": "food",
   "approx": true,
@@ -1735,6 +1735,10 @@
   "lat": 37.4477131,
   "lng": -122.1607332,
   "links": [
+   {
+    "url": "https://www.paloaltoonline.com/peninsula-foodist/2015/01/06/another-milk-tea-chain-setting-up-shop-in-palo-alto/",
+    "kind": "Article"
+   },
    {
     "url": "https://wanderlog.com/place/details/3807655/gong-cha",
     "kind": "Article"
@@ -2227,6 +2231,28 @@
   "links": [
    {
     "url": "https://www.paloaltoonline.com/morgue/news/1995_Jul_26.PLUMBING.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
+  "name": "Joe Rehm Service",
+  "address": "799 Alma St",
+  "start": 1942,
+  "end": 1973,
+  "category": "services",
+  "approx": true,
+  "source": "directory",
+  "note": "Mobil gas station in the 1929 Violet Ray filling station at Alma and Homer, listed in city directories from 1942 to 1963. The Historic American Buildings Survey (which spells the dealer's name Reems) says he rented it for about 27 years, until the station closed and its pumps were removed in 1973.",
+  "lat": 37.4413733,
+  "lng": -122.1603051,
+  "links": [
+   {
+    "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/ca/ca0900/ca0957/data/ca0957data.pdf",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.loc.gov/item/ca0957/",
     "kind": "Article"
    }
   ]
@@ -7434,24 +7460,6 @@
   "note": "Coffee shop. Palo Alto Online's Peninsula Foodist reported it opening in 2015. Later status unknown."
  },
  {
-  "name": "Gong Cha",
-  "address": "429 Waverley St",
-  "start": 2015,
-  "end": 2015,
-  "category": "food",
-  "approx": true,
-  "source": "news",
-  "lat": 37.4476333,
-  "lng": -122.1610727,
-  "links": [
-   {
-    "url": "https://www.paloaltoonline.com/peninsula-foodist/2015/01/06/another-milk-tea-chain-setting-up-shop-in-palo-alto/",
-    "kind": "Article"
-   }
-  ],
-  "note": "Milk tea shop. Palo Alto Online's Peninsula Foodist reported it opening in 2015. Later status unknown."
- },
- {
   "name": "B+B",
   "address": "420 Ramona St",
   "start": 2015,
@@ -8029,9 +8037,9 @@
   "name": "The Redwood by Chef Julien",
   "address": "450 Bryant St",
   "start": 2022,
-  "end": 2022,
+  "end": 2026,
   "category": "food",
-  "approx": true,
+  "approx": false,
   "source": "news",
   "lat": 37.4461771,
   "lng": -122.1624215,
@@ -8041,7 +8049,7 @@
     "kind": "Article"
    }
   ],
-  "note": "French cafe. Palo Alto Online's Peninsula Foodist reported it opening in 2022. Later status unknown."
+  "note": "French cafe. Palo Alto Online's Peninsula Foodist reported it opening in 2022."
  },
  {
   "name": "Lima Ruby",
@@ -8444,14 +8452,14 @@
  },
  {
   "name": "La Comida",
-  "address": "429 Bryant St",
+  "address": "450 Bryant St",
   "start": 2026,
   "end": 2026,
   "category": "food",
   "approx": false,
   "source": "news",
-  "lat": 37.4465596,
-  "lng": -122.162491,
+  "lat": 37.4461771,
+  "lng": -122.1624215,
   "links": [
    {
     "url": "https://www.paloaltoonline.com/palo-alto/2026/08/26/avenidas-and-la-comida-to-host-foodie-fundraiser-to-support-older-adults/",
@@ -22912,18 +22920,6 @@
   "note": "Oriental rug shop. Listed in Palo Alto city directories and phone books (1942\u20131961); actual years open may be longer.",
   "lat": 37.4440578,
   "lng": -122.1647658
- },
- {
-  "name": "Joe Rehm Service",
-  "address": "799 Alma St",
-  "start": 1942,
-  "end": 1963,
-  "category": "services",
-  "approx": true,
-  "source": "directory",
-  "note": "Gas station. Listed in Palo Alto city directories and phone books (1942\u20131963); actual years open may be longer.",
-  "lat": 37.4413733,
-  "lng": -122.1603051
  },
  {
   "name": "Angeline Shoppe",

@@ -3984,6 +3984,19 @@
      "https://www.paloaltoonline.com/wp-content/uploads/2025/05/2025_05_30.paw_.section1.pdf"
     ]
    }
+  },
+  {
+   "target": "Joe Rehm Service",
+   "target_address": "799 Alma St",
+   "fields": {
+    "note": "Mobil gas station in the 1929 Violet Ray filling station at Alma and Homer, listed in city directories from 1942 to 1963. The Historic American Buildings Survey (which spells the dealer's name Reems) says he rented it for about 27 years, until the station closed and its pumps were removed in 1973.",
+    "end": 1973,
+    "approx": true,
+    "links": [
+     "https://tile.loc.gov/storage-services/master/pnp/habshaer/ca/ca0900/ca0957/data/ca0957data.pdf",
+     "https://www.loc.gov/item/ca0957/"
+    ]
+   }
   }
  ]
 }
