@@ -5730,6 +5730,44 @@
   ]
  },
  {
+  "name": "Centennial Park Waikiki",
+  "address": "425 Royal Hawaiian Ave",
+  "start": 2021,
+  "end": null,
+  "category": "community",
+  "approx": false,
+  "note": "City park built on what was described as the last undeveloped lot in Waikiki, created with volunteer work led by the Rotary Club of Honolulu to mark its 100th anniversary. It opened to the public on February 1, 2021, and closed temporarily in mid-2026 for fencing renovation.",
+  "lat": 21.2813321,
+  "lng": -157.8271167,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www4.honolulu.gov/docushare/dsweb/Get/Document-277091/RES20-232.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.honolulu.gov/dpr/city-news/centennial-park-waikiki/",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.hawaiimagazine.com/the-last-undeveloped-lot-in-waikiki-is-now-a-public-park/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hawaiinewsnow.com/2021/02/02/incredible-transformation-volunteers-make-long-awaited-waikiki-park-reality/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hawaiinewsnow.com/2026/07/28/fencing-renovation-project-begins-centennial-park-waikiki/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.staradvertiser.com/2020/12/15/breaking-news/city-holds-blessing-for-centennial-park-in-waikiki-ahead-of-opening-next-year/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
