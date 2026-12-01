@@ -2515,6 +2515,19 @@
     "https://www.cityofpaloalto.org/files/assets/public/v/1/agendas-minutes-reports/agendas-minutes/historic-resources-board/2024/hrb-7.11-431-433-kipling.pdf",
     "https://www.cityofpaloalto.org/files/assets/public/v/1/agendas-minutes-reports/agendas-minutes/historic-resources-board/2024/hrb-7.11-431-433-kipling.pdf#page=48"
    ]
+  },
+  {
+   "name": "Hileman Auto Repair",
+   "address": "799 Alma St",
+   "note": "Auto repair shop run by the Hileman family in the repair buildings of the 1929 Spanish Colonial Revival gas station on Alma St, which they leased around 1940 and bought in 1945. The family was still running it when the Historic American Buildings Survey recorded the site in the late 1970s.",
+   "start": 1940,
+   "end": 1979,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://loc.gov/pictures/item/ca0957/",
+    "https://tile.loc.gov/storage-services/master/pnp/habshaer/ca/ca0900/ca0957/data/ca0957data.pdf"
+   ]
   }
  ],
  "corrections": [
