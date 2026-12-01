@@ -12504,15 +12504,28 @@
  {
   "name": "Allegrini Deli & Market",
   "address": "403 Kaiolu St",
-  "start": 2026,
+  "start": 2025,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (deli). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Italian deli and market from Allegrini Mozzarella at Kaiolu Street and Kalakaua Avenue. It opened in December 2025 as the company's second Waikiki location.",
   "lat": 21.2820309,
-  "lng": -157.8288953
+  "lng": -157.8288953,
+  "links": [
+   {
+    "url": "https://order.online/business/-14115353?pickup=true&redirected=true",
+    "kind": "Article"
+   },
+   {
+    "url": "https://waikikibeachstays.com/about-waikiki/waikiki-news/waikiki-december-2025-whats-new/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.yelp.com/biz/allegrini-deli-restaurant-honolulu-2",
+    "kind": "Listing"
+   }
+  ]
  },
  {
   "name": "Fendi",

@@ -5857,6 +5857,20 @@
      "https://www.historichotels.org/us/hotels-resorts/moana-surfrider-a-westin-resort-and-spa/history"
     ]
    }
+  },
+  {
+   "target": "Allegrini Deli & Market",
+   "target_address": "403 Kaiolu St",
+   "fields": {
+    "note": "Italian deli and market from Allegrini Mozzarella at Kaiolu Street and Kalakaua Avenue. It opened in December 2025 as the company's second Waikiki location.",
+    "start": 2025,
+    "approx": true,
+    "links": [
+     "https://order.online/business/-14115353?pickup=true&redirected=true",
+     "https://waikikibeachstays.com/about-waikiki/waikiki-news/waikiki-december-2025-whats-new/",
+     "https://www.yelp.com/biz/allegrini-deli-restaurant-honolulu-2"
+    ]
+   }
   }
  ]
 }
