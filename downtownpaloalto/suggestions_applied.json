@@ -3969,6 +3969,21 @@
      "https://www.sephora.com/happening/stores/downtown-palo-alto"
     ]
    }
+  },
+  {
+   "target": "Tomo Tea House",
+   "target_address": "121 Lytton Ave",
+   "fields": {
+    "note": "Boba and tea shop that also sold mochi donuts, open at 121 Lytton Ave by spring 2025. It had closed by early 2026, when the Rikyu matcha cafe took over the space.",
+    "start": 2025,
+    "approx": true,
+    "links": [
+     "https://startpage.mapquest.com/us/california/tomo-tea-house-532350867",
+     "https://www.almanacnews.com/wp-content/uploads/2026/04/2026_04_24.alm_.section1.pdf",
+     "https://www.paloaltoonline.com/palo-alto/2026/02/09/team-behind-los-altos-omakase-restaurant-to-debut-matcha-cafe-in-downtown-palo-alto/",
+     "https://www.paloaltoonline.com/wp-content/uploads/2025/05/2025_05_30.paw_.section1.pdf"
+    ]
+   }
   }
  ]
 }

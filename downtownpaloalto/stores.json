@@ -1874,6 +1874,36 @@
   ]
  },
  {
+  "name": "Tomo Tea House",
+  "address": "121 Lytton Ave",
+  "start": 2025,
+  "end": 2026,
+  "category": "food",
+  "approx": true,
+  "source": "osm",
+  "note": "Boba and tea shop that also sold mochi donuts, open at 121 Lytton Ave by spring 2025. It had closed by early 2026, when the Rikyu matcha cafe took over the space.",
+  "lat": 37.4446139,
+  "lng": -122.1651713,
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/wp-content/uploads/2025/05/2025_05_30.paw_.section1.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/palo-alto/2026/02/09/team-behind-los-altos-omakase-restaurant-to-debut-matcha-cafe-in-downtown-palo-alto/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.almanacnews.com/wp-content/uploads/2026/04/2026_04_24.alm_.section1.pdf",
+    "kind": "Article"
+   },
+   {
+    "url": "https://startpage.mapquest.com/us/california/tomo-tea-house-532350867",
+    "kind": "Listing"
+   }
+  ]
+ },
+ {
   "name": "Mills the Florist",
   "address": "235 University Ave",
   "lat": 37.4452988,
@@ -7999,9 +8029,9 @@
   "name": "The Redwood by Chef Julien",
   "address": "450 Bryant St",
   "start": 2022,
-  "end": 2026,
+  "end": 2022,
   "category": "food",
-  "approx": false,
+  "approx": true,
   "source": "news",
   "lat": 37.4461771,
   "lng": -122.1624215,
@@ -8011,7 +8041,7 @@
     "kind": "Article"
    }
   ],
-  "note": "French cafe. Palo Alto Online's Peninsula Foodist reported it opening in 2022."
+  "note": "French cafe. Palo Alto Online's Peninsula Foodist reported it opening in 2022. Later status unknown."
  },
  {
   "name": "Lima Ruby",
@@ -8414,14 +8444,14 @@
  },
  {
   "name": "La Comida",
-  "address": "450 Bryant St",
+  "address": "429 Bryant St",
   "start": 2026,
   "end": 2026,
   "category": "food",
   "approx": false,
   "source": "news",
-  "lat": 37.4461771,
-  "lng": -122.1624215,
+  "lat": 37.4465596,
+  "lng": -122.162491,
   "links": [
    {
     "url": "https://www.paloaltoonline.com/palo-alto/2026/08/26/avenidas-and-la-comida-to-host-foodie-fundraiser-to-support-older-adults/",
@@ -10807,6 +10837,24 @@
   "lng": -122.1623028
  },
  {
+  "name": "Joe & The Juice",
+  "address": "240 Hamilton Ave",
+  "start": 2018,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "source": "osm",
+  "note": "Open today (cafe). Listed in OpenStreetMap; first mapped in 2019, which is roughly when it opened. Palo Alto Online's Peninsula Foodist reported it opening in 2018.",
+  "lat": 37.4443528,
+  "lng": -122.1609464,
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/peninsula-foodist/2017/08/03/joe-the-juice-is-headed-to-palo-alto/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Salt & Straw",
   "address": "250 University Ave",
   "start": 2018,
@@ -10865,24 +10913,6 @@
   "note": "Open today (bank). Listed in OpenStreetMap; first mapped in 2018, which is roughly when it opened.",
   "lat": 37.4487526,
   "lng": -122.1601494
- },
- {
-  "name": "Joe & The Juice",
-  "address": "508 University Ave",
-  "start": 2018,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "source": "osm",
-  "note": "Open today (cafe). Listed in OpenStreetMap; first mapped in 2019, which is roughly when it opened. Palo Alto Online's Peninsula Foodist reported it opening in 2018.",
-  "lat": 37.4484574,
-  "lng": -122.1588997,
-  "links": [
-   {
-    "url": "https://www.paloaltoonline.com/peninsula-foodist/2017/08/03/joe-the-juice-is-headed-to-palo-alto/",
-    "kind": "Article"
-   }
-  ]
  },
  {
   "name": "Mangosteen",
@@ -11012,15 +11042,15 @@
  },
  {
   "name": "Joe & The Juice",
-  "address": "240 Hamilton Ave",
+  "address": "508 University Ave",
   "start": 2019,
   "end": null,
   "category": "food",
   "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; first mapped in 2019, which is roughly when it opened.",
-  "lat": 37.4443528,
-  "lng": -122.1609464
+  "lat": 37.4484574,
+  "lng": -122.1588997
  },
  {
   "name": "Salvaje",
@@ -11616,25 +11646,6 @@
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 37.4488932,
   "lng": -122.1590761
- },
- {
-  "name": "Tomo Tea House",
-  "address": "121 Lytton Ave",
-  "start": 2026,
-  "end": 2026,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet. Palo Alto Online's Peninsula Foodist reported it closing in 2026.",
-  "lat": 37.4446139,
-  "lng": -122.1651713,
-  "links": [
-   {
-    "url": "https://www.paloaltoonline.com/palo-alto/2026/02/09/team-behind-los-altos-omakase-restaurant-to-debut-matcha-cafe-in-downtown-palo-alto/",
-    "kind": "Article"
-   }
-  ]
  },
  {
   "name": "Palo Alto Laser & Skin Care",
