@@ -2587,6 +2587,23 @@
     "https://www.cityofpaloalto.org/files/assets/public/v/1/planning-amp-development-services/new-development-projects/450-bryant/450-bryant-hre_-arg-14-april-2016-opt.pdf",
     "https://www.cityofpaloalto.org/files/assets/public/v/1/planning-amp-development-services/new-development-projects/450-bryant/450-bryant-hre_-arg-14-april-2016-opt.pdf#page=18"
    ]
+  },
+  {
+   "name": "Mrs. Fields' Chocolate Chippery",
+   "address": "340 University Ave",
+   "note": "Debbi Fields opened her first cookie shop, later known as Mrs. Fields Cookies, at Liddicoat's Market in August 1977. The closing year is unknown; the Liddicoat's food arcade shut in 1995.",
+   "start": 1977,
+   "end": 1995,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://company-histories.com/Mrs-Fields-Original-Cookies-Inc-Company-History.html",
+    "https://en.wikipedia.org/wiki/Mrs._Fields",
+    "https://pcad.lib.washington.edu/building/25742",
+    "https://www.cityofpaloalto.org/files/assets/public/v/1/agendas-minutes-reports/agendas-minutes/architectural-review-board/archive-table-layout-2011-and-newer/2011/340-university.pdf#page=23",
+    "https://www.mrsfields.com/pages/about",
+    "https://www.sfgate.com/news/article/Downtown-Palo-Alto-s-Last-Cheap-Meal-3037119.php"
+   ]
   }
  ],
  "corrections": [
