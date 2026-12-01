@@ -240,6 +240,47 @@
   "note": "Tuxedo and formal wear shop, a few doors from its 1959\u20131963 location at 158 University Ave. It closed in February 2015 when the Selix chain went bankrupt and shut all six stores; when it moved here is unknown."
  },
  {
+  "name": "Coupa Cafe",
+  "address": "111 Lytton Ave",
+  "start": 2016,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "source": "news",
+  "lat": 37.4445426,
+  "lng": -122.1652665,
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/peninsula-foodist/2016/01/26/now-open-second-coupa-cafe-in-palo-alto/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://joe.coffee/locations/ca/palo-alto/coupa-cafe-lytton-palo-alto-6a719d2f-fcf6-4422-adc4-d95a67ab5468/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://n2v.paloaltoonline.com/blogs/p/2016/01/26/now-open-second-coupa-cafe-in-palo-alto",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.coupacafe.com/Locations/palo-alto-lytton",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/news/print/2016/03/03/celebrate-with-coupa",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.yelp.com/biz/coupa-caf%C3%A9-lytton-palo-alto",
+    "kind": "Listing"
+   }
+  ],
+  "note": "Venezuelan-style cafe in the Lytton Gateway building across from the downtown Caltrain station, opened in late January 2016 as Coupa's second downtown Palo Alto location. The family's original cafe opened on Ramona Street in 2004.",
+  "merged_from": [
+   "Coupa Caf\u00e9"
+  ]
+ },
+ {
   "name": "Ike's Love & Sandwiches",
   "address": "401 Lytton Ave",
   "start": 2018,
@@ -1726,7 +1767,7 @@
  {
   "name": "Gong Cha",
   "address": "439 Waverley St",
-  "start": 2015,
+  "start": 2017,
   "end": 2024,
   "category": "food",
   "approx": true,
@@ -1735,10 +1776,6 @@
   "lat": 37.4477131,
   "lng": -122.1607332,
   "links": [
-   {
-    "url": "https://www.paloaltoonline.com/peninsula-foodist/2015/01/06/another-milk-tea-chain-setting-up-shop-in-palo-alto/",
-    "kind": "Article"
-   },
    {
     "url": "https://wanderlog.com/place/details/3807655/gong-cha",
     "kind": "Article"
@@ -2850,6 +2887,40 @@
    },
    {
     "url": "https://www.paloaltoonline.com/square/2011/12/14/palo-alto-eyes-major-changes-to-cogswell-plaza",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
+  "name": "Cardinal Drive-in Cleaners",
+  "address": "203 Forest Ave",
+  "start": 1958,
+  "end": 2000,
+  "category": "services",
+  "approx": true,
+  "note": "Family-run dry cleaner, founded in 1943 on Ramona St, that moved to a new drive-through building here in 1958 when the Civic Center project displaced it. It closed in 2000 when the family retired, and a bank took over the space.",
+  "lat": 37.4433408,
+  "lng": -122.1603479,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.cityofpaloalto.org/files/assets/public/agendas-minutes-reports/agendas-minutes/architectural-review-board/archive-table-layout-2011-and-newer/2015/id-5775.pdf#page=24",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.paloalto.gov/files/assets/public/v/1/agendas-minutes-reports/agendas-minutes/historic-resources-board/archive-table-layout-2014-and-newer/2015/memo-47492.pdf",
+    "kind": "History"
+   },
+   {
+    "url": "https://doczz.net/doc/679728/inquiry",
+    "kind": "Article"
+   },
+   {
+    "url": "https://findplume.com/counties/santa-clara/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/morgue/news/2000_Aug_30.CARDINAL.html",
     "kind": "Article"
    }
   ]
@@ -7013,24 +7084,6 @@
   "note": "Vietnamese restaurant. Palo Alto Online's Peninsula Foodist reported it opening in 2003 and closing in 2020."
  },
  {
-  "name": "Coupa Cafe",
-  "address": "Ramona St",
-  "start": 2004,
-  "end": 2004,
-  "category": "food",
-  "approx": true,
-  "source": "news",
-  "lat": 37.4455052,
-  "lng": -122.1625455,
-  "links": [
-   {
-    "url": "https://www.paloaltoonline.com/peninsula-foodist/2016/01/26/now-open-second-coupa-cafe-in-palo-alto/",
-    "kind": "Article"
-   }
-  ],
-  "note": "Cafe. Palo Alto Online's Peninsula Foodist reported it opening in 2004. Later status unknown."
- },
- {
   "name": "Fraiche",
   "address": "200 Hamilton Ave",
   "start": 2007,
@@ -7341,6 +7394,24 @@
    }
   ],
   "note": "Coffee shop. Palo Alto Online's Peninsula Foodist reported it opening in 2015. Later status unknown."
+ },
+ {
+  "name": "Gong Cha",
+  "address": "429 Waverley St",
+  "start": 2015,
+  "end": 2015,
+  "category": "food",
+  "approx": true,
+  "source": "news",
+  "lat": 37.4476333,
+  "lng": -122.1610727,
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/peninsula-foodist/2015/01/06/another-milk-tea-chain-setting-up-shop-in-palo-alto/",
+    "kind": "Article"
+   }
+  ],
+  "note": "Milk tea shop. Palo Alto Online's Peninsula Foodist reported it opening in 2015. Later status unknown."
  },
  {
   "name": "B+B",
@@ -10728,6 +10799,24 @@
   "lng": -122.1623028
  },
  {
+  "name": "Joe & The Juice",
+  "address": "240 Hamilton Ave",
+  "start": 2018,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "source": "osm",
+  "note": "Open today (cafe). Listed in OpenStreetMap; first mapped in 2019, which is roughly when it opened. Palo Alto Online's Peninsula Foodist reported it opening in 2018.",
+  "lat": 37.4443528,
+  "lng": -122.1609464,
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/peninsula-foodist/2017/08/03/joe-the-juice-is-headed-to-palo-alto/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Salt & Straw",
   "address": "250 University Ave",
   "start": 2018,
@@ -10786,24 +10875,6 @@
   "note": "Open today (bank). Listed in OpenStreetMap; first mapped in 2018, which is roughly when it opened.",
   "lat": 37.4487526,
   "lng": -122.1601494
- },
- {
-  "name": "Joe & The Juice",
-  "address": "508 University Ave",
-  "start": 2018,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "source": "osm",
-  "note": "Open today (cafe). Listed in OpenStreetMap; first mapped in 2019, which is roughly when it opened. Palo Alto Online's Peninsula Foodist reported it opening in 2018.",
-  "lat": 37.4484574,
-  "lng": -122.1588997,
-  "links": [
-   {
-    "url": "https://www.paloaltoonline.com/peninsula-foodist/2017/08/03/joe-the-juice-is-headed-to-palo-alto/",
-    "kind": "Article"
-   }
-  ]
  },
  {
   "name": "Mangosteen",
@@ -10933,15 +11004,15 @@
  },
  {
   "name": "Joe & The Juice",
-  "address": "240 Hamilton Ave",
+  "address": "508 University Ave",
   "start": 2019,
   "end": null,
   "category": "food",
   "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; first mapped in 2019, which is roughly when it opened.",
-  "lat": 37.4443528,
-  "lng": -122.1609464
+  "lat": 37.4484574,
+  "lng": -122.1588997
  },
  {
   "name": "Salvaje",
@@ -11569,19 +11640,6 @@
   "note": "Open today (beauty). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 37.4448748,
   "lng": -122.1650358
- },
- {
-  "name": "Coupa Caf\u00e9",
-  "address": "111 Lytton Ave",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 37.4445426,
-  "lng": -122.1652665
  },
  {
   "name": "Mntstudio",
@@ -28711,18 +28769,6 @@
   "note": "Hearing aid center. Listed in Palo Alto city directories and phone books (1959\u20131961); actual years open may be longer.",
   "lat": 37.4494114,
   "lng": -122.1595536
- },
- {
-  "name": "Cardinal Cleaners",
-  "address": "203 Forest Ave",
-  "start": 1959,
-  "end": 1959,
-  "category": "services",
-  "approx": true,
-  "source": "directory",
-  "note": "Dry cleaners. Listed in Palo Alto city directories and phone books (1959); actual years open may be longer.",
-  "lat": 37.4433408,
-  "lng": -122.1603479
  },
  {
   "name": "Charm Vogue Fashions",

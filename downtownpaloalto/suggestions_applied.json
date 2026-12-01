@@ -2543,6 +2543,22 @@
     "https://tile.loc.gov/storage-services/master/pnp/habshaer/ca/ca0900/ca0957/data/ca0957data.pdf",
     "https://www.bbb.org/us/ca/mountain-view/profile/locksmith/kwik-key-lock-safe-company-inc-1216-215731"
    ]
+  },
+  {
+   "name": "Cardinal Drive-in Cleaners",
+   "address": "203 Forest Ave",
+   "note": "Family-run dry cleaner, founded in 1943 on Ramona St, that moved to a new drive-through building here in 1958 when the Civic Center project displaced it. It closed in 2000 when the family retired, and a bank took over the space.",
+   "start": 1958,
+   "end": 2000,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://doczz.net/doc/679728/inquiry",
+    "https://findplume.com/counties/santa-clara/",
+    "https://www.cityofpaloalto.org/files/assets/public/agendas-minutes-reports/agendas-minutes/architectural-review-board/archive-table-layout-2011-and-newer/2015/id-5775.pdf#page=24",
+    "https://www.paloalto.gov/files/assets/public/v/1/agendas-minutes-reports/agendas-minutes/historic-resources-board/archive-table-layout-2014-and-newer/2015/memo-47492.pdf",
+    "https://www.paloaltoonline.com/morgue/news/2000_Aug_30.CARDINAL.html"
+   ]
   }
  ],
  "corrections": [
