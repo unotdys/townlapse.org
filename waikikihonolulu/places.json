@@ -5628,6 +5628,40 @@
   "start_unknown": true
  },
  {
+  "name": "The Street, A Michael Mina Social House",
+  "address": "2330 Kalakaua Ave",
+  "start": 2017,
+  "end": 2020,
+  "category": "food",
+  "approx": false,
+  "note": "Chef Michael Mina's communal food hall with several food stations on the ground floor of International Market Place, set to open in May 2017. It closed in November 2020 during the COVID-19 pandemic.",
+  "lat": 21.2783385,
+  "lng": -157.8260782,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://staradvertiser.com/?p=978669",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hawaiinewsnow.com/story/35473304/michelin-starred-chef-michael-minas-second-hawaii-concept-restaurant-opens-at-waikks-international-market-place?outputType=amp",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.honolulucoupon.com/post/new-hawaii-food-court-options-are-wooing-diners-part-2/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.travelagentcentral.com/destinations/new-cluster-restaurants-open-at-international-market-place-waikiki",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.travelweekly.com/Hawaii-Travel/New-endeavor-by-chef-Mina-to-debut-May-19",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
