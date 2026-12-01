@@ -2604,6 +2604,20 @@
     "https://www.mrsfields.com/pages/about",
     "https://www.sfgate.com/news/article/Downtown-Palo-Alto-s-Last-Cheap-Meal-3037119.php"
    ]
+  },
+  {
+   "name": "Lytton Plaza",
+   "address": "200 University Ave",
+   "note": "Public plaza at University Ave and Emerson St, built in 1964 by Bart Lytton across from his savings and loan, and a well-known protest site from the late 1960s. The city acquired it by eminent domain in 1975, dedicated it as a park in 1982 and renovated it in 2009.",
+   "start": 1964,
+   "end": null,
+   "category": "civic",
+   "approx": false,
+   "links": [
+    "https://paloaltohistory.org/lytton-plaza",
+    "https://paloaltoonline.com/news/2010/01/18/feature-whats-in-a-name",
+    "https://www.paloalto.gov/Departments/Community-Services/Parks-Open-Space-Golf-Division/Neighborhood-Parks/Lytton-Plaza"
+   ]
   }
  ],
  "corrections": [
