@@ -2528,6 +2528,21 @@
     "https://loc.gov/pictures/item/ca0957/",
     "https://tile.loc.gov/storage-services/master/pnp/habshaer/ca/ca0900/ca0957/data/ca0957data.pdf"
    ]
+  },
+  {
+   "name": "Kwik Key Lock and Safe Company",
+   "address": "799 Alma St",
+   "note": "Locksmith founded in 1970 whose first shop was at the corner of Homer and Alma, in the former 1929 gas station building. It later moved several times and is now in Mountain View; the year it left this site is approximate.",
+   "start": 1970,
+   "end": 1979,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://commons.wikimedia.org/wiki/File:Violet_Ray_Gasoline_Station,_799_Alma_Street,_Palo_Alto,_Santa_Clara_County,_CA_HABS_CAL,43-PALAL,5-_(sheet_1_of_2).png",
+    "https://nextdoor.com/pages/kwik-key-lock-safe-inc-mountain-view-ca/",
+    "https://tile.loc.gov/storage-services/master/pnp/habshaer/ca/ca0900/ca0957/data/ca0957data.pdf",
+    "https://www.bbb.org/us/ca/mountain-view/profile/locksmith/kwik-key-lock-safe-company-inc-1216-215731"
+   ]
   }
  ],
  "corrections": [

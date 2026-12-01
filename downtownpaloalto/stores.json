@@ -1726,7 +1726,7 @@
  {
   "name": "Gong Cha",
   "address": "439 Waverley St",
-  "start": 2017,
+  "start": 2015,
   "end": 2024,
   "category": "food",
   "approx": true,
@@ -1735,6 +1735,10 @@
   "lat": 37.4477131,
   "lng": -122.1607332,
   "links": [
+   {
+    "url": "https://www.paloaltoonline.com/peninsula-foodist/2015/01/06/another-milk-tea-chain-setting-up-shop-in-palo-alto/",
+    "kind": "Article"
+   },
    {
     "url": "https://wanderlog.com/place/details/3807655/gong-cha",
     "kind": "Article"
@@ -3289,6 +3293,36 @@
    },
    {
     "url": "https://padailypost.com/2025/11/17/police-to-keep-a-small-outpost-in-their-former-downtown-hq/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
+  "name": "Kwik Key Lock and Safe Company",
+  "address": "799 Alma St",
+  "start": 1970,
+  "end": 1979,
+  "category": "services",
+  "approx": true,
+  "note": "Locksmith founded in 1970 whose first shop was at the corner of Homer and Alma, in the former 1929 gas station building. It later moved several times and is now in Mountain View; the year it left this site is approximate.",
+  "lat": 37.4413733,
+  "lng": -122.1603051,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Violet_Ray_Gasoline_Station,_799_Alma_Street,_Palo_Alto,_Santa_Clara_County,_CA_HABS_CAL,43-PALAL,5-_(sheet_1_of_2).png",
+    "kind": "Photo"
+   },
+   {
+    "url": "https://nextdoor.com/pages/kwik-key-lock-safe-inc-mountain-view-ca/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/ca/ca0900/ca0957/data/ca0957data.pdf",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.bbb.org/us/ca/mountain-view/profile/locksmith/kwik-key-lock-safe-company-inc-1216-215731",
     "kind": "Article"
    }
   ]
@@ -7307,24 +7341,6 @@
    }
   ],
   "note": "Coffee shop. Palo Alto Online's Peninsula Foodist reported it opening in 2015. Later status unknown."
- },
- {
-  "name": "Gong Cha",
-  "address": "429 Waverley St",
-  "start": 2015,
-  "end": 2015,
-  "category": "food",
-  "approx": true,
-  "source": "news",
-  "lat": 37.4476333,
-  "lng": -122.1610727,
-  "links": [
-   {
-    "url": "https://www.paloaltoonline.com/peninsula-foodist/2015/01/06/another-milk-tea-chain-setting-up-shop-in-palo-alto/",
-    "kind": "Article"
-   }
-  ],
-  "note": "Milk tea shop. Palo Alto Online's Peninsula Foodist reported it opening in 2015. Later status unknown."
  },
  {
   "name": "B+B",
