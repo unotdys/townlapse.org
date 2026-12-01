@@ -181,5 +181,6 @@
   ],
   "city": "Newton",
   "region": "Massachusetts",
-  "country": "United States"
+  "country": "United States",
+  "ogImage": "https://townlapse.org/downtownnewton/og.jpg"
 }

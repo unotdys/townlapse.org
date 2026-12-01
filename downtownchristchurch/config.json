@@ -181,5 +181,6 @@
   ],
   "city": "Christchurch",
   "region": "England",
-  "country": "United Kingdom"
+  "country": "United Kingdom",
+  "ogImage": "https://townlapse.org/downtownchristchurch/og.jpg"
 }

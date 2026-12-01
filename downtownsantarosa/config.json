@@ -181,5 +181,6 @@
   ],
   "city": "Santa Rosa",
   "region": "California",
-  "country": "United States"
+  "country": "United States",
+  "ogImage": "https://townlapse.org/downtownsantarosa/og.jpg"
 }

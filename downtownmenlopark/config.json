@@ -172,5 +172,6 @@
   ],
   "city": "Menlo Park",
   "region": "California",
-  "country": "United States"
+  "country": "United States",
+  "ogImage": "https://townlapse.org/downtownmenlopark/og.jpg"
 }

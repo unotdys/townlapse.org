@@ -157,5 +157,6 @@
   ],
   "city": "Palo Alto",
   "region": "California",
-  "country": "United States"
+  "country": "United States",
+  "ogImage": "https://townlapse.org/calavenuepaloalto/og.jpg"
 }

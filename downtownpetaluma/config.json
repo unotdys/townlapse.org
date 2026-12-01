@@ -181,5 +181,6 @@
   ],
   "city": "Petaluma",
   "region": "California",
-  "country": "United States"
+  "country": "United States",
+  "ogImage": "https://townlapse.org/downtownpetaluma/og.jpg"
 }
