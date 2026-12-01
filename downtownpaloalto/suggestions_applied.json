@@ -2618,6 +2618,18 @@
     "https://paloaltoonline.com/news/2010/01/18/feature-whats-in-a-name",
     "https://www.paloalto.gov/Departments/Community-Services/Parks-Open-Space-Golf-Division/Neighborhood-Parks/Lytton-Plaza"
    ]
+  },
+  {
+   "name": "Small's Jewelry Store",
+   "address": "415 University Ave",
+   "note": "Small\u2019s sold jewelry at this storefront from 1946. Palo Alto Stanford Heritage dates its departure to 1984, consistent with the 1986 inventory listing other tenants.",
+   "start": 1946,
+   "end": 1984,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://www.pastheritage.org/inv/invU/415Univ.html"
+   ]
   }
  ],
  "corrections": [
