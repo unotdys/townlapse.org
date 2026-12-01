@@ -2574,6 +2574,19 @@
     "https://projects.propublica.org/hud/properties/800001890",
     "https://www.chm.org/community-management/our-communities/"
    ]
+  },
+  {
+   "name": "Youth handicraft shop",
+   "address": "450 Bryant St",
+   "note": "During the winter of 1972\u201373 a youth group made and sold handicrafts in the former fire department quarters of the old police and fire station. The temporary shop was sponsored by the Palo Alto Recreation Department and supported by the city's Youth Advisory Commission.",
+   "start": 1972,
+   "end": 1973,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "https://www.cityofpaloalto.org/files/assets/public/v/1/planning-amp-development-services/new-development-projects/450-bryant/450-bryant-hre_-arg-14-april-2016-opt.pdf",
+    "https://www.cityofpaloalto.org/files/assets/public/v/1/planning-amp-development-services/new-development-projects/450-bryant/450-bryant-hre_-arg-14-april-2016-opt.pdf#page=18"
+   ]
   }
  ],
  "corrections": [
