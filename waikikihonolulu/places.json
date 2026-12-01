@@ -5515,6 +5515,36 @@
   ]
  },
  {
+  "name": "Royal Lobster",
+  "address": "2250 Kalakaua Ave",
+  "start": 2021,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Lobster roll shop serving Maine lobster rolls, which opened in September 2021 on the lower level of Waikiki Shopping Plaza. It later opened a second location in Los Angeles.",
+  "lat": 21.2792987,
+  "lng": -157.8285137,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://staradvertiser.com/?p=1057841",
+    "kind": "Article"
+   },
+   {
+    "url": "https://whatnow.com/?p=200864",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.honolulucoupon.com/post/tis-the-sea-son-for-lobster-rolls/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.honolulumagazine.com/?p=530151",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
@@ -9972,32 +10002,6 @@
    },
    {
     "url": "https://www.honolulucoupon.com/post/september-2023-new-restaurants-and-cafe-updates-in-hawaii/",
-    "kind": "Article"
-   }
-  ]
- },
- {
-  "name": "Royal Lobster",
-  "address": "2250 Kalākaua Ave",
-  "start": 2021,
-  "end": null,
-  "category": "food",
-  "approx": true,
-  "source": "osm",
-  "note": "Lobster roll shop on the lower level of Waikiki Shopping Plaza. Honolulu Magazine described it as a new stand in October 2021.",
-  "lat": 21.2796168,
-  "lng": -157.8285588,
-  "links": [
-   {
-    "url": "https://waikikishoppingplaza.com/reasons-to-visit-waikiki-in-2024/",
-    "kind": "Article"
-   },
-   {
-    "url": "https://waikikishoppingplaza.com/whats-new-in-waikiki/",
-    "kind": "Article"
-   },
-   {
-    "url": "https://www.honolulumagazine.com/?p=530151",
     "kind": "Article"
    }
   ]

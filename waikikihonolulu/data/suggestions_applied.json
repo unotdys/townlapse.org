@@ -3045,6 +3045,21 @@
     "https://staradvertiser.com/?p=1120036",
     "https://www.honolulucoupon.com/post/the-last-of-the-new-in-2021-the-best-of-oahus-latest-restaurant-and-shop-openings/"
    ]
+  },
+  {
+   "name": "Royal Lobster",
+   "address": "2250 Kalakaua Ave",
+   "note": "Lobster roll shop serving Maine lobster rolls, which opened in September 2021 on the lower level of Waikiki Shopping Plaza. It later opened a second location in Los Angeles.",
+   "start": 2021,
+   "end": null,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://staradvertiser.com/?p=1057841",
+    "https://whatnow.com/?p=200864",
+    "https://www.honolulucoupon.com/post/tis-the-sea-son-for-lobster-rolls/",
+    "https://www.honolulumagazine.com/?p=530151"
+   ]
   }
  ],
  "corrections": [
