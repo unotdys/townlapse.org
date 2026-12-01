@@ -2644,6 +2644,20 @@
     "https://stanfordmag.org/contents/our-town",
     "https://www.sfgate.com/news/article/Palo-Alto-s-Downtown-Loses-Landmark-A-Homey-Bar-3024640.php"
    ]
+  },
+  {
+   "name": "La Tour",
+   "address": "525 University Ave",
+   "note": "Formal French restaurant on an upper floor of the Palo Alto Office Center tower, with city permit records from about 1978. Its closing year is unknown, and members of local history groups remember a jacket-and-tie dress code.",
+   "start": 1978,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.cityofpaloalto.org/files/assets/public/v/1/agendas-minutes-reports/agendas-minutes/historic-resources-board/2022/hrb-04.28.2022-525-university-ave.pdf",
+    "https://www.cityofpaloalto.org/files/assets/public/v/1/planning-amp-development-services/historic-preservation/historic-inventory/universityavenue_525.pdf",
+    "https://www.paloaltoonline.com/morgue/restaurants/1994_Feb_25.mini_reviews.html"
+   ]
   }
  ],
  "corrections": [
