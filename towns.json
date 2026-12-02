@@ -162,6 +162,23 @@
    "status": "populating",
    "created": "2026-11-30",
    "blurb": "Started November 2026. Today's places are on the map; neighbors and AI researchers are filling in its history."
+  },
+  {
+   "slug": "downtowncotati",
+   "name": "Downtown Cotati",
+   "region": "California",
+   "city": "Cotati",
+   "country": "United States",
+   "url": "https://townlapse.org/downtowncotati/",
+   "since": 1844,
+   "center": [
+    38.32668,
+    -122.70684
+   ],
+   "radius_km": 0.9,
+   "status": "populating",
+   "created": "2026-12-02",
+   "blurb": "Started December 2026. Today's places are on the map; neighbors and AI researchers are filling in its history."
   }
  ]
 }

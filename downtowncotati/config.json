@@ -1,0 +1,185 @@
+{
+  "title": "Downtown Cotati",
+  "description": "Slide through time to see which shops, restaurants and theaters stood in Downtown Cotati from 1844 to today.",
+  "startYear": 1844,
+  "geocodeSuffix": "Cotati, California",
+  "area": {
+    "polygon": [
+      [
+        38.318595,
+        -122.717146
+      ],
+      [
+        38.318595,
+        -122.696534
+      ],
+      [
+        38.334765,
+        -122.696534
+      ],
+      [
+        38.334765,
+        -122.717146
+      ]
+    ]
+  },
+  "map": {
+    "bearing": 0,
+    "bottom": {
+      "name": "",
+      "point": [
+        38.318595,
+        -122.70684
+      ]
+    },
+    "top": {
+      "name": "",
+      "point": [
+        38.334765,
+        -122.70684
+      ]
+    },
+    "mainStreet": {
+      "name": "Old Redwood Highway",
+      "point": [
+        38.32668,
+        -122.70684
+      ]
+    },
+    "streetLabels": [
+      [
+        "Old Redwood Highway",
+        38.32731,
+        -122.70711
+      ],
+      [
+        "East Cotati Avenue",
+        38.32768,
+        -122.70219
+      ],
+      [
+        "Gravenstein Highway",
+        38.33133,
+        -122.71329
+      ],
+      [
+        "West Sierra Avenue",
+        38.32338,
+        -122.71277
+      ],
+      [
+        "Gravenstein Way",
+        38.33209,
+        -122.70792
+      ],
+      [
+        "La Plaza",
+        38.32662,
+        -122.70642
+      ],
+      [
+        "Wilford Lane",
+        38.33126,
+        -122.70837
+      ],
+      [
+        "Redwood Drive",
+        38.33356,
+        -122.7138
+      ],
+      [
+        "Matteri Circle",
+        38.32791,
+        -122.70252
+      ],
+      [
+        "Christensen Court",
+        38.32377,
+        -122.71158
+      ]
+    ]
+  },
+  "imagery": {
+    "_note": "Satellite/aerial tiles. Check the provider's terms for your use; swap in another XYZ tile URL if needed.",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+    "attribution": "Imagery &copy; Esri, Maxar, Earthstar Geographics",
+    "maxNativeZoom": 19
+  },
+  "api": {
+    "url": "https://api.townlapse.org/api/dpa",
+    "contact": false
+  },
+  "github": {
+    "repo": "unotdys/townlapse.org"
+  },
+  "hub": {
+    "name": "Townlapse",
+    "url": "https://townlapse.org/",
+    "slug": "downtowncotati"
+  },
+  "streets": [
+    "Old Redwood Highway",
+    "East Cotati Avenue",
+    "Gravenstein Highway",
+    "West Sierra Avenue",
+    "Gravenstein Way",
+    "La Plaza",
+    "Wilford Lane",
+    "Redwood Drive",
+    "Matteri Circle",
+    "Christensen Court",
+    "Las Casitas Drive",
+    "Marsh Way",
+    "Baytree Court",
+    "Honor Place",
+    "Benson Lane",
+    "Commerce Boulevard",
+    "Ross Street",
+    "Lasker Lane",
+    "West School Street",
+    "Greenleaf Lane",
+    "Pine Tree Circle",
+    "Loretto Avenue",
+    "Nina Court",
+    "Juniper Drive",
+    "Boris Court",
+    "Maple Avenue",
+    "Adrian Drive",
+    "Bonnie Avenue",
+    "West Cotati Oaks Court",
+    "Cervantes Court",
+    "Hansen Road",
+    "West Cotati Avenue",
+    "Lipton Way",
+    "Jagla Street",
+    "Park Avenue",
+    "Bonnie Court",
+    "Hillview Drive",
+    "Gilbert Way",
+    "Fehler Lane",
+    "Woodland Hills Drive",
+    "John Roberts Drive",
+    "Water Road",
+    "Lark Drive",
+    "Macklin Drive",
+    "Santa Barbara Drive",
+    "Forno Way",
+    "Gilbert Court",
+    "Pinewood Court",
+    "Charles Street",
+    "Santa Barbara Court",
+    "Larkspur Court",
+    "Amber Lane",
+    "Cypress Avenue",
+    "Robin Avenue",
+    "Condor Court",
+    "Delano Street",
+    "Chadwick Way",
+    "Eagle Drive",
+    "Fiesta Lane",
+    "Wren Drive"
+  ],
+  "city": "Cotati",
+  "region": "California",
+  "country": "United States"
+}
