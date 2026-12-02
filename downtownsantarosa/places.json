@@ -1134,15 +1134,28 @@
  {
   "name": "Two Women Doing Hair",
   "address": "309 D St",
-  "start": 2026,
+  "start": 1995,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (hairdresser). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4414674,
-  "lng": -122.7127159
+  "lng": -122.7127159,
+  "links": [
+   {
+    "url": "https://m.yellowbot.com/two-women-doing-hair-santa-rosa-ca.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.downtownsantarosa.org/go/two-women-doing-hair",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.twowomendoinghair.com/about",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Lotus Beauty Bar",

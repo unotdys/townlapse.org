@@ -354,6 +354,19 @@
      "https://www.giftly.com/gift-card/izabelle-hair-studio-santa-rosa"
     ]
    }
+  },
+  {
+   "target": "Two Women Doing Hair",
+   "target_address": "309 D St",
+   "fields": {
+    "start": 1995,
+    "approx": true,
+    "links": [
+     "https://m.yellowbot.com/two-women-doing-hair-santa-rosa-ca.html",
+     "https://www.downtownsantarosa.org/go/two-women-doing-hair",
+     "https://www.twowomendoinghair.com/about"
+    ]
+   }
   }
  ]
 }
