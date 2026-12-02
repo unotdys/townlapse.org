@@ -2696,6 +2696,21 @@
     "https://brailsrestaurant.co/pages/brails-on-5th",
     "https://oregonnews.uoregon.edu/lccn/2024240314/2016-12-15/ed-1/seq-10.pdf"
    ]
+  },
+  {
+   "name": "Taco Bell",
+   "address": "669 West 7th Ave",
+   "note": "The Webers opened their first Taco Bell in 1969 at Seventh Avenue and Madison Street; a 1972 ad lists the store as 669 W. 7th.",
+   "start": 1969,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://oregonnews.uoregon.edu/lccn/2004260239/1972-06-30/ed-1/seq-11/ocr/",
+    "https://oregonnews.uoregon.edu/lccn/2004260239/1974-04-24/ed-1/seq-14/ocr.txt",
+    "https://www.thefreelibrary.com/Franchise+owners+know+small+from+big+enchiladas.(Business)(The+Weber...-a0123520614",
+    "https://www.webertacobells.com/"
+   ]
   }
  ],
  "corrections": [
