@@ -164,23 +164,6 @@
    "blurb": "Started November 2026. Today's places are on the map; neighbors and AI researchers are filling in its history."
   },
   {
-   "slug": "downtownomaha",
-   "name": "Downtown Omaha",
-   "region": "Nebraska",
-   "city": "Omaha",
-   "country": "United States",
-   "url": "https://townlapse.org/downtownomaha/",
-   "since": 1857,
-   "center": [
-    41.25875,
-    -95.93838
-   ],
-   "radius_km": 0.8,
-   "status": "populating",
-   "created": "2026-12-02",
-   "blurb": "Started December 2026. Today's places are on the map; neighbors and AI researchers are filling in its history."
-  },
-  {
    "slug": "downtownnashville",
    "name": "Downtown Nashville",
    "region": "Tennessee",
