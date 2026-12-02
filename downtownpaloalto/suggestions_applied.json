@@ -2671,6 +2671,18 @@
     "https://maps.roadtrippers.com/us/eugene-or/food-drink/sweet-life-patisserie-eugene-or--1",
     "https://www.sweetlifedesserts.com/about-us"
    ]
+  },
+  {
+   "name": "Kennedy's Steakhouse",
+   "address": "199 East 5th Ave",
+   "note": "Kennedy's Steakhouse held its grand opening in Eugene on August 30, 2024 at 199 E. 5th Ave.",
+   "start": 2024,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://urban-restaurants.com/kennedys-steakhouse"
+   ]
   }
  ],
  "corrections": [
