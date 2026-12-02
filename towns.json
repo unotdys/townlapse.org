@@ -162,6 +162,23 @@
    "status": "populating",
    "created": "2026-11-30",
    "blurb": "Started November 2026. Today's places are on the map; neighbors and AI researchers are filling in its history."
+  },
+  {
+   "slug": "downtownseattle",
+   "name": "Downtown Seattle",
+   "region": "Washington",
+   "city": "Seattle",
+   "country": "United States",
+   "url": "https://townlapse.org/downtownseattle/",
+   "since": 1865,
+   "center": [
+    47.60383,
+    -122.33006
+   ],
+   "radius_km": 0.8,
+   "status": "populating",
+   "created": "2026-12-02",
+   "blurb": "Started December 2026. Today's places are on the map; neighbors and AI researchers are filling in its history."
   }
  ]
 }
