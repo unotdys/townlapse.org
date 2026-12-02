@@ -2736,6 +2736,19 @@
     "https://oregonnews.uoregon.edu/lccn/2024240314/2012-04-12/ed-1/seq-8.pdf",
     "https://threebestrated.com/french-cuisine-in-eugene-or"
    ]
+  },
+  {
+   "name": "Hot Mama's Wings",
+   "address": "420 West 13th Ave",
+   "note": "Hot Mama's Wings opened February 4, 2011 at 420 W. 13th Ave.",
+   "start": 2011,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://oregonnews.uoregon.edu/lccn/2024240314/2011-01-27/ed-1/seq-38/ocr.txt",
+    "https://pages.uoregon.edu/jrussial/cyberj/hiddeneugene/soulfood/hotmamaswings.html"
+   ]
   }
  ],
  "corrections": [
