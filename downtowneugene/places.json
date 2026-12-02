@@ -1,5 +1,27 @@
 [
  {
+  "name": "Bagel Sphere",
+  "address": "810 Willamette St",
+  "start": 1995,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Bagel Sphere began in 1995 at its shop on 8th and Willamette, listed as 810 Willamette Street.",
+  "lat": 44.0508279,
+  "lng": -123.092845,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.bagelsphere.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.discoverourtown.com/OR/Eugene/Dining-3077.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Sweet Life Patisserie",
   "address": "address not listed",
   "start": 2026,
@@ -102,19 +124,6 @@
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 44.0453783,
   "lng": -123.0987769
- },
- {
-  "name": "Bagel Sphere",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 44.0507043,
-  "lng": -123.0928916
  },
  {
   "name": "Off the Waffle",
