@@ -1063,16 +1063,21 @@
  },
  {
   "name": "Izabelle's Hair Studio",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "638 5th St",
+  "start": 1991,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (hairdresser). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4411361,
-  "lng": -122.7131222
+  "lat": 38.4414539,
+  "lng": -122.7133984,
+  "links": [
+   {
+    "url": "https://www.downtownsantarosa.org/live/personal-services/beauty-and-salons",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "BOHLUX - Bohemian Luxury",
