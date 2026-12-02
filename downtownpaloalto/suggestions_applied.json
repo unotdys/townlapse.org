@@ -2683,6 +2683,19 @@
    "links": [
     "https://urban-restaurants.com/kennedys-steakhouse"
    ]
+  },
+  {
+   "name": "Brail's on 5th",
+   "address": "395 West 5th Ave",
+   "note": "Brail's on 5th opened in 2016 at the former Keystone Cafe at 395 W. 5th Avenue.",
+   "start": 2016,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://brailsrestaurant.co/pages/brails-on-5th",
+    "https://oregonnews.uoregon.edu/lccn/2024240314/2016-12-15/ed-1/seq-10.pdf"
+   ]
   }
  ],
  "corrections": [
