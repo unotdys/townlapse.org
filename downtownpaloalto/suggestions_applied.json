@@ -2723,6 +2723,19 @@
    "links": [
     "https://www.giftly.com/gift-card/jade-dumpling-and-noodle-house-eugene-3"
    ]
+  },
+  {
+   "name": "Rye",
+   "address": "444 East 3rd Ave",
+   "note": "Rye at 444 East 3rd Avenue is listed as operating since 2011.",
+   "start": 2011,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://oregonnews.uoregon.edu/lccn/2024240314/2012-04-12/ed-1/seq-8.pdf",
+    "https://threebestrated.com/french-cuisine-in-eugene-or"
+   ]
   }
  ],
  "corrections": [
