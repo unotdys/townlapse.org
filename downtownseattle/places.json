@@ -54,15 +54,28 @@
  {
   "name": "East West Bank",
   "address": "668 South Lane St",
-  "start": 2026,
+  "start": 2010,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (bank). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 47.5968918,
-  "lng": -122.323938
+  "lng": -122.323938,
+  "links": [
+   {
+    "url": "https://dfi.wa.gov/news/press/east-west-bank-pasadena-calif-purchases-washington-first-international-bank-after",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/washfirstintl.html",
+    "kind": "History"
+   },
+   {
+    "url": "https://bankbranches.sitesbytiff.workers.dev/branch/289100",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Le Macaron",
