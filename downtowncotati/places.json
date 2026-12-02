@@ -1,5 +1,31 @@
 [
  {
+  "name": "Cafe Salsa",
+  "address": "8230 Old Redwood Highway",
+  "start": 2007,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Cafe Salsa is a family-run Mexican-American restaurant on Old Redwood Highway in downtown Cotati. Its own site says it has served the Cotati area since 2007 and lists current daily hours at 8230 Old Redwood Highway.",
+  "lat": 38.32572,
+  "lng": -122.7052962,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://cafesalsacotati.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.doordash.com/en/store/cafe-salsa-275575/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/best-cotati-restaurants/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "The Tradewinds",
   "address": "address not listed",
   "start": 2026,
@@ -50,19 +76,6 @@
   "note": "Open today (post office). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.3274918,
   "lng": -122.69866
- },
- {
-  "name": "Cafe Salsa",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.32576,
-  "lng": -122.7053846
  },
  {
   "name": "Lucky Garden",
