@@ -367,6 +367,19 @@
      "https://www.twowomendoinghair.com/about"
     ]
    }
+  },
+  {
+   "target": "Kidz Kutz",
+   "target_address": "312 D St",
+   "fields": {
+    "start": 1992,
+    "approx": true,
+    "links": [
+     "http://www.metroactive.com/papers/sonoma/03.25.99/bestof-kids2-9912.html",
+     "https://Bohemian.com/papers/sonoma/03.23.00/best-kids-read-0012.html",
+     "https://bohemian.com/miles-of-style-1-2/"
+    ]
+   }
   }
  ]
 }

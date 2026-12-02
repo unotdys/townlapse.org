@@ -1173,15 +1173,28 @@
  {
   "name": "Kidz Kutz",
   "address": "312 D St",
-  "start": 2026,
+  "start": 1992,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (hairdresser). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4415465,
-  "lng": -122.7124423
+  "lng": -122.7124423,
+  "links": [
+   {
+    "url": "http://www.metroactive.com/papers/sonoma/03.25.99/bestof-kids2-9912.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://Bohemian.com/papers/sonoma/03.23.00/best-kids-read-0012.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://bohemian.com/miles-of-style-1-2/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "City Harvest Center",
