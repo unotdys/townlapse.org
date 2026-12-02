@@ -380,6 +380,19 @@
      "https://bohemian.com/miles-of-style-1-2/"
     ]
    }
+  },
+  {
+   "target": "First Church of Christ Scientist",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "330 Hope St",
+    "start": 1956,
+    "approx": true,
+    "links": [
+     "https://sentinel.christianscience.com/shared/view/1iueeob4gzs",
+     "https://www.christiansciencesantarosa.net/contact-us"
+    ]
+   }
   }
  ]
 }

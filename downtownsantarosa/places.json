@@ -110,16 +110,25 @@
  },
  {
   "name": "First Church of Christ Scientist",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "330 Hope St",
+  "start": 1956,
   "end": null,
   "category": "worship",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (place of worship). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4443561,
-  "lng": -122.707209
+  "lat": 38.4436729,
+  "lng": -122.7083251,
+  "links": [
+   {
+    "url": "https://sentinel.christianscience.com/shared/view/1iueeob4gzs",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.christiansciencesantarosa.net/contact-us",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Foursquare Gospel Church",
