@@ -2658,6 +2658,19 @@
     "https://www.cityofpaloalto.org/files/assets/public/v/1/planning-amp-development-services/historic-preservation/historic-inventory/universityavenue_525.pdf",
     "https://www.paloaltoonline.com/morgue/restaurants/1994_Feb_25.mini_reviews.html"
    ]
+  },
+  {
+   "name": "Sweet Life Patisserie",
+   "address": "755 Monroe St",
+   "note": "Sweet Life began in a converted garage in 1993 and opened its bakery and pastry shop on Monroe Street in 1999.",
+   "start": 1999,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://maps.roadtrippers.com/us/eugene-or/food-drink/sweet-life-patisserie-eugene-or--1",
+    "https://www.sweetlifedesserts.com/about-us"
+   ]
   }
  ],
  "corrections": [
