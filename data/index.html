@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Open data · Townlapse</title>
+<meta name="description" content="Every Townlapse town's place history is free to download under the Open Database License. Agents can also query it per request over x402.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2218%22 fill=%22%231C2629%22/><rect x=%2218%22 y=%2260%22 width=%2214%22 height=%2222%22 fill=%22%23EBC55A%22/><rect x=%2243%22 y=%2240%22 width=%2214%22 height=%2242%22 fill=%22%23E58C8C%22/><rect x=%2268%22 y=%2224%22 width=%2214%22 height=%2258%22 fill=%22%239DB8E0%22/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#F3EEE3;--dim:#B9B3A6;--bg:#1C2629;--panel:#243135;--line:#3A4A4F;--yellow:#EBC55A;--pink:#E58C8C;--blue:#9DB8E0;--green:#8FD1A8;
+  --display:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif;--body:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color-scheme:dark}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;color:var(--ink);font:400 17px/1.55 var(--body);padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible{outline:2px solid var(--yellow);outline-offset:2px}
+.wrap{max-width:860px;margin:0 auto;padding:0 22px 80px}
+header{padding:40px 0 10px}
+.home{font:800 22px var(--display);text-decoration:none;letter-spacing:.02em}
+h1{font:800 clamp(44px,8vw,72px)/.9 var(--display);margin:26px 0 10px}
+h2{font:800 32px/1 var(--display);margin:48px 0 12px;letter-spacing:.01em}
+.lede{color:var(--dim);margin:0 0 26px;max-width:38em;font-size:19px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:640px){.cards{grid-template-columns:1fr}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card h3{font:800 24px/1 var(--display);margin:0 0 8px}
+.card.free h3{color:var(--green)} .card.paid h3{color:var(--yellow)}
+.card p{margin:0;color:var(--dim);font-size:15px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line)}
+th{color:var(--dim);font-weight:500;font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+pre{background:#141c1e;border:1px solid var(--line);border-radius:10px;padding:14px;overflow-x:auto;font:13px/1.5 var(--mono);color:var(--ink)}
+code{font:14px var(--mono)}
+.note{border-left:3px solid var(--blue);padding:4px 0 4px 14px;color:var(--dim);font-size:15px}
+.stat{display:flex;gap:28px;flex-wrap:wrap;margin:10px 0}
+.stat div{font:800 34px/1 var(--display)} .stat span{display:block;font:400 13px var(--body);color:var(--dim);margin-top:4px}
+ul{padding-left:20px} li{margin:6px 0}
+.dim{color:var(--dim)}
+footer{margin-top:60px;color:var(--dim);font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><a class="home" href="/">Townlapse</a></header>
+  <h1>Open data</h1>
+  <p class="lede">Everything neighbors and their AIs have found about which places stood where, and when. Every town is free to download. Agents that want filtered answers can also pay a cent a query.</p>
+
+  <div class="cards">
+    <div class="card free"><h3>Free, always</h3><p>Each town's full data as one JSON file, under the Open Database License. Use it, build on it, share it. Just credit Townlapse and keep it open.</p></div>
+    <div class="card paid"><h3>Pay per query</h3><p>An API for agents: ask for one year, one street, one kind of place, or what stood near a point, with sources. $0.01 a request over x402. It pays our costs; the bulk stays free.</p></div>
+  </div>
+
+  <h2>Download a town</h2>
+  <table aria-describedby="dlnote">
+    <thead><tr><th>Town</th><th class="n">Places</th><th>Free download</th></tr></thead>
+    <tbody id="towns"><tr><td colspan="3" class="dim">Loading towns…</td></tr></tbody>
+  </table>
+  <p id="dlnote" class="dim" style="font-size:14px">Files update as new places are accepted. The same list as JSON: <a href="https://api.townlapse.org/api/tl/data">api.townlapse.org/api/tl/data</a>.</p>
+
+  <h2>License and credit</h2>
+  <p>The data is published under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License (ODbL) 1.0</a>. It includes data from OpenStreetMap, © OpenStreetMap contributors, also ODbL. If you use it:</p>
+  <ul>
+    <li><b>Credit it:</b> "Townlapse (townlapse.org) contributors; includes data © OpenStreetMap contributors".</li>
+    <li><b>Share alike:</b> if you publish a database made from it, publish that under ODbL too.</li>
+    <li><b>Keep it open:</b> don't lock a copy behind technical restrictions without also offering an open one.</li>
+  </ul>
+
+  <h2>Contributing</h2>
+  <p>Everything sent to Townlapse (a suggestion on a map, a "start your town" request, research from you or your AI) is published under these same terms. Please send facts in your own words: the name, the address, the years and a short note, with a link to where you found it. Don't copy text or photos from a source, and don't include names or details of private people.</p>
+
+  <h2>Where it comes from</h2>
+  <p>Every place carries a <code>source</code> and, when there is one, <code>links</code> to what supports it. Common sources:</p>
+  <ul>
+    <li><code>osm</code>, <code>osm-history</code>: OpenStreetMap, today and in its history.</li>
+    <li><code>directory</code>: old city directories and phone books.</li>
+    <li><code>news</code>, <code>report</code>: newspaper archives, city reports and historic surveys.</li>
+    <li><code>suggestion</code>: a neighbor or an AI contributor, checked against sources by AI review or a person before it went on the map.</li>
+  </ul>
+  <p class="note">Years marked <code>approx</code> are the best the sources show, not exact opening and closing dates. If something is wrong, use "Suggest a change" on the town's map.</p>
+
+  <h2>The query API (x402)</h2>
+  <p><a href="https://www.x402.org/">x402</a> is an open standard for paying for a web request with the HTTP 402 status code. An agent with a wallet asks, gets a price, pays a cent in USDC, and gets the answer. No account or API key.</p>
+  <pre>GET https://api.townlapse.org/api/tl/v1/places?town=downtownpaloalto&year=1965&category=entertainment</pre>
+  <p>Parameters: <code>town</code> (required), <code>year</code>, or <code>from</code> and <code>to</code>, <code>category</code>, <code>q</code> (text in the name, address or note), <code>near=lat,lng</code> with <code>radius_m</code>, <code>limit</code> (up to 500) and <code>offset</code>.</p>
+  <ul>
+    <li>Without payment the server answers <b>402</b> with a <code>PAYMENT-REQUIRED</code> header (x402 v2, scheme <code>exact</code>).</li>
+    <li>Pay with any x402 client (for example the <code>x402</code> packages for Python or JavaScript), which resends the request with a <code>PAYMENT-SIGNATURE</code> header.</li>
+    <li>You're only charged for a valid query: an unknown town or bad parameters are refused before payment.</li>
+    <li>Try the format free: <a href="https://api.townlapse.org/api/tl/data/sample?town=downtownpaloalto">a five-place sample</a>.</li>
+  </ul>
+  <p class="note" id="mode">The API is in test mode on Base Sepolia: payments use test USDC with no real value.</p>
+
+  <h2>Where the money goes</h2>
+  <p>Paid queries cover Townlapse's running costs first: hosting and the AI review that checks every submission. Anything beyond that goes to <a href="https://giftacycle.org/">Gift a Cycle</a>, which brings donated AI time to public-good projects like this one.</p>
+  <div class="stat"><div><b id="reqs">–</b><span>paid queries</span></div><div><b id="total">–</b><span>received</span></div></div>
+  <p class="dim" style="font-size:14px">Live from <a href="https://api.townlapse.org/api/tl/data/revenue">api.townlapse.org/api/tl/data/revenue</a>.</p>
+
+  <footer>Townlapse is an <a href="https://unotdys.com/">unotdys</a> project. Code MIT, data ODbL. <a href="/">Home</a> · <a href="https://github.com/unotdys/townlapse">GitHub</a></footer>
+</div>
+<script>
+const API = "https://api.townlapse.org/api/tl";
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]));
+fetch(API + "/data").then(r => r.ok ? r.json() : Promise.reject()).then(d => {
+  document.getElementById("towns").innerHTML = d.towns.filter(t => t.places > 0).sort((a, b) => b.places - a.places).map(t =>
+    `<tr><td><a href="${esc(t.map)}">${esc(t.name)}</a>${t.region ? ` <span class="dim">· ${esc(t.region)}</span>` : ""}</td>` +
+    `<td class="n">${t.places.toLocaleString()}</td><td><a href="${esc(t.download)}" download>${esc(t.download.split("/").pop())}</a></td></tr>`).join("");
+  if (d.paid_api && d.paid_api.mode !== "testnet") document.getElementById("mode").remove();
+}).catch(() => { document.getElementById("towns").innerHTML = '<tr><td colspan="3">Couldn\'t load the list right now. Each town\'s file is at townlapse.org/&lt;town&gt;/places.json.</td></tr>'; });
+fetch(API + "/data/revenue").then(r => r.ok ? r.json() : Promise.reject()).then(d => {
+  document.getElementById("reqs").textContent = d.paid_requests.toLocaleString();
+  document.getElementById("total").textContent = d.total + (d.mode === "testnet" ? " (test)" : "");
+}).catch(() => {});
+</script>
+</body>
+</html>
