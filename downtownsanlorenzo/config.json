@@ -1,0 +1,170 @@
+{
+  "title": "Downtown San Lorenzo",
+  "description": "Slide through time to see which shops, restaurants and theaters stood in Downtown San Lorenzo from 1900 to today.",
+  "startYear": 1900,
+  "geocodeSuffix": "San Lorenzo, California",
+  "area": {
+    "polygon": [
+      [
+        37.675728,
+        -122.132875
+      ],
+      [
+        37.675728,
+        -122.121525
+      ],
+      [
+        37.684712,
+        -122.121525
+      ],
+      [
+        37.684712,
+        -122.132875
+      ]
+    ]
+  },
+  "map": {
+    "bearing": 0,
+    "bottom": {
+      "name": "",
+      "point": [
+        37.675728,
+        -122.1272
+      ]
+    },
+    "top": {
+      "name": "",
+      "point": [
+        37.684712,
+        -122.1272
+      ]
+    },
+    "mainStreet": {
+      "name": "Hesperian Boulevard",
+      "point": [
+        37.68022,
+        -122.1272
+      ]
+    },
+    "streetLabels": [
+      [
+        "Hesperian Boulevard",
+        37.68151,
+        -122.12808
+      ],
+      [
+        "Paseo Grande",
+        37.67999,
+        -122.12593
+      ],
+      [
+        "Grant Avenue",
+        37.68246,
+        -122.12989
+      ],
+      [
+        "Via Descanso",
+        37.68062,
+        -122.1244
+      ],
+      [
+        "Via Mercado",
+        37.67834,
+        -122.1264
+      ],
+      [
+        "Via Granada",
+        37.68251,
+        -122.12301
+      ],
+      [
+        "Via Segundo",
+        37.67904,
+        -122.12372
+      ],
+      [
+        "Via Mirlo",
+        37.68189,
+        -122.12311
+      ],
+      [
+        "Via Arroyo",
+        37.68146,
+        -122.12332
+      ],
+      [
+        "Paseo Largavista",
+        37.68076,
+        -122.12942
+      ]
+    ]
+  },
+  "imagery": {
+    "_note": "Satellite/aerial tiles. Check the provider's terms for your use; swap in another XYZ tile URL if needed.",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+    "attribution": "Imagery &copy; Esri, Maxar, Earthstar Geographics",
+    "maxNativeZoom": 19
+  },
+  "api": {
+    "url": "https://api.townlapse.org/api/dpa",
+    "contact": false
+  },
+  "github": {
+    "repo": "unotdys/townlapse.org"
+  },
+  "hub": {
+    "name": "Townlapse",
+    "url": "https://townlapse.org/",
+    "slug": "downtownsanlorenzo"
+  },
+  "streets": [
+    "Hesperian Boulevard",
+    "Paseo Grande",
+    "Grant Avenue",
+    "Via Descanso",
+    "Via Mercado",
+    "Via Granada",
+    "Via Segundo",
+    "Via Mirlo",
+    "Via Arroyo",
+    "Paseo Largavista",
+    "Via Rodriguez",
+    "Via Linares",
+    "Via Marlin",
+    "Via Arriba",
+    "Via Mirabel",
+    "Via Viento",
+    "Peach Drive",
+    "Via Malaga",
+    "Via Bellita",
+    "Via Regio",
+    "Via Media",
+    "Via Andeta",
+    "Via Conejo",
+    "Via San Marino",
+    "Via Pacheco",
+    "Via Anacapa",
+    "Via Rincon",
+    "Paseo del Rio",
+    "Via Acalanes",
+    "Via Pinale",
+    "Via del Sol",
+    "Via Lunado",
+    "Via Pecoro",
+    "Paseo del Campo",
+    "Via Coches",
+    "Via Rivera",
+    "Via San Carlos",
+    "Via Toledo",
+    "Via Primero",
+    "Via Manzanas",
+    "Via Cordoba",
+    "Via Colusa",
+    "Via Lucero",
+    "Via Paro",
+    "Embers"
+  ],
+  "city": "San Lorenzo",
+  "region": "California",
+  "country": "United States"
+}

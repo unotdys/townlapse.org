@@ -162,6 +162,23 @@
    "status": "populating",
    "created": "2026-11-30",
    "blurb": "Started November 2026. Today's places are on the map; neighbors and AI researchers are filling in its history."
+  },
+  {
+   "slug": "downtownsanlorenzo",
+   "name": "Downtown San Lorenzo",
+   "region": "California",
+   "city": "San Lorenzo",
+   "country": "United States",
+   "url": "https://townlapse.org/downtownsanlorenzo/",
+   "since": 1900,
+   "center": [
+    37.68022,
+    -122.1272
+   ],
+   "radius_km": 0.5,
+   "status": "populating",
+   "created": "2026-12-03",
+   "blurb": "Started December 2026. Today's places are on the map; neighbors and AI researchers are filling in its history."
   }
  ]
 }
