@@ -7,7 +7,6 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Downtown Menlo Park, 1900 to today">
 <meta property="og:description" content="Slide through time to see which shops, restaurants and theaters stood in Downtown Menlo Park from 1900 to today.">
-<meta property="og:url" content="https://townlapse.org/downtownmenlopark/">
 <meta property="og:image" content="https://townlapse.org/downtownmenlopark/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -77,6 +76,14 @@ aside{background:var(--panel);border-left:1px solid var(--line);display:flex;fle
 .pop .yrs{font:800 20px var(--display);letter-spacing:.02em}
 .pop .addr{color:var(--dim);font-size:13px;margin-bottom:6px}
 .pop .est{font-size:12px;color:var(--dim)}
+.pop .mv{margin-left:12px}
+#mvcross{position:absolute;left:50%;top:50%;width:0;height:0;z-index:1000;pointer-events:none}
+.mvpin{width:22px;height:22px;margin:-22px 0 0 -11px;border-radius:50% 50% 50% 0;background:var(--retail);border:2px solid #1C2629;transform:rotate(-45deg);box-shadow:0 2px 6px rgba(0,0,0,.5);cursor:grab}
+#movebar{position:fixed;left:50%;top:12px;transform:translateX(-50%);z-index:1200;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;width:max-content;max-width:calc(100vw - 24px);font:14px/1.4 var(--body);box-shadow:0 4px 16px rgba(0,0,0,.45)}
+#movebar .mvb{display:flex;gap:8px}
+#movebar #mvMsg{flex-basis:100%;font-size:13px;color:var(--dim)}
+#movebar #mvMsg:empty{display:none}
+#movebar #mvMsg.err{color:var(--bad)}
 .pop .links{margin-top:8px;border-top:1px solid var(--line);padding-top:6px}
 .pop .links b{display:block;font:600 12px var(--body);color:var(--dim);margin-bottom:3px}
 .pop .links a{display:block;color:var(--ink);font-size:13px;line-height:1.5;text-decoration:underline;text-underline-offset:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -205,7 +212,7 @@ textarea.field{resize:vertical;min-height:80px}
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/leaflet-rotate@0.6.2/dist/leaflet-rotate-src.js"></script>
 <script>
-const SITE = {"title": "Downtown Menlo Park", "description": "Slide through time to see which shops, restaurants and theaters stood in Downtown Menlo Park from 1900 to today.", "startYear": 1900, "geocodeSuffix": "Menlo Park, California", "area": {"polygon": [[37.44741, -122.189089], [37.44741, -122.175511], [37.45819, -122.175511], [37.45819, -122.189089]]}, "map": {"bearing": 0, "bottom": {"name": "", "point": [37.44741, -122.1823]}, "top": {"name": "", "point": [37.45819, -122.1823]}, "mainStreet": {"name": "El Camino Real", "point": [37.4528, -122.1823]}, "streetLabels": [["El Camino Real", 37.45329, -122.18249], ["Santa Cruz Avenue", 37.45176, -122.18447], ["Ravenswood Avenue", 37.45426, -122.18035], ["Oak Grove Avenue", 37.45495, -122.18392], ["University Drive", 37.44929, -122.1857], ["Menlo Avenue", 37.45124, -122.18321], ["Merrill Street", 37.45437, -122.18233], ["Valparaiso Avenue", 37.45514, -122.18822], ["Alma Street", 37.45357, -122.17996], ["Garwood Way", 37.4564, -122.18527]]}, "imagery": {"_note": "Satellite/aerial tiles. Check the provider's terms for your use; swap in another XYZ tile URL if needed.", "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", "attribution": "Imagery &copy; Esri, Maxar, Earthstar Geographics", "maxNativeZoom": 19}, "api": {"url": "https://api.townlapse.org/api/dpa", "contact": false}, "github": {"repo": "unotdys/townlapse.org"}, "hub": {"name": "Townlapse", "url": "https://townlapse.org/", "slug": "downtownmenlopark"}, "streets": ["El Camino Real", "Santa Cruz Avenue", "Ravenswood Avenue", "Oak Grove Avenue", "University Drive", "Menlo Avenue", "Merrill Street", "Valparaiso Avenue", "Alma Street", "Garwood Way", "Crane Street", "Roble Avenue", "Glenwood Avenue", "Laurel Street", "Middle Avenue", "Curtis Street", "Alma Lane", "Artisan Way", "Evelyn Street", "Live Oak Avenue", "Chestnut Street", "Blake Street", "Elizabeth Lane", "College Avenue", "Victoria Drive", "Johnson Street", "San Antonio Street", "Millie Avenue", "Hoover Street", "Doyle Street", "Mills Street", "Fremont Street", "Mills Court", "Noel Drive", "Kenwood Drive", "Morey Drive", "Rose Avenue", "Partridge Avenue", "Pine Street", "Chestnut Lane", "Curtis Way", "Thurlow Street", "Versailles Street", "Chateau Drive", "Cherry Street", "Hopkins Street", "Oak Lane", "Ryan's Lane", "Escondido Lane", "Pedestrian Zone", "Burgess Drive"], "city": "Menlo Park", "region": "California", "country": "United States"};
+const SITE = {"title": "Downtown Menlo Park", "description": "Slide through time to see which shops, restaurants and theaters stood in Downtown Menlo Park from 1900 to today.", "startYear": 1900, "geocodeSuffix": "Menlo Park, California", "area": {"polygon": [[37.44741, -122.189089], [37.44741, -122.175511], [37.45819, -122.175511], [37.45819, -122.189089]]}, "map": {"bearing": 0, "bottom": {"name": "", "point": [37.44741, -122.1823]}, "top": {"name": "", "point": [37.45819, -122.1823]}, "mainStreet": {"name": "El Camino Real", "point": [37.4528, -122.1823]}, "streetLabels": [["El Camino Real", 37.45329, -122.18249], ["Santa Cruz Avenue", 37.45176, -122.18447], ["Ravenswood Avenue", 37.45426, -122.18035], ["Oak Grove Avenue", 37.45495, -122.18392], ["University Drive", 37.44929, -122.1857], ["Menlo Avenue", 37.45124, -122.18321], ["Merrill Street", 37.45437, -122.18233], ["Valparaiso Avenue", 37.45514, -122.18822], ["Alma Street", 37.45357, -122.17996], ["Garwood Way", 37.4564, -122.18527]]}, "imagery": {"_note": "Satellite/aerial tiles. Check the provider's terms for your use; swap in another XYZ tile URL if needed.", "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", "attribution": "Imagery \u0026copy; Esri, Maxar, Earthstar Geographics", "maxNativeZoom": 19}, "api": {"url": "https://api.townlapse.org/api/dpa", "contact": false}, "github": {"repo": "unotdys/townlapse.org"}, "hub": {"name": "Townlapse", "url": "https://townlapse.org/", "slug": "downtownmenlopark"}, "streets": ["El Camino Real", "Santa Cruz Avenue", "Ravenswood Avenue", "Oak Grove Avenue", "University Drive", "Menlo Avenue", "Merrill Street", "Valparaiso Avenue", "Alma Street", "Garwood Way", "Crane Street", "Roble Avenue", "Glenwood Avenue", "Laurel Street", "Middle Avenue", "Curtis Street", "Alma Lane", "Artisan Way", "Evelyn Street", "Live Oak Avenue", "Chestnut Street", "Blake Street", "Elizabeth Lane", "College Avenue", "Victoria Drive", "Johnson Street", "San Antonio Street", "Millie Avenue", "Hoover Street", "Doyle Street", "Mills Street", "Fremont Street", "Mills Court", "Noel Drive", "Kenwood Drive", "Morey Drive", "Rose Avenue", "Partridge Avenue", "Pine Street", "Chestnut Lane", "Curtis Way", "Thurlow Street", "Versailles Street", "Chateau Drive", "Cherry Street", "Hopkins Street", "Oak Lane", "Ryan's Lane", "Escondido Lane", "Pedestrian Zone", "Burgess Drive"], "city": "Menlo Park", "region": "California", "country": "United States", "ogImage": "https://townlapse.org/downtownmenlopark/og.jpg"};
 const NOW = new Date().getFullYear();
 const START = SITE.startYear || 1900;
 const API = (SITE.api && SITE.api.url || "").replace(/\/$/,"");
@@ -266,7 +273,7 @@ function linksHtml(s){
     s.links.map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer"><span>${esc(l.kind)}</span>${esc(host(l.url))}</a>`).join("")+`</div>`;
 }
 function popup(s){
-  return `<div class="pop"><h3>${esc(s.name)}</h3><div class="yrs">${yrs(s)}</div><div class="addr">${esc(s.address)}</div>${esc(s.note)}${linksHtml(s)}${s.approx?'<div class="est">~ Dates are estimates.</div>':""}${s.start_unknown?'<div class="est">Know when it opened? Use Suggest a fix.</div>':""}<br><button class="fix" data-name="${esc(s.name)}">Suggest a fix</button></div>`;
+  return `<div class="pop"><h3>${esc(s.name)}</h3><div class="yrs">${yrs(s)}</div><div class="addr">${esc(s.address)}</div>${esc(s.note)}${linksHtml(s)}${s.approx?'<div class="est">~ Dates are estimates.</div>':""}${s.start_unknown?'<div class="est">Know when it opened? Use Suggest a fix.</div>':""}${s.pin_approx?'<div class="est">The pin\'s spot is a guess. Know where it is or was? Use Move pin.</div>':""}<br><button class="fix" data-name="${esc(s.name)}">Suggest a fix</button><button class="fix mv" data-i="${stores.indexOf(s)}">Move pin</button></div>`;
 }
 function focusStore(s){
   if(!isOpen(s,+slider.value)){ slider.value=s.start; render(); }
@@ -278,7 +285,7 @@ function render(){
   const open=stores.filter(s=>on[s.category]&&isOpen(s,y));
   layer.clearLayers(); markers.clear();
   const byAddr={};
-  open.forEach(s=>{ const k=s.address, i=(byAddr[k]=(byAddr[k]||0)+1)-1;
+  open.forEach(s=>{ const k=`${s.lat},${s.lng}`, i=(byAddr[k]=(byAddr[k]||0)+1)-1;
     const m=L.circleMarker([s.lat - i*0.00004, s.lng + i*0.00005],{radius:isNew(s,y)?11:(s.start_unknown?6:8),color:"#1C2629",weight:2,fillColor:color(s.category),fillOpacity:.95})
       .bindPopup(popup(s)).bindTooltip(s.name,{className:"lbl",direction:"right",offset:[8,0],permanent:map.getZoom()>=18});
     m.addTo(layer); markers.set(s,m);
@@ -374,7 +381,43 @@ if(SITE.hub && SITE.hub.slug){
   }).catch(()=>{});
 }
 $("cancel").onclick=()=>dlg.close();
-document.addEventListener("click",e=>{ const b=e.target.closest(".fix"); if(b){ map.closePopup(); openForm({kind:"correction",name:b.dataset.name}); } });
+document.addEventListener("click",e=>{ const b=e.target.closest(".fix"); if(!b) return; map.closePopup();
+  if(b.classList.contains("mv")) startMove(stores[+b.dataset.i]); else openForm({kind:"correction",name:b.dataset.name}); });
+
+/* Move a pin: drag it to the right spot and send it in. It moves on the map once it's checked. */
+let moving=null;
+function endMove(){ if(!moving) return; moving.cross.remove(); moving.bar.remove(); map.off("click",moveTap); moving=null; }
+function moveTap(e){ map.panTo(e.latlng); }
+function startMove(s){
+  if(!s) return; endMove();
+  // the pin stays in the middle of the map; people move the map under it (drag it, or tap the right spot)
+  const cross=document.createElement("div"); cross.id="mvcross"; cross.innerHTML='<div class="mvpin"></div>'; map.getContainer().appendChild(cross);
+  const bar=document.createElement("div"); bar.id="movebar"; bar.setAttribute("role","dialog"); bar.setAttribute("aria-label","Move pin");
+  bar.innerHTML=`<span>Move the map until the pin sits where <b>${esc(s.name)}</b> is or was. You can also tap the spot.</span><span class="mvb"><button class="ghost" id="mvCancel">Cancel</button><button id="mvSend">Send</button></span><span id="mvMsg" role="status"></span>`;
+  document.body.appendChild(bar); moving={s,cross,bar};
+  map.setView([s.lat,s.lng],Math.max(map.getZoom(),18.5),{animate:false}); map.on("click",moveTap);
+  $("mvCancel").onclick=endMove; $("mvSend").onclick=sendMove;
+}
+async function sendMove(){
+  const {s}=moving, ll=map.getCenter(), m=$("mvMsg"), b=$("mvSend");
+  const bad=t=>{ m.textContent=t; m.className="err"; };
+  if(map.distance(ll,[s.lat,s.lng])<3) return bad("Move the map so the pin sits on the right spot first.");
+  const lat=+ll.lat.toFixed(7), lng=+ll.lng.toFixed(7);
+  if(!API){ window.open(ghNew(`Move pin: ${s.name} to ${lat}, ${lng}`),"_blank","noopener"); return endMove(); }
+  b.disabled=true; b.textContent="Sending…"; m.textContent=""; m.className="";
+  try{
+    const r=await fetch(SUGGEST_URL,{method:"POST",headers:{"Content-Type":"application/json"},
+      body:JSON.stringify({kind:"pin",name:s.name,target:s.name,address:s.address,lat,lng,website:"",town:(SITE.hub&&SITE.hub.slug)||""})});
+    const j=await r.json().catch(()=>({}));
+    if(!r.ok) throw new Error(j.error||"The new spot didn't go through. Try again in a minute.");
+    m.textContent="Sent. Thank you! The pin moves once it's checked."; b.textContent="Sent";
+    setTimeout(endMove,2600);
+  }catch(err){
+    bad(err.message.startsWith("Failed")||err.name==="TypeError" ? "The new spot didn't go through. Check your connection and try again." : err.message);
+    b.disabled=false; b.textContent="Send";
+  }
+}
+document.addEventListener("keydown",e=>{ if(e.key==="Escape"&&moving) endMove(); });
 form.onsubmit=async e=>{
   e.preventDefault();
   const d=Object.fromEntries(new FormData(form));

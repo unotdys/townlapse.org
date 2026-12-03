@@ -1260,6 +1260,58 @@
   ]
  },
  {
+  "name": "Starship Salon",
+  "address": "1140 University Dr",
+  "start": 2025,
+  "end": null,
+  "category": "services",
+  "approx": false,
+  "note": "Hair salon led by celebrity hairstylists Brandon Liberati and Vicki Casciola, by appointment only. The Almanac reported it opened in Menlo Park on Sept. 12, 2025.",
+  "lat": 37.4501222,
+  "lng": -122.1864242,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.starshipsalon.org/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.almanacnews.com/menlo-park/2025/09/17/celebrity-hair-stylists-bring-star-power-with-new-peninsula-salon/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
+  "name": "Church of the Nativity",
+  "address": "210 Oak Grove Ave",
+  "start": 1879,
+  "end": null,
+  "category": "worship",
+  "approx": true,
+  "note": "This Catholic church was dedicated in 1872 near Ringwood Avenue and moved twice, the second time to Oak Grove Avenue around 1878–79. It is a California Historical Landmark, has been on the National Register of Historic Places since 1980, and is still active.",
+  "lat": 37.4607408,
+  "lng": -122.1803356,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://npgallery.nps.gov/AssetDetail/NRIS/80000855",
+    "kind": "History"
+   },
+   {
+    "url": "https://ohp.parks.ca.gov/listedresources/Detail/P197",
+    "kind": "History"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Church_of_the_Nativity_(Menlo_Park,_California",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.nativitymenlo.org/about-us",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
@@ -5313,28 +5365,6 @@
    },
    {
     "url": "https://www.paloaltoonline.com/blogs/2019/08/20/san-franciscos-saint-frank-coffee-comes-to-menlo-park/",
-    "kind": "Article"
-   }
-  ]
- },
- {
-  "name": "Starship Salon",
-  "address": "1140 University Dr",
-  "start": 2025,
-  "end": null,
-  "category": "services",
-  "approx": false,
-  "note": "Hair salon led by celebrity hairstylists Brandon Liberati and Vicki Casciola, by appointment only. The Almanac reported it opened in Menlo Park on Sept. 12, 2025.",
-  "lat": 37.4501222,
-  "lng": -122.1864242,
-  "source": "suggestion",
-  "links": [
-   {
-    "url": "https://www.starshipsalon.org/",
-    "kind": "Website"
-   },
-   {
-    "url": "https://www.almanacnews.com/menlo-park/2025/09/17/celebrity-hair-stylists-bring-star-power-with-new-peninsula-salon/",
     "kind": "Article"
    }
   ]

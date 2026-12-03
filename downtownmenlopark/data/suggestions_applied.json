@@ -703,6 +703,21 @@
     "https://www.starshipsalon.org/",
     "https://www.almanacnews.com/menlo-park/2025/09/17/celebrity-hair-stylists-bring-star-power-with-new-peninsula-salon/"
    ]
+  },
+  {
+   "name": "Church of the Nativity",
+   "address": "210 Oak Grove Ave",
+   "note": "This Catholic church was dedicated in 1872 near Ringwood Avenue and moved twice, the second time to Oak Grove Avenue around 1878\u201379. It is a California Historical Landmark, has been on the National Register of Historic Places since 1980, and is still active.",
+   "start": 1879,
+   "end": null,
+   "category": "worship",
+   "approx": true,
+   "links": [
+    "https://en.wikipedia.org/wiki/Church_of_the_Nativity_(Menlo_Park,_California)",
+    "https://npgallery.nps.gov/AssetDetail/NRIS/80000855",
+    "https://ohp.parks.ca.gov/listedresources/Detail/P197",
+    "https://www.nativitymenlo.org/about-us"
+   ]
   }
  ],
  "corrections": [
@@ -2007,7 +2022,7 @@
    }
   },
   {
-   "target": "Café Vivant",
+   "target": "Caf\u00e9 Vivant",
    "target_address": "720 Santa Cruz Ave",
    "fields": {
     "note": "Restaurant known for heritage-breed chicken and aged wines, with the Somm Cellars wine shop next door. It opened Oct. 28, 2025, in the former Le Boulanger space.",
