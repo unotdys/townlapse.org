@@ -179,6 +179,23 @@
    "status": "populating",
    "created": "2026-12-03",
    "blurb": "Started December 2026. Today's places are on the map; neighbors and AI researchers are filling in its history."
+  },
+  {
+   "slug": "downtownwaco",
+   "name": "Downtown Waco",
+   "region": "Texas",
+   "city": "Waco",
+   "country": "United States",
+   "url": "https://townlapse.org/downtownwaco/",
+   "since": 1849,
+   "center": [
+    31.55451,
+    -97.13256
+   ],
+   "radius_km": 0.8,
+   "status": "populating",
+   "created": "2026-12-04",
+   "blurb": "Started December 2026. Today's places are on the map; neighbors and AI researchers are filling in its history."
   }
  ]
 }

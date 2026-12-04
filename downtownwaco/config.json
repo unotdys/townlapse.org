@@ -1,0 +1,174 @@
+{
+  "title": "Downtown Waco",
+  "description": "Slide through time to see which shops, restaurants and theaters stood in Downtown Waco from 1849 to today.",
+  "startYear": 1849,
+  "geocodeSuffix": "Waco, Texas",
+  "area": {
+    "polygon": [
+      [
+        31.547324,
+        -97.140993
+      ],
+      [
+        31.547324,
+        -97.124127
+      ],
+      [
+        31.561696,
+        -97.124127
+      ],
+      [
+        31.561696,
+        -97.140993
+      ]
+    ]
+  },
+  "map": {
+    "bearing": 0,
+    "bottom": {
+      "name": "",
+      "point": [
+        31.547324,
+        -97.13256
+      ]
+    },
+    "top": {
+      "name": "",
+      "point": [
+        31.561696,
+        -97.13256
+      ]
+    },
+    "mainStreet": {
+      "name": "Franklin Avenue",
+      "point": [
+        31.55451,
+        -97.13256
+      ]
+    },
+    "streetLabels": [
+      [
+        "Franklin Avenue",
+        31.55581,
+        -97.13103
+      ],
+      [
+        "South 5th Street",
+        31.55418,
+        -97.12881
+      ],
+      [
+        "Washington Avenue",
+        31.55773,
+        -97.13267
+      ],
+      [
+        "South 8th Street",
+        31.55152,
+        -97.13093
+      ],
+      [
+        "North 5th Street",
+        31.5602,
+        -97.13603
+      ],
+      [
+        "Webster Avenue",
+        31.55326,
+        -97.12822
+      ],
+      [
+        "West Waco Drive",
+        31.55885,
+        -97.13906
+      ],
+      [
+        "Mary Avenue",
+        31.55295,
+        -97.13245
+      ],
+      [
+        "South 11th Street",
+        31.54939,
+        -97.13411
+      ],
+      [
+        "Clay Avenue",
+        31.55065,
+        -97.12929
+      ]
+    ]
+  },
+  "imagery": {
+    "_note": "Satellite/aerial tiles. Check the provider's terms for your use; swap in another XYZ tile URL if needed.",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+    "attribution": "Imagery &copy; Esri, Maxar, Earthstar Geographics",
+    "maxNativeZoom": 19
+  },
+  "api": {
+    "url": "https://api.townlapse.org/api/dpa",
+    "contact": false
+  },
+  "github": {
+    "repo": "unotdys/townlapse.org"
+  },
+  "hub": {
+    "name": "Townlapse",
+    "url": "https://townlapse.org/",
+    "slug": "downtownwaco"
+  },
+  "streets": [
+    "Franklin Avenue",
+    "South 5th Street",
+    "Washington Avenue",
+    "South 8th Street",
+    "North 5th Street",
+    "Webster Avenue",
+    "West Waco Drive",
+    "Mary Avenue",
+    "South 11th Street",
+    "Clay Avenue",
+    "North University Parks Drive",
+    "North 8th Street",
+    "Austin Avenue",
+    "South University Parks Drive",
+    "South Martin Luther King Jr Boulevard",
+    "Columbus Avenue",
+    "South Jack Kultgen Expressway",
+    "North 3rd Street",
+    "Dutton Avenue",
+    "North 11th Street",
+    "North 13th Street",
+    "North 4th Street",
+    "South 3rd Street",
+    "Taylor Street",
+    "South 4th Street",
+    "North 6th Street",
+    "North 7th Street",
+    "South 12th Street",
+    "South 6th Street",
+    "South 7th Street",
+    "South 9th Street",
+    "North 12th Street",
+    "North 9th Street",
+    "Burnett Avenue",
+    "Bosque Boulevard",
+    "South 2nd Street",
+    "South 14th Street",
+    "Cleveland Avenue",
+    "Ross Avenue",
+    "South 10th Street",
+    "South 13th Street",
+    "Clay Court",
+    "Jackson Avenue",
+    "Barron Avenue",
+    "Jefferson Avenue",
+    "North 10th Street",
+    "North 14th Street",
+    "Orman Street",
+    "South 15th Street"
+  ],
+  "city": "Waco",
+  "region": "Texas",
+  "country": "United States"
+}
