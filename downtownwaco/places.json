@@ -259,16 +259,33 @@
  },
  {
   "name": "Jersey Mike's Subs",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "720 S 5th St",
+  "start": 2016,
   "end": null,
   "category": "food",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (fast food). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 31.5513923,
-  "lng": -97.1250528
+  "note": "Sub sandwich shop in the Bear Grounds shopping center near Baylor. It opened November 16, 2016, as the chain's second Waco location.",
+  "lat": 31.5520034,
+  "lng": -97.1260851,
+  "links": [
+   {
+    "url": "https://reviews.birdeye.com/jersey-mikes-subs-173505117781690",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.franchising.com/news/20161122_jersey_mikes_subs_opens_second_waco_location.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.jerseymikes.com/15089/waco-tx",
+    "kind": "Article"
+   },
+   {
+    "url": "https://phoenix.aws.mapquest.com/us/texas/jersey-mikes-subs-371633237",
+    "kind": "Listing"
+   }
+  ]
  },
  {
   "name": "BU-tiful Nails",

@@ -128,6 +128,22 @@
      "https://www.prweb.com/releases/Tiff_s_Treats_Open_First_Waco_Texas_Store_with_Grand_Opening_Celebration_on_August_25th/prweb15701950.htm"
     ]
    }
+  },
+  {
+   "target": "Jersey Mike's Subs",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "720 S 5th St",
+    "note": "Sub sandwich shop in the Bear Grounds shopping center near Baylor. It opened November 16, 2016, as the chain's second Waco location.",
+    "start": 2016,
+    "approx": false,
+    "links": [
+     "https://phoenix.aws.mapquest.com/us/texas/jersey-mikes-subs-371633237",
+     "https://reviews.birdeye.com/jersey-mikes-subs-173505117781690",
+     "https://www.franchising.com/news/20161122_jersey_mikes_subs_opens_second_waco_location.html",
+     "https://www.jerseymikes.com/15089/waco-tx"
+    ]
+   }
   }
  ]
 }
