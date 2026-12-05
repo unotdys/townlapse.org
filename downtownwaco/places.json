@@ -22,6 +22,28 @@
   ]
  },
  {
+  "name": "Pie Five",
+  "address": "720 South 5th Street",
+  "start": 2017,
+  "end": 2019,
+  "category": "food",
+  "approx": true,
+  "note": "Pie Five announced its Waco debut for April 5, 2017. KXXV reported in 2019 that the restaurant had emailed customers to announce the closure of this location.",
+  "lat": 31.5520034,
+  "lng": -97.1260851,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.franchising.com/news/20170403_pie_five_brings_personalized_pizza_to_waco.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kxxv.com/hometown/mclennan-county/waco-pizza-restaurant-closes-doors-due-to-unforeseen-circumstances",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,

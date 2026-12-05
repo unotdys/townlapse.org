@@ -12,6 +12,19 @@
     "https://www.am.bank/about/history",
     "https://www.am.bank/about/where-to-find-us"
    ]
+  },
+  {
+   "name": "Pie Five",
+   "address": "720 South 5th Street",
+   "note": "Pie Five announced its Waco debut for April 5, 2017. KXXV reported in 2019 that the restaurant had emailed customers to announce the closure of this location.",
+   "start": 2017,
+   "end": 2019,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.franchising.com/news/20170403_pie_five_brings_personalized_pizza_to_waco.html",
+    "https://www.kxxv.com/hometown/mclennan-county/waco-pizza-restaurant-closes-doors-due-to-unforeseen-circumstances"
+   ]
   }
  ],
  "corrections": [
