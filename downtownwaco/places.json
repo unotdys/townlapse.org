@@ -343,15 +343,24 @@
  {
   "name": "One Day",
   "address": "618 Columbus Ave",
-  "start": 2026,
+  "start": 2020,
   "end": null,
   "category": "food",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (bar). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Cocktail and coffee bar that opened in 2020 in an older building at 6th Street and Columbus Avenue. It is still open.",
   "lat": 31.5569657,
-  "lng": -97.1349556
+  "lng": -97.1349556,
+  "links": [
+   {
+    "url": "https://seeyouoneday.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.wacoan.com/woty/kimberly-and-blake-batson/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Truelove Bar",
