@@ -1,42 +1,69 @@
 [
  {
+  "name": "American Bank",
+  "address": "325 Franklin Avenue",
+  "start": 2013,
+  "end": null,
+  "category": "services",
+  "approx": true,
+  "note": "American Bank dates the opening of its downtown branch to 2013. Its current branch directory lists public banking hours at 325 Franklin Avenue.",
+  "lat": 31.5573943,
+  "lng": -97.1293517,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.am.bank/about/history",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.am.bank/about/where-to-find-us",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "701 Jefferson Ave",
+  "start": 1993,
   "end": null,
   "category": "community",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (museum). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 31.5570439,
-  "lng": -97.1366468
- },
- {
-  "name": "American Bank",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
-  "category": "services",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (bank). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 31.5570606,
-  "lng": -97.1299729
+  "note": "Museum of Waco history that opened in October 1993 in the former Barron Springs Elementary School building. It stopped regular public hours in the late 1990s and is currently closed for renovation.",
+  "lat": 31.558032,
+  "lng": -97.13706,
+  "links": [
+   {
+    "url": "https://www.kwtx.com/content/news/Waco--Museum-founder-Helen-Marie-Taylor-injured-in-fall-511208241.html",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.taylormuseum.org/visit",
+    "kind": "History"
+   }
+  ]
  },
  {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
-  "start": 2026,
+  "start": 1996,
   "end": null,
   "category": "food",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Mexican restaurant at 220 South 3rd Street, part of the Ninfa's chain that began in Houston in 1973. Business records list it as starting in February 1996, and it is still open.",
   "lat": 31.5572651,
-  "lng": -97.1282605
+  "lng": -97.1282605,
+  "links": [
+   {
+    "url": "https://www.bbb.org/us/tx/waco/profile/restaurants/ninfas-mexican-restaurant-0825-90071071",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.ninfaswaco.com/about-us",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Bankok Royale",

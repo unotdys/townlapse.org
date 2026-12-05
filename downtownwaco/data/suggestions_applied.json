@@ -1,1 +1,46 @@
-{"additions": [], "corrections": []}
+{
+ "additions": [
+  {
+   "name": "American Bank",
+   "address": "325 Franklin Avenue",
+   "note": "American Bank dates the opening of its downtown branch to 2013. Its current branch directory lists public banking hours at 325 Franklin Avenue.",
+   "start": 2013,
+   "end": null,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://www.am.bank/about/history",
+    "https://www.am.bank/about/where-to-find-us"
+   ]
+  }
+ ],
+ "corrections": [
+  {
+   "target": "Helen Marie Taylor Museum",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "701 Jefferson Ave",
+    "note": "Museum of Waco history that opened in October 1993 in the former Barron Springs Elementary School building. It stopped regular public hours in the late 1990s and is currently closed for renovation.",
+    "start": 1993,
+    "approx": false,
+    "links": [
+     "https://www.kwtx.com/content/news/Waco--Museum-founder-Helen-Marie-Taylor-injured-in-fall-511208241.html",
+     "https://www.taylormuseum.org/visit"
+    ]
+   }
+  },
+  {
+   "target": "Ninfa's",
+   "target_address": "220 South 3rd St",
+   "fields": {
+    "note": "Mexican restaurant at 220 South 3rd Street, part of the Ninfa's chain that began in Houston in 1973. Business records list it as starting in February 1996, and it is still open.",
+    "start": 1996,
+    "approx": false,
+    "links": [
+     "https://www.bbb.org/us/tx/waco/profile/restaurants/ninfas-mexican-restaurant-0825-90071071",
+     "https://www.ninfaswaco.com/about-us"
+    ]
+   }
+  }
+ ]
+}

@@ -27,16 +27,29 @@
  },
  {
   "name": "San Lorenzo Branch Alameda County Library",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "395 Paseo Grande",
+  "start": 1968,
   "end": null,
   "category": "civic",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (library). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 37.6788803,
-  "lng": -122.1258631
+  "note": "Alameda County Library's San Lorenzo branch has been at this Paseo Grande site since 1968. The branch was first organized in 1910 and moved several times before then.",
+  "lat": 37.6809197,
+  "lng": -122.126179,
+  "links": [
+   {
+    "url": "https://aclibrary.org/locations/slz/",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.homesinalamedacounty.com/HistoryOfSanLorenzo.html",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.acgov.org/lafco/documents/SanLorenzoLibCSA-PR.pdf#page=10",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Citybank",

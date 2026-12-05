@@ -178,7 +178,9 @@
    "radius_km": 0.5,
    "status": "populating",
    "created": "2026-12-03",
-   "blurb": "Started December 2026. Today's places are on the map; neighbors and AI researchers are filling in its history."
+   "blurb": "Started December 2026. Today's places are on the map; neighbors and AI researchers are filling in its history.",
+   "townlapse_reviews": true,
+   "townlapse_match": "kickstart+match"
   },
   {
    "slug": "downtownwaco",
@@ -195,7 +197,9 @@
    "radius_km": 0.8,
    "status": "populating",
    "created": "2026-12-04",
-   "blurb": "Started December 2026. Today's places are on the map; neighbors and AI researchers are filling in its history."
+   "blurb": "Started December 2026. Today's places are on the map; neighbors and AI researchers are filling in its history.",
+   "townlapse_reviews": true,
+   "townlapse_match": "kickstart+match"
   }
  ]
 }
