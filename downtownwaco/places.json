@@ -125,15 +125,24 @@
  {
   "name": "The Olive Branch Bakery & Cafe",
   "address": "215 South 2nd St",
-  "start": 2026,
+  "start": 2010,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Bakery and cafe that opened in 2003 at Sixth Street and Franklin Avenue and moved to this space below the Shops at River Center around 2010, after a stop at Austin Avenue and Fourth Street.",
   "lat": 31.55772,
-  "lng": -97.1276427
+  "lng": -97.1276427,
+  "links": [
+   {
+    "url": "https://baylorlariat.com/2011/04/20/urban-cafe-with-restorative-roots/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://leahstewart.wordpress.com/2011/03/23/dr-pepper-soda-pop-cake-pops/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Care Net",

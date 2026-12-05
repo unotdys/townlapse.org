@@ -68,6 +68,19 @@
      "https://baylorlariat.com/2013/12/03/dichotomys-downtown-shop-offers-new-brew-for-wacoans/"
     ]
    }
+  },
+  {
+   "target": "The Olive Branch Bakery & Cafe",
+   "target_address": "215 South 2nd St",
+   "fields": {
+    "note": "Bakery and cafe that opened in 2003 at Sixth Street and Franklin Avenue and moved to this space below the Shops at River Center around 2010, after a stop at Austin Avenue and Fourth Street.",
+    "start": 2010,
+    "approx": true,
+    "links": [
+     "https://baylorlariat.com/2011/04/20/urban-cafe-with-restorative-roots/",
+     "https://leahstewart.wordpress.com/2011/03/23/dr-pepper-soda-pop-cake-pops/"
+    ]
+   }
   }
  ]
 }
