@@ -101,16 +101,33 @@
  },
  {
   "name": "Lucky",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "15840 Hesperian Blvd",
+  "start": 2007,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (supermarket). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 37.6822024,
-  "lng": -122.127139
+  "note": "Lucky supermarket, still open. The current Lucky period likely began about 2007, when Save Mart brought back the Lucky name in the Bay Area; a Lucky was also listed nearby at 15864 Hesperian Blvd in 1980.",
+  "lat": 37.6823623,
+  "lng": -122.1270283,
+  "links": [
+   {
+    "url": "https://career.com/job/lucky-supermarkets/assistant-store-manager-lucky-hesperian-blvd-san-lorenzo-ca/j202503061845426981529",
+    "kind": "Article"
+   },
+   {
+    "url": "https://opengovus.com/california-liquor/00643151",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.groceteria.com/place/california/alameda-county/san-leandro/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sfgate.com/business/article/bay-area-shoppers-get-lucky-with-return-of-2551841.php",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Wells Fargo",
