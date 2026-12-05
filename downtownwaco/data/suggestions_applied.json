@@ -97,6 +97,20 @@
      "https://www.tdlr.texas.gov/TABS/Search/Print/TABS2020021033"
     ]
    }
+  },
+  {
+   "target": "HTeaO",
+   "target_address": "820 South 7th St",
+   "fields": {
+    "note": "Iced tea shop that opened in August 2019 at South 7th Street and Cleveland Avenue, in a building that had housed Tea2Go. Still open today.",
+    "start": 2019,
+    "approx": false,
+    "links": [
+     "https://baylorlariat.com/2019/09/16/its-tea-time-hteao-opens-new-store-in-waco/",
+     "https://hteao.com/locations/waco-tx/",
+     "https://www.tdlr.texas.gov/TABS/Projects/TABS2019007499"
+    ]
+   }
   }
  ]
 }
