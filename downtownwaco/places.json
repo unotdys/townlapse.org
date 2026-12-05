@@ -225,16 +225,37 @@
  },
  {
   "name": "Tiff's Treats",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "720 S 5th St",
+  "start": 2018,
   "end": null,
   "category": "food",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (pastry). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 31.5513285,
-  "lng": -97.1251291
+  "note": "Cookie bakery that opened its first Waco store in the Bear Grounds shopping center near Baylor, with a grand opening on August 25, 2018.",
+  "lat": 31.5520034,
+  "lng": -97.1260851,
+  "links": [
+   {
+    "url": "https://baylorlariat.com/2018/08/26/tiffs-treats-gives-back-through-grand-opening",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.cookiedelivery.com/company/about/new-store-openings.aspx",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.cookiedelivery.com/locations/waco/waco.aspx",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kxxv.com/story/38468331/tiffs-treats-to-open-waco-location-in-fall-2018",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.prweb.com/releases/Tiff_s_Treats_Open_First_Waco_Texas_Store_with_Grand_Opening_Celebration_on_August_25th/prweb15701950.htm",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Jersey Mike's Subs",

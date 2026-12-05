@@ -111,6 +111,23 @@
      "https://www.tdlr.texas.gov/TABS/Projects/TABS2019007499"
     ]
    }
+  },
+  {
+   "target": "Tiff's Treats",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "720 S 5th St",
+    "note": "Cookie bakery that opened its first Waco store in the Bear Grounds shopping center near Baylor, with a grand opening on August 25, 2018.",
+    "start": 2018,
+    "approx": false,
+    "links": [
+     "https://baylorlariat.com/2018/08/26/tiffs-treats-gives-back-through-grand-opening",
+     "https://www.cookiedelivery.com/company/about/new-store-openings.aspx",
+     "https://www.cookiedelivery.com/locations/waco/waco.aspx",
+     "https://www.kxxv.com/story/38468331/tiffs-treats-to-open-waco-location-in-fall-2018",
+     "https://www.prweb.com/releases/Tiff_s_Treats_Open_First_Waco_Texas_Store_with_Grand_Opening_Celebration_on_August_25th/prweb15701950.htm"
+    ]
+   }
   }
  ]
 }
