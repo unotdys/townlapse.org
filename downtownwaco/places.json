@@ -289,16 +289,21 @@
  },
  {
   "name": "BU-tiful Nails",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "720 S 5th St",
+  "start": 2017,
   "end": null,
   "category": "services",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (beauty). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 31.5514477,
-  "lng": -97.1249865
+  "note": "Nail salon in Suite 104 of the Bear Grounds shopping center near Baylor. Its business records give a start date of February 2017.",
+  "lat": 31.5520034,
+  "lng": -97.1260851,
+  "links": [
+   {
+    "url": "https://www.bbb.org/us/tx/waco/profile/nail-salon/bu-tiful-nails-0825-1000135800",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Pie Five",

@@ -144,6 +144,19 @@
      "https://www.jerseymikes.com/15089/waco-tx"
     ]
    }
+  },
+  {
+   "target": "BU-tiful Nails",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "720 S 5th St",
+    "note": "Nail salon in Suite 104 of the Bear Grounds shopping center near Baylor. Its business records give a start date of February 2017.",
+    "start": 2017,
+    "approx": false,
+    "links": [
+     "https://www.bbb.org/us/tx/waco/profile/nail-salon/bu-tiful-nails-0825-1000135800"
+    ]
+   }
   }
  ]
 }
