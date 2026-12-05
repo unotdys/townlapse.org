@@ -80,16 +80,25 @@
  },
  {
   "name": "Outdoor Waco",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "215 S University Parks Dr",
+  "start": 2012,
   "end": null,
   "category": "retail",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (sports). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 31.5585742,
-  "lng": -97.1267988
+  "note": "Outdoor gear shop that opened in April 2012 at Franklin Avenue and University Parks Drive. It sold camping gear and bicycles, rented kayaks, paddle boards and bikes, and had a bike repair shop and a coffee bar.",
+  "lat": 31.5591398,
+  "lng": -97.1267784,
+  "links": [
+   {
+    "url": "https://baylorlariat.com/2012/04/11/newly-opened-shop-targets-nature-lovers/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://outdoorwaco.wordpress.com/contact/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Dichotomy Coffee & Spirits",

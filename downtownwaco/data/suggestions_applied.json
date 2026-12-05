@@ -41,6 +41,20 @@
      "https://www.ninfaswaco.com/about-us"
     ]
    }
+  },
+  {
+   "target": "Outdoor Waco",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "215 S University Parks Dr",
+    "note": "Outdoor gear shop that opened in April 2012 at Franklin Avenue and University Parks Drive. It sold camping gear and bicycles, rented kayaks, paddle boards and bikes, and had a bike repair shop and a coffee bar.",
+    "start": 2012,
+    "approx": false,
+    "links": [
+     "https://baylorlariat.com/2012/04/11/newly-opened-shop-targets-nature-lovers/",
+     "https://outdoorwaco.wordpress.com/contact/"
+    ]
+   }
   }
  ]
 }
