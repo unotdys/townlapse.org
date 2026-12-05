@@ -146,16 +146,30 @@
  },
  {
   "name": "Care Net",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "800 W Waco Drive",
+  "start": null,
   "end": null,
-  "category": "retail",
+  "category": "community",
   "approx": false,
   "start_unknown": true,
   "source": "osm",
-  "note": "Open today (supermarket). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 31.5584582,
-  "lng": -97.1392151
+  "note": "Care Net Pregnancy Center of Central Texas, a nonprofit offering pregnancy medical services, prenatal and parenting classes, and a baby boutique. The year it opened at this address isn't confirmed.",
+  "lat": 31.558386,
+  "lng": -97.139338,
+  "links": [
+   {
+    "url": "https://www.tdlr.texas.gov/TABS/Search/Print/TABS2020021033",
+    "kind": "History"
+   },
+   {
+    "url": "https://assets.speakcdn.com/assets/2170/missions_newsletter_july_2016.pdf#page=2",
+    "kind": "Article"
+   },
+   {
+    "url": "https://pregnancycare.org/contact",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "HTeaO",

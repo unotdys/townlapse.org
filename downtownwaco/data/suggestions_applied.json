@@ -81,6 +81,22 @@
      "https://leahstewart.wordpress.com/2011/03/23/dr-pepper-soda-pop-cake-pops/"
     ]
    }
+  },
+  {
+   "target": "Care Net",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "800 W Waco Drive",
+    "note": "Care Net Pregnancy Center of Central Texas, a nonprofit offering pregnancy medical services, prenatal and parenting classes, and a baby boutique. The year it opened at this address isn't confirmed.",
+    "start": null,
+    "category": "community",
+    "approx": false,
+    "links": [
+     "https://assets.speakcdn.com/assets/2170/missions_newsletter_july_2016.pdf#page=2",
+     "https://pregnancycare.org/contact",
+     "https://www.tdlr.texas.gov/TABS/Search/Print/TABS2020021033"
+    ]
+   }
   }
  ]
 }
