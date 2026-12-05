@@ -1,5 +1,23 @@
 [
  {
+  "name": "DHL Express by ShippingX",
+  "address": "15844 Hesperian Boulevard",
+  "start": 2025,
+  "end": null,
+  "category": "services",
+  "approx": false,
+  "note": "Shipping center offering DHL Express shipping, packing, mailbox rentals and copy and print services. It announced its grand opening in August 2025.",
+  "lat": 37.6823623,
+  "lng": -122.1270283,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://nextdoor.com/pages/dhl-express-by-shippingx-san-lorenzo-ca/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "San Lorenzo Post Office",
   "address": "address not listed",
   "start": 2026,
