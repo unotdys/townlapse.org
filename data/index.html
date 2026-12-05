@@ -115,5 +115,6 @@ fetch(API + "/data/revenue").then(r => r.ok ? r.json() : Promise.reject()).then(
   document.getElementById("total").textContent = d.total + (d.mode === "testnet" ? " (test)" : "");
 }).catch(() => {});
 </script>
+<script src="/identity.js" defer></script>
 </body>
 </html>

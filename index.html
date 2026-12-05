@@ -177,5 +177,6 @@ fetch("/towns.json",{cache:"no-cache"}).then(r=>r.json()).then(reg=>{
   heights.forEach((h,i)=>{ const b=document.createElement("i"); b.style.left=(i/heights.length*100+1)+"%"; b.style.height=h+"px"; r.appendChild(b); });
 })();
 </script>
+<script src="/identity.js" defer></script>
 </body>
 </html>
