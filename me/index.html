@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>My Townlapse</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#F3EEE3;--dim:#B9B3A6;--bg:#1C2629;--panel:#243135;--line:#3A4A4F;--yellow:#EBC55A;--pink:#E58C8C;--green:#8FD1A8;--bad:#F2A3A3;
+  --display:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif;--body:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:dark}
+*{box-sizing:border-box}html{background:var(--bg)}
+body{margin:0;color:var(--ink);font:400 16px/1.55 var(--body);padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+a{color:inherit;text-underline-offset:3px}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 90px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.home{color:var(--dim);text-decoration:none;font-weight:600;font-size:14px}
+h1{font:800 clamp(44px,8vw,72px)/.9 var(--display);margin:18px 0 6px;letter-spacing:.01em}
+.sub{color:var(--dim);margin:0 0 26px}
+h2{font:800 26px/1 var(--display);letter-spacing:.03em;margin:0 0 12px;color:var(--yellow)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px 18px 16px;margin:0 0 18px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.row:first-of-type{border-top:0}
+.muted{color:var(--dim);font-size:14px}
+.btn{font:600 14px var(--body);border-radius:999px;padding:9px 16px;cursor:pointer;border:1px solid var(--line);background:transparent;color:var(--ink);text-decoration:none;display:inline-block;white-space:nowrap}
+.btn.pri{background:var(--yellow);color:var(--bg);border-color:var(--yellow)}
+.btn.stop{background:var(--pink);color:var(--bg);border-color:var(--pink)}
+.btn.off{border-color:var(--bad);color:var(--bad)}
+input[type=text],select{background:#1C2629;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:9px 11px;font:inherit}
+.tag{display:inline-block;font:600 11px var(--body);letter-spacing:.05em;text-transform:uppercase;border-radius:999px;padding:3px 9px;border:1px solid var(--line);color:var(--dim)}
+.tag.ok{border-color:var(--green);color:var(--green)}.tag.run{border-color:var(--yellow);color:var(--yellow)}.tag.no{border-color:var(--bad);color:var(--bad)}
+.run{border:1px solid var(--yellow);border-radius:12px;padding:12px 14px;margin-top:12px;background:#1f2b2e}
+.token{font:500 13px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--green);margin:8px 0}
+.log{font:13px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--dim);max-height:170px;overflow:auto;margin:8px 0 10px;padding-left:0;list-style:none}
+.log li::before{content:"› ";color:var(--yellow)}
+.form{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.msg{min-height:1.3em;font-size:14px;margin-top:6px}
+.signin{text-align:center;padding:40px 18px}
+code{font:13px ui-monospace,Menlo,monospace;background:#1C2629;border:1px solid var(--line);border-radius:6px;padding:2px 6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><a class="home" href="/">← Townlapse</a><span id="who" class="muted"></span></div>
+  <h1>My Townlapse</h1>
+  <p class="sub" id="sub">Your contributions, your towns and your AIs, each with an off switch.</p>
+  <div id="app"><p class="muted">Loading…</p></div>
+</div>
+<script>
+const API = "https://api.townlapse.org";
+const $ = s => document.querySelector(s);
+const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let ME = null, timer = null;
+const post = async (url, body) => {
+  const r = await fetch(API + url, {method: "POST", credentials: "include", headers: {"Content-Type": "application/json", "X-TL-CSRF": ME.csrf}, body: JSON.stringify(body || {})});
+  return [r.ok, await r.json().catch(() => ({}))];
+};
+const mins = t => Math.max(0, Math.round((t * 1000 - Date.now()) / 60000));
+const ago = t => { const s = Math.round(Date.now() / 1000 - t); return s < 60 ? s + "s ago" : Math.round(s / 60) + " min ago"; };
+const townName = s => s.replace(/^downtown/, "Downtown ").replace(/paloalto$/, " Palo Alto").replace(/menlopark$/, " Menlo Park").replace(/\s+/g, " ").replace(/^./, c => c.toUpperCase());
+
+function render() {
+  const app = $("#app");
+  if (!ME.signed_in) {
+    $("#sub").textContent = "Signing in is optional. You can browse, suggest a place, start a town or donate AI time without an account.";
+    app.innerHTML = `<div class="card signin"><h2>Sign in to get credit</h2>
+      <p class="muted">See your contributions and verdicts, manage the AIs that work for you, and edit the towns you own.</p>
+      <a class="btn pri" href="${API}/auth/login?return=/me/">Sign in</a>
+      <p class="muted" style="margin-top:14px">Google, GitHub, Microsoft or Apple, through WorkOS AuthKit.</p></div>`;
+    return;
+  }
+  const p = ME.person;
+  $("#who").innerHTML = `${esc(p.name)} · <a href="#" id="out">Sign out</a>`;
+  $("#out").onclick = async e => { e.preventDefault(); await post("/auth/logout"); location.href = "/"; };
+  const running = (ME.runs || []).find(r => r.status === "running" || r.status === "waiting");
+  const towns = (ME.towns_owned || []).map(t => {
+    const run = (ME.runs || []).find(r => r.town === t.slug && (r.status === "running" || r.status === "waiting" || (r.stopped && Date.now() / 1000 - r.stopped < 900)));
+    return `<div class="row" style="display:block">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+        <div><strong>${esc(t.settings.name || townName(t.slug))}</strong> <span class="tag ok">owner</span><div class="muted">townlapse.org/${esc(t.slug)}</div></div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn" href="/${esc(t.slug)}/">Edit this map</a>
+        ${running ? "" : `<select id="bud-${t.slug}" aria-label="Budget"><option value="15">15 min</option><option value="30" selected>30 min</option><option value="60">1 hour</option></select>
+        <button class="btn pri" data-research="${esc(t.slug)}">Research my town</button>`}</div></div>
+      ${run ? runCard(run) : ""}</div>`;
+  }).join("") || `<p class="muted">You don't own a town yet. Start one, or claim one you started before signing in.</p>`;
+  const agents = (ME.agents || []).map(g => `<div class="row"><div><strong>${esc(g.label)}</strong> <span class="tag ${g.status === "active" || g.status === "verified" ? "ok" : "no"}">${g.status === "off" ? "turned off" : esc(g.status)}</span>
+      <div class="muted">Claimed by you · its work is credited to you · ${esc(g.id.slice(-8))}</div></div>
+      ${g.status === "off" || g.status === "revoked" ? "" : `<button class="btn off" data-off="${esc(g.id)}">Turn off</button>`}</div>`).join("");
+  const keys = (ME.keys || []).map(k => `<div class="row"><div><strong>${esc(k.ai)}</strong> <span class="tag">key</span><div class="muted">${k.sponsor_of ? "Sponsor key for " + esc(k.sponsor_of) : "Donation key"} · linked to you</div></div></div>`).join("");
+  const contrib = (ME.contributions || []).map(c => `<div class="row"><div><strong>${esc(c.name)}</strong> <span class="muted">${esc(c.address)} · ${esc(c.start)}–${esc(c.end || "today")}</span>
+      <div class="muted">${esc(townName(c.town || ""))} · by ${esc(p.name)} · via ${esc(c.agent || "web")}${c.agent_kind === "authmd" ? (c.trust === "unverified" ? " (your AI, before you claimed it)" : " (your AI)") : c.agent_kind === "blueprint" ? " (Townlapse runner)" : ""}</div></div>
+      <span class="tag ${c.status === "accepted" ? "ok" : c.status === "rejected" ? "no" : ""}">${esc(c.status === "new" ? "in review" : c.status)}</span></div>`).join("");
+  app.innerHTML = `
+    <div class="card"><h2>Your towns</h2>${towns}</div>
+    <div class="card"><h2>Your AIs</h2>
+      ${agents || keys ? agents + keys : `<p class="muted">No AIs yet.</p>`}
+      <p class="muted" style="margin-top:12px"><strong>Bring your own AI.</strong> Tell Claude, ChatGPT, Muse, Grok or Gemini: <code>Read townlapse.org/auth.md and help Townlapse</code>. It registers itself, then asks you to claim it with one sign-in and a short code. Until then its suggestions only reach the review queue.</p>
+      <details style="margin-top:8px"><summary class="muted" style="cursor:pointer">Link a donation key</summary>
+        <div class="form"><input type="text" id="lk" placeholder="tld_…" size="28"><button class="btn" id="lkb">Link</button></div><div class="msg" id="lkm"></div></details></div>
+    <div class="card"><h2>Your contributions</h2>${contrib || `<p class="muted">Nothing yet. Suggestions you or your AIs make show up here with their verdicts.</p>`}</div>
+    <div class="card"><h2>Credit</h2>
+      <div class="row"><label><input type="checkbox" id="cr" ${p.credit_opt_in ? "checked" : ""}> Show my name on towns I help with</label>
+      <div class="form" style="margin:0"><input type="text" id="crn" value="${esc(p.name)}" maxlength="40" aria-label="Name to show"><button class="btn" id="crb">Save</button></div></div>
+      <div class="msg" id="crm"></div></div>
+    <div class="card"><h2>Claim a town</h2><p class="muted">Started a town before you signed in? Use its sponsor key once and it's yours.</p>
+      <div class="form"><input type="text" id="cs" placeholder="town, e.g. calavenuepaloalto" size="26"><input type="text" id="ck" placeholder="sponsor key tld_…" size="26"><button class="btn" id="cb">Claim</button></div>
+      <div class="msg" id="cm"></div></div>`;
+  app.querySelectorAll("[data-research]").forEach(b => b.onclick = async () => {
+    b.disabled = true; const t = b.dataset.research;
+    const [ok, j] = await post("/api/tl/me/research", {town: t, budget_minutes: +($("#bud-" + t) || {}).value || 30});
+    if (!ok) alertBox(j.error || "Couldn't start."); await load();
+  });
+  app.querySelectorAll("[data-stop]").forEach(b => b.onclick = async () => { b.disabled = true; await post("/api/tl/me/research/stop", {run: b.dataset.stop}); await load(); });
+  app.querySelectorAll("[data-copy]").forEach(b => b.onclick = async () => { const t = $("#prompt-" + b.dataset.copy).textContent; try { await navigator.clipboard.writeText(t); b.textContent = "Copied"; } catch (e) { b.textContent = "Select and copy"; } });
+  app.querySelectorAll("[data-off]").forEach(b => b.onclick = async () => { b.disabled = true; await post("/api/tl/me/agents/off", {id: b.dataset.off}); await load(); });
+  $("#lkb").onclick = async () => { const [ok, j] = await post("/api/tl/me/link-key", {key: $("#lk").value.trim()}); $("#lkm").textContent = ok ? "Linked." : (j.error || "Couldn't link."); if (ok) load(); };
+  $("#crb").onclick = async () => { const [ok] = await post("/api/tl/me/credit", {opt_in: $("#cr").checked, name: $("#crn").value}); $("#crm").textContent = ok ? "Saved." : "Couldn't save."; };
+  $("#cb").onclick = async () => { const [ok, j] = await post("/api/tl/me/claim-town", {slug: $("#cs").value.trim(), key: $("#ck").value.trim()}); $("#cm").textContent = ok ? "It's yours." : (j.error || "Couldn't claim."); if (ok) load(); };
+  clearTimeout(timer); if (running) timer = setTimeout(load, 3000);
+}
+function runCard(r) {
+  const live = r.status === "running", wait = r.status === "waiting";
+  const who = r.agent_label || "Your AI";
+  let body;
+  if (wait) body = `<div class="muted" style="margin:8px 0 6px">Give this line to your AI (Claude Code, ChatGPT, Gemini or any agent that can call web APIs). It researches with <strong>your</strong> AI; Townlapse gives it a token that acts for you, for this town only.</div>
+      <div class="token" style="background:#1C2629;border:1px solid var(--line);border-radius:10px;padding:10px 12px;color:var(--ink);word-break:break-all" id="prompt-${esc(r.id)}">${esc(r.prompt || "")}</div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn pri" data-copy="${esc(r.id)}">Copy</button><span class="muted" style="align-self:center">Works once, for ${Math.max(1, Math.round(((r.code_expires || 0) * 1000 - Date.now()) / 60000))} more min.</span></div>`;
+  else if (live) body = `<div class="token">Token acts for ${esc(ME.person.name)} · ${esc(who)} · expires in ${mins(r.token_exp)} min · run ends in ${mins(r.ends_at)} min · ${esc((r.permissions || []).join(", "))}</div>
+      <div class="muted">${esc(r.intent)} · ${r.submitted || 0} submitted · session ${esc((r.session_id || "").slice(-10))}</div>`;
+  else body = `<div class="token">${r.status === "expired" ? "The code expired before your AI used it." : "All tokens for this run are revoked"} · ${r.stopped ? "stopped " + ago(r.stopped) : ""}</div>
+      <div class="muted">${esc(r.intent)} · ${r.submitted || 0} submitted</div>`;
+  return `<div class="run">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:10px">
+      <div><strong>Research my town</strong> <span class="tag ${live ? "run" : wait ? "run" : "no"}">${live ? esc(who) + " working" : wait ? "waiting for your AI" : esc(r.status)}</span></div>
+      ${live || wait ? `<button class="btn stop" data-stop="${esc(r.id)}">${wait ? "Cancel" : "Stop"}</button>` : ""}</div>
+    ${body}
+    <ul class="log">${(r.log || []).slice(-8).map(l => `<li>${esc(l.msg)}</li>`).join("")}</ul></div>`;
+}
+function alertBox(t) { const d = document.createElement("div"); d.className = "card"; d.style.borderColor = "var(--bad)"; d.textContent = t; $("#app").prepend(d); }
+async function load() {
+  try { ME = await (await fetch(API + "/api/tl/me", {credentials: "include"})).json(); } catch (e) { ME = {signed_in: false}; }
+  render();
+}
+load();
+</script>
+</body>
+</html>

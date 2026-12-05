@@ -488,5 +488,6 @@ ticks(); chips();
 fetch("places.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{ stores=d; if(!(h>=START&&h<=NOW)) slider.value=openYear(); render(); })
   .catch(()=>{ $("list").innerHTML='<li class="empty">The store list didn’t load. Reload the page to try again.</li>'; });
 </script>
+<script src="/identity.js" defer></script>
 </body>
 </html>
