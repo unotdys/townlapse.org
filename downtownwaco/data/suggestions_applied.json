@@ -55,6 +55,19 @@
      "https://outdoorwaco.wordpress.com/contact/"
     ]
    }
+  },
+  {
+   "target": "Dichotomy Coffee & Spirits",
+   "target_address": "508 Austin Ave",
+   "fields": {
+    "note": "Coffee shop and bar that opened its 508 Austin Avenue storefront in late November 2013, after about a year inside Croft Art Gallery down the street. Still open today.",
+    "start": 2013,
+    "approx": false,
+    "links": [
+     "https://baylorlariat.com/2013/09/27/classier-coffee-coming-to-waco/",
+     "https://baylorlariat.com/2013/12/03/dichotomys-downtown-shop-offers-new-brew-for-wacoans/"
+    ]
+   }
   }
  ]
 }

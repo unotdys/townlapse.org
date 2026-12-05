@@ -103,15 +103,24 @@
  {
   "name": "Dichotomy Coffee & Spirits",
   "address": "508 Austin Ave",
-  "start": 2026,
+  "start": 2013,
   "end": null,
   "category": "food",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Coffee shop and bar that opened its 508 Austin Avenue storefront in late November 2013, after about a year inside Croft Art Gallery down the street. Still open today.",
   "lat": 31.5563573,
-  "lng": -97.1320438
+  "lng": -97.1320438,
+  "links": [
+   {
+    "url": "https://baylorlariat.com/2013/09/27/classier-coffee-coming-to-waco/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://baylorlariat.com/2013/12/03/dichotomys-downtown-shop-offers-new-brew-for-wacoans/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "The Olive Branch Bakery & Cafe",
