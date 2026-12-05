@@ -52,17 +52,26 @@
   ]
  },
  {
-  "name": "Citybank",
-  "address": "address not listed",
-  "start": 2026,
+  "name": "Citibank",
+  "address": "429 Paseo Grande",
+  "start": 1987,
   "end": null,
   "category": "services",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (bank). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 37.6798288,
-  "lng": -122.1262894
+  "note": "Full-service bank branch; the FDIC branch record gives June 30, 1987 as its establishment date. Still open today.",
+  "lat": 37.6797306,
+  "lng": -122.1261384,
+  "links": [
+   {
+    "url": "https://ecms.newportbeachca.gov/Web/0/edoc/1235152/1978-03-27%20-%20Orange%20Coast%20Pilot.pdf#page=9",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.usbanklocations.com/citibank-san-lorenzo-branch.html",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Round Table Pizza",

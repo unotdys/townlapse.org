@@ -15,6 +15,21 @@
      "https://www.homesinalamedacounty.com/HistoryOfSanLorenzo.html"
     ]
    }
+  },
+  {
+   "target": "Citybank",
+   "target_address": "address not listed",
+   "fields": {
+    "name": "Citibank",
+    "address": "429 Paseo Grande",
+    "note": "Full-service bank branch; the FDIC branch record gives June 30, 1987 as its establishment date. Still open today.",
+    "start": 1987,
+    "approx": false,
+    "links": [
+     "https://ecms.newportbeachca.gov/Web/0/edoc/1235152/1978-03-27%20-%20Orange%20Coast%20Pilot.pdf#page=9",
+     "https://www.usbanklocations.com/citibank-san-lorenzo-branch.html"
+    ]
+   }
   }
  ]
 }
