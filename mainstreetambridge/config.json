@@ -1,0 +1,185 @@
+{
+  "title": "Main Street Ambridge",
+  "description": "Slide through time to see which shops, restaurants and theaters stood in Main Street Ambridge from 1905 to today.",
+  "startYear": 1905,
+  "geocodeSuffix": "Ambridge, Pennsylvania",
+  "area": {
+    "polygon": [
+      [
+        40.568474,
+        -80.251018
+      ],
+      [
+        40.568474,
+        -80.203702
+      ],
+      [
+        40.604406,
+        -80.203702
+      ],
+      [
+        40.604406,
+        -80.251018
+      ]
+    ]
+  },
+  "map": {
+    "bearing": 0,
+    "bottom": {
+      "name": "",
+      "point": [
+        40.568474,
+        -80.22736
+      ]
+    },
+    "top": {
+      "name": "",
+      "point": [
+        40.604406,
+        -80.22736
+      ]
+    },
+    "mainStreet": {
+      "name": "Merchant Street",
+      "point": [
+        40.58644,
+        -80.22736
+      ]
+    },
+    "streetLabels": [
+      [
+        "Merchant Street",
+        40.59345,
+        -80.22969
+      ],
+      [
+        "8th Street",
+        40.58931,
+        -80.22622
+      ],
+      [
+        "4th Street",
+        40.58225,
+        -80.22705
+      ],
+      [
+        "Duss Avenue",
+        40.58956,
+        -80.22508
+      ],
+      [
+        "Hill Road",
+        40.57649,
+        -80.23643
+      ],
+      [
+        "Beaver Street",
+        40.57814,
+        -80.21975
+      ],
+      [
+        "3rd Street",
+        40.58095,
+        -80.22571
+      ],
+      [
+        "11th Street",
+        40.59321,
+        -80.22942
+      ],
+      [
+        "16th Street",
+        40.599,
+        -80.2268
+      ],
+      [
+        "North Walnut Street",
+        40.59873,
+        -80.22257
+      ]
+    ]
+  },
+  "imagery": {
+    "_note": "Satellite/aerial tiles. Check the provider's terms for your use; swap in another XYZ tile URL if needed.",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+    "attribution": "Imagery &copy; Esri, Maxar, Earthstar Geographics",
+    "maxNativeZoom": 19
+  },
+  "api": {
+    "url": "https://api.townlapse.org/api/dpa",
+    "contact": false
+  },
+  "github": {
+    "repo": "unotdys/townlapse.org"
+  },
+  "hub": {
+    "name": "Townlapse",
+    "url": "https://townlapse.org/",
+    "slug": "mainstreetambridge"
+  },
+  "streets": [
+    "Merchant Street",
+    "8th Street",
+    "4th Street",
+    "Duss Avenue",
+    "Hill Road",
+    "Beaver Street",
+    "3rd Street",
+    "11th Street",
+    "16th Street",
+    "North Walnut Street",
+    "1st Street",
+    "Leet Street",
+    "6th Street",
+    "Wilson Avenue",
+    "5th Street",
+    "Pine Street",
+    "Maplewood Avenue",
+    "Melrose Avenue",
+    "Constitution Boulevard",
+    "Cross Street",
+    "Ambridge Avenue",
+    "Jordan Street",
+    "Church Street",
+    "Stephens Street",
+    "9th Street",
+    "Woodlawn Road",
+    "Park Road",
+    "Valley Road",
+    "Beech Street",
+    "Oak Street",
+    "Hill Street",
+    "Hidden Valley Lane",
+    "19th Street",
+    "7th Street",
+    "Hopewell Heights Avenue",
+    "Garvin Street",
+    "Spruce Street",
+    "North Jordan Road",
+    "13th Street",
+    "Larch Street",
+    "10th Street",
+    "12th Street",
+    "15th Street",
+    "Cedar Avenue",
+    "Riverside Place",
+    "Neely Street",
+    "Main Street",
+    "Myrtle Hill Road",
+    "Broad Street",
+    "Highland Avenue",
+    "Kerr Street",
+    "Elm Road",
+    "21st Street",
+    "Short Street",
+    "Howard Street",
+    "Wagner Avenue",
+    "14th Street",
+    "Lenz Avenue",
+    "Creese Street",
+    "Crestview Village"
+  ],
+  "city": "Ambridge",
+  "region": "Pennsylvania",
+  "country": "United States"
+}

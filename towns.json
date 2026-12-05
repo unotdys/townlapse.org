@@ -200,6 +200,23 @@
    "blurb": "Started December 2026. Today's places are on the map; neighbors and AI researchers are filling in its history.",
    "townlapse_reviews": true,
    "townlapse_match": "kickstart+match"
+  },
+  {
+   "slug": "mainstreetambridge",
+   "name": "Main Street Ambridge",
+   "region": "Pennsylvania",
+   "city": "Ambridge",
+   "country": "United States",
+   "url": "https://townlapse.org/mainstreetambridge/",
+   "since": 1905,
+   "center": [
+    40.58644,
+    -80.22736
+   ],
+   "radius_km": 2.0,
+   "status": "populating",
+   "created": "2026-12-05",
+   "blurb": "Started December 2026. Today's places are on the map; neighbors and AI researchers are filling in its history."
   }
  ]
 }
