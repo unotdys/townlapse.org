@@ -46,6 +46,20 @@
      "https://www.sfgate.com/business/article/bay-area-shoppers-get-lucky-with-return-of-2551841.php"
     ]
    }
+  },
+  {
+   "target": "Wells Fargo",
+   "target_address": "16000 Hesperian Blvd",
+   "fields": {
+    "note": "Wells Fargo's San Lorenzo branch, established December 20, 1965 according to federal branch records, and still open today.",
+    "start": 1965,
+    "approx": false,
+    "links": [
+     "https://fraser.stlouisfed.org/files/docs/releases/k3/k3_19651225.pdf#page=2",
+     "https://locations.wellsfargo.com/ca/san-lorenzo/16000-hesperian-blvd",
+     "https://www.usbanklocations.com/wells-fargo-bank-san-lorenzo-branch.html"
+    ]
+   }
   }
  ]
 }

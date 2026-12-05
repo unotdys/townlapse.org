@@ -132,15 +132,28 @@
  {
   "name": "Wells Fargo",
   "address": "16000 Hesperian Blvd",
-  "start": 2026,
+  "start": 1965,
   "end": null,
   "category": "services",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (bank). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Wells Fargo's San Lorenzo branch, established December 20, 1965 according to federal branch records, and still open today.",
   "lat": 37.6793162,
-  "lng": -122.126174
+  "lng": -122.126174,
+  "links": [
+   {
+    "url": "https://fraser.stlouisfed.org/files/docs/releases/k3/k3_19651225.pdf#page=2",
+    "kind": "Article"
+   },
+   {
+    "url": "https://locations.wellsfargo.com/ca/san-lorenzo/16000-hesperian-blvd",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.usbanklocations.com/wells-fargo-bank-san-lorenzo-branch.html",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Black Angus",
