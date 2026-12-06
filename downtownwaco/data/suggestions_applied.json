@@ -263,6 +263,19 @@
      "https://www.ratebeer.com/Place/Country/waco/crickets-grill-and-draft-house/5293.htm"
     ]
    }
+  },
+  {
+   "target": "Milo",
+   "target_address": "1020 Franklin Ave",
+   "fields": {
+    "note": "Milo All Day opened in May 2018 in a renovated former auto repair shop, following the Milo Biscuit Co. food trucks that began in 2015.",
+    "start": 2018,
+    "approx": false,
+    "links": [
+     "https://baylorfocusmagazine.com/2023/01/19/local-ingredients-fuel-milo-all-day/",
+     "https://www.kwtx.com/content/news/New-restaurant-set-to-open-in-transformed-Waco-automotive-shop-482713901.html"
+    ]
+   }
   }
  ]
 }

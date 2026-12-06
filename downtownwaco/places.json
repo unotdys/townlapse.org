@@ -536,15 +536,24 @@
  {
   "name": "Milo",
   "address": "1020 Franklin Ave",
-  "start": 2026,
+  "start": 2018,
   "end": null,
   "category": "food",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Milo All Day opened in May 2018 in a renovated former auto repair shop, following the Milo Biscuit Co. food trucks that began in 2015.",
   "lat": 31.5512851,
-  "lng": -97.1357737
+  "lng": -97.1357737,
+  "links": [
+   {
+    "url": "https://baylorfocusmagazine.com/2023/01/19/local-ingredients-fuel-milo-all-day/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kwtx.com/content/news/New-restaurant-set-to-open-in-transformed-Waco-automotive-shop-482713901.html",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Hotel 1928",
