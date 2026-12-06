@@ -292,6 +292,19 @@
      "https://www.washingtonpost.com/travel/2023/11/07/chip-joanna-gaines-hotel-1928-waco/"
     ]
    }
+  },
+  {
+   "target": "Union Hall",
+   "target_address": "720 Franklin Ave",
+   "fields": {
+    "note": "Food hall on Franklin Avenue that local news reports opened in 2019. Its grand opening was held on January 25, 2020.",
+    "start": 2019,
+    "approx": false,
+    "links": [
+     "https://downtownwacotx.com/events/union-hall-grand-opening/",
+     "https://www.kwtx.com/2023/07/12/union-hall-gears-up-add-two-new-vendors-plans-expand-second-location-union-grove-fall/"
+    ]
+   }
   }
  ]
 }

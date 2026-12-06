@@ -605,15 +605,24 @@
  {
   "name": "Union Hall",
   "address": "720 Franklin Ave",
-  "start": 2026,
+  "start": 2019,
   "end": null,
   "category": "food",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Food hall on Franklin Avenue that local news reports opened in 2019. Its grand opening was held on January 25, 2020.",
   "lat": 31.5535934,
-  "lng": -97.1330378
+  "lng": -97.1330378,
+  "links": [
+   {
+    "url": "https://downtownwacotx.com/events/union-hall-grand-opening/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kwtx.com/2023/07/12/union-hall-gears-up-add-two-new-vendors-plans-expand-second-location-union-grove-fall/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Waco Running Company",
