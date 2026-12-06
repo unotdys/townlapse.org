@@ -323,6 +323,19 @@
      "https://www.kwtx.com/content/news/Waco--Company-opens-new-store-in-old-building-446580453.html"
     ]
    }
+  },
+  {
+   "target": "Waco Convention Center",
+   "target_address": "100 Washington Ave",
+   "fields": {
+    "note": "City-owned convention center near the Brazos River that hosted its first meeting, for the Texas Surgical Society, in October 1971. The city officially dedicated it on January 15, 1972.",
+    "start": 1971,
+    "approx": false,
+    "links": [
+     "https://www.waco-texas.com/About-Waco/175th/175-Convention-Center",
+     "https://www.wacocc.com/venue-info/"
+    ]
+   }
   }
  ]
 }

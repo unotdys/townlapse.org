@@ -657,15 +657,24 @@
  {
   "name": "Waco Convention Center",
   "address": "100 Washington Ave",
-  "start": 2026,
+  "start": 1971,
   "end": null,
   "category": "community",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (community centre). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "City-owned convention center near the Brazos River that hosted its first meeting, for the Texas Surgical Society, in October 1971. The city officially dedicated it on January 15, 1972.",
   "lat": 31.5596704,
-  "lng": -97.1294174
+  "lng": -97.1294174,
+  "links": [
+   {
+    "url": "https://www.waco-texas.com/About-Waco/175th/175-Convention-Center",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.wacocc.com/venue-info/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Whataburger",
