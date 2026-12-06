@@ -435,16 +435,25 @@
  },
  {
   "name": "Spice Village",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "213 Mary Ave",
+  "start": 1997,
   "end": null,
   "category": "retail",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (general). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 31.5576272,
-  "lng": -97.1277533
+  "note": "Retail co-op that opened in 1997 as The Shops of River Square Center, in the renovated McLendon Hardware Co. building. The whole shopping area took the Spice name around 2010.",
+  "lat": 31.5575141,
+  "lng": -97.1273687,
+  "links": [
+   {
+    "url": "https://spicewaco.com/about-us/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.wacoan.com/paying-it-forward/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Diamondback",

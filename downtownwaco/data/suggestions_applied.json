@@ -220,6 +220,20 @@
      "https://dailycoffeenews.com/2019/11/20/lighthouse-coffee-wine-shines-in-downtown-waco/"
     ]
    }
+  },
+  {
+   "target": "Spice Village",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "213 Mary Ave",
+    "note": "Retail co-op that opened in 1997 as The Shops of River Square Center, in the renovated McLendon Hardware Co. building. The whole shopping area took the Spice name around 2010.",
+    "start": 1997,
+    "approx": false,
+    "links": [
+     "https://spicewaco.com/about-us/",
+     "https://www.wacoan.com/paying-it-forward/"
+    ]
+   }
   }
  ]
 }
