@@ -195,6 +195,18 @@
      "https://www.wacoan.com/woty/kimberly-and-blake-batson/"
     ]
    }
+  },
+  {
+   "target": "The Lighthouse Coffee and Wine",
+   "target_address": "624 Washington Ave",
+   "fields": {
+    "note": "Coffee bar that opened at 624 Washington Avenue by November 2019, with wine service planned for 2020. Still open today.",
+    "start": 2019,
+    "approx": false,
+    "links": [
+     "https://dailycoffeenews.com/2019/11/20/lighthouse-coffee-wine-shines-in-downtown-waco/"
+    ]
+   }
   }
  ]
 }

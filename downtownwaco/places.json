@@ -383,15 +383,20 @@
  {
   "name": "The Lighthouse Coffee and Wine",
   "address": "624 Washington Ave",
-  "start": 2026,
+  "start": 2019,
   "end": null,
   "category": "food",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (coffee). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Coffee bar that opened at 624 Washington Avenue by November 2019, with wine service planned for 2020. Still open today.",
   "lat": 31.5560756,
-  "lng": -97.1343342
+  "lng": -97.1343342,
+  "links": [
+   {
+    "url": "https://dailycoffeenews.com/2019/11/20/lighthouse-coffee-wine-shines-in-downtown-waco/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Cafe Cappuccino",
