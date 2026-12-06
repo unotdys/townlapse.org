@@ -62,6 +62,28 @@
   ]
  },
  {
+  "name": "Clay Pot",
+  "address": "416 Franklin Ave",
+  "start": 2017,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "The Le family moved its Vietnamese restaurant from near Baylor to downtown Waco in 2017. The restaurant lists its downtown address as 416 Franklin Avenue.",
+  "lat": 31.556504,
+  "lng": -97.1301,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://claypotwaco.net/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://downtownwacotx.com/clay-pot-vietnamese-restaurant-waco/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
@@ -410,19 +432,6 @@
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 31.5562172,
   "lng": -97.1333356
- },
- {
-  "name": "Clay Pot",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 31.5561046,
-  "lng": -97.1304443
  },
  {
   "name": "Spice Village",

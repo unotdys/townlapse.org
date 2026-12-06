@@ -37,6 +37,19 @@
    "links": [
     "https://www.truelovebar.com/about-us"
    ]
+  },
+  {
+   "name": "Clay Pot",
+   "address": "416 Franklin Ave",
+   "note": "The Le family moved its Vietnamese restaurant from near Baylor to downtown Waco in 2017. The restaurant lists its downtown address as 416 Franklin Avenue.",
+   "start": 2017,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://claypotwaco.net/",
+    "https://downtownwacotx.com/clay-pot-vietnamese-restaurant-waco/"
+   ]
   }
  ],
  "corrections": [
