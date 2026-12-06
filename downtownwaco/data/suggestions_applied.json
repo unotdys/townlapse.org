@@ -50,6 +50,19 @@
     "https://claypotwaco.net/",
     "https://downtownwacotx.com/clay-pot-vietnamese-restaurant-waco/"
    ]
+  },
+  {
+   "name": "Diamondback",
+   "address": "217 Mary Ave",
+   "note": "Randy Roberts opened DiamondBack\u2019s steakhouse in 1995. The restaurant lists its address as 217 Mary Avenue in River Square Center.",
+   "start": 1995,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://diamondbackswaco.com/about-us/",
+    "https://www.kwtx.com/2025/02/03/longtime-waco-steakhouse-employee-fulfills-lifelong-dream-owning-restaurant/"
+   ]
   }
  ],
  "corrections": [

@@ -84,6 +84,28 @@
   ]
  },
  {
+  "name": "Diamondback",
+  "address": "217 Mary Ave",
+  "start": 1995,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Randy Roberts opened DiamondBack’s steakhouse in 1995. The restaurant lists its address as 217 Mary Avenue in River Square Center.",
+  "lat": 31.5574862,
+  "lng": -97.1273976,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://diamondbackswaco.com/about-us/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kwtx.com/2025/02/03/longtime-waco-steakhouse-employee-fulfills-lifelong-dream-owning-restaurant/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
@@ -454,19 +476,6 @@
     "kind": "Article"
    }
   ]
- },
- {
-  "name": "Diamondback",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 31.557354,
-  "lng": -97.1281475
  },
  {
   "name": "Cricket’s Draft House & Grill",
