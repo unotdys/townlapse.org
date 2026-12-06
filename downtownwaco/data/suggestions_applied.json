@@ -25,6 +25,18 @@
     "https://www.franchising.com/news/20170403_pie_five_brings_personalized_pizza_to_waco.html",
     "https://www.kxxv.com/hometown/mclennan-county/waco-pizza-restaurant-closes-doors-due-to-unforeseen-circumstances"
    ]
+  },
+  {
+   "name": "Truelove Bar",
+   "address": "414 Franklin Ave",
+   "note": "Truelove Bar dates its founding to 2012 and lists 414 Franklin Avenue as its address.",
+   "start": 2012,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.truelovebar.com/about-us"
+   ]
   }
  ],
  "corrections": [

@@ -44,6 +44,24 @@
   ]
  },
  {
+  "name": "Truelove Bar",
+  "address": "414 Franklin Ave",
+  "start": 2012,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Truelove Bar dates its founding to 2012 and lists 414 Franklin Avenue as its address.",
+  "lat": 31.5565173,
+  "lng": -97.1300849,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.truelovebar.com/about-us",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
@@ -361,19 +379,6 @@
     "kind": "Article"
    }
   ]
- },
- {
-  "name": "Truelove Bar",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (bar). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 31.5561381,
-  "lng": -97.1304057
  },
  {
   "name": "The Lighthouse Coffee and Wine",
