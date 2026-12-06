@@ -558,15 +558,36 @@
  {
   "name": "Hotel 1928",
   "address": "701 Washington Ave",
-  "start": 2026,
+  "start": 2023,
   "end": null,
   "category": "hotel",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (hotel). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Boutique hotel that opened in November 2023 in the restored 1928 Grand Karem Shrine Building. Its renovation was shown on the series Fixer Upper: The Hotel.",
   "lat": 31.5562807,
-  "lng": -97.1350853
+  "lng": -97.1350853,
+  "links": [
+   {
+    "url": "https://destinationwaco.org/places/hotel-1928/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://destinationwaco.org/wp-content/uploads/2025/04/4.16.25-Waco-CVB-Visitors-Guide-2025-Update.pdf#page=14",
+    "kind": "Article"
+   },
+   {
+    "url": "https://meetingsmags.com/texas/chip-and-joanna-gaines-open-new-waco-hotel/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.travelpulse.com/news/hotels-and-resorts/tv-stars-chip-and-joanna-gaines-to-open-new-waco-boutique-hotel-in-november",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.washingtonpost.com/travel/2023/11/07/chip-joanna-gaines-hotel-1928-waco/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "St Paul's Episcopal Church",

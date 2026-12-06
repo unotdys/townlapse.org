@@ -276,6 +276,22 @@
      "https://www.kwtx.com/content/news/New-restaurant-set-to-open-in-transformed-Waco-automotive-shop-482713901.html"
     ]
    }
+  },
+  {
+   "target": "Hotel 1928",
+   "target_address": "701 Washington Ave",
+   "fields": {
+    "note": "Boutique hotel that opened in November 2023 in the restored 1928 Grand Karem Shrine Building. Its renovation was shown on the series Fixer Upper: The Hotel.",
+    "start": 2023,
+    "approx": false,
+    "links": [
+     "https://destinationwaco.org/places/hotel-1928/",
+     "https://destinationwaco.org/wp-content/uploads/2025/04/4.16.25-Waco-CVB-Visitors-Guide-2025-Update.pdf#page=14",
+     "https://meetingsmags.com/texas/chip-and-joanna-gaines-open-new-waco-hotel/",
+     "https://www.travelpulse.com/news/hotels-and-resorts/tv-stars-chip-and-joanna-gaines-to-open-new-waco-boutique-hotel-in-november",
+     "https://www.washingtonpost.com/travel/2023/11/07/chip-joanna-gaines-hotel-1928-waco/"
+    ]
+   }
   }
  ]
 }
