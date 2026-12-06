@@ -626,16 +626,33 @@
  },
  {
   "name": "Waco Running Company",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "700 Franklin Ave",
+  "start": 2017,
   "end": null,
   "category": "retail",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (sports). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 31.554125,
-  "lng": -97.1327091
+  "note": "Running shoe and gear shop that moved from space inside Bicycle World into the century-old former Waco Labor Temple building at 700 Franklin Ave. It held its grand opening there in October 2017.",
+  "lat": 31.554318,
+  "lng": -97.132602,
+  "links": [
+   {
+    "url": "https://baylorlariat.com/2017/09/18/newest-waco-mural-adds-to-arts-scene/?amp=1",
+    "kind": "Article"
+   },
+   {
+    "url": "https://destinationwaco.org/?p=84385",
+    "kind": "Article"
+   },
+   {
+    "url": "https://wacorunningcompany.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kwtx.com/content/news/Waco--Company-opens-new-store-in-old-building-446580453.html",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Waco Convention Center",

@@ -305,6 +305,24 @@
      "https://www.kwtx.com/2023/07/12/union-hall-gears-up-add-two-new-vendors-plans-expand-second-location-union-grove-fall/"
     ]
    }
+  },
+  {
+   "target": "Waco Running Company",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "700 Franklin Ave",
+    "note": "Running shoe and gear shop that moved from space inside Bicycle World into the century-old former Waco Labor Temple building at 700 Franklin Ave. It held its grand opening there in October 2017.",
+    "start": 2017,
+    "end": null,
+    "category": "retail",
+    "approx": false,
+    "links": [
+     "https://baylorlariat.com/2017/09/18/newest-waco-mural-adds-to-arts-scene/?amp=1",
+     "https://destinationwaco.org/?p=84385",
+     "https://wacorunningcompany.com/",
+     "https://www.kwtx.com/content/news/Waco--Company-opens-new-store-in-old-building-446580453.html"
+    ]
+   }
   }
  ]
 }
