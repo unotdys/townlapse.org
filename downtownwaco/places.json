@@ -479,16 +479,33 @@
  },
  {
   "name": "Cricket’s Draft House & Grill",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "211 Mary Ave",
+  "start": 1996,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 31.557536,
-  "lng": -97.1278648
+  "note": "Downtown draft house and grill on Mary Avenue, known for a large selection of beers on tap. It is said to have opened around 1996 and is still open.",
+  "lat": 31.5575281,
+  "lng": -97.1273542,
+  "links": [
+   {
+    "url": "https://groups.wfu.edu/NDT/HistoricalLists/NDTBooks/2001BaylorHostBooklet.pdf#page=37",
+    "kind": "History"
+   },
+   {
+    "url": "https://baylorlariat.com/wp-content/uploads/2015/10/Lariat_0908.compressed-1.pdf#page=10",
+    "kind": "Article"
+   },
+   {
+    "url": "https://destinationwaco.org/listing/crickets-draft-house-grill/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.ratebeer.com/Place/Country/waco/crickets-grill-and-draft-house/5293.htm",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Wingstop",

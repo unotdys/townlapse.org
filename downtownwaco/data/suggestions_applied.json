@@ -247,6 +247,22 @@
      "https://www.wacoan.com/paying-it-forward/"
     ]
    }
+  },
+  {
+   "target": "Cricket\u2019s Draft House & Grill",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "211 Mary Ave",
+    "note": "Downtown draft house and grill on Mary Avenue, known for a large selection of beers on tap. It is said to have opened around 1996 and is still open.",
+    "start": 1996,
+    "approx": true,
+    "links": [
+     "https://baylorlariat.com/wp-content/uploads/2015/10/Lariat_0908.compressed-1.pdf#page=10",
+     "https://destinationwaco.org/listing/crickets-draft-house-grill/",
+     "https://groups.wfu.edu/NDT/HistoricalLists/NDTBooks/2001BaylorHostBooklet.pdf#page=37",
+     "https://www.ratebeer.com/Place/Country/waco/crickets-grill-and-draft-house/5293.htm"
+    ]
+   }
   }
  ]
 }
