@@ -380,6 +380,21 @@
      "https://www.tshaonline.org/handbook/entries/austin-avenue-united-methodist-church-waco"
     ]
    }
+  },
+  {
+   "target": "First Lutheran Church",
+   "target_address": "1008 Jefferson Ave",
+   "fields": {
+    "note": "Founded in 1884 for Waco's Norwegian community, the congregation took the name First Lutheran Church in 1917, when it replaced its frame church with this Gothic Revival building, a Recorded Texas Historic Landmark marked in 1984. The congregation sold the building to Christ Church, an Anglican congregation, and held its last service there in July 2017.",
+    "start": 1917,
+    "end": 2017,
+    "approx": false,
+    "links": [
+     "https://atlas.thc.texas.gov/Details?atlasnumber=5309001736&fn=print",
+     "https://m.washingtontimes.com/news/2017/jul/23/first-lutheran-church-of-waco-sold-amid-dwindling-/",
+     "https://www.waymarking.com/waymarks/wm106GH_Christ_Church_of_Waco_Waco_TX"
+    ]
+   }
   }
  ]
 }

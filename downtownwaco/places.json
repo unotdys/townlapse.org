@@ -856,15 +856,28 @@
  {
   "name": "First Lutheran Church",
   "address": "1008 Jefferson Ave",
-  "start": 2026,
-  "end": null,
+  "start": 1917,
+  "end": 2017,
   "category": "worship",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (place of worship). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Founded in 1884 for Waco's Norwegian community, the congregation took the name First Lutheran Church in 1917, when it replaced its frame church with this Gothic Revival building, a Recorded Texas Historic Landmark marked in 1984. The congregation sold the building to Christ Church, an Anglican congregation, and held its last service there in July 2017.",
   "lat": 31.5552176,
-  "lng": -97.1397252
+  "lng": -97.1397252,
+  "links": [
+   {
+    "url": "https://atlas.thc.texas.gov/Details?atlasnumber=5309001736&fn=print",
+    "kind": "History"
+   },
+   {
+    "url": "https://m.washingtontimes.com/news/2017/jul/23/first-lutheran-church-of-waco-sold-amid-dwindling-/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.waymarking.com/waymarks/wm106GH_Christ_Church_of_Waco_Waco_TX",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Saint Francis on the Brazos Catholic Church",
