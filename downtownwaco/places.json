@@ -1011,15 +1011,28 @@
  {
   "name": "Chick-fil-A",
   "address": "901 South 7th St",
-  "start": 2026,
+  "start": 2014,
   "end": null,
   "category": "food",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (fast food). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Fast-food restaurant at I-35 and Seventh Street, across the highway from Baylor, which opened in October 2014. It had 229 seats when it opened, the most of any Chick-fil-A in the Waco area.",
   "lat": 31.5482245,
-  "lng": -97.1255898
+  "lng": -97.1255898,
+  "links": [
+   {
+    "url": "https://baylorlariat.com/?p=50222",
+    "kind": "Article"
+   },
+   {
+    "url": "https://baylorlariat.com/wp-content/uploads/2014/10/10.16.14small.pdf#page=6",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.chick-fil-a.com/locations/tx/baylor-university-on-7th-street",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "CAVA",
