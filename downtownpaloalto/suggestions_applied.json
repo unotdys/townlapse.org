@@ -2788,6 +2788,19 @@
     "https://seattlemag.com/food-and-culture/seattle-coffee-guide-iconic-shops/",
     "https://www.zeitgeistcoffee.com/gzstory"
    ]
+  },
+  {
+   "name": "Long Brothers Fine & Rare Books",
+   "address": "400 Occidental Ave South",
+   "note": "The business was established in 1996 and previously sold online and at antiquarian book fairs; its brick-and-mortar shop at 400 Occidental Avenue South opened in June 2024.",
+   "start": 2024,
+   "end": null,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://www.bookclubofwashington.org/post/june-news-and-events",
+    "https://www.cascadepbs.org/culture/2024/05/artsea-fine-and-rare-finds-new-pioneer-square-bookshop/"
+   ]
   }
  ],
  "corrections": [
