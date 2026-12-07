@@ -128,6 +128,28 @@
   ]
  },
  {
+  "name": "CAVA",
+  "address": "812 South 6th St",
+  "start": 2023,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "CAVA held a community day on December 7, 2023, at 812 South 6th Street ahead of its opening that weekend.",
+  "lat": 31.5503976,
+  "lng": -97.1259858,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://destinationwaco.org/listing/cava/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kwtx.com/2023/12/07/cava-hosts-community-day-waco/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
@@ -1033,19 +1055,6 @@
     "kind": "Article"
    }
   ]
- },
- {
-  "name": "CAVA",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 31.5503268,
-  "lng": -97.125656
  },
  {
   "name": "Taco Bell",

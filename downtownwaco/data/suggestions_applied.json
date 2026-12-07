@@ -76,6 +76,19 @@
     "https://baylorfocusmagazine.com/2012/04/26/defying-the-most-segregated-hour/",
     "https://www.actswaco.com/"
    ]
+  },
+  {
+   "name": "CAVA",
+   "address": "812 South 6th St",
+   "note": "CAVA held a community day on December 7, 2023, at 812 South 6th Street ahead of its opening that weekend.",
+   "start": 2023,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://destinationwaco.org/listing/cava/",
+    "https://www.kwtx.com/2023/12/07/cava-hosts-community-day-waco/"
+   ]
   }
  ],
  "corrections": [
