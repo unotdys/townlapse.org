@@ -106,6 +106,28 @@
   ]
  },
  {
+  "name": "ACTS Church",
+  "address": "300 South 13th Street",
+  "start": 2007,
+  "end": null,
+  "category": "worship",
+  "approx": true,
+  "note": "The congregation moved from China Spring to its downtown Waco location at 13th and Mary in 2007. Its website lists the meeting address as 300 South 13th Street.",
+  "lat": 31.548822,
+  "lng": -97.137065,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://baylorfocusmagazine.com/2012/04/26/defying-the-most-segregated-hour/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.actswaco.com/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
@@ -934,19 +956,6 @@
   "note": "Open today (place of worship). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 31.5583529,
   "lng": -97.1369652
- },
- {
-  "name": "ACTS Church",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
-  "category": "worship",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (place of worship). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 31.5486696,
-  "lng": -97.136613
  },
  {
   "name": "Downtown Waco Post Office",

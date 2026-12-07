@@ -63,6 +63,19 @@
     "https://diamondbackswaco.com/about-us/",
     "https://www.kwtx.com/2025/02/03/longtime-waco-steakhouse-employee-fulfills-lifelong-dream-owning-restaurant/"
    ]
+  },
+  {
+   "name": "ACTS Church",
+   "address": "300 South 13th Street",
+   "note": "The congregation moved from China Spring to its downtown Waco location at 13th and Mary in 2007. Its website lists the meeting address as 300 South 13th Street.",
+   "start": 2007,
+   "end": null,
+   "category": "worship",
+   "approx": true,
+   "links": [
+    "https://baylorfocusmagazine.com/2012/04/26/defying-the-most-segregated-hour/",
+    "https://www.actswaco.com/"
+   ]
   }
  ],
  "corrections": [
