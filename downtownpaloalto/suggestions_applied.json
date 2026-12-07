@@ -2762,6 +2762,19 @@
     "http://www.nps.gov/klse/planyourvisit/directions.htm",
     "https://www.nps.gov/klse/learn/news/nisqually-earthquake-15-yr-later.htm"
    ]
+  },
+  {
+   "name": "Nippon Kan Theater",
+   "address": "628 South Washington St",
+   "note": "The Nippon Kan opened in 1909 at 622 South Washington Street, now 628 S. Washington St.",
+   "start": 1909,
+   "end": 2005,
+   "category": "entertainment",
+   "approx": true,
+   "links": [
+    "https://scholarworks.seattleu.edu/nippon-kan-theatre/",
+    "https://www.seattletheatrehistory.org/places/nippon-kan-theatre"
+   ]
   }
  ],
  "corrections": [
