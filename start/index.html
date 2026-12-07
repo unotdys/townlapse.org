@@ -304,6 +304,11 @@ function showBearing() {
 }
 $("bearing").oninput = () => { if (map && map.setBearing) map.setBearing(+$("bearing").value); showBearing(); };
 $("northBtn").onclick = () => { if (map && map.setBearing) map.setBearing(0); showBearing(); };
+function upBearing() {   // compass direction facing up on screen (0 = north); the town's map opens turned the same way
+  if (!map || !map.getBearing) return 0;
+  const up = Math.round((((360 - map.getBearing()) % 360) + 360) % 360 * 10) / 10;
+  return up >= 360 ? 0 : up;
+}
 
 // ---------- step 2: standardized name + nearby check
 function areaName() {
@@ -354,7 +359,7 @@ $("reqForm").onsubmit = async e => {
   const kind = document.querySelector("input[name=kind]:checked").value;
   if (!place) return; if (kind === "custom" && !$("custom").value.trim()) { $("reqMsg").textContent = "Add the neighborhood name."; $("reqMsg").className = "hint err"; return; }
   $("go").disabled = true; $("reqMsg").textContent = "Setting up…"; $("reqMsg").className = "hint";
-  const body = { place, area_kind: kind, custom_area: $("custom").value, radius_km: +radiusKm().toFixed(2), start_year: +$("startYear").value,
+  const body = { place, area_kind: kind, custom_area: $("custom").value, radius_km: +radiusKm().toFixed(2), bearing: upBearing(), start_year: +$("startYear").value,
     organizer: $("organizer").value, email: $("email").value, note: $("note").value, website: $("website").value, opened, confirm_nearby: $("confirmNearby").checked,
     dry_run: new URLSearchParams(location.search).has("demo"),
     power: document.querySelector("input[name=power]:checked").value, budget_per_day: +$("perDay").value, credit_creator: $("creditCreator").checked,
