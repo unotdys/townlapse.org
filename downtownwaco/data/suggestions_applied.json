@@ -336,6 +336,21 @@
      "https://www.wacocc.com/venue-info/"
     ]
    }
+  },
+  {
+   "target": "Saint Mary of the Assumption Catholic Church",
+   "target_address": "1401 Washington Ave",
+   "fields": {
+    "note": "Waco's oldest Catholic parish, founded in 1869, finished its limestone Gothic Revival church at Fourteenth Street and Washington Avenue in 1942. It is still an active parish.",
+    "start": 1942,
+    "approx": false,
+    "links": [
+     "https://atlas.thc.texas.gov/Details/5309004470",
+     "https://stmarys-waco.org/history-of-our-parish",
+     "https://stmarys-waco.org/photoalbums/historical-marker",
+     "https://www.waymarking.com/waymarks/wm16DAX_St_Marys_Church_of_the_Assumption_Waco_TX"
+    ]
+   }
   }
  ]
 }
