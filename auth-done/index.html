@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Signed in · Townlapse</title>
+<style>:root{color-scheme:dark}body{margin:0;font:17px/1.5 "Public Sans",system-ui,sans-serif;background:#1C2629;color:#F3EEE3;padding:64px 20px;text-align:center}a{color:#EBC55A}</style></head>
+<body><p>You're signed in. You can close this window.</p><p><a href="/me/">Go to My Townlapse</a></p>
+<script>
+try { if (window.opener && !window.opener.closed) { window.opener.postMessage("tl-signed-in", location.origin); setTimeout(() => window.close(), 400); } else location.replace("/me/"); }
+catch (e) { location.replace("/me/"); }
+</script></body></html>

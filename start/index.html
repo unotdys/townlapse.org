@@ -91,6 +91,10 @@ ol.steps{padding-left:20px;display:grid;gap:12px}
 .pic img{width:56px;height:56px;border-radius:50%;object-fit:cover;border:1px solid var(--line)}
 .vol{margin-top:30px;padding:14px 16px;border:1px dashed var(--line);border-radius:12px}
 .vol a{color:var(--yellow);font-weight:600}
+.acct .gbtn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;background:#fff;color:#1f1f1f;border-radius:10px}
+.acct .or{display:flex;align-items:center;gap:12px;color:var(--dim);font-size:13px;margin:14px 0 4px}.acct .or:before,.acct .or:after{content:"";flex:1;height:1px;background:var(--line)}
+.acct .arow{display:flex;gap:10px}.acct .arow input{flex:1;min-width:0;background:var(--bg)}.acct .arow button{white-space:nowrap;border-radius:10px}
+@media(max-width:480px){.acct .arow{flex-direction:column}}
 .vid{margin:12px 0 6px}.vid video{width:100%;display:block;border-radius:12px;border:1px solid var(--line);background:#000}.vid .hint{margin-top:6px}
 </style>
 </head>
@@ -151,8 +155,19 @@ ol.steps{padding-left:20px;display:grid;gap:12px}
         <div class="pic"><img id="photoPv" alt="Your photo preview" hidden><input type="file" id="photo" accept="image/jpeg,image/png,image/webp"><button type="button" class="ghost cp" id="photoClear" hidden>Remove</button></div>
         <p class="hint" id="photoMsg" aria-live="polite"></p>
       </div>
-      <label for="email">Email <span>optional, never shown</span></label>
-      <input type="email" id="email" maxlength="120" autocomplete="email">
+      <div class="who acct" id="acctBox">
+        <h3>Create an account <span class="hint" style="font-weight:400">optional</span></h3>
+        <div id="acctOut">
+          <p class="hint" style="margin:4px 0 12px">Make this town yours: edit its map later and follow what your AI finds. You can start your town without one.</p>
+          <button type="button" class="gbtn" id="acctGoogle"><svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg> Continue with Google</button>
+          <div class="or">or</div>
+          <label for="email" style="margin-top:0">Email <span>never shown</span></label>
+          <div class="arow"><input type="email" id="email" maxlength="120" autocomplete="email" placeholder="you@example.com"><button type="button" id="acctCode">Email me a code</button></div>
+          <p class="hint"><a href="#" id="acctMore">Other options</a> (password, Microsoft, GitHub, Apple)</p>
+        </div>
+        <p id="acctIn" hidden style="margin:8px 0 0"><span class="ok">&#10003;</span> Signed in as <b id="acctWho"></b>. This town will be in your account. <a href="#" id="acctSwitch">Not you?</a></p>
+        <p class="hint" id="acctMsg" aria-live="polite"></p>
+      </div>
       <label for="note">Anything we should know? <span>optional</span></label>
       <textarea id="note" maxlength="500" placeholder="e.g. I'm with the historical society; old phone books are at the library"></textarea>
       <h2 style="font:800 30px/1 var(--display);margin:34px 0 6px"><b style="color:var(--yellow)">4</b> Power your town</h2>
@@ -360,12 +375,14 @@ $("reqForm").onsubmit = async e => {
   if (!place) return; if (kind === "custom" && !$("custom").value.trim()) { $("reqMsg").textContent = "Add the neighborhood name."; $("reqMsg").className = "hint err"; return; }
   $("go").disabled = true; $("reqMsg").textContent = "Setting up…"; $("reqMsg").className = "hint";
   const body = { place, area_kind: kind, custom_area: $("custom").value, radius_km: +radiusKm().toFixed(2), bearing: upBearing(), start_year: +$("startYear").value,
-    organizer: $("organizer").value, email: $("email").value, note: $("note").value, website: $("website").value, opened, confirm_nearby: $("confirmNearby").checked,
+    organizer: $("organizer").value, email: "", note: $("note").value, website: $("website").value, opened, confirm_nearby: $("confirmNearby").checked,
     dry_run: new URLSearchParams(location.search).has("demo"),
     power: document.querySelector("input[name=power]:checked").value, budget_per_day: +$("perDay").value, credit_creator: $("creditCreator").checked,
     commit_days: +$("commit").value, x_handle: $("xHandle").value, link: $("link").value, photo: photoData };
   try {
-    const r = await fetch(`${API}/towns`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+    const signed = !!(ACCT && ACCT.signed_in);
+    const r = await fetch(`${API}/towns`, { method: "POST", ...(signed ? { credentials: "include" } : {}),
+      headers: { "Content-Type": "application/json", ...(signed ? { "X-TL-CSRF": ACCT.csrf } : {}) }, body: JSON.stringify(body) });
     const d = await r.json();
     if (r.status === 409 && d.url) { $("reqMsg").innerHTML = `${esc(d.error)} <a href="${esc(d.url)}">Open it</a> or <a href="/contribute/?town=${esc(d.url.split("/").filter(Boolean).pop())}">help research it</a>.`; $("reqMsg").className = "hint err"; $("go").disabled = false; return; }
     if (r.status === 409 && d.nearby) { $("confirmBox").hidden = false; $("reqMsg").textContent = d.error + " Tick the box if this is a different area."; $("reqMsg").className = "hint err"; $("go").disabled = false; return; }
@@ -407,13 +424,13 @@ function done(d) {
   const prof = d.profile_pending ? `<p class="hint">Your photo and links will show on the town's page once we've had a quick look, usually within a day.</p>` : "";
   if (d.held) {
     s.innerHTML = `<div class="done"><h2>${esc(d.name)} is in line</h2>
-      <p>${esc(d.message || "We take a quick look at some new towns before building them. Yours will be built as soon as it's checked, usually within a day.")}</p>${prof}
+      <p>${esc(d.message || "We take a quick look at some new towns before building them. Yours will be built as soon as it's checked, usually within a day.")}</p>${prof}${mine(d)}
       <p class="hint">You can set up your AI now, and it starts as soon as the map is up.</p>${onboarding(d)}</div>`;
     s.querySelectorAll(".cp").forEach(b => b.onclick = async () => { try { await navigator.clipboard.writeText($(b.dataset.copy).textContent); b.textContent = "Copied!"; } catch { b.textContent = "Select and copy"; } });
     s.scrollIntoView({ behavior: "smooth" }); return;
   }
   s.innerHTML = `<div class="done"><h2>${esc(d.name)} ${d.adopted ? "is yours now" : "is on its way"}</h2>
-    <p>${d.adopted ? "This town's map was waiting for a new starter, and you've taken it on. It's already live." : "We're loading today's places from OpenStreetMap and building the map. It usually takes about 10 minutes."}</p>${prof}
+    <p>${d.adopted ? "This town's map was waiting for a new starter, and you've taken it on. It's already live." : "We're loading today's places from OpenStreetMap and building the map. It usually takes about 10 minutes."}</p>${prof}${mine(d)}
     <p class="hint" id="liveMsg" aria-live="polite">Waiting for the map…</p>
     <p style="margin-top:16px"><a href="${esc(d.url)}"><b>${esc(d.url.replace("https://", ""))}</b></a></p>
     <p class="hint">Next: share it with neighbors, and use <b>Help research</b> on the map to start filling in its history. Know someone who'd like to help more? Send them to <a href="/volunteer/?town=${esc(d.slug)}">Volunteer</a>.</p>${onboarding(d)}</div>`;
@@ -430,6 +447,40 @@ function done(d) {
   };
   setTimeout(poll, 20000);
 }
+// ---------- step 3: optional account (signing in happens in a small window, so nothing typed here is lost)
+const ROOT = API.replace("/api/tl", "");
+let ACCT = null, acctPoll = null;
+const mine = d => d.owner ? `<p class="hint">It's in your account, where you can edit the map and follow your AI: <a href="/me/">townlapse.org/me</a></p>` : "";
+const shortName = n => { const w = String(n || "").trim().split(/\s+/).filter(Boolean); return w.length > 1 ? `${w[0]} ${w[w.length - 1][0].toUpperCase()}.` : (w[0] || ""); };
+async function loadAcct() { try { ACCT = await (await fetch(`${ROOT}/api/tl/me`, { credentials: "include" })).json(); } catch { ACCT = null; } showAcct(); return ACCT; }
+function showAcct() {
+  const inn = !!(ACCT && ACCT.signed_in), p = (ACCT && ACCT.person) || {};
+  $("acctOut").hidden = inn; $("acctIn").hidden = !inn;
+  if (!inn) return;
+  $("acctWho").textContent = p.email || p.name || "your account"; $("acctMsg").textContent = "";
+  if (!$("organizer").value.trim() && p.name) $("organizer").value = shortName(p.name);
+  const pill = document.querySelector(".tl-id"); if (pill) pill.innerHTML = `<a class="me" href="/me/">My Townlapse</a>`;
+}
+function openAuth(via, email) {
+  const u = `${ROOT}/auth/login?return=${encodeURIComponent("/auth-done/")}` + (via ? `&via=${via}` : "") + (email ? `&email=${encodeURIComponent(email)}` : "");
+  const w = window.open(u, "tl-auth", "width=480,height=720");
+  if (!w) { $("acctMsg").textContent = "Your browser blocked the sign-in window. Allow pop-ups for townlapse.org, or start your town now and sign in later from My Townlapse."; $("acctMsg").className = "hint err"; return; }
+  $("acctMsg").textContent = "Finish in the sign-in window. Everything you've typed here stays."; $("acctMsg").className = "hint";
+  clearInterval(acctPoll); let n = 0;
+  acctPoll = setInterval(async () => { await loadAcct(); if ((ACCT && ACCT.signed_in) || ++n > 240) clearInterval(acctPoll); }, 2500);
+}
+$("acctGoogle").onclick = () => openAuth("google");
+$("acctCode").onclick = () => {
+  const e = $("email").value.trim();
+  if (!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(e)) { $("acctMsg").textContent = "Enter your email address, and we'll send you a code."; $("acctMsg").className = "hint err"; $("email").focus(); return; }
+  openAuth("code", e);
+};
+$("email").addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); $("acctCode").click(); } });
+$("acctMore").onclick = e => { e.preventDefault(); openAuth("authkit"); };
+$("acctSwitch").onclick = e => { e.preventDefault(); openAuth(""); };
+window.addEventListener("message", e => { if (e.origin === location.origin && e.data === "tl-signed-in") loadAcct(); });
+window.addEventListener("focus", () => { if (!(ACCT && ACCT.signed_in)) loadAcct(); });
+loadAcct();
 </script>
 <script src="/feedback.js" defer></script>
 <script src="/identity.js" defer></script>
