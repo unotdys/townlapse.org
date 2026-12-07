@@ -882,15 +882,32 @@
  {
   "name": "Saint Francis on the Brazos Catholic Church",
   "address": "301 Jefferson Ave",
-  "start": 2026,
+  "start": 1931,
   "end": null,
   "category": "worship",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (place of worship). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "The parish was founded in 1924 by Franciscan missionaries, and its first wooden church burned in 1928. The present Mission-style church was dedicated in November 1931 and is still an active parish.",
   "lat": 31.5611467,
-  "lng": -97.1337146
+  "lng": -97.1337146,
+  "links": [
+   {
+    "url": "https://stfrancistorwaco.org/history",
+    "kind": "History"
+   },
+   {
+    "url": "https://wacohistory.org/items/show/16",
+    "kind": "History"
+   },
+   {
+    "url": "https://blogs.baylor.edu/texascollection/?p=7444",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.austindiocese.org/parishfinder",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Primera Iglesia Bautista",

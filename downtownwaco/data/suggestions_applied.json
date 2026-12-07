@@ -395,6 +395,21 @@
      "https://www.waymarking.com/waymarks/wm106GH_Christ_Church_of_Waco_Waco_TX"
     ]
    }
+  },
+  {
+   "target": "Saint Francis on the Brazos Catholic Church",
+   "target_address": "301 Jefferson Ave",
+   "fields": {
+    "note": "The parish was founded in 1924 by Franciscan missionaries, and its first wooden church burned in 1928. The present Mission-style church was dedicated in November 1931 and is still an active parish.",
+    "start": 1931,
+    "approx": false,
+    "links": [
+     "https://blogs.baylor.edu/texascollection/?p=7444",
+     "https://stfrancistorwaco.org/history",
+     "https://wacohistory.org/items/show/16",
+     "https://www.austindiocese.org/parishfinder"
+    ]
+   }
   }
  ]
 }
