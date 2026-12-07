@@ -1,0 +1,185 @@
+{
+  "title": "Downtown Newark",
+  "description": "Slide through time to see which shops, restaurants and theaters stood in Downtown Newark from 1955 to today.",
+  "startYear": 1955,
+  "geocodeSuffix": "Newark, California",
+  "area": {
+    "polygon": [
+      [
+        37.511694,
+        -122.062895
+      ],
+      [
+        37.511694,
+        -122.017585
+      ],
+      [
+        37.547626,
+        -122.017585
+      ],
+      [
+        37.547626,
+        -122.062895
+      ]
+    ]
+  },
+  "map": {
+    "bearing": 0,
+    "bottom": {
+      "name": "",
+      "point": [
+        37.511694,
+        -122.04024
+      ]
+    },
+    "top": {
+      "name": "",
+      "point": [
+        37.547626,
+        -122.04024
+      ]
+    },
+    "mainStreet": {
+      "name": "Thornton Avenue",
+      "point": [
+        37.52966,
+        -122.04024
+      ]
+    },
+    "streetLabels": [
+      [
+        "Thornton Avenue",
+        37.53595,
+        -122.03441
+      ],
+      [
+        "Cedar Boulevard",
+        37.54103,
+        -122.03516
+      ],
+      [
+        "Central Avenue",
+        37.52891,
+        -122.02671
+      ],
+      [
+        "Newark Boulevard",
+        37.5394,
+        -122.03282
+      ],
+      [
+        "Cherry Street",
+        37.53073,
+        -122.02941
+      ],
+      [
+        "Willow Street",
+        37.52094,
+        -122.04935
+      ],
+      [
+        "Jarvis Avenue",
+        37.541,
+        -122.05768
+      ],
+      [
+        "Haley Street",
+        37.53893,
+        -122.0499
+      ],
+      [
+        "Sycamore Street",
+        37.5291,
+        -122.0362
+      ],
+      [
+        "Enterprise Drive",
+        37.52219,
+        -122.04876
+      ]
+    ]
+  },
+  "imagery": {
+    "_note": "Satellite/aerial tiles. Check the provider's terms for your use; swap in another XYZ tile URL if needed.",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+    "attribution": "Imagery &copy; Esri, Maxar, Earthstar Geographics",
+    "maxNativeZoom": 19
+  },
+  "api": {
+    "url": "https://api.townlapse.org/api/dpa",
+    "contact": false
+  },
+  "github": {
+    "repo": "unotdys/townlapse.org"
+  },
+  "hub": {
+    "name": "Townlapse",
+    "url": "https://townlapse.org/",
+    "slug": "downtownnewark"
+  },
+  "streets": [
+    "Thornton Avenue",
+    "Cedar Boulevard",
+    "Central Avenue",
+    "Newark Boulevard",
+    "Cherry Street",
+    "Willow Street",
+    "Jarvis Avenue",
+    "Haley Street",
+    "Sycamore Street",
+    "Enterprise Drive",
+    "Seawind Way",
+    "Hickory Street",
+    "Lido Boulevard",
+    "Sand Bar Place",
+    "Blacow Road",
+    "Birch Street",
+    "Gateway Boulevard",
+    "Honeysuckle Drive",
+    "Filbert Street",
+    "Mayhews Landing Road",
+    "Kiote Drive",
+    "Forbes Drive",
+    "Baine Avenue",
+    "Mirabeau Drive",
+    "Manzanita Street",
+    "Magnolia Street",
+    "Olive Street",
+    "Carter Avenue",
+    "Lido Court",
+    "Graham Avenue",
+    "Arden Street",
+    "Spruce Street",
+    "Normandy Drive",
+    "Orleans Drive",
+    "Walnut Street",
+    "Overlake Place",
+    "Locust Street",
+    "Papaya Street",
+    "Aleppo Drive",
+    "Fircrest Street",
+    "Seafarer Road",
+    "Salt Grass Road",
+    "Outer Banks Place",
+    "Salt Pond Place",
+    "Hidden Harbor Way",
+    "Darvon Street",
+    "George Avenue",
+    "Musick Avenue",
+    "Birkdale Drive",
+    "Ash Street",
+    "Braidburn Avenue",
+    "Hyacinth Street",
+    "Garden Way",
+    "Dupont Avenue",
+    "Fair Avenue",
+    "Wells Avenue",
+    "Market Avenue",
+    "Morris Way",
+    "Cotton Avenue",
+    "Pomegranate Avenue"
+  ],
+  "city": "Newark",
+  "region": "California",
+  "country": "United States"
+}
