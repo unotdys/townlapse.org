@@ -2775,6 +2775,19 @@
     "https://scholarworks.seattleu.edu/nippon-kan-theatre/",
     "https://www.seattletheatrehistory.org/places/nippon-kan-theatre"
    ]
+  },
+  {
+   "name": "Zeitgeist Coffee",
+   "address": "171 South Jackson St",
+   "note": "Zeitgeist Coffee was founded in 1997 and has been in its current location at 171 S Jackson St since 2000.",
+   "start": 2000,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://seattlemag.com/food-and-culture/seattle-coffee-guide-iconic-shops/",
+    "https://www.zeitgeistcoffee.com/gzstory"
+   ]
   }
  ],
  "corrections": [
