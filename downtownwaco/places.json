@@ -1111,15 +1111,36 @@
  {
   "name": "CVS Pharmacy",
   "address": "820 South 5th St",
-  "start": 2026,
+  "start": 2015,
   "end": null,
-  "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "category": "retail",
+  "approx": true,
   "source": "osm",
-  "note": "Open today (chemist). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Pharmacy that anchors the Bear Grounds Plaza shopping center at South 5th Street and I-35. It was built in 2015 and was expected to open around December of that year, and it is still open today.",
   "lat": 31.5508583,
-  "lng": -97.1243496
+  "lng": -97.1243496,
+  "links": [
+   {
+    "url": "https://www.tdlr.texas.gov/TABS/Search/Print/EABPRJB5814218",
+    "kind": "History"
+   },
+   {
+    "url": "https://baylorlariat.com/wp-content/uploads/2015/12/120315small.pdf#page=5",
+    "kind": "Article"
+   },
+   {
+    "url": "https://baylorline.com/baylor-restaurant-row/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://robinsontexas.org/DocumentCenter/View/3850/Tax-Increment-Refinancing-Zone-Number-Two#page=31",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.cvs.com/store-locator/waco-tx-pharmacies/820-s-5th-st-waco-tx-76706/storeid=10818",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Dr Pepper Museum",

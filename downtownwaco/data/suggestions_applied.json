@@ -482,6 +482,23 @@
      "https://destinationwaco.org/wp-content/uploads/2014/08/diningguide08042014.pdf#page=4"
     ]
    }
+  },
+  {
+   "target": "CVS Pharmacy",
+   "target_address": "820 South 5th St",
+   "fields": {
+    "note": "Pharmacy that anchors the Bear Grounds Plaza shopping center at South 5th Street and I-35. It was built in 2015 and was expected to open around December of that year, and it is still open today.",
+    "start": 2015,
+    "category": "retail",
+    "approx": true,
+    "links": [
+     "https://baylorlariat.com/wp-content/uploads/2015/12/120315small.pdf#page=5",
+     "https://baylorline.com/baylor-restaurant-row/",
+     "https://robinsontexas.org/DocumentCenter/View/3850/Tax-Increment-Refinancing-Zone-Number-Two#page=31",
+     "https://www.cvs.com/store-locator/waco-tx-pharmacies/820-s-5th-st-waco-tx-76706/storeid=10818",
+     "https://www.tdlr.texas.gov/TABS/Search/Print/EABPRJB5814218"
+    ]
+   }
   }
  ]
 }
