@@ -973,15 +973,40 @@
  {
   "name": "Waco Central Fire Station",
   "address": "1016 Columbus Ave",
-  "start": 2026,
-  "end": null,
+  "start": 1933,
+  "end": 2022,
   "category": "civic",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (fire station). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Two-story Central Fire Station that opened in February 1933 as home to Station 2 and the fire chief's office, serving downtown and North Waco for more than 60 years. Station 2 later moved to Park Lake Drive, and fire administration left the building in 2022.",
   "lat": 31.5538113,
-  "lng": -97.1386796
+  "lng": -97.1386796,
+  "links": [
+   {
+    "url": "https://www.thc.texas.gov/public/upload/preserve/survey/highway/Waco%20Downtown%20Historic%20District%20Waco.pdf#page=32",
+    "kind": "History"
+   },
+   {
+    "url": "https://disclosures.web.baylor.edu/public/documents/annual-fire-safety-security-notice/view#page=74",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.waco-texas.com/Departments/Fire-Department/Fire-Stations",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.waco-texas.com/Departments/Fire-Department/Fire-Stations/Admin",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.waco-texas.com/Departments/Fire-Department/Fire-Stations/Fire-Station-2",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.waco-texas.com/Departments/Fire-Department/Fire-Stations/Fire-Station-2?lang_update=639162805689316920",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Chick-fil-A",

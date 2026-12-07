@@ -423,6 +423,24 @@
      "https://www.austindiocese.org/parishfinder"
     ]
    }
+  },
+  {
+   "target": "Waco Central Fire Station",
+   "target_address": "1016 Columbus Ave",
+   "fields": {
+    "note": "Two-story Central Fire Station that opened in February 1933 as home to Station 2 and the fire chief's office, serving downtown and North Waco for more than 60 years. Station 2 later moved to Park Lake Drive, and fire administration left the building in 2022.",
+    "start": 1933,
+    "end": 2022,
+    "approx": true,
+    "links": [
+     "https://disclosures.web.baylor.edu/public/documents/annual-fire-safety-security-notice/view#page=74",
+     "https://www.thc.texas.gov/public/upload/preserve/survey/highway/Waco%20Downtown%20Historic%20District%20Waco.pdf#page=32",
+     "https://www.waco-texas.com/Departments/Fire-Department/Fire-Stations",
+     "https://www.waco-texas.com/Departments/Fire-Department/Fire-Stations/Admin",
+     "https://www.waco-texas.com/Departments/Fire-Department/Fire-Stations/Fire-Station-2",
+     "https://www.waco-texas.com/Departments/Fire-Department/Fire-Stations/Fire-Station-2?lang_update=639162805689316920"
+    ]
+   }
   }
  ]
 }
