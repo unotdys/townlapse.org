@@ -114,13 +114,14 @@ ol.steps{padding-left:20px;display:grid;gap:12px}
       <label><input type="radio" name="kind" value="old-town"><span class="k">Old Town</span></label>
       <label><input type="radio" name="kind" value="town-center"><span class="k">Town Center</span></label>
       <label><input type="radio" name="kind" value="village"><span class="k">Village</span></label>
+      <label id="wholeOpt" style="display:none"><input type="radio" name="kind" value="entire-town"><span class="k">Entire town</span></label>
       <label><input type="radio" name="kind" value="custom"><span class="k">A neighborhood…</span></label>
     </div>
     <div id="customBox" hidden><label for="custom">Neighborhood name <span>letters only</span></label><input type="text" id="custom" maxlength="30" placeholder="e.g. Mission District"></div>
     <div class="preview"><div class="n" id="pvName">—</div><div class="u" id="pvUrl"></div></div>
     <div id="map" aria-label="Map of the area"></div>
-    <div class="range"><span class="hint" style="margin:0">Area size</span><input type="range" id="radius" min="0.3" max="2" step="0.1" value="0.8" aria-label="Area size in kilometers"><span id="radiusLbl" class="hint" style="margin:0">0.8 km</span></div>
-    <p class="hint">Drag the pin to the middle of the area. Most downtowns fit in 0.5 to 1 km.</p>
+    <div class="range" id="rangeBox"><span class="hint" style="margin:0">Area size</span><input type="range" id="radius" min="0.3" max="2" step="0.1" value="0.8" aria-label="Area size in kilometers"><span id="radiusLbl" class="hint" style="margin:0">0.8 km</span><button type="button" class="ghost" id="unitBtn" style="padding:6px 12px;font-size:13px">Use miles</button></div>
+    <p class="hint" id="dragHint">Drag the pin to the middle of the area. Most downtowns fit in <span id="fitHint">0.5 to 1 km</span>.</p>
     <p class="hint" id="nearMsg" aria-live="polite"></p>
   </section>
 
@@ -187,6 +188,44 @@ const slugify = t => t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g
 const LABEL = { "downtown": "Downtown", "main-street": "Main Street", "old-town": "Old Town", "town-center": "Town Center", "village": "Village" };
 let place = null, map = null, marker = null, circle = null, opened = 0, lastNearby = [];
 
+// ---------- distance units: the town's own (miles in the US and its territories, the UK, Liberia and Myanmar; km elsewhere)
+const MI = 1.609344, MILES = new Set(["us", "pr", "gu", "vi", "as", "mp", "um", "gb", "im", "je", "gg", "lr", "mm"]);
+let imperial = false;
+const usesMiles = cc => MILES.has(String(cc || "").toLowerCase());
+const trimNum = (v, d) => String(+v.toFixed(d));
+const dist = (km, cc) => usesMiles(cc) ? `${trimNum(km / MI, 1)} mi` : `${trimNum(km, 1)} km`;
+const sliderKm = () => imperial ? +$("radius").value * MI : +$("radius").value;
+// ---------- "Entire town": offered when the town's whole boundary is small (its box reaches at most 6.5 km from the middle)
+const WHOLE_MAX_KM = 6.5;
+const bboxKm = b => { const [s, n, w, e] = b, lat = (s + n) / 2; return Math.hypot((n - s) * 111.32, (e - w) * 111.32 * Math.cos(lat * Math.PI / 180)) / 2; };
+const wholeOk = c => Array.isArray(c && c.bbox) && c.bbox.length === 4 && bboxKm(c.bbox) <= WHOLE_MAX_KM;
+const isWhole = () => (document.querySelector("input[name=kind]:checked") || {}).value === "entire-town";
+const areaCenter = () => isWhole() ? [(place.bbox[0] + place.bbox[1]) / 2, (place.bbox[2] + place.bbox[3]) / 2] : place.center;
+const radiusKm = () => (place && isWhole()) ? bboxKm(place.bbox) : sliderKm();   // the API always takes km
+let rect = null;
+function drawArea() {
+  if (!map || !place || !circle) return;
+  const whole = isWhole();
+  $("rangeBox").style.display = whole ? "none" : ""; $("dragHint").style.display = whole ? "none" : "";
+  if (rect) { rect.remove(); rect = null; }
+  if (whole) {
+    const [s, n, w, e] = place.bbox;
+    rect = L.rectangle([[s, w], [n, e]], { color: "#EBC55A", weight: 2, fillOpacity: .08 }).addTo(map);
+    circle.setStyle({ opacity: 0, fillOpacity: 0 }); marker.setOpacity(0); marker.dragging.disable();
+    map.fitBounds(rect.getBounds(), { padding: [20, 20] }); setTimeout(() => map.invalidateSize(), 50);
+  } else { circle.setStyle({ opacity: 1, fillOpacity: .08 }); marker.setOpacity(1); marker.dragging.enable(); fit(); }
+}
+function showRadius() { const v = +$("radius").value; $("radiusLbl").textContent = imperial ? `${trimNum(v, 2)} mi` : `${v.toFixed(1)} km`; }
+function setUnits(mi) {
+  const km = sliderKm(), r = $("radius"); imperial = mi;
+  if (mi) { r.min = 0.2; r.max = 1.2; r.step = 0.05; r.value = (Math.round(km / MI / 0.05) * 0.05).toFixed(2); }
+  else { r.min = 0.3; r.max = 2; r.step = 0.1; r.value = (Math.round(km * 10) / 10).toFixed(1); }
+  r.setAttribute("aria-label", `Area size in ${mi ? "miles" : "kilometers"}`);
+  $("fitHint").textContent = mi ? "0.3 to 0.6 mi" : "0.5 to 1 km";
+  $("unitBtn").textContent = mi ? "Use km" : "Use miles";
+  showRadius();
+}
+
 // ---------- step 1: find the town (OpenStreetMap's place search, via our server)
 $("findForm").onsubmit = async e => {
   e.preventDefault();
@@ -199,7 +238,7 @@ $("findForm").onsubmit = async e => {
     $("findMsg").textContent = cs.length ? "Pick your town:" : "No towns found. Try adding the state or country.";
     $("cands").innerHTML = cs.map((c, i) => `<li tabindex="0" role="button" data-i="${i}"><div class="c">${esc(c.city)}</div>
       <div class="s">${esc([c.region, c.country].filter(Boolean).join(", "))}</div>
-      ${c.nearby.length ? `<div class="near">Already on Townlapse nearby: ${c.nearby.map(n => `<a href="${esc(n.url)}">${esc(n.name)}</a> (${n.km} km${n.state === "requested" ? ", being set up" : ""})`).join(", ")}</div>` : ""}</li>`).join("");
+      ${c.nearby.length ? `<div class="near">Already on Townlapse nearby: ${c.nearby.map(n => `<a href="${esc(n.url)}">${esc(n.name)}</a> (${dist(n.km, c.country_code)}${n.state === "requested" ? ", being set up" : ""})`).join(", ")}</div>` : ""}</li>`).join("");
     $("cands").querySelectorAll("li").forEach(li => {
       const pick = () => choose(cs[+li.dataset.i], li); li.onclick = pick; li.onkeydown = ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); pick(); } };
     });
@@ -211,6 +250,9 @@ let startYearTouched = false;
 $("startYear").addEventListener("input", () => { startYearTouched = true; $("startYearHint").hidden = true; });
 function choose(c, li) {
   place = JSON.parse(JSON.stringify(c));
+  setUnits(usesMiles(c.country_code));       // miles where the town uses them, km elsewhere
+  $("wholeOpt").style.display = wholeOk(c) ? "" : "none";   // small towns can be mapped whole
+  if (!wholeOk(c) && isWhole()) document.querySelector("input[name=kind][value=downtown]").checked = true;
   if (!startYearTouched) {                       // start the timeline when the town was incorporated
     const y = c.incorporated ? Math.min(1990, Math.max(1800, c.incorporated)) : 1900;
     $("startYear").value = y;
@@ -228,10 +270,10 @@ function choose(c, li) {
   map.setView(place.center, 15);   // Leaflet needs a view before shapes can be added
   if (marker) marker.remove(); if (circle) circle.remove();
   marker = L.marker(place.center, { draggable: true, title: "Middle of the area" }).addTo(map);
-  circle = L.circle(place.center, { radius: +$("radius").value * 1000, color: "#EBC55A", weight: 2, fillOpacity: .08 }).addTo(map);
+  circle = L.circle(place.center, { radius: sliderKm() * 1000, color: "#EBC55A", weight: 2, fillOpacity: .08 }).addTo(map);
   marker.on("drag", () => { const p = marker.getLatLng(); circle.setLatLng(p); place.center = [+p.lat.toFixed(5), +p.lng.toFixed(5)]; });
   marker.on("dragend", nearCheck);
-  fit(); updateName(); nearCheck();
+  drawArea(); updateName(); nearCheck();
   $("s2").scrollIntoView({ behavior: "smooth", block: "start" });
 }
 function fit() { if (circle) map.fitBounds(circle.getBounds(), { padding: [20, 20] }); setTimeout(() => map.invalidateSize(), 50); }
@@ -239,12 +281,14 @@ const commitNote = () => { const d = +$("commit").value, n = +$("perDay").value;
 $("perDay").oninput = () => { $("perDayLbl").textContent = $("perDay").value + " a day"; commitNote(); };
 $("commit").onchange = commitNote;
 document.querySelectorAll("input[name=power]").forEach(r => r.onchange = () => { $("budgetBox").hidden = document.querySelector("input[name=power]:checked").value === "skip"; });
-$("radius").oninput = () => { $("radiusLbl").textContent = (+$("radius").value).toFixed(1) + " km"; if (circle) { circle.setRadius(+$("radius").value * 1000); } };
+$("radius").oninput = () => { showRadius(); if (circle) { circle.setRadius(sliderKm() * 1000); } };
+$("unitBtn").onclick = () => { setUnits(!imperial); if (circle) { circle.setRadius(sliderKm() * 1000); fit(); } };
 $("radius").onchange = () => { fit(); nearCheck(); };
 
 // ---------- step 2: standardized name + nearby check
 function areaName() {
   const k = document.querySelector("input[name=kind]:checked").value;
+  if (k === "entire-town") return place ? place.city : "";
   if (k === "custom") { const small = new Set(["and","of","the","at","on","in","de","la","del"]);
     const c = $("custom").value.trim().replace(/\s+/g, " "); return c ? c.split(" ").map((w, i) => i && small.has(w.toLowerCase()) ? w.toLowerCase() : w[0].toUpperCase() + w.slice(1)).join(" ") : ""; }
   return LABEL[k];
@@ -254,14 +298,14 @@ function updateName() {
   const a = areaName(); const name = a ? (place.city.toLowerCase().includes(a.toLowerCase()) ? place.city : `${a} ${place.city}`) : "—";
   $("pvName").textContent = name; $("pvUrl").textContent = a ? `townlapse.org/${slugify(name)}` : "";
 }
-document.querySelectorAll("input[name=kind]").forEach(r => r.onchange = () => { $("customBox").hidden = r.value !== "custom" || !r.checked; if (r.value === "custom" && r.checked) $("custom").focus(); updateName(); });
+document.querySelectorAll("input[name=kind]").forEach(r => r.onchange = () => { $("customBox").hidden = r.value !== "custom" || !r.checked; if (r.value === "custom" && r.checked) $("custom").focus(); updateName(); drawArea(); if (place) nearCheck(); });
 $("custom").oninput = updateName;
 function km(a, b) { const R = 6371, r = x => x * Math.PI / 180; const h = Math.sin(r(b[0] - a[0]) / 2) ** 2 + Math.cos(r(a[0])) * Math.cos(r(b[0])) * Math.sin(r(b[1] - a[1]) / 2) ** 2; return 2 * R * Math.asin(Math.sqrt(h)); }
 async function nearCheck() {
   try {
     const reg = await (await fetch("/towns.json", { cache: "no-cache" })).json();
-    const rad = +$("radius").value;
-    lastNearby = (reg.towns || []).filter(t => t.center && km(place.center, t.center) < rad + (t.radius_km || 1));
+    const rad = radiusKm();
+    lastNearby = (reg.towns || []).filter(t => t.center && km(areaCenter(), t.center) < rad + (t.radius_km || 1));
     $("nearMsg").innerHTML = lastNearby.length ? `Heads up: <a href="${esc(lastNearby[0].url)}">${esc(lastNearby[0].name)}</a> already covers part of this area. If it's the same place, please <a href="/contribute/?town=${esc(lastNearby[0].slug)}">help there</a> instead.` : "";
     $("nearMsg").className = lastNearby.length ? "hint err" : "hint";
     $("confirmBox").hidden = !lastNearby.length;
@@ -290,7 +334,7 @@ $("reqForm").onsubmit = async e => {
   const kind = document.querySelector("input[name=kind]:checked").value;
   if (!place) return; if (kind === "custom" && !$("custom").value.trim()) { $("reqMsg").textContent = "Add the neighborhood name."; $("reqMsg").className = "hint err"; return; }
   $("go").disabled = true; $("reqMsg").textContent = "Setting up…"; $("reqMsg").className = "hint";
-  const body = { place, area_kind: kind, custom_area: $("custom").value, radius_km: +$("radius").value, start_year: +$("startYear").value,
+  const body = { place, area_kind: kind, custom_area: $("custom").value, radius_km: +radiusKm().toFixed(2), start_year: +$("startYear").value,
     organizer: $("organizer").value, email: $("email").value, note: $("note").value, website: $("website").value, opened, confirm_nearby: $("confirmNearby").checked,
     dry_run: new URLSearchParams(location.search).has("demo"),
     power: document.querySelector("input[name=power]:checked").value, budget_per_day: +$("perDay").value, credit_creator: $("creditCreator").checked,
