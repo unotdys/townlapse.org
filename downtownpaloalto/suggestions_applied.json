@@ -2749,6 +2749,19 @@
     "https://oregonnews.uoregon.edu/lccn/2024240314/2011-01-27/ed-1/seq-38/ocr.txt",
     "https://pages.uoregon.edu/jrussial/cyberj/hiddeneugene/soulfood/hotmamaswings.html"
    ]
+  },
+  {
+   "name": "Klondike Gold Rush National Historical Park",
+   "address": "319 2nd Ave South",
+   "note": "The National Park Service relocated the Seattle visitor center to the Cadillac Hotel after rehabilitation was completed in 2006; the park address is 319 Second Ave S.",
+   "start": 2006,
+   "end": null,
+   "category": "landmark",
+   "approx": true,
+   "links": [
+    "http://www.nps.gov/klse/planyourvisit/directions.htm",
+    "https://www.nps.gov/klse/learn/news/nisqually-earthquake-15-yr-later.htm"
+   ]
   }
  ],
  "corrections": [
