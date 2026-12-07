@@ -2827,6 +2827,19 @@
     "https://myemail.constantcontact.com/Pioneer-Square-News---Updates-September-2024.html?soid=1111104981311&aid=K_D0x45Ne54",
     "https://www.giftly.com/gift-card/fusion-bistro-indian-cuisine-seattle?srsltid=AfmBOorB1LVpdGHIAWjOnMlJ77AlJwwZ3aaTfi68D7hSC7_Y3DPMbKN6"
    ]
+  },
+  {
+   "name": "Chuck's Hole in the Wall Barbecue",
+   "address": "215 James St",
+   "note": "Chuck Forsyth founded Hole in the Wall Barbecue in 1989; the restaurant's own site says it has served BBQ on James St since 1989 and lists 215 James St.",
+   "start": 1989,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://holebbqseattle.com/",
+    "https://seattlemag.com/writer-hunt-100-best-barbecue-restaurants-stops-seattle/"
+   ]
   }
  ],
  "corrections": [
