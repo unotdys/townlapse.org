@@ -2801,6 +2801,19 @@
     "https://www.bookclubofwashington.org/post/june-news-and-events",
     "https://www.cascadepbs.org/culture/2024/05/artsea-fine-and-rare-finds-new-pioneer-square-bookshop/"
    ]
+  },
+  {
+   "name": "Seattle Flowers",
+   "address": "600 2nd Ave",
+   "note": "Seattle Flowers has been selling flowers on 2nd Avenue since 1947; the shop's own site lists 600 2nd Ave and describes the florist as operating since 1947.",
+   "start": 1947,
+   "end": null,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://www.petalrepublic.com/flower-delivery/seattle/?need=get-well",
+    "https://www.seattleflowers.com/fall-flowers/cat1080004"
+   ]
   }
  ],
  "corrections": [
