@@ -2840,6 +2840,19 @@
     "https://holebbqseattle.com/",
     "https://seattlemag.com/writer-hunt-100-best-barbecue-restaurants-stops-seattle/"
    ]
+  },
+  {
+   "name": "The Corona",
+   "address": "606 2nd Ave",
+   "note": "The Corona Building at 606 2nd Ave, formerly the Oriental Building, was built in 1903; it now contains loft units above ground-floor retail.",
+   "start": 1903,
+   "end": null,
+   "category": "landmark",
+   "approx": true,
+   "links": [
+    "https://web.seattle.gov/DPD/HistoricalSite/QueryResult.aspx?ID=749201741",
+    "https://www.samis.com/corona-building"
+   ]
   }
  ],
  "corrections": [
