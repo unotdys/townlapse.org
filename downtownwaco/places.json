@@ -800,15 +800,32 @@
  {
   "name": "Austin Avenue Methodist Church",
   "address": "1300 Austin Ave",
-  "start": 2026,
+  "start": 1925,
   "end": null,
   "category": "worship",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (place of worship). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "The congregation, founded in 1900, finished its Gothic-style brick church at Thirteenth Street and Austin Avenue in 1925, to a design by R. H. Hunt. A 1954 fire destroyed the sanctuary, which reopened in 1956, and it is still an active church.",
   "lat": 31.5497347,
-  "lng": -97.1387348
+  "lng": -97.1387348,
+  "links": [
+   {
+    "url": "https://www.thc.texas.gov/public/upload/preserve/survey/highway/Waco%20Downtown%20Historic%20District%20Waco.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://atlas.thc.texas.gov/Details/5309000241",
+    "kind": "History"
+   },
+   {
+    "url": "https://wacohistory.org/items/show/91",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.tshaonline.org/handbook/entries/austin-avenue-united-methodist-church-waco",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "The Olive Branch Christian Fellowship",

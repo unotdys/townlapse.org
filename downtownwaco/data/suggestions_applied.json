@@ -365,6 +365,21 @@
      "https://www.thc.texas.gov/public/upload/preserve/survey/highway/Waco%20Downtown%20Historic%20District%20Waco.pdf#page=63"
     ]
    }
+  },
+  {
+   "target": "Austin Avenue Methodist Church",
+   "target_address": "1300 Austin Ave",
+   "fields": {
+    "note": "The congregation, founded in 1900, finished its Gothic-style brick church at Thirteenth Street and Austin Avenue in 1925, to a design by R. H. Hunt. A 1954 fire destroyed the sanctuary, which reopened in 1956, and it is still an active church.",
+    "start": 1925,
+    "approx": false,
+    "links": [
+     "https://atlas.thc.texas.gov/Details/5309000241",
+     "https://wacohistory.org/items/show/91",
+     "https://www.thc.texas.gov/public/upload/preserve/survey/highway/Waco%20Downtown%20Historic%20District%20Waco.pdf",
+     "https://www.tshaonline.org/handbook/entries/austin-avenue-united-methodist-church-waco"
+    ]
+   }
   }
  ]
 }
