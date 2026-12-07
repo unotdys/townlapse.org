@@ -60,7 +60,11 @@ ul.cands .s{color:var(--dim);font-size:14px}
 .preview{margin:18px 0 0;padding:14px 16px;border-radius:12px;background:var(--panel);border:1px solid var(--line)}
 .preview .n{font:800 30px/1 var(--display)}
 .preview .u{color:var(--yellow);font-size:15px;margin-top:4px;word-break:break-all}
-#map{height:320px;border-radius:12px;border:1px solid var(--line);margin-top:14px;background:#2c3a3e}
+#map{--mw:min(1400px,calc(100vw - 48px));width:var(--mw);margin-left:calc((100% - var(--mw)) / 2);height:clamp(440px,76vh,900px);border-radius:12px;border:1px solid var(--line);margin-top:14px;background:#2c3a3e}
+@media(max-width:700px){#map{--mw:calc(100vw - 16px);height:64vh;min-height:360px}}
+#turnBox .hint{white-space:nowrap}
+@media(max-width:560px){#turnBox{flex-wrap:wrap}#turnBox input{flex:1 1 100%;order:3}#turnBox #bearingLbl{flex:1}}
+.leaflet-control-rotate a{background:#fff}
 .range{display:flex;align-items:center;gap:12px;margin-top:10px}
 .range input{flex:1;accent-color:var(--yellow)}
 .hp{position:absolute;left:-9999px}
@@ -121,6 +125,8 @@ ol.steps{padding-left:20px;display:grid;gap:12px}
     <div class="preview"><div class="n" id="pvName">—</div><div class="u" id="pvUrl"></div></div>
     <div id="map" aria-label="Map of the area"></div>
     <div class="range" id="rangeBox"><span class="hint" style="margin:0">Area size</span><input type="range" id="radius" min="0.3" max="2" step="0.1" value="0.8" aria-label="Area size in kilometers"><span id="radiusLbl" class="hint" style="margin:0">0.8 km</span><button type="button" class="ghost" id="unitBtn" style="padding:6px 12px;font-size:13px">Use miles</button></div>
+    <div class="range" id="turnBox"><span class="hint" style="margin:0">Orientation</span><input type="range" id="bearing" min="-180" max="180" step="1" value="0" aria-label="Map orientation, degrees from north"><span id="bearingLbl" class="hint" style="margin:0;min-width:7.5em">North up</span><button type="button" class="ghost" id="northBtn" style="padding:6px 12px;font-size:13px">North up</button></div>
+    <p class="hint" id="turnHint">Turn the map so your streets run straight: use the slider, drag the compass on the map, Shift + scroll, or twist with two fingers.</p>
     <p class="hint" id="dragHint">Drag the pin to the middle of the area. Most downtowns fit in <span id="fitHint">0.5 to 1 km</span>.</p>
     <p class="hint" id="nearMsg" aria-live="polite"></p>
   </section>
@@ -180,6 +186,7 @@ ol.steps{padding-left:20px;display:grid;gap:12px}
 </div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/leaflet-rotate@0.6.2/dist/leaflet-rotate.js" integrity="sha384-AAtyl9JHQBqlnEErmUPpMUw8Jn8jnk9JO+Crbj5Kni3PWLGTkUWotBj9KQZ5cPIG" crossorigin="anonymous"></script>
 <script>
 const API = "https://api.townlapse.org/api/tl";
 const $ = id => document.getElementById(id);
@@ -264,7 +271,9 @@ function choose(c, li) {
   $("cands").querySelectorAll("li").forEach(x => x.classList.toggle("on", x === li));
   $("s2").classList.remove("off"); $("s3").classList.remove("off"); opened = Date.now();
   if (!map) {
-    map = L.map("map", { zoomControl: true, attributionControl: true });
+    map = L.map("map", { zoomControl: true, attributionControl: true, rotate: true, bearing: 0, touchRotate: true, shiftKeyRotate: true, pitchDrag: false, touchPitch: false,
+      rotateControl: { closeOnZeroBearing: false, visualizePitch: false, position: "topleft" } });
+    map.on("rotate", showBearing);
     L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", { maxZoom: 19, attribution: "Imagery © Esri, Maxar, Earthstar Geographics" }).addTo(map);
   }
   map.setView(place.center, 15);   // Leaflet needs a view before shapes can be added
@@ -284,6 +293,17 @@ document.querySelectorAll("input[name=power]").forEach(r => r.onchange = () => {
 $("radius").oninput = () => { showRadius(); if (circle) { circle.setRadius(sliderKm() * 1000); } };
 $("unitBtn").onclick = () => { setUnits(!imperial); if (circle) { circle.setRadius(sliderKm() * 1000); fit(); } };
 $("radius").onchange = () => { fit(); nearCheck(); };
+// ---------- orientation: which way the top of the map faces
+const POINTS = ["north", "northeast", "east", "southeast", "south", "southwest", "west", "northwest"];
+function showBearing() {
+  if (!map || !map.getBearing) return;
+  let b = Math.round(map.getBearing()) % 360; if (b > 180) b -= 360; if (b <= -180) b += 360;
+  $("bearing").value = b;
+  const up = (360 - b) % 360;   // leaflet-rotate turns the map clockwise by the bearing, so the top faces 360 - bearing
+  $("bearingLbl").textContent = up === 0 ? "North up" : `${POINTS[Math.round(up / 45) % 8][0].toUpperCase() + POINTS[Math.round(up / 45) % 8].slice(1)} up (${up}°)`;
+}
+$("bearing").oninput = () => { if (map && map.setBearing) map.setBearing(+$("bearing").value); showBearing(); };
+$("northBtn").onclick = () => { if (map && map.setBearing) map.setBearing(0); showBearing(); };
 
 // ---------- step 2: standardized name + nearby check
 function areaName() {
