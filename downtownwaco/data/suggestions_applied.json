@@ -468,6 +468,20 @@
      "https://www.chick-fil-a.com/locations/tx/baylor-university-on-7th-street"
     ]
    }
+  },
+  {
+   "target": "Torchy's Tacos",
+   "target_address": "801 South 5th St",
+   "fields": {
+    "note": "This Austin-based taco chain opened in April 2014 in the former Taco Bueno building and is still open today.",
+    "start": 2014,
+    "approx": false,
+    "links": [
+     "https://baylorlariat.com/2014/03/05/torchys-tacos-set-to-open-next-month/",
+     "https://baylorlariat.com/2016/04/28/summer-brings-new-restaurants-to-waco",
+     "https://destinationwaco.org/wp-content/uploads/2014/08/diningguide08042014.pdf#page=4"
+    ]
+   }
   }
  ]
 }

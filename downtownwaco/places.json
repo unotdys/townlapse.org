@@ -1085,15 +1085,28 @@
  {
   "name": "Torchy's Tacos",
   "address": "801 South 5th St",
-  "start": 2026,
+  "start": 2014,
   "end": null,
   "category": "food",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (fast food). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "This Austin-based taco chain opened in April 2014 in the former Taco Bueno building and is still open today.",
   "lat": 31.5508412,
-  "lng": -97.125281
+  "lng": -97.125281,
+  "links": [
+   {
+    "url": "https://baylorlariat.com/2014/03/05/torchys-tacos-set-to-open-next-month/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://baylorlariat.com/2016/04/28/summer-brings-new-restaurants-to-waco",
+    "kind": "Article"
+   },
+   {
+    "url": "https://destinationwaco.org/wp-content/uploads/2014/08/diningguide08042014.pdf#page=4",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "CVS Pharmacy",
