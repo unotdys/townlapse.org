@@ -1145,15 +1145,24 @@
  {
   "name": "Dr Pepper Museum",
   "address": "300 South 5th St",
-  "start": 2026,
+  "start": 1991,
   "end": null,
   "category": "community",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (museum). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 31.5547738,
-  "lng": -97.1289184
+  "lng": -97.1289184,
+  "links": [
+   {
+    "url": "https://drpeppermuseum.com/history/history-of-dr-pepper-museum/",
+    "kind": "History"
+   },
+   {
+    "url": "https://drpeppermuseum.com/winds-of-change/",
+    "kind": "History"
+   }
+  ]
  },
  {
   "name": "Circle K",

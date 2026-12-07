@@ -499,6 +499,18 @@
      "https://www.tdlr.texas.gov/TABS/Search/Print/EABPRJB5814218"
     ]
    }
+  },
+  {
+   "target": "Dr Pepper Museum",
+   "target_address": "300 South 5th St",
+   "fields": {
+    "start": 1991,
+    "approx": true,
+    "links": [
+     "https://drpeppermuseum.com/history/history-of-dr-pepper-museum/",
+     "https://drpeppermuseum.com/winds-of-change/"
+    ]
+   }
   }
  ]
 }
