@@ -351,6 +351,20 @@
      "https://www.waymarking.com/waymarks/wm16DAX_St_Marys_Church_of_the_Assumption_Waco_TX"
     ]
    }
+  },
+  {
+   "target": "First Presbyterian Church Waco",
+   "target_address": "1100 Austin Ave",
+   "fields": {
+    "note": "The congregation, organized in 1855, laid the cornerstone of its Gothic-style church at 1100 Austin Avenue in September 1911 and finished the building in 1912. It is still an active church.",
+    "start": 1912,
+    "approx": false,
+    "links": [
+     "https://atlas.thc.texas.gov/Details/5309001850",
+     "https://www.firstpreswaco.org/our-history",
+     "https://www.thc.texas.gov/public/upload/preserve/survey/highway/Waco%20Downtown%20Historic%20District%20Waco.pdf#page=63"
+    ]
+   }
   }
  ]
 }

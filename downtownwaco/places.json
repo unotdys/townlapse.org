@@ -774,15 +774,28 @@
  {
   "name": "First Presbyterian Church Waco",
   "address": "1100 Austin Ave",
-  "start": 2026,
+  "start": 1912,
   "end": null,
   "category": "worship",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (place of worship). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "The congregation, organized in 1855, laid the cornerstone of its Gothic-style church at 1100 Austin Avenue in September 1911 and finished the building in 1912. It is still an active church.",
   "lat": 31.5515266,
-  "lng": -97.1371996
+  "lng": -97.1371996,
+  "links": [
+   {
+    "url": "https://atlas.thc.texas.gov/Details/5309001850",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.firstpreswaco.org/our-history",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.thc.texas.gov/public/upload/preserve/survey/highway/Waco%20Downtown%20Historic%20District%20Waco.pdf#page=63",
+    "kind": "History"
+   }
+  ]
  },
  {
   "name": "Austin Avenue Methodist Church",
