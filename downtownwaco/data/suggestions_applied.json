@@ -677,6 +677,21 @@
      "https://www.thc.texas.gov/public/upload/preserve/survey/highway/Waco%20Downtown%20Historic%20District%20Waco.pdf#page=24"
     ]
    }
+  },
+  {
+   "target": "Panera Bread",
+   "target_address": "1000 South 8th St",
+   "fields": {
+    "note": "Bakery-cafe at 8th Street and I-35, reported as coming in spring 2016, with its building set to be finished that August. Still open today.",
+    "start": 2016,
+    "approx": true,
+    "links": [
+     "https://baylorlariat.com/2016/04/28/summer-brings-new-restaurants-to-waco/",
+     "https://www.panerabread.com/en-us/cafe/locations/tx/waco/1000-s-8th-st",
+     "https://www.robinsontexas.org/DocumentCenter/View/4691/Project-and-Financing-Plan-for-TIRZ-2#page=31",
+     "https://www.tdlr.texas.gov/TABS/Projects/EABPRJB6807879"
+    ]
+   }
   }
  ]
 }
