@@ -1274,16 +1274,25 @@
  },
  {
   "name": "Hecho en Waco",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "300 South 6th Street",
+  "start": 2017,
   "end": null,
   "category": "food",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 31.55441,
-  "lng": -97.130398
+  "note": "Mexican restaurant that opened on September 8, 2017, in the renovated Mary Avenue Market on Sixth Street, a block from the Silos. It is still open at 300 South 6th Street.",
+  "lat": 31.554302,
+  "lng": -97.130631,
+  "links": [
+   {
+    "url": "https://baylorlariat.com/2017/09/11/hecho-en-waco-needs-to-spice-it-up/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://hechoenwaco.com/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Hotel Herringbone",

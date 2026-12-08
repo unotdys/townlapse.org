@@ -554,6 +554,20 @@
      "https://wacohistory.org/items/show/54"
     ]
    }
+  },
+  {
+   "target": "Hecho en Waco",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "300 South 6th Street",
+    "note": "Mexican restaurant that opened on September 8, 2017, in the renovated Mary Avenue Market on Sixth Street, a block from the Silos. It is still open at 300 South 6th Street.",
+    "start": 2017,
+    "approx": false,
+    "links": [
+     "https://baylorlariat.com/2017/09/11/hecho-en-waco-needs-to-spice-it-up/",
+     "https://hechoenwaco.com/"
+    ]
+   }
   }
  ]
 }
