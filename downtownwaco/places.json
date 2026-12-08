@@ -1383,15 +1383,40 @@
  {
   "name": "Magnolia Market",
   "address": "601 Webster Ave",
-  "start": 2026,
+  "start": 2015,
   "end": null,
   "category": "retail",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (interior decoration). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Retail store and gathering place that Chip and Joanna Gaines opened in October 2015 at the old 1950 cotton-oil silos at 6th Street and Webster Avenue. Still open today.",
   "lat": 31.5523779,
-  "lng": -97.1296148
+  "lng": -97.1296148,
+  "links": [
+   {
+    "url": "https://baylorlariat.com/2015/10/29/magnolia-comes-home-details-on-the-opening-of-magnolia-silos/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://destinationwaco.org/shopping/magnolia-silos/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Magnolia_Market",
+    "kind": "Article"
+   },
+   {
+    "url": "https://magnolia.com/pages/little-shop-on-bosque",
+    "kind": "Article"
+   },
+   {
+    "url": "https://magnolia.com/pages/visit",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.khou.com/article/entertainment/hgtvs-chip-and-joanna-gaines-officially-open-magnolia-market-at-the-silos/55476237",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Southern Roots Brewing Company",

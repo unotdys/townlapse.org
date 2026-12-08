@@ -612,6 +612,23 @@
      "https://www.kwtx.com/content/news/Waco--Coffee-anyone--Magnolia-Press-opens-for-business-563242792.html"
     ]
    }
+  },
+  {
+   "target": "Magnolia Market",
+   "target_address": "601 Webster Ave",
+   "fields": {
+    "note": "Retail store and gathering place that Chip and Joanna Gaines opened in October 2015 at the old 1950 cotton-oil silos at 6th Street and Webster Avenue. Still open today.",
+    "start": 2015,
+    "approx": false,
+    "links": [
+     "https://baylorlariat.com/2015/10/29/magnolia-comes-home-details-on-the-opening-of-magnolia-silos/",
+     "https://destinationwaco.org/shopping/magnolia-silos/",
+     "https://en.wikipedia.org/wiki/Magnolia_Market",
+     "https://magnolia.com/pages/little-shop-on-bosque",
+     "https://magnolia.com/pages/visit",
+     "https://www.khou.com/article/entertainment/hgtvs-chip-and-joanna-gaines-officially-open-magnolia-market-at-the-silos/55476237"
+    ]
+   }
   }
  ]
 }
