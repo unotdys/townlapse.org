@@ -40,6 +40,40 @@
   ]
  },
  {
+  "name": "Kelly-Moore Paints",
+  "address": "15611 Hesperian Boulevard",
+  "start": 2012,
+  "end": 2024,
+  "category": "retail",
+  "approx": true,
+  "note": "A Kelly-Moore paint store was operating here by October 2012, when it served as a paint recycling drop-off site. It closed in January 2024 when Kelly-Moore shut all of its stores, and Vista Paint later took over the address.",
+  "lat": 37.6862307,
+  "lng": -122.1305152,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://ecologycenter.org/ecodirectory_topics/paint/page/4/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Kelly-Moore_Paints",
+    "kind": "Article"
+   },
+   {
+    "url": "https://patch.com/california/sanleandro/free-drop-off-for-old-paint-cans",
+    "kind": "Article"
+   },
+   {
+    "url": "https://resource.stopwaste.org/vendor/vista-paint-san-lorenzo-15611-hesperian-blvd",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paintcare.org/wp-content/uploads/docs/ca-annual-report-2024-updated.pdf#page=88",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "San Lorenzo Post Office",
   "address": "address not listed",
   "start": 2026,

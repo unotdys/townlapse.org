@@ -24,6 +24,22 @@
     "https://www.atly.com/location/MariscosPuebloCulichi2",
     "https://www.restaurantji.com/ca/san-lorenzo/mariscos-pueblo-culichi-2-/"
    ]
+  },
+  {
+   "name": "Kelly-Moore Paints",
+   "address": "15611 Hesperian Boulevard",
+   "note": "A Kelly-Moore paint store was operating here by October 2012, when it served as a paint recycling drop-off site. It closed in January 2024 when Kelly-Moore shut all of its stores, and Vista Paint later took over the address.",
+   "start": 2012,
+   "end": 2024,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://ecologycenter.org/ecodirectory_topics/paint/page/4/",
+    "https://en.wikipedia.org/wiki/Kelly-Moore_Paints",
+    "https://patch.com/california/sanleandro/free-drop-off-for-old-paint-cans",
+    "https://resource.stopwaste.org/vendor/vista-paint-san-lorenzo-15611-hesperian-blvd",
+    "https://www.paintcare.org/wp-content/uploads/docs/ca-annual-report-2024-updated.pdf#page=88"
+   ]
   }
  ],
  "corrections": [
