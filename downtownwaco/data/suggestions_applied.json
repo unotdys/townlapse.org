@@ -692,6 +692,20 @@
      "https://www.tdlr.texas.gov/TABS/Projects/EABPRJB6807879"
     ]
    }
+  },
+  {
+   "target": "Hotel Indigo Waco - Baylor",
+   "target_address": "211 Clay Ave",
+   "fields": {
+    "note": "Boutique hotel at 211 Clay Avenue near the Waco Convention Center. It opened in the first half of 2012 and is still open.",
+    "start": 2012,
+    "approx": false,
+    "links": [
+     "https://destinationwaco.org/places/hotel-indigo/",
+     "https://www.ihg.com/hotelindigo/hotels/us/en/waco/actin/hoteldetail",
+     "https://www.ihgplc.com/news-and-media/news-releases/2012/hotel-indigo-global-expansion-sees-hotels-open-in-six-countries-in-first-six-months-of-2012"
+    ]
+   }
   }
  ]
 }
