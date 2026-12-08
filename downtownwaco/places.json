@@ -1215,15 +1215,28 @@
  {
   "name": "Federal Courthouse",
   "address": "800 Franklin Ave",
-  "start": 2026,
+  "start": 1937,
   "end": null,
   "category": "civic",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (courthouse). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Built around 1936 with New Deal-era Treasury funds as a U.S. Post Office and Courthouse. The federal district court has used it since 1937, but it no longer has a post office.",
   "lat": 31.5530425,
-  "lng": -97.133287
+  "lng": -97.133287,
+  "links": [
+   {
+    "url": "https://www.fjc.gov/history/courthouse/waco-texas-1937",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.thc.texas.gov/public/upload/preserve/survey/highway/Waco%20Downtown%20Historic%20District%20Waco.pdf#page=79",
+    "kind": "History"
+   },
+   {
+    "url": "https://livingnewdeal.org/sites/u-s-courthouse-waco-tx/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Hippodrome",

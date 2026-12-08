@@ -524,6 +524,20 @@
      "https://destinationwaco.org/listing/alpha-omega/"
     ]
    }
+  },
+  {
+   "target": "Federal Courthouse",
+   "target_address": "800 Franklin Ave",
+   "fields": {
+    "note": "Built around 1936 with New Deal-era Treasury funds as a U.S. Post Office and Courthouse. The federal district court has used it since 1937, but it no longer has a post office.",
+    "start": 1937,
+    "approx": true,
+    "links": [
+     "https://livingnewdeal.org/sites/u-s-courthouse-waco-tx/",
+     "https://www.fjc.gov/history/courthouse/waco-texas-1937",
+     "https://www.thc.texas.gov/public/upload/preserve/survey/highway/Waco%20Downtown%20Historic%20District%20Waco.pdf#page=79"
+    ]
+   }
   }
  ]
 }
