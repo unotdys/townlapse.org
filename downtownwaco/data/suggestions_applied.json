@@ -596,6 +596,22 @@
      "https://www.wetheitalians.com/news/pignettis-italian-open-former-phoenix-ballroom-downtown-waco"
     ]
    }
+  },
+  {
+   "target": "Magnolia Press Coffee Co.",
+   "target_address": "418 South 8th St",
+   "fields": {
+    "note": "Coffee shop and bakery opened in October 2019 at 8th Street and Webster Avenue, as part of the Silos District expansion near Magnolia Market. Still open today.",
+    "start": 2019,
+    "approx": false,
+    "links": [
+     "https://destinationwaco.org/places/magnolia-press-coffee-co/",
+     "https://magnolia.com/a-look-inside-magnolia-press/",
+     "https://magnolia.com/pages/magnolia-press",
+     "https://www.dallasnews.com/business/retail/2019/07/05/chip-joanna-gaines-brewing-coffee-shop-called-magnolia-press",
+     "https://www.kwtx.com/content/news/Waco--Coffee-anyone--Magnolia-Press-opens-for-business-563242792.html"
+    ]
+   }
   }
  ]
 }
