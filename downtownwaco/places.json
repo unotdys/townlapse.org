@@ -1241,15 +1241,36 @@
  {
   "name": "Hippodrome",
   "address": "724 Austin Ave",
-  "start": 2026,
+  "start": 1914,
   "end": null,
   "category": "entertainment",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (cinema). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Opened February 7, 1914, with a program that included a live seal act, magic and an orchestra. It was renamed the Waco Theatre in 1929, is a cinema and live venue under the Hippodrome name today, and is listed on the National Register of Historic Places.",
   "lat": 31.5544765,
-  "lng": -97.1339288
+  "lng": -97.1339288,
+  "links": [
+   {
+    "url": "https://downtownwacotx.com/the-historic-waco-hippodrome-theatre/",
+    "kind": "History"
+   },
+   {
+    "url": "https://wacohistory.org/items/show/54",
+    "kind": "History"
+   },
+   {
+    "url": "https://cinematreasures.org/theaters/1664",
+    "kind": "Article"
+   },
+   {
+    "url": "https://t.silentera.com/theatres/USA/texas/waco/hippodrome.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://wacohippodrometheatre.com/wp-content/uploads/2020/06/Hippodrome-THEATER-Final.19.pdf#page=4",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Hecho en Waco",
