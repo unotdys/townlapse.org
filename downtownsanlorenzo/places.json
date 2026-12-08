@@ -74,6 +74,40 @@
   ]
  },
  {
+  "name": "Vista Paint",
+  "address": "15611 Hesperian Boulevard",
+  "start": 2024,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "Vista Paint opened a paint store in the former Kelly-Moore space after Kelly-Moore closed all its stores in January 2024. It also serves as a PaintCare paint recycling drop-off site.",
+  "lat": 37.6862307,
+  "lng": -122.1305152,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.paintcare.org/wp-content/uploads/docs/ca-annual-report-2024-updated.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://resource.stopwaste.org/vendor/vista-paint-san-lorenzo-15611-hesperian-blvd",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.localmint.com/us/vista-paint-san-lorenzo-hours-1452237",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paintcare.org/wp-content/uploads/docs/ca-annual-report-2024-updated.pdf#page=56",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paintcare.org/wp-content/uploads/docs/ca-annual-report-2024-updated.pdf#page=88",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "San Lorenzo Post Office",
   "address": "address not listed",
   "start": 2026,
