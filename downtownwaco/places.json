@@ -1421,15 +1421,32 @@
  {
   "name": "Southern Roots Brewing Company",
   "address": "219 North 8th St",
-  "start": 2026,
+  "start": 2019,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Family-owned brewery and taproom that serves pizza. It opened in late 2019, after the building work for the brewery was finished in mid-2019.",
   "lat": 31.5559556,
-  "lng": -97.135801
+  "lng": -97.135801,
+  "links": [
+   {
+    "url": "https://www.tdlr.texas.gov/TABS/Search/Print/EABPRJB9802082",
+    "kind": "History"
+   },
+   {
+    "url": "https://destinationwaco.org/places/southern-roots-brewing-company/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://southernrootsbrewingco.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.greatbrewerytour.com/post/waco-waco-un-day-southern-roots-brewing-company",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "McLennan County Courthouse",

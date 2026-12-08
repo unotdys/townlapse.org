@@ -629,6 +629,21 @@
      "https://www.khou.com/article/entertainment/hgtvs-chip-and-joanna-gaines-officially-open-magnolia-market-at-the-silos/55476237"
     ]
    }
+  },
+  {
+   "target": "Southern Roots Brewing Company",
+   "target_address": "219 North 8th St",
+   "fields": {
+    "note": "Family-owned brewery and taproom that serves pizza. It opened in late 2019, after the building work for the brewery was finished in mid-2019.",
+    "start": 2019,
+    "approx": true,
+    "links": [
+     "https://destinationwaco.org/places/southern-roots-brewing-company/",
+     "https://southernrootsbrewingco.com/",
+     "https://www.greatbrewerytour.com/post/waco-waco-un-day-southern-roots-brewing-company",
+     "https://www.tdlr.texas.gov/TABS/Search/Print/EABPRJB9802082"
+    ]
+   }
   }
  ]
 }
