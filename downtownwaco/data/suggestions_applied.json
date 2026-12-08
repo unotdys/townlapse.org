@@ -644,6 +644,24 @@
      "https://www.tdlr.texas.gov/TABS/Search/Print/EABPRJB9802082"
     ]
    }
+  },
+  {
+   "target": "McLennan County Courthouse",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "501 Washington Ave",
+    "note": "McLennan County's fourth courthouse, a Neoclassical building designed by J. Riely Gordon and finished in 1902. It is still in use and was added to the National Register of Historic Places in 1978.",
+    "start": 1902,
+    "approx": false,
+    "links": [
+     "https://atlas.thc.texas.gov/Details/5309003302",
+     "https://blogs.baylor.edu/texascollection/?p=7247",
+     "https://downtowntx.org/waco-texas/501-washington-ave-waco-tx-76701",
+     "https://magazine.texasarchitects.org/wp-content/uploads/2024/09/Jan-1968.pdf#page=8",
+     "https://npgallery.nps.gov/AssetDetail/NRIS/78003095",
+     "https://wacohistory.org/items/show/14"
+    ]
+   }
   }
  ]
 }

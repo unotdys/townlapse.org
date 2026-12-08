@@ -1450,16 +1450,41 @@
  },
  {
   "name": "McLennan County Courthouse",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "501 Washington Ave",
+  "start": 1902,
   "end": null,
   "category": "civic",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (courthouse). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 31.5574301,
-  "lng": -97.1335982
+  "note": "McLennan County's fourth courthouse, a Neoclassical building designed by J. Riely Gordon and finished in 1902. It is still in use and was added to the National Register of Historic Places in 1978.",
+  "lat": 31.557534,
+  "lng": -97.133016,
+  "links": [
+   {
+    "url": "https://atlas.thc.texas.gov/Details/5309003302",
+    "kind": "History"
+   },
+   {
+    "url": "https://npgallery.nps.gov/AssetDetail/NRIS/78003095",
+    "kind": "History"
+   },
+   {
+    "url": "https://wacohistory.org/items/show/14",
+    "kind": "History"
+   },
+   {
+    "url": "https://blogs.baylor.edu/texascollection/?p=7247",
+    "kind": "Article"
+   },
+   {
+    "url": "https://downtowntx.org/waco-texas/501-washington-ave-waco-tx-76701",
+    "kind": "Article"
+   },
+   {
+    "url": "https://magazine.texasarchitects.org/wp-content/uploads/2024/09/Jan-1968.pdf#page=8",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Hey Sugar Candy Shop",
