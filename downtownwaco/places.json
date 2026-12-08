@@ -1323,15 +1323,28 @@
  {
   "name": "Pignetti's Waco",
   "address": "401 South 3rd St",
-  "start": 2026,
+  "start": 2022,
   "end": null,
   "category": "food",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Italian restaurant, a second location of the Temple original, that opened in September 2022 in the historic former Phoenix Ballroom at 401 South 3rd Street.",
   "lat": 31.5555593,
-  "lng": -97.1271486
+  "lng": -97.1271486,
+  "links": [
+   {
+    "url": "https://texreporter.com/2022/09/26/pignettis-restaurant-now-open-in-downtown-waco/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://wacopignettis.com/page/contact-",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.wetheitalians.com/news/pignettis-italian-open-former-phoenix-ballroom-downtown-waco",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Magnolia Press Coffee Co.",

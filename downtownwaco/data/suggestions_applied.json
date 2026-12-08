@@ -582,6 +582,20 @@
      "https://www.kcentv.com/article/news/community/hotel-herringbone-downtown-waco/500-fadb29d1-b2e7-4810-b40a-2db57a010868"
     ]
    }
+  },
+  {
+   "target": "Pignetti's Waco",
+   "target_address": "401 South 3rd St",
+   "fields": {
+    "note": "Italian restaurant, a second location of the Temple original, that opened in September 2022 in the historic former Phoenix Ballroom at 401 South 3rd Street.",
+    "start": 2022,
+    "approx": false,
+    "links": [
+     "https://texreporter.com/2022/09/26/pignettis-restaurant-now-open-in-downtown-waco/",
+     "https://wacopignettis.com/page/contact-",
+     "https://www.wetheitalians.com/news/pignettis-italian-open-former-phoenix-ballroom-downtown-waco"
+    ]
+   }
   }
  ]
 }
