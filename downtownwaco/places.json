@@ -1514,16 +1514,30 @@
  },
  {
   "name": "Wells Fargo",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "300 Franklin Ave",
+  "start": null,
   "end": null,
   "category": "services",
-  "approx": false,
+  "approx": true,
   "start_unknown": true,
   "source": "osm",
-  "note": "Open today (bank). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 31.5571956,
-  "lng": -97.1289979
+  "note": "Wells Fargo's Waco Main branch, open today at 300 Franklin Avenue. The year it opened here isn't confirmed yet.",
+  "lat": 31.557439,
+  "lng": -97.129031,
+  "links": [
+   {
+    "url": "https://www.thc.texas.gov/public/upload/preserve/survey/highway/Waco%20Downtown%20Historic%20District%20Waco.pdf#page=24",
+    "kind": "History"
+   },
+   {
+    "url": "https://downtowntx.org/waco-texas/300-franklin-ave-waco-tx-76701?print=1",
+    "kind": "Article"
+   },
+   {
+    "url": "https://locations.wellsfargo.com/tx/waco/300-franklin-ave",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Panera Bread",

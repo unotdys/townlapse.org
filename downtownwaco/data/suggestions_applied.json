@@ -662,6 +662,21 @@
      "https://wacohistory.org/items/show/14"
     ]
    }
+  },
+  {
+   "target": "Wells Fargo",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "300 Franklin Ave",
+    "note": "Wells Fargo's Waco Main branch, open today at 300 Franklin Avenue. The year it opened here isn't confirmed yet.",
+    "start": null,
+    "approx": true,
+    "links": [
+     "https://downtowntx.org/waco-texas/300-franklin-ave-waco-tx-76701?print=1",
+     "https://locations.wellsfargo.com/tx/waco/300-franklin-ave",
+     "https://www.thc.texas.gov/public/upload/preserve/survey/highway/Waco%20Downtown%20Historic%20District%20Waco.pdf#page=24"
+    ]
+   }
   }
  ]
 }
