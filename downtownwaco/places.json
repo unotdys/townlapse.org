@@ -1180,15 +1180,24 @@
  {
   "name": "Alpha & Omega",
   "address": "929 Franklin Ave",
-  "start": 2026,
+  "start": 2016,
   "end": null,
   "category": "food",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Mediterranean restaurant serving gyros, fresh pita, pastries and gelato, opened in June 2016 in a former transmission shop.",
   "lat": 31.5520395,
-  "lng": -97.135748
+  "lng": -97.135748,
+  "links": [
+   {
+    "url": "https://baylorlariat.com/2016/08/20/new-buisnesses-oh-my-juice-alpha-omega-hey-sugar-and-pinewood-coffee-bar-move-into-downtown-waco/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://destinationwaco.org/listing/alpha-omega/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Simply Irresistible",
