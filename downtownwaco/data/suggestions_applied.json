@@ -835,6 +835,22 @@
      "https://www2.baylor.edu/2016/02/whats-new-to-eat-in-waco-plenty/"
     ]
    }
+  },
+  {
+   "target": "Silos Baking Co.",
+   "target_address": "601 Webster Ave",
+   "fields": {
+    "note": "Bakery that Chip and Joanna Gaines opened in summer 2016 at the Magnolia Silos complex, at 6th Street and Webster Avenue. Still open today.",
+    "start": 2016,
+    "approx": false,
+    "links": [
+     "https://bakemag.com/articles/5476-chip-and-joanna-gaines-celebrate-bakery-s-one-year-anniversary",
+     "https://destinationwaco.org/places/silos-baking-co/",
+     "https://magnolia.com/pages/silos-baking-co",
+     "https://spoonuniversity.com/school/auburn/fixer-upper-stars-chip-and-joanna-gaines-open-a-new-bakery/",
+     "https://www.hmdb.org/m.asp?m=233631"
+    ]
+   }
   }
  ]
 }
