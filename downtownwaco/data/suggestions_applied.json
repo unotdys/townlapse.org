@@ -789,6 +789,21 @@
      "https://locations.eatandys.com/site-map/US/TX/Waco"
     ]
    }
+  },
+  {
+   "target": "Dutch Bros. Coffee",
+   "target_address": "901 South 6th St",
+   "fields": {
+    "note": "Drive-through coffee shop that opened in fall 2021 at 901 South 6th Street, across I-35 from Baylor, where a Long John Silver's once stood. It was the chain's first Waco location and is still open today.",
+    "start": 2021,
+    "approx": false,
+    "links": [
+     "https://baylorlariat.com/2021/09/23/dutch-bros-coffee-finds-new-home-in-waco/",
+     "https://baylorlariat.com/2021/09/29/dutch-bros-will-become-your-new-go-to-stop/",
+     "https://www.kcentv.com/article/news/local/dutch-bros-coffee-waco/500-5f8149a1-9c88-4c46-85b6-0e1c77d92b56",
+     "https://www.kxxv.com/hometown/mclennan-county/dutch-bros-to-open-its-newest-location-in-waco-this-week"
+    ]
+   }
   }
  ]
 }
