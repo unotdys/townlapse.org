@@ -748,6 +748,20 @@
      "https://www.kxxv.com/news/traveling-texas-with-ann-harder/traveling-texas-waco-art-center"
     ]
    }
+  },
+  {
+   "target": "The Backyard Bar Stage and Grill",
+   "target_address": "511 South 8th St",
+   "fields": {
+    "note": "Live-music venue, bar and grill on South Eighth Street that opened in 2015 in a former Mexican restaurant, where the owners built a stage. It has hosted touring country and hip-hop acts and is still open.",
+    "start": 2015,
+    "category": "entertainment",
+    "approx": false,
+    "links": [
+     "https://wacochamber.com/2018/11/meet-me-at-the-backyard/",
+     "https://www.wacoan.com/the-grackle/tayler-holder-and-the-backyard-bar-stage-and-grill-channels-faith-and-country-in-waco/"
+    ]
+   }
   }
  ]
 }

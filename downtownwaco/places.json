@@ -1676,15 +1676,24 @@
  {
   "name": "The Backyard Bar Stage and Grill",
   "address": "511 South 8th St",
-  "start": 2026,
+  "start": 2015,
   "end": null,
-  "category": "food",
+  "category": "entertainment",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (bar). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Live-music venue, bar and grill on South Eighth Street that opened in 2015 in a former Mexican restaurant, where the owners built a stage. It has hosted touring country and hip-hop acts and is still open.",
   "lat": 31.5507117,
-  "lng": -97.1303613
+  "lng": -97.1303613,
+  "links": [
+   {
+    "url": "https://wacochamber.com/2018/11/meet-me-at-the-backyard/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.wacoan.com/the-grackle/tayler-holder-and-the-backyard-bar-stage-and-grill-channels-faith-and-country-in-waco/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "The Findery",
