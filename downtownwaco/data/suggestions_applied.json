@@ -775,6 +775,20 @@
      "https://www.kwtx.com/2021/06/15/new-downtown-beer-wine-bar-boiler-room-used-be-boiler-room/"
     ]
    }
+  },
+  {
+   "target": "Andy's Frozen Custard",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "900 South 8th St",
+    "note": "Frozen custard shop that opened in September 2019 at the Grease Pit development near Baylor University. It is still open today.",
+    "start": 2019,
+    "approx": false,
+    "links": [
+     "https://baylorlariat.com/2019/09/23/custards-the-word-ya-heard-andys-conveys-traditional-custard-parlor-feeling/",
+     "https://locations.eatandys.com/site-map/US/TX/Waco"
+    ]
+   }
   }
  ]
 }

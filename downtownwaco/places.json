@@ -1719,16 +1719,25 @@
  },
  {
   "name": "Andy's Frozen Custard",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "900 South 8th St",
+  "start": 2019,
   "end": null,
   "category": "food",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (ice cream). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 31.5481291,
-  "lng": -97.1263697
+  "note": "Frozen custard shop that opened in September 2019 at the Grease Pit development near Baylor University. It is still open today.",
+  "lat": 31.548149,
+  "lng": -97.126758,
+  "links": [
+   {
+    "url": "https://baylorlariat.com/2019/09/23/custards-the-word-ya-heard-andys-conveys-traditional-custard-parlor-feeling/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://locations.eatandys.com/site-map/US/TX/Waco",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Dutch Bros. Coffee",
