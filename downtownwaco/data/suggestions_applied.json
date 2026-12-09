@@ -804,6 +804,22 @@
      "https://www.kxxv.com/hometown/mclennan-county/dutch-bros-to-open-its-newest-location-in-waco-this-week"
     ]
    }
+  },
+  {
+   "target": "Tried & True",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "601 Webster Ave",
+    "note": "Boutique selling bags, jewelry and accessories, one of six shops that opened at the Shops at the Silos in fall 2020. Still open today.",
+    "start": 2020,
+    "approx": false,
+    "links": [
+     "https://declarethebeauty.wordpress.com/2020/10/27/day-trip-to-magnolia-market/",
+     "https://magnolia.com/pages/shops",
+     "https://magnolia.com/visit/shops/",
+     "https://www.kxxv.com/hometown/mclennan-county/the-shops-at-the-silos-are-now-open"
+    ]
+   }
   }
  ]
 }

@@ -1771,16 +1771,33 @@
  },
  {
   "name": "Tried & True",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "601 Webster Ave",
+  "start": 2020,
   "end": null,
   "category": "retail",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (fashion accessories). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 31.5520801,
-  "lng": -97.131121
+  "note": "Boutique selling bags, jewelry and accessories, one of six shops that opened at the Shops at the Silos in fall 2020. Still open today.",
+  "lat": 31.5523779,
+  "lng": -97.1296147,
+  "links": [
+   {
+    "url": "https://declarethebeauty.wordpress.com/2020/10/27/day-trip-to-magnolia-market/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://magnolia.com/pages/shops",
+    "kind": "Article"
+   },
+   {
+    "url": "https://magnolia.com/visit/shops/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kxxv.com/hometown/mclennan-county/the-shops-at-the-silos-are-now-open",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Reverie",
