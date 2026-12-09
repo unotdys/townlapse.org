@@ -879,6 +879,20 @@
      "https://www.hmdb.org/m.asp?m=233631"
     ]
    }
+  },
+  {
+   "target": "Hawaiian Bros",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "825 S 6th St",
+    "note": "Hawaiian-style plate lunch restaurant at 825 South 6th Street that held its grand opening on May 10, 2022. It was the chain's first Waco location and is still open.",
+    "start": 2022,
+    "approx": false,
+    "links": [
+     "https://baylorlariat.com/2022/10/03/hawaiian-chain-restaurants-help-cure-students-homesickness/",
+     "https://www.prnewswire.com/news-releases/hawaiian-bros-one-of-nations-fast-growing-concepts-opens-newest-location-in-waco-301543698.html"
+    ]
+   }
   }
  ]
 }
