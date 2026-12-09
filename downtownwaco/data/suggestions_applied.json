@@ -820,6 +820,21 @@
      "https://www.kxxv.com/hometown/mclennan-county/the-shops-at-the-silos-are-now-open"
     ]
    }
+  },
+  {
+   "target": "Cheddar Box Food Truck",
+   "target_address": "601 Webster Ave",
+   "fields": {
+    "note": "Grilled-cheese food truck that grew out of a Waco farmers market stand and opened at the Magnolia Silos for the grand opening in 2015. Still open today.",
+    "start": 2015,
+    "approx": false,
+    "links": [
+     "https://magnolia.com/blogs/article/an-inside-guide-to-the-food-trucks-at-the-silos",
+     "https://www.cedargandy.com/blog/2017/8/17/qa-with-abby-rhodes-of-cheddar-box",
+     "https://www.cheddarboxwaco.com/press",
+     "https://www2.baylor.edu/2016/02/whats-new-to-eat-in-waco-plenty/"
+    ]
+   }
   }
  ]
 }

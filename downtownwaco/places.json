@@ -1854,15 +1854,32 @@
  {
   "name": "Cheddar Box Food Truck",
   "address": "601 Webster Ave",
-  "start": 2026,
+  "start": 2015,
   "end": null,
   "category": "food",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Grilled-cheese food truck that grew out of a Waco farmers market stand and opened at the Magnolia Silos for the grand opening in 2015. Still open today.",
   "lat": 31.5526537,
-  "lng": -97.1302779
+  "lng": -97.1302779,
+  "links": [
+   {
+    "url": "https://magnolia.com/blogs/article/an-inside-guide-to-the-food-trucks-at-the-silos",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.cedargandy.com/blog/2017/8/17/qa-with-abby-rhodes-of-cheddar-box",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.cheddarboxwaco.com/press",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www2.baylor.edu/2016/02/whats-new-to-eat-in-waco-plenty/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Silos Baking Co.",
