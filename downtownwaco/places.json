@@ -1598,15 +1598,28 @@
  {
   "name": "Residence Inn Waco",
   "address": "501 South University Parks Dr",
-  "start": 2026,
+  "start": 1997,
   "end": null,
   "category": "hotel",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (hotel). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "All-suite, extended-stay Marriott hotel with about 78 rooms, built in 1997 near Baylor University and Magnolia Market. It was renovated around 2012–2013 and is still open.",
   "lat": 31.5558711,
-  "lng": -97.124427
+  "lng": -97.124427,
+  "links": [
+   {
+    "url": "https://www.cvent.com/venues/nl-NL/waco/hotel/residence-inn-by-marriott-waco/venue-75aa88e0-fad5-4edd-83f3-cc7934752c81",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.travelweekly.com/Hotels/Waco-TX/Residence-Inn-Waco-p51865081",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.trip.com/hotels/waco-hotel-detail-2236610/residence-inn-by-marriott-waco/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "McCulloch House Museum",

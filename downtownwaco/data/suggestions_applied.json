@@ -706,6 +706,20 @@
      "https://www.ihgplc.com/news-and-media/news-releases/2012/hotel-indigo-global-expansion-sees-hotels-open-in-six-countries-in-first-six-months-of-2012"
     ]
    }
+  },
+  {
+   "target": "Residence Inn Waco",
+   "target_address": "501 South University Parks Dr",
+   "fields": {
+    "note": "All-suite, extended-stay Marriott hotel with about 78 rooms, built in 1997 near Baylor University and Magnolia Market. It was renovated around 2012\u20132013 and is still open.",
+    "start": 1997,
+    "approx": false,
+    "links": [
+     "https://www.cvent.com/venues/nl-NL/waco/hotel/residence-inn-by-marriott-waco/venue-75aa88e0-fad5-4edd-83f3-cc7934752c81",
+     "https://www.travelweekly.com/Hotels/Waco-TX/Residence-Inn-Waco-p51865081",
+     "https://www.trip.com/hotels/waco-hotel-detail-2236610/residence-inn-by-marriott-waco/"
+    ]
+   }
   }
  ]
 }
