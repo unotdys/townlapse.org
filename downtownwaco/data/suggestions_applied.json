@@ -735,6 +735,19 @@
      "https://www.historicwaco.org/houses-and-collections/"
     ]
    }
+  },
+  {
+   "target": "Art Center Waco",
+   "target_address": "701 South 8th St",
+   "fields": {
+    "note": "Art Center Waco, a decades-old visual arts group, opened in a renovated empty building near the Magnolia Silos on October 20, 2021, after leaving its old home in a Cameron house on the McLennan Community College campus. Its opening exhibit featured Waco artist Kermit Oliver.",
+    "start": 2021,
+    "approx": false,
+    "links": [
+     "https://destinationwaco.org/listing/art-center-of-waco-3/",
+     "https://www.kxxv.com/news/traveling-texas-with-ann-harder/traveling-texas-waco-art-center"
+    ]
+   }
   }
  ]
 }
