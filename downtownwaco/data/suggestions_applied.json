@@ -103,6 +103,20 @@
     "https://www.waco-texas.com/About-Waco/175th/175-City-Hall",
     "https://www.waco-texas.com/Departments/City-Managers-Office/City-Hall"
    ]
+  },
+  {
+   "name": "Hilton Waco",
+   "address": "113 S University Parks Dr",
+   "note": "The downtown convention hotel opened in 1981 on South University Parks Drive beside the Brazos River.",
+   "start": 1981,
+   "end": null,
+   "category": "hotel",
+   "approx": true,
+   "links": [
+    "https://sah-archipedia.org/buildings/TX-01-WT3",
+    "https://thewacothings.com/waco-hotels-with-pools/",
+    "https://www.hilton.com/en/hotels/actwhhf-hilton-waco/"
+   ]
   }
  ],
  "corrections": [

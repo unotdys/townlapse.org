@@ -176,6 +176,32 @@
   ]
  },
  {
+  "name": "Hilton Waco",
+  "address": "113 S University Parks Dr",
+  "start": 1981,
+  "end": null,
+  "category": "hotel",
+  "approx": true,
+  "note": "The downtown convention hotel opened in 1981 on South University Parks Drive beside the Brazos River.",
+  "lat": 31.5595775,
+  "lng": -97.1278298,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://sah-archipedia.org/buildings/TX-01-WT3",
+    "kind": "Article"
+   },
+   {
+    "url": "https://thewacothings.com/waco-hotels-with-pools/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hilton.com/en/hotels/actwhhf-hilton-waco/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
@@ -1940,19 +1966,6 @@
     "kind": "Article"
    }
   ]
- },
- {
-  "name": "Hilton Waco",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
-  "category": "hotel",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (hotel). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 31.5595847,
-  "lng": -97.1282831
  },
  {
   "name": "Hawaiian Bros",
