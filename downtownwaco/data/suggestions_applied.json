@@ -117,6 +117,19 @@
     "https://thewacothings.com/waco-hotels-with-pools/",
     "https://www.hilton.com/en/hotels/actwhhf-hilton-waco/"
    ]
+  },
+  {
+   "name": "AC Hotel",
+   "address": "600 Mary Ave",
+   "note": "The 182-room AC Hotel by Marriott opened in April 2024 at 600 Mary Ave.",
+   "start": 2024,
+   "end": null,
+   "category": "hotel",
+   "approx": true,
+   "links": [
+    "https://destinationwaco.org/blog/new-hotels-coming-to-waco/",
+    "https://www.kwtx.com/2024/04/05/new-hotel-downtown-opens-just-time-great-american-eclipse/"
+   ]
   }
  ],
  "corrections": [

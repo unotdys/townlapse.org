@@ -202,6 +202,28 @@
   ]
  },
  {
+  "name": "AC Hotel",
+  "address": "600 Mary Ave",
+  "start": 2024,
+  "end": null,
+  "category": "hotel",
+  "approx": true,
+  "note": "The 182-room AC Hotel by Marriott opened in April 2024 at 600 Mary Ave.",
+  "lat": 31.554217,
+  "lng": -97.130873,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://destinationwaco.org/blog/new-hotels-coming-to-waco/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kwtx.com/2024/04/05/new-hotel-downtown-opens-just-time-great-american-eclipse/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
@@ -2010,19 +2032,6 @@
     "kind": "Article"
    }
   ]
- },
- {
-  "name": "AC Hotel",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
-  "category": "hotel",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (hotel). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 31.5537765,
-  "lng": -97.1309638
  },
  {
   "name": "Extra Space Storage",
