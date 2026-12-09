@@ -1698,15 +1698,24 @@
  {
   "name": "The Findery",
   "address": "501 South 8th St",
-  "start": 2026,
+  "start": 2015,
   "end": null,
   "category": "retail",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (yes). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Home goods store that opened in November 2015 in the former Percy Medicine Building, a brick building put up in 1908. It is still open and later expanded into a second building nearby.",
   "lat": 31.5509563,
-  "lng": -97.1306003
+  "lng": -97.1306003,
+  "links": [
+   {
+    "url": "https://baylorlariat.com/2015/11/12/finding-new-in-the-old/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kwtx.com/2021/06/15/new-downtown-beer-wine-bar-boiler-room-used-be-boiler-room/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Andy's Frozen Custard",
