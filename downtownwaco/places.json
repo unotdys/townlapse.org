@@ -150,6 +150,32 @@
   ]
  },
  {
+  "name": "Waco City Hall",
+  "address": "300 Austin Ave",
+  "start": 1930,
+  "end": null,
+  "category": "civic",
+  "approx": false,
+  "note": "Art Deco city hall designed by Harry Spicer and finished in May 1930 on the site of the 1889 city hall, opening with a public open house on May 31 and June 1, 1930. It survived a direct hit in the 1953 tornado and still houses city offices.",
+  "lat": 31.558267,
+  "lng": -97.130015,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://sah-archipedia.org/node/48813",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.waco-texas.com/About-Waco/175th/175-City-Hall",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.waco-texas.com/Departments/City-Managers-Office/City-Hall",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
@@ -1914,19 +1940,6 @@
     "kind": "Article"
    }
   ]
- },
- {
-  "name": "Waco City Hall",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
-  "category": "civic",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (townhall). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 31.5587858,
-  "lng": -97.1295861
  },
  {
   "name": "Hilton Waco",

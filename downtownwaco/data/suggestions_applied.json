@@ -89,6 +89,20 @@
     "https://destinationwaco.org/listing/cava/",
     "https://www.kwtx.com/2023/12/07/cava-hosts-community-day-waco/"
    ]
+  },
+  {
+   "name": "Waco City Hall",
+   "address": "300 Austin Ave",
+   "note": "Art Deco city hall designed by Harry Spicer and finished in May 1930 on the site of the 1889 city hall, opening with a public open house on May 31 and June 1, 1930. It survived a direct hit in the 1953 tornado and still houses city offices.",
+   "start": 1930,
+   "end": null,
+   "category": "civic",
+   "approx": false,
+   "links": [
+    "https://sah-archipedia.org/node/48813",
+    "https://www.waco-texas.com/About-Waco/175th/175-City-Hall",
+    "https://www.waco-texas.com/Departments/City-Managers-Office/City-Hall"
+   ]
   }
  ],
  "corrections": [
