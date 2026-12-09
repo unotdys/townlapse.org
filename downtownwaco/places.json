@@ -1992,15 +1992,24 @@
  {
   "name": "Texas First National Bank",
   "address": "901 South 8th St",
-  "start": 2026,
+  "start": 2019,
   "end": null,
   "category": "services",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (bank). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Full-service branch of Texas First National Bank (formerly The First National Bank of McGregor), which opened in September 2019 just off I-35 between downtown and Baylor. It is still open today.",
   "lat": 31.5475701,
-  "lng": -97.1270273
+  "lng": -97.1270273,
+  "links": [
+   {
+    "url": "https://www.tfnbtx.com/tfnb-opens-downtown-waco-location/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.usbanklocations.com/the-first-national-bank-of-mcgregor-downtown-waco-branch.html",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "AC Hotel",
