@@ -1624,15 +1624,32 @@
  {
   "name": "McCulloch House Museum",
   "address": "407 Columbus Ave",
-  "start": 2026,
+  "start": 1980,
   "end": null,
   "category": "community",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (museum). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Greek Revival house begun in 1866 and enlarged by Champe Carter McCulloch, later given to Historic Waco Foundation. It was restored by about 1980 and is open today as a house museum.",
   "lat": 31.5591643,
-  "lng": -97.1335724
+  "lng": -97.1335724,
+  "links": [
+   {
+    "url": "https://atlas.thc.texas.gov/Details/5309005297",
+    "kind": "History"
+   },
+   {
+    "url": "https://wacohistory.org/items/show/73",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.chron.com/news/houston-texas/article/waco-museum-s-founder-pushing-to-reopen-doors-for-2095183.php",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.historicwaco.org/houses-and-collections/",
+    "kind": "History"
+   }
+  ]
  },
  {
   "name": "Art Center Waco",

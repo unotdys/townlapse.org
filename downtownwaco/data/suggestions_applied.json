@@ -720,6 +720,21 @@
      "https://www.trip.com/hotels/waco-hotel-detail-2236610/residence-inn-by-marriott-waco/"
     ]
    }
+  },
+  {
+   "target": "McCulloch House Museum",
+   "target_address": "407 Columbus Ave",
+   "fields": {
+    "note": "Greek Revival house begun in 1866 and enlarged by Champe Carter McCulloch, later given to Historic Waco Foundation. It was restored by about 1980 and is open today as a house museum.",
+    "start": 1980,
+    "approx": true,
+    "links": [
+     "https://atlas.thc.texas.gov/Details/5309005297",
+     "https://wacohistory.org/items/show/73",
+     "https://www.chron.com/news/houston-texas/article/waco-museum-s-founder-pushing-to-reopen-doors-for-2095183.php",
+     "https://www.historicwaco.org/houses-and-collections/"
+    ]
+   }
   }
  ]
 }
