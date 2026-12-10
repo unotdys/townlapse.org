@@ -162,6 +162,18 @@
     "https://www.yelp.com/biz/neighborhood-bakery-waco",
     "https://www.youtube.com/watch?v=P2QoYJyobEI"
    ]
+  },
+  {
+   "name": "Sison Tacos",
+   "address": "601 Franklin Ave",
+   "note": "Mexican taqueria that began as a local food truck and opened its storefront in November 2025 at Franklin Avenue and 6th Street, in a former Br\u00fb Artisan Coffee Works space.",
+   "start": 2025,
+   "end": null,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://baylorlariat.com/2025/11/18/sison-tacos-now-serving-authentic-mexican-flavors-on-franklin-avenue/"
+   ]
   }
  ],
  "corrections": [

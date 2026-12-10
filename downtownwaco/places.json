@@ -292,6 +292,24 @@
   ]
  },
  {
+  "name": "Sison Tacos",
+  "address": "601 Franklin Ave",
+  "start": 2025,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Mexican taqueria that began as a local food truck and opened its storefront in November 2025 at Franklin Avenue and 6th Street, in a former Brû Artisan Coffee Works space.",
+  "lat": 31.555121,
+  "lng": -97.131947,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://baylorlariat.com/2025/11/18/sison-tacos-now-serving-authentic-mexican-flavors-on-franklin-avenue/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
