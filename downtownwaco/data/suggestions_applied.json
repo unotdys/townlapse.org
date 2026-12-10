@@ -130,6 +130,22 @@
     "https://destinationwaco.org/blog/new-hotels-coming-to-waco/",
     "https://www.kwtx.com/2024/04/05/new-hotel-downtown-opens-just-time-great-american-eclipse/"
    ]
+  },
+  {
+   "name": "First Baptist Church Waco",
+   "address": "500 Webster Ave",
+   "note": "Waco's First Baptist congregation, organized in 1851, began worshipping in its domed sanctuary at Fifth Street and Webster Avenue in 1907. This was its third church building, and it is still an active church.",
+   "start": 1907,
+   "end": null,
+   "category": "worship",
+   "approx": false,
+   "links": [
+    "https://archipediavm.upress.virginia.edu/buildings/TX-01-WT13",
+    "https://atlas.thc.texas.gov/Details/5309001681",
+    "https://fbcwacohistory.blog/momentos-from-1907-the-new-church/",
+    "https://sah-archipedia.org/buildings/TX-01-WT13",
+    "https://wacohistory.org/items/show/18"
+   ]
   }
  ],
  "corrections": [

@@ -224,6 +224,40 @@
   ]
  },
  {
+  "name": "First Baptist Church Waco",
+  "address": "500 Webster Ave",
+  "start": 1907,
+  "end": null,
+  "category": "worship",
+  "approx": false,
+  "note": "Waco's First Baptist congregation, organized in 1851, began worshipping in its domed sanctuary at Fifth Street and Webster Avenue in 1907. This was its third church building, and it is still an active church.",
+  "lat": 31.5526341,
+  "lng": -97.1284791,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://atlas.thc.texas.gov/Details/5309001681",
+    "kind": "History"
+   },
+   {
+    "url": "https://fbcwacohistory.blog/momentos-from-1907-the-new-church/",
+    "kind": "History"
+   },
+   {
+    "url": "https://wacohistory.org/items/show/18",
+    "kind": "History"
+   },
+   {
+    "url": "https://archipediavm.upress.virginia.edu/buildings/TX-01-WT13",
+    "kind": "Article"
+   },
+   {
+    "url": "https://sah-archipedia.org/buildings/TX-01-WT13",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
@@ -2045,18 +2079,5 @@
   "note": "Open today (storage rental). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 31.5493124,
   "lng": -97.1351164
- },
- {
-  "name": "First Baptist Church Waco",
-  "address": "500 Webster Ave",
-  "start": 2026,
-  "end": null,
-  "category": "worship",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (place of worship). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 31.5526423,
-  "lng": -97.1279939
  }
 ]
