@@ -146,6 +146,22 @@
     "https://sah-archipedia.org/buildings/TX-01-WT13",
     "https://wacohistory.org/items/show/18"
    ]
+  },
+  {
+   "name": "Neighborhood Bakery",
+   "address": "506 Austin Ave",
+   "note": "Croissant bakery and cafe opened in late 2024 by vendors who had sold at the Waco Downtown Farmers Market. It had closed by October 2025, when the building was listed for sale.",
+   "start": 2024,
+   "end": 2025,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://texashighways.com/food-drink/its-a-beautiful-day-in-the-neighborhood-bakery/",
+    "https://wacotrib.com/news/local/business/article_9aae7c0e-c47b-11ef-90dc-7b84ccfd5a30.html",
+    "https://www.thewacobuzz.com/p/waco-dinner-club-debut-5-big-local-updates-you-ll-want-to-know",
+    "https://www.yelp.com/biz/neighborhood-bakery-waco",
+    "https://www.youtube.com/watch?v=P2QoYJyobEI"
+   ]
   }
  ],
  "corrections": [

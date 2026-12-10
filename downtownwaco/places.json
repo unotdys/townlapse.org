@@ -258,6 +258,40 @@
   ]
  },
  {
+  "name": "Neighborhood Bakery",
+  "address": "506 Austin Ave",
+  "start": 2024,
+  "end": 2025,
+  "category": "food",
+  "approx": true,
+  "note": "Croissant bakery and cafe opened in late 2024 by vendors who had sold at the Waco Downtown Farmers Market. It had closed by October 2025, when the building was listed for sale.",
+  "lat": 31.5565572,
+  "lng": -97.1319364,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://texashighways.com/food-drink/its-a-beautiful-day-in-the-neighborhood-bakery/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://wacotrib.com/news/local/business/article_9aae7c0e-c47b-11ef-90dc-7b84ccfd5a30.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.thewacobuzz.com/p/waco-dinner-club-debut-5-big-local-updates-you-ll-want-to-know",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=P2QoYJyobEI",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.yelp.com/biz/neighborhood-bakery-waco",
+    "kind": "Listing"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
