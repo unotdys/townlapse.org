@@ -310,6 +310,40 @@
   ]
  },
  {
+  "name": "Huaco Lounge",
+  "address": "112 Mary Avenue",
+  "start": 2023,
+  "end": 2025,
+  "category": "food",
+  "approx": false,
+  "note": "Upscale Mexican restaurant and cocktail lounge that opened in early 2023 in the former HTK BBQ space, as a sister to Huaco Eatery at Union Hall. It closed for good in early 2025 after slow business and staffing troubles.",
+  "lat": 31.5581574,
+  "lng": -97.126371,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://baylorlariat.com/2024/09/11/no-more-hiding-restaurant-uncovered-by-conclusion-of-road-construction",
+    "kind": "Article"
+   },
+   {
+    "url": "https://baylorlariat.com/2025/03/06/local-restaurant-huaco-lounge-closes-abruptly/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://baylorlariat.com/2025/03/06/local-restaurant-huaco-lounge-closes-abruptly/?amp=1",
+    "kind": "Article"
+   },
+   {
+    "url": "https://texreporter.com/2023/02/11/huaco-lounge-opens-in-waco/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.ubereats.com/store/huaco-lounge/64egRTOnWbWSRWljfBMwAw",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
