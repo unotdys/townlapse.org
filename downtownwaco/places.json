@@ -344,6 +344,24 @@
   ]
  },
  {
+  "name": "Crush Cycle",
+  "address": "116 Mary Avenue",
+  "start": 2025,
+  "end": null,
+  "category": "fitness",
+  "approx": false,
+  "note": "An indoor cycling studio that opened in fall 2025 next to Bodymend and held evening spin classes twice a week.",
+  "lat": 31.5581346,
+  "lng": -97.1263976,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.thewacobuzz.com/p/waco-s-big-october-starts-now",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
