@@ -108,6 +108,32 @@
   ]
  },
  {
+  "name": "BMO Bank",
+  "address": "17833 Hesperian Boulevard",
+  "start": 2023,
+  "end": null,
+  "category": "services",
+  "approx": false,
+  "note": "This branch opened in 1968 and was a Bank of the West branch before becoming BMO in 2023. BMO bought Bank of the West that February, and the branch's systems switched over on September 5, 2023.",
+  "lat": 37.6730377,
+  "lng": -122.1231148,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://upp.berkeley.edu/node/251",
+    "kind": "Article"
+   },
+   {
+    "url": "https://usbranches.bmo.com/ca/san-lorenzo/bmo293/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.branchspot.com/ca/san-lorenzo/bank-of-the-west/17833-hesperian-boulevard/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "San Lorenzo Post Office",
   "address": "address not listed",
   "start": 2026,

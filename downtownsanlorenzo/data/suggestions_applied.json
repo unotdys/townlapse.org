@@ -56,6 +56,20 @@
     "https://www.paintcare.org/wp-content/uploads/docs/ca-annual-report-2024-updated.pdf#page=56",
     "https://www.paintcare.org/wp-content/uploads/docs/ca-annual-report-2024-updated.pdf#page=88"
    ]
+  },
+  {
+   "name": "BMO Bank",
+   "address": "17833 Hesperian Boulevard",
+   "note": "This branch opened in 1968 and was a Bank of the West branch before becoming BMO in 2023. BMO bought Bank of the West that February, and the branch's systems switched over on September 5, 2023.",
+   "start": 2023,
+   "end": null,
+   "category": "services",
+   "approx": false,
+   "links": [
+    "https://upp.berkeley.edu/node/251",
+    "https://usbranches.bmo.com/ca/san-lorenzo/bmo293/",
+    "https://www.branchspot.com/ca/san-lorenzo/bank-of-the-west/17833-hesperian-boulevard/"
+   ]
   }
  ],
  "corrections": [
