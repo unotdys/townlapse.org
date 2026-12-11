@@ -362,6 +362,28 @@
   ]
  },
  {
+  "name": "Sascee’s Southern Style Eatery",
+  "address": "719 South 11th Street",
+  "start": 2020,
+  "end": 2025,
+  "category": "food",
+  "approx": true,
+  "note": "The restaurant is documented at this address by May 2020. It closed its dining room in November 2025 and shifted to catering.",
+  "lat": 31.5465635,
+  "lng": -97.131075,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://thetexasbucketlist.com/2020/05/the-texas-bucket-list-sascees-southern-style-eatery-in-waco/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kwtx.com/2026/11/06/community-remembers-sascees-owner-john-neal-generosity/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
