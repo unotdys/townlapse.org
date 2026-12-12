@@ -384,6 +384,28 @@
   ]
  },
  {
+  "name": "Rancher Hat Bar",
+  "address": "319 South 4th Street",
+  "start": 2025,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "The custom hat shop opened at Hotel Herringbone in January 2025. It sold cowboy, rancher and trucker hats with personalized accessories.",
+  "lat": 31.5551683,
+  "lng": -97.1286826,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://baylorlariat.com/2025/03/06/rancher-hat-bar-brings-unique-custom-cowboy-hats-to-waco/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://downtownwacotx.com/new-year-new-businesses-whats-new-and-coming-soon-to-downtown-waco/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
