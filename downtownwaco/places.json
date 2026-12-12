@@ -406,6 +406,28 @@
   ]
  },
  {
+  "name": "Tru Jamaica",
+  "address": "937 Taylor Street",
+  "start": 2025,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "The Jamaican restaurant reopened at its rebuilt Taylor Street location on October 15, 2025, after a December 2022 fire.",
+  "lat": 31.5688603,
+  "lng": -97.1193649,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://wacobridge.org/2025/12/16/photo-essay-tru-jamaica-three-years-after-fire/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kwtx.com/2025/10/15/tru-jamaica-reopens-after-three-year-fire-recovery/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
