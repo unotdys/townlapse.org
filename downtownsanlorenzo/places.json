@@ -134,6 +134,32 @@
   ]
  },
  {
+  "name": "7-Eleven",
+  "address": "15609 Hesperian Boulevard",
+  "start": 2013,
+  "end": 2022,
+  "category": "retail",
+  "approx": true,
+  "note": "A September 2013 customer review describes the newly opened convenience store at Hesperian and Lewelling. An August 2022 leasing brochure describes 7-Eleven as the prior use, and Uber Eats removed the location from service in November 2022.",
+  "lat": 37.6864502,
+  "lng": -122.1301928,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://northgatecre.com/wp-content/uploads/15609-Hesperian-Blvd-Brochure-08-11-22-3.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.restaurantji.com/ca/san-lorenzo/7-eleven-/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.ubereats.com/store/7-eleven-15609-hesperian-blvd/hWETbZLHScWvUcimiwOoEA",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "San Lorenzo Post Office",
   "address": "address not listed",
   "start": 2026,
