@@ -84,6 +84,21 @@
     "https://www.restaurantji.com/ca/san-lorenzo/7-eleven-/",
     "https://www.ubereats.com/store/7-eleven-15609-hesperian-blvd/hWETbZLHScWvUcimiwOoEA"
    ]
+  },
+  {
+   "name": "Straw Hat Pizza",
+   "address": "15922 Hesperian Boulevard",
+   "note": "A delivery and takeout Straw Hat Pizza franchise that opened in fall 2021 in a former Pizza Hut space that had been empty for years.",
+   "start": 2021,
+   "end": null,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://patch.com/california/castrovalley/straw-hat-moving-former-pizza-hut-site-san-lorenzo",
+    "https://www.chainstoreguide.com/offthechain/2021/09/in-other-business-news-17/",
+    "https://www.restaurantnews.com/?p=177051",
+    "https://www.restaurantnews.com/?p=177566"
+   ]
   }
  ],
  "corrections": [

@@ -160,6 +160,36 @@
   ]
  },
  {
+  "name": "Straw Hat Pizza",
+  "address": "15922 Hesperian Boulevard",
+  "start": 2021,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "A delivery and takeout Straw Hat Pizza franchise that opened in fall 2021 in a former Pizza Hut space that had been empty for years.",
+  "lat": 37.6805515,
+  "lng": -122.1277193,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://patch.com/california/castrovalley/straw-hat-moving-former-pizza-hut-site-san-lorenzo",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.chainstoreguide.com/offthechain/2021/09/in-other-business-news-17/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.restaurantnews.com/?p=177051",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.restaurantnews.com/?p=177566",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "San Lorenzo Post Office",
   "address": "address not listed",
   "start": 2026,
