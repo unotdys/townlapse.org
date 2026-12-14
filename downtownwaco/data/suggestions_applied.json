@@ -254,6 +254,19 @@
     "https://baylorline.com/new-in-waco/",
     "https://www.hotelherringbone.com/dining"
    ]
+  },
+  {
+   "name": "Red Herring",
+   "address": "319 South 4th Street",
+   "note": "The restaurant celebrated its ribbon cutting in April 2024 and features a raw bar.",
+   "start": 2024,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://baylorline.com/new-in-waco/",
+    "https://dallas.eater.com/2024/5/30/24167626/red-herring-waco-opening-menu-food-photos"
+   ]
   }
  ],
  "corrections": [

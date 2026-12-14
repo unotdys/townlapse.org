@@ -450,6 +450,28 @@
   ]
  },
  {
+  "name": "Red Herring",
+  "address": "319 South 4th Street",
+  "start": 2024,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "The restaurant celebrated its ribbon cutting in April 2024 and features a raw bar.",
+  "lat": 31.5551683,
+  "lng": -97.1286826,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://baylorline.com/new-in-waco/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://dallas.eater.com/2024/5/30/24167626/red-herring-waco-opening-menu-food-photos",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
