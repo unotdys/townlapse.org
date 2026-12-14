@@ -472,6 +472,28 @@
   ]
  },
  {
+  "name": "Lucky Buck’s Rooftop Bar",
+  "address": "319 South 4th Street",
+  "start": 2024,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "The public rooftop bar at Hotel Herringbone served hot dogs and nachos in 2024.",
+  "lat": 31.5551683,
+  "lng": -97.1286826,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://baylorline.com/new-in-waco/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hotelherringbone.com/dining",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,

@@ -267,6 +267,19 @@
     "https://baylorline.com/new-in-waco/",
     "https://dallas.eater.com/2024/5/30/24167626/red-herring-waco-opening-menu-food-photos"
    ]
+  },
+  {
+   "name": "Lucky Buck\u2019s Rooftop Bar",
+   "address": "319 South 4th Street",
+   "note": "The public rooftop bar at Hotel Herringbone served hot dogs and nachos in 2024.",
+   "start": 2024,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://baylorline.com/new-in-waco/",
+    "https://www.hotelherringbone.com/dining"
+   ]
   }
  ],
  "corrections": [
