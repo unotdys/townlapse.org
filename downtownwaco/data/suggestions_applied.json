@@ -241,6 +241,19 @@
     "https://wacobridge.org/2025/12/16/photo-essay-tru-jamaica-three-years-after-fire/",
     "https://www.kwtx.com/2025/10/15/tru-jamaica-reopens-after-three-year-fire-recovery/"
    ]
+  },
+  {
+   "name": "Hotel Herringbone",
+   "address": "319 South 4th Street",
+   "note": "The boutique hotel opened in 2024 at South Fourth and Jackson in a complex built from shipping containers.",
+   "start": 2024,
+   "end": null,
+   "category": "hotel",
+   "approx": true,
+   "links": [
+    "https://baylorline.com/new-in-waco/",
+    "https://www.hotelherringbone.com/dining"
+   ]
   }
  ],
  "corrections": [

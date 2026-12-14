@@ -428,6 +428,28 @@
   ]
  },
  {
+  "name": "Hotel Herringbone",
+  "address": "319 South 4th Street",
+  "start": 2024,
+  "end": null,
+  "category": "hotel",
+  "approx": true,
+  "note": "The boutique hotel opened in 2024 at South Fourth and Jackson in a complex built from shipping containers.",
+  "lat": 31.5551683,
+  "lng": -97.1286826,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://baylorline.com/new-in-waco/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hotelherringbone.com/dining",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
@@ -1568,32 +1590,6 @@
    },
    {
     "url": "https://hechoenwaco.com/",
-    "kind": "Article"
-   }
-  ]
- },
- {
-  "name": "Hotel Herringbone",
-  "address": "319 South 4th St",
-  "start": 2024,
-  "end": null,
-  "category": "hotel",
-  "approx": false,
-  "source": "osm",
-  "note": "21-room boutique hotel in a mixed-use building, which held its grand opening in spring 2024.",
-  "lat": 31.5551672,
-  "lng": -97.1285303,
-  "links": [
-   {
-    "url": "https://destinationwaco.org/blog/new-hotels-coming-to-waco/",
-    "kind": "Article"
-   },
-   {
-    "url": "https://www.costar.com/article/248823695/us-hotel-openings-hotel-herringbone-opens-in-waco",
-    "kind": "Article"
-   },
-   {
-    "url": "https://www.kcentv.com/article/news/community/hotel-herringbone-downtown-waco/500-fadb29d1-b2e7-4810-b40a-2db57a010868",
     "kind": "Article"
    }
   ]
