@@ -494,6 +494,28 @@
   ]
  },
  {
+  "name": "Song Bird Wine & Charcuterie Bar",
+  "address": "319 South 4th Street",
+  "start": 2024,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "This wine and charcuterie bar with outdoor seating opened at the back of Hotel Herringbone's courtyard after the hotel opened in 2024.",
+  "lat": 31.5551683,
+  "lng": -97.1286826,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://baylorline.com/new-in-waco/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.mrandmrssmith.com/luxury-hotels/hotel-herringbone",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,

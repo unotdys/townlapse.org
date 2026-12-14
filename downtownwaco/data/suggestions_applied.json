@@ -280,6 +280,19 @@
     "https://baylorline.com/new-in-waco/",
     "https://www.hotelherringbone.com/dining"
    ]
+  },
+  {
+   "name": "Song Bird Wine & Charcuterie Bar",
+   "address": "319 South 4th Street",
+   "note": "This wine and charcuterie bar with outdoor seating opened at the back of Hotel Herringbone's courtyard after the hotel opened in 2024.",
+   "start": 2024,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://baylorline.com/new-in-waco/",
+    "https://www.mrandmrssmith.com/luxury-hotels/hotel-herringbone"
+   ]
   }
  ],
  "corrections": [
