@@ -3377,6 +3377,21 @@
     "https://www.govisithawaii.com/2007/04/12/a-roys-restaurant-to-open-on-waikiki/",
     "https://www.royyamaguchi.com/restaurants/roys-waikiki"
    ]
+  },
+  {
+   "name": "Wang Chung's Karaoke Bar",
+   "address": "2410 Koa Ave",
+   "note": "Karaoke bar that opened around 2009 in a small space at 2410 Koa Avenue. It later moved next door to a larger space past the Stay Hotel lobby at 2424 Koa Ave.",
+   "start": 2009,
+   "end": null,
+   "category": "entertainment",
+   "approx": true,
+   "links": [
+    "https://chicago.gopride.com/columns/amp.cfm/col/897",
+    "https://happeningnext.com/event/15th-wangsanniversary-eid3a0bota997",
+    "https://staradvertiser.com/?p=526120",
+    "https://www.travelgay.com/venue/wang-chungs-karaoke-bar-honolulu"
+   ]
   }
  ],
  "corrections": [
