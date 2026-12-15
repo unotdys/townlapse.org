@@ -6120,6 +6120,40 @@
   ]
  },
  {
+  "name": "The Shack Waikiki",
+  "address": "2255 Kuhio Ave",
+  "start": 2008,
+  "end": 2012,
+  "category": "food",
+  "approx": false,
+  "note": "Sports bar and grill in the Waikiki Trade Center, opened August 20, 2008 as the fourth Hawaii location of The Shack. It took over the space of the former Legend Seafood Restaurant and closed in 2012 after about four years.",
+  "lat": 21.2794303,
+  "lng": -157.8269253,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://archives.starbulletin.com/content/20081019_ssec_prog_02_kuhio_avenue",
+    "kind": "Article"
+   },
+   {
+    "url": "https://archives.starbulletin.com/2008/05/17/business/story01.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://archives.starbulletin.com/content/20081019_ssec_prog_02_kuhio_avenue.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://staradvertiser.com/?p=719198",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.staradvertiser.com/?p=349122",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
