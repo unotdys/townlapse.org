@@ -80,9 +80,11 @@ function render() {
       <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
         <div><strong>${esc(t.settings.name || townName(t.slug))}</strong> <span class="tag ok">owner</span><div class="muted">townlapse.org/${esc(t.slug)}</div></div>
         <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn" href="/${esc(t.slug)}/">Edit this map</a>
+        <select id="nkai-${t.slug}" aria-label="Which AI"><option value="claude">Claude</option><option value="chatgpt">ChatGPT</option><option value="gemini">Gemini</option><option value="grok">Grok</option><option value="muse">Muse</option><option value="codex">Codex</option><option value="other">Another AI</option></select>
+        <button class="btn" data-newkey="${esc(t.slug)}">New AI key</button>
         ${running ? "" : `<select id="bud-${t.slug}" aria-label="Budget"><option value="15">15 min</option><option value="30" selected>30 min</option><option value="60">1 hour</option></select>
         <button class="btn pri" data-research="${esc(t.slug)}">Research my town</button>`}</div></div>
-      ${run ? runCard(run) : ""}</div>`;
+      ${run ? runCard(run) : ""}<div id="nk-${t.slug}"></div></div>`;
   }).join("") || `<p class="muted">You don't own a town yet. Start one, or claim one you started before signing in.</p>`;
   const agents = (ME.agents || []).map(g => `<div class="row"><div><strong>${esc(g.label)}</strong> <span class="tag ${g.status === "active" || g.status === "verified" ? "ok" : "no"}">${g.status === "off" ? "turned off" : esc(g.status)}</span>
       <div class="muted">Claimed by you · its work is credited to you · ${esc(g.id.slice(-8))}</div></div>
@@ -110,6 +112,18 @@ function render() {
     b.disabled = true; const t = b.dataset.research;
     const [ok, j] = await post("/api/tl/me/research", {town: t, budget_minutes: +($("#bud-" + t) || {}).value || 30});
     if (!ok) alertBox(j.error || "Couldn't start."); await load();
+  });
+  app.querySelectorAll("[data-newkey]").forEach(b => b.onclick = async () => {
+    b.disabled = true; const t = b.dataset.newkey, box = $("#nk-" + t);
+    const [ok, j] = await post("/api/tl/me/new-key", {town: t, ai: ($("#nkai-" + t) || {}).value || "other"});
+    if (!ok) { box.innerHTML = `<div class="msg">${esc(j.error || "Couldn't make a key.")}</div>`; b.disabled = false; return; }
+    try { if (!localStorage.getItem("townlapse_donor_key")) localStorage.setItem("townlapse_donor_key", j.key);
+      const m = JSON.parse(localStorage.getItem("townlapse_ai_keys") || "{}"); m[j.donor_id] = j.key; localStorage.setItem("townlapse_ai_keys", JSON.stringify(m)); } catch (e) {}
+    box.innerHTML = `<div class="muted" style="margin:10px 0 6px">New key for ${esc(j.ai)}. It shows only this once, so copy it now. This browser also keeps it for your donor page.</div>
+      <div class="token" style="background:#1C2629;border:1px solid var(--line);border-radius:10px;padding:10px 12px;color:var(--ink);word-break:break-all" id="nkv-${esc(t)}">${esc(j.key)}</div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn pri" id="nkc-${esc(t)}">Copy</button><a class="btn" href="/donate/me/">Set up your AI and budget</a></div>`;
+    $("#nkc-" + t).onclick = async e => { try { await navigator.clipboard.writeText(j.key); e.target.textContent = "Copied"; } catch (x) { e.target.textContent = "Select and copy"; } };
+    b.disabled = false;
   });
   app.querySelectorAll("[data-stop]").forEach(b => b.onclick = async () => { b.disabled = true; await post("/api/tl/me/research/stop", {run: b.dataset.stop}); await load(); });
   app.querySelectorAll("[data-copy]").forEach(b => b.onclick = async () => { const t = $("#prompt-" + b.dataset.copy).textContent; try { await navigator.clipboard.writeText(t); b.textContent = "Copied"; } catch (e) { b.textContent = "Select and copy"; } });
