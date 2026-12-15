@@ -5986,6 +5986,36 @@
   ]
  },
  {
+  "name": "Goma Tei Ramen",
+  "address": "2330 Kalakaua Ave",
+  "start": 2016,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Branch of the local Goma Tei ramen chain, known for tan tan ramen, that opened in 2016 on the Level 3 Grand Lanai of the rebuilt International Market Place. It was reported as temporarily closed in 2021, and whether it is open now has not been confirmed.",
+  "lat": 21.2783385,
+  "lng": -157.8260782,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://dining.staradvertiser.com/2021/01/columns/restaurant-insider-with-anne-lee/goma-tei/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.gomatei.com/about/locations/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hawaiimagazine.com/where-to-eat-at-waikikis-international-market-place/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.honolulumagazine.com/guide-to-international-market-places-grand-lanai-eats/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
