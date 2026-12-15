@@ -542,6 +542,36 @@
   ]
  },
  {
+  "name": "EVEN Hotel Waco - University Area",
+  "address": "110 South Martin Luther King Jr Boulevard",
+  "start": 2024,
+  "end": null,
+  "category": "hotel",
+  "approx": true,
+  "note": "IHG wellness-brand hotel with 132 rooms that opened in spring 2024 on the east bank of the Brazos River. It is still open.",
+  "lat": 31.5627795,
+  "lng": -97.1251571,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://lodgingmagazine.com/even-hotels-shares-details-of-two-hotel-openings/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.cvent.com/venues/en-US/waco/hotel/even-hotel-waco-university-area/venue-7d0001ab-1914-4cb6-ad49-236e3f88f63f",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2024/even-hotels-expands-texas-presence-with-two-new-openings-in-austin-and-waco",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.newhotelsopening.com/new-hotels-in-waco-tx.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
