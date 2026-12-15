@@ -3185,6 +3185,22 @@
     "https://www.opentable.com/r/eating-house-1849-at-the-international-market-place-reservations-honolulu",
     "https://www.staradvertiser.com/2016/07/27/business/business-breaking/new-international-market-place-restaurants-announced/"
    ]
+  },
+  {
+   "name": "Saks Fifth Avenue",
+   "address": "2330 Kalakaua Ave",
+   "note": "Hawaii's only full-line Saks Fifth Avenue was a three-level, 80,000 sq ft department store that anchored the rebuilt International Market Place when it opened in August 2016. It closed in summer 2022, and Target took over the space in 2024.",
+   "start": 2016,
+   "end": 2022,
+   "category": "retail",
+   "approx": false,
+   "links": [
+    "https://en.wikipedia.org/wiki/International_Market_Place",
+    "https://mallmanac.blogspot.com/2023/09/international-marketplace-honolulu-hi.html",
+    "https://staradvertiser.com/?p=1094231",
+    "https://www.honolulumagazine.com/a-sneak-peek-inside-hawaiis-first-new-saks-fifth-avenue-in-waikiki/",
+    "https://www.staradvertiser.com/2016/03/17/business/saks-to-fill-the-void-at-ala-moana-created-by-nordstrom/"
+   ]
   }
  ],
  "corrections": [
