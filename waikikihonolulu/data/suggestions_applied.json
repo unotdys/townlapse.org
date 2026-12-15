@@ -3305,6 +3305,18 @@
     "https://spinach.guide/venues/cafe-morey-s-171973/",
     "https://www.honolulumagazine.com/quirky-breakfast-all-day-cafe-opens-in-diamond-head/"
    ]
+  },
+  {
+   "name": "Paia Fish Market Waikiki",
+   "address": "2299 Kuhio Ave",
+   "note": "Paia Fish Market opened its first Oahu location, a seafood restaurant beneath The Laylow on Kuhio Avenue, in November 2018.",
+   "start": 2018,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.honolulumagazine.com/first-look-pa%CA%BBia-fish-market-opens-in-waikiki-with-the-best-kind-of-happy-hour/"
+   ]
   }
  ],
  "corrections": [
