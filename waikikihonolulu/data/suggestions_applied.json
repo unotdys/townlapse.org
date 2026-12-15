@@ -3363,6 +3363,20 @@
     "https://staradvertiser.com/?p=719198",
     "https://www.staradvertiser.com/?p=349122"
    ]
+  },
+  {
+   "name": "Roy's Waikiki",
+   "address": "226 Lewers St",
+   "note": "Chef Roy Yamaguchi's Hawaiian fusion restaurant on Waikiki Beach Walk. It opened in spring 2007 along with the new Beach Walk shopping district.",
+   "start": 2007,
+   "end": null,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://www.gohawaii.com/listing/roys-waikiki/222/",
+    "https://www.govisithawaii.com/2007/04/12/a-roys-restaurant-to-open-on-waikiki/",
+    "https://www.royyamaguchi.com/restaurants/roys-waikiki"
+   ]
   }
  ],
  "corrections": [
