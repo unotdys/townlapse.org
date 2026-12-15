@@ -5900,6 +5900,32 @@
   ]
  },
  {
+  "name": "Sky Waikiki",
+  "address": "2270 Kalakaua Ave",
+  "start": 2015,
+  "end": null,
+  "category": "entertainment",
+  "approx": false,
+  "note": "Open-air rooftop nightclub and lounge on the 19th floor of the Waikiki Business Plaza, just below the revolving Top of Waikiki restaurant. It opened in August 2015 and later added a raw bar and pupu menu.",
+  "lat": 21.2787995,
+  "lng": -157.8279879,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://dining.staradvertiser.com/2021/03/columns/restaurant-insider-with-anne-lee/sky-waikiki/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.gayot.com/restaurants/hawaiinews/archive-august-2015.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hawaiimagazine.com/sky-waikiki-nightclub-and-lounge-is-a-new-reason-to-stay-out-late-in-waikiki/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
