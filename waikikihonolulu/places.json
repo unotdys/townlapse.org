@@ -5768,6 +5768,40 @@
   ]
  },
  {
+  "name": "Eating House 1849",
+  "address": "2330 Kalakaua Ave",
+  "start": 2016,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Chef Roy Yamaguchi's plantation-era-inspired restaurant on the third-floor Grand Lanai of International Market Place. It opened August 25, 2016, the same day as the rebuilt center, and is named for an 1849 Honolulu eating house.",
+  "lat": 21.2783385,
+  "lng": -157.8260782,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://dining.staradvertiser.com/?p=40763",
+    "kind": "Article"
+   },
+   {
+    "url": "https://eatinhawaii.blogspot.com/search/label/plantation%20era",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.honolulumagazine.com/guide-to-international-market-places-grand-lanai-eats/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.opentable.com/r/eating-house-1849-at-the-international-market-place-reservations-honolulu",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.staradvertiser.com/2016/07/27/business/business-breaking/new-international-market-place-restaurants-announced/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
