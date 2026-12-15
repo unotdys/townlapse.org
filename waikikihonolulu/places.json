@@ -5836,6 +5836,40 @@
   ]
  },
  {
+  "name": "Stripsteak Waikiki",
+  "address": "2330 Kalakaua Ave",
+  "start": 2016,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Michael Mina's modern steakhouse on the third-floor Grand Lanai of International Market Place, and his first Hawaii restaurant. It opened with the center's grand reopening in August 2016.",
+  "lat": 21.2783385,
+  "lng": -157.8260782,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://staradvertiser.com/?p=605759",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.gohawaii.com/listing/stripsteak-waikiki/102937",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.honolulumagazine.com/first-look-stripsteak-waikiki/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.opentable.com/r/stripsteak-oahu-honolulu",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.staradvertiser.com/2016/07/12/hawaii-news/stripsteak-chef-named/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
