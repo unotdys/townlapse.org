@@ -3333,6 +3333,20 @@
     "https://www.outrigger.com/hawaii/oahu/ohana-waikiki-east-by-outrigger/food-drink",
     "https://www.tripadvisor.co.uk/Restaurant_Review-g60982-d15671274-Reviews-Hawaiian_Aroma_Caffe-Honolulu_Oahu_Hawaii.html"
    ]
+  },
+  {
+   "name": "Maguro Brothers Hawaii Waikiki",
+   "address": "415 Nahua St",
+   "note": "Poke and sashimi takeout counter that opened in 2016 on the ground floor of the Pearl Hotel Waikiki. In September 2023 it moved to Waikiki Shopping Plaza.",
+   "start": 2016,
+   "end": 2023,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://onolicioushawaii.com/maguro-brothers-hawaii/",
+    "https://rurubu.jp/andmore/article/20761",
+    "https://www.honolulucoupon.com/post/september-2023-new-restaurants-and-cafe-updates-in-hawaii/"
+   ]
   }
  ],
  "corrections": [
