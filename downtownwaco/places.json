@@ -516,6 +516,32 @@
   ]
  },
  {
+  "name": "Roberto's Taco Shop",
+  "address": "921 South 9th Street",
+  "start": 2024,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "The San Diego taco chain opened its Waco location in March 2024.",
+  "lat": 31.5470875,
+  "lng": -97.1276994,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://fortworth.culturemap.com/news/restaurants-bars/robertos-taco-shop-bedford/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://robertostacoshopsd.com/robertoswaco",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kwtx.com/2024/10/10/restaurant-report-card-central-texas-101024/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,

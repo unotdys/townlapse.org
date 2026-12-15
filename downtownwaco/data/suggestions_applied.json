@@ -293,6 +293,20 @@
     "https://baylorline.com/new-in-waco/",
     "https://www.mrandmrssmith.com/luxury-hotels/hotel-herringbone"
    ]
+  },
+  {
+   "name": "Roberto's Taco Shop",
+   "address": "921 South 9th Street",
+   "note": "The San Diego taco chain opened its Waco location in March 2024.",
+   "start": 2024,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://fortworth.culturemap.com/news/restaurants-bars/robertos-taco-shop-bedford/",
+    "https://robertostacoshopsd.com/robertoswaco",
+    "https://www.kwtx.com/2024/10/10/restaurant-report-card-central-texas-101024/"
+   ]
   }
  ],
  "corrections": [
