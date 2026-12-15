@@ -572,6 +572,32 @@
   ]
  },
  {
+  "name": "Gallery 11 Crystals & Jewelry",
+  "address": "1319 Austin Avenue",
+  "start": 2023,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "Gallery 11 opened on Austin Avenue in January 2023, selling crystals, gems and jewelry. The shop later moved to Jim Drive in Hewitt, and the date it left downtown is not known.",
+  "lat": 31.5502498,
+  "lng": -97.1394056,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://reviews.birdeye.com/gallery-11-crystals-jewelry-167990926682649",
+    "kind": "Article"
+   },
+   {
+    "url": "https://texreporter.com/2023/01/14/247-new-businesses-now-open-in-waco-temple-killeen/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.gallery11waco.com/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
