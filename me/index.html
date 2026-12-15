@@ -121,8 +121,9 @@ function render() {
       const m = JSON.parse(localStorage.getItem("townlapse_ai_keys") || "{}"); m[j.donor_id] = j.key; localStorage.setItem("townlapse_ai_keys", JSON.stringify(m)); } catch (e) {}
     box.innerHTML = `<div class="muted" style="margin:10px 0 6px">New key for ${esc(j.ai)}. It shows only this once, so copy it now. This browser also keeps it for your donor page.</div>
       <div class="token" style="background:#1C2629;border:1px solid var(--line);border-radius:10px;padding:10px 12px;color:var(--ink);word-break:break-all" id="nkv-${esc(t)}">${esc(j.key)}</div>
-      <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn pri" id="nkc-${esc(t)}">Copy</button><a class="btn" href="/donate/me/">Set up your AI and budget</a></div>`;
+      <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn pri" id="nkc-${esc(t)}">Copy</button><a class="btn" id="nks-${esc(t)}" href="/donate/me/">Set up your AI and budget</a></div>`;
     $("#nkc-" + t).onclick = async e => { try { await navigator.clipboard.writeText(j.key); e.target.textContent = "Copied"; } catch (x) { e.target.textContent = "Select and copy"; } };
+    $("#nks-" + t).onclick = () => { try { const o = localStorage.getItem("townlapse_donor_key"); if (o && o !== j.key) localStorage.setItem("townlapse_donor_key_prev", o); localStorage.setItem("townlapse_donor_key", j.key); } catch (x) {} };
     b.disabled = false;
   });
   app.querySelectorAll("[data-stop]").forEach(b => b.onclick = async () => { b.disabled = true; await post("/api/tl/me/research/stop", {run: b.dataset.stop}); await load(); });
