@@ -3261,6 +3261,21 @@
     "https://www.staradvertiser.com/2018/06/11/breaking-news/baku-waikiki-shuts-down-after-nine-months-at-international-market-place/",
     "https://www.travelweekly.com/Hawaii-Travel/Baku-opens-at-International-Marketplace"
    ]
+  },
+  {
+   "name": "Kona Grill",
+   "address": "2330 Kalakaua Ave",
+   "note": "American grill and sushi bar that opened on September 14, 2016, on the third-level Grand Lanai of International Market Place as the chain's first Hawaii location. It closed around spring 2019, when the chain went bankrupt.",
+   "start": 2016,
+   "end": 2019,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://en.wikipedia.org/wiki/Kona_Grill",
+    "https://rss.globenewswire.com/news-release/2016/09/14/871898/10400/en/Kona-Grill-Opens-in-Waikiki-HI.html",
+    "https://staradvertiser.com/?p=744127",
+    "https://www.globenewswire.com/news-release/2016/09/14/871898/10400/en/Kona-Grill-Opens-in-Waikiki-HI.html"
+   ]
   }
  ],
  "corrections": [

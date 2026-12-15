@@ -5956,6 +5956,36 @@
   ]
  },
  {
+  "name": "Kona Grill",
+  "address": "2330 Kalakaua Ave",
+  "start": 2016,
+  "end": 2019,
+  "category": "food",
+  "approx": true,
+  "note": "American grill and sushi bar that opened on September 14, 2016, on the third-level Grand Lanai of International Market Place as the chain's first Hawaii location. It closed around spring 2019, when the chain went bankrupt.",
+  "lat": 21.2783385,
+  "lng": -157.8260782,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Kona_Grill",
+    "kind": "Article"
+   },
+   {
+    "url": "https://rss.globenewswire.com/news-release/2016/09/14/871898/10400/en/Kona-Grill-Opens-in-Waikiki-HI.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://staradvertiser.com/?p=744127",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.globenewswire.com/news-release/2016/09/14/871898/10400/en/Kona-Grill-Opens-in-Waikiki-HI.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
