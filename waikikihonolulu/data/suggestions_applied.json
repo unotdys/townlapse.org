@@ -3217,6 +3217,21 @@
     "https://www.opentable.com/r/stripsteak-oahu-honolulu",
     "https://www.staradvertiser.com/2016/07/12/hawaii-news/stripsteak-chef-named/"
    ]
+  },
+  {
+   "name": "Yauatcha Waikiki",
+   "address": "2330 Kalakaua Ave",
+   "note": "Hakkasan Group's dim sum teahouse at International Market Place, its first U.S. location, which opened in early 2017. It closed on August 31, 2018.",
+   "start": 2017,
+   "end": 2018,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://firststargroup.net/yauatcha-waikiki-to-close-next-month/",
+    "https://www.staradvertiser.com/2018/07/21/business/international-market-place-losing-another-restaurant/",
+    "https://www.travelweekly.com/Hawaii-Travel/Insights/Dining-around-International-Market-Place",
+    "https://www.travelweekly.com/Hawaii-Travel/Yauatcha-teahouse-coming-to-Waikiki-mall"
+   ]
   }
  ],
  "corrections": [
