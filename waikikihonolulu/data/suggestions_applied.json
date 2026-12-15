@@ -3291,6 +3291,20 @@
     "https://www.hawaiimagazine.com/where-to-eat-at-waikikis-international-market-place/",
     "https://www.honolulumagazine.com/guide-to-international-market-places-grand-lanai-eats/"
    ]
+  },
+  {
+   "name": "Cafe Morey's",
+   "address": "3106 Monsarrat Ave",
+   "note": "Neighborhood breakfast and brunch cafe near Diamond Head that opened in 2018 in the former Happy Valley Pasta & Pizza space, across Monsarrat Avenue from Bogart's Cafe. It is known for pancakes, poke bowls and acai bowls.",
+   "start": 2018,
+   "end": null,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://dining.staradvertiser.com/?p=32574",
+    "https://spinach.guide/venues/cafe-morey-s-171973/",
+    "https://www.honolulumagazine.com/quirky-breakfast-all-day-cafe-opens-in-diamond-head/"
+   ]
   }
  ],
  "corrections": [
