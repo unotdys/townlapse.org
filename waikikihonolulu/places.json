@@ -6328,6 +6328,24 @@
   ]
  },
  {
+  "name": "Wave Waikiki",
+  "address": "1877 Kalakaua Ave",
+  "start": 1980,
+  "end": 2006,
+  "category": "entertainment",
+  "approx": true,
+  "note": "Nightclub opened November 1980 at 1877 Kalakaua Ave and closed June 2006.",
+  "lat": 21.2875605,
+  "lng": -157.8341098,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.honoluluadvertiser.com/article/2006/Apr/26/bz/FP604260326.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
