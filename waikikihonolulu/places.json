@@ -6292,6 +6292,24 @@
   ]
  },
  {
+  "name": "Banana Republic Waikiki",
+  "address": "2080 Kalakaua Ave",
+  "start": 1997,
+  "end": 2009,
+  "category": "retail",
+  "approx": true,
+  "note": "Banana Republic flagship in King Kalakaua Plaza at 2080 Kalakaua Ave opened in late 1997 and closed in January 2009.",
+  "lat": 21.2829542,
+  "lng": -157.8308258,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://honoluluadvertiser.com/article/2009/Jan/14/bz/hawaii901140366.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,

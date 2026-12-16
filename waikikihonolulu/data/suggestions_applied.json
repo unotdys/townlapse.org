@@ -3435,6 +3435,18 @@
     "https://archives.starbulletin.com/2000/01/24/business/bizbriefs.html",
     "https://the.honoluluadvertiser.com/article/2010/May/28/bz/hawaii5280330.html"
    ]
+  },
+  {
+   "name": "Banana Republic Waikiki",
+   "address": "2080 Kalakaua Ave",
+   "note": "Banana Republic flagship in King Kalakaua Plaza at 2080 Kalakaua Ave opened in late 1997 and closed in January 2009.",
+   "start": 1997,
+   "end": 2009,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://honoluluadvertiser.com/article/2009/Jan/14/bz/hawaii901140366.html"
+   ]
   }
  ],
  "corrections": [
