@@ -349,6 +349,21 @@
     "https://opengovus.com/texas-liquor/200067710",
     "https://www.loc8nearme.com/texas/waco/riverbend-wine-and-spirits/8962918/"
    ]
+  },
+  {
+   "name": "Waco Suspension Bridge",
+   "address": "101 North University Parks Drive",
+   "note": "This suspension bridge, the first bridge across the Brazos River at Waco, opened as a toll bridge in January 1870 and has carried only pedestrians since 1971. It was closed for renovation from October 2020 and reopened on April 22, 2023.",
+   "start": 1870,
+   "end": null,
+   "category": "landmark",
+   "approx": false,
+   "links": [
+    "https://en.wikipedia.org/wiki/Waco_Suspension_Bridge",
+    "https://www.kwtx.com/2023/04/22/holy-cow-waco-hosts-ribbon-cutting-ceremony-cattle-run-commemorate-reopening-historic-suspension-bridge/",
+    "https://www.tdlr.texas.gov/TABS/Search/Print/TABS2020001368",
+    "https://www.waco-texas.com/Departments/Parks-Recreation/Park-Projects/Waco-Suspension-Bridge-Rehabilitation-Project"
+   ]
   }
  ],
  "corrections": [
