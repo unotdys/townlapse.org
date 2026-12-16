@@ -598,6 +598,28 @@
   ]
  },
  {
+  "name": "Riverbend Wine & Spirits",
+  "address": "600 Franklin Avenue",
+  "start": 2023,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "The liquor store in Unit 6 received its original package store permit on March 24, 2023. A customer reviewed it that August.",
+  "lat": 31.555005,
+  "lng": -97.13181,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://opengovus.com/texas-liquor/200067710",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.loc8nearme.com/texas/waco/riverbend-wine-and-spirits/8962918/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,

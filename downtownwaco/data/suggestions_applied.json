@@ -336,6 +336,19 @@
     "https://texreporter.com/2023/01/14/247-new-businesses-now-open-in-waco-temple-killeen/",
     "https://www.gallery11waco.com/"
    ]
+  },
+  {
+   "name": "Riverbend Wine & Spirits",
+   "address": "600 Franklin Avenue",
+   "note": "The liquor store in Unit 6 received its original package store permit on March 24, 2023. A customer reviewed it that August.",
+   "start": 2023,
+   "end": null,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://opengovus.com/texas-liquor/200067710",
+    "https://www.loc8nearme.com/texas/waco/riverbend-wine-and-spirits/8962918/"
+   ]
   }
  ],
  "corrections": [
