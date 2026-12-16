@@ -3471,6 +3471,20 @@
    "links": [
     "https://www.honoluluadvertiser.com/article/2006/Apr/26/bz/FP604260326.html"
    ]
+  },
+  {
+   "name": "Eggs 'n Things",
+   "address": "1911 Kalakaua Ave",
+   "note": "Second home of the Waikiki breakfast restaurant, which moved here from Ena Road in 1986. It was closed for months after a fire in late 2001, and left in August 2008 for Saratoga Road.",
+   "start": 1986,
+   "end": 2008,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://archives.starbulletin.com/2002/11/11/news/story7.html",
+    "https://staradvertiser.com/?p=241261",
+    "https://www.honolulumagazine.com/?p=402149"
+   ]
   }
  ],
  "corrections": [
