@@ -6266,6 +6266,32 @@
   ]
  },
  {
+  "name": "Planet Hollywood Waikiki",
+  "address": "2155 Kalakaua Ave",
+  "start": 1995,
+  "end": 2010,
+  "category": "food",
+  "approx": true,
+  "note": "Celebrity-themed Planet Hollywood restaurant in the Bank of Hawaii Waikiki Center, opened in August 1995 and kept running through the chain's 1999 bankruptcy. It had closed by 2010, when plans were announced for a teddy bear store in its two-story space.",
+  "lat": 21.2804556,
+  "lng": -157.8304498,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://archives.starbulletin.com/1999/10/12/business/story2.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://archives.starbulletin.com/2000/01/24/business/bizbriefs.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://the.honoluluadvertiser.com/article/2010/May/28/bz/hawaii5280330.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,

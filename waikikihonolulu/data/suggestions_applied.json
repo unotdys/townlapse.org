@@ -3421,6 +3421,20 @@
     "https://the.honoluluadvertiser.com/article/2002/Dec/02/il/il01a.html",
     "https://www.gohawaii.com/listing/luxury-row-at-2100-kalakaua-avenue/1355"
    ]
+  },
+  {
+   "name": "Planet Hollywood Waikiki",
+   "address": "2155 Kalakaua Ave",
+   "note": "Celebrity-themed Planet Hollywood restaurant in the Bank of Hawaii Waikiki Center, opened in August 1995 and kept running through the chain's 1999 bankruptcy. It had closed by 2010, when plans were announced for a teddy bear store in its two-story space.",
+   "start": 1995,
+   "end": 2010,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://archives.starbulletin.com/1999/10/12/business/story2.html",
+    "https://archives.starbulletin.com/2000/01/24/business/bizbriefs.html",
+    "https://the.honoluluadvertiser.com/article/2010/May/28/bz/hawaii5280330.html"
+   ]
   }
  ],
  "corrections": [
