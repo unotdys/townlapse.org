@@ -3447,6 +3447,18 @@
    "links": [
     "https://honoluluadvertiser.com/article/2009/Jan/14/bz/hawaii901140366.html"
    ]
+  },
+  {
+   "name": "Official All Star Cafe Waikiki",
+   "address": "2080 Kalakaua Ave",
+   "note": "Two-story sports-themed restaurant and bar in King Kalakaua Plaza, opened in 1998 as the Official All Star Cafe, a chain owned by Planet Hollywood. It was sold and renamed All Star Hawaii in 2000, then closed in February 2005.",
+   "start": 1998,
+   "end": 2005,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://the.honoluluadvertiser.com/article/2005/Feb/14/ln/ln16p.html"
+   ]
   }
  ],
  "corrections": [
