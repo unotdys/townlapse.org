@@ -378,6 +378,21 @@
     "https://destinationwaco.org/places/vintage-mio-records-things/",
     "https://www.wacoan.com/waco-chat/armando-cardoso/"
    ]
+  },
+  {
+   "name": "Segovia Wine Bar",
+   "address": "300 South 6th Street",
+   "note": "Spanish tapas and wine bar in Unit F of the building on South 6th Street, open today. The year it opened isn't confirmed yet.",
+   "start": null,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://phoenix.aws.mapquest.com/us/texas/segovia-wine-bar-498456091",
+    "https://wanderlog.com/place/details/8240715/segovia-wine-bar",
+    "https://www.restaurantji.com/tx/waco/wine-bars/",
+    "https://www.segoviawinebar.com/event-details-registration/grand-opening-w-brazos-bros"
+   ]
   }
  ],
  "corrections": [

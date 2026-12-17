@@ -676,6 +676,37 @@
   ]
  },
  {
+  "name": "Segovia Wine Bar",
+  "address": "300 South 6th Street",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Spanish tapas and wine bar in Unit F of the building on South 6th Street, open today. The year it opened isn't confirmed yet.",
+  "lat": 31.554302,
+  "lng": -97.130631,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://wanderlog.com/place/details/8240715/segovia-wine-bar",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.restaurantji.com/tx/waco/wine-bars/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.segoviawinebar.com/event-details-registration/grand-opening-w-brazos-bros",
+    "kind": "Article"
+   },
+   {
+    "url": "https://phoenix.aws.mapquest.com/us/texas/segovia-wine-bar-498456091",
+    "kind": "Listing"
+   }
+  ],
+  "start_unknown": true
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
