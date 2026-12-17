@@ -777,6 +777,36 @@
   ]
  },
  {
+  "name": "Cambria Hotel Waco University Riverfront",
+  "address": "110 South Martin Luther King Jr Boulevard",
+  "start": 2023,
+  "end": null,
+  "category": "hotel",
+  "approx": false,
+  "note": "Choice Hotels opened this four-story, 130-room Cambria hotel on the east bank of the Brazos River in November 2023. It was built by central Texas developer KB Hotels.",
+  "lat": 31.5627795,
+  "lng": -97.1251571,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://destinationwaco.org/blog/new-hotels-coming-to-waco/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://media.choicehotels.com/2023-11-15-Cambria-Hotels-Grows-Texas-Portfolio-with-Waco-Opening",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hotelmanagement.net/openings/cambria-hotels-grows-texas-portfolio-waco-opening",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.prnewswire.com/news-releases/cambria-hotels-grows-texas-portfolio-with-waco-opening-301988998.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
