@@ -755,6 +755,28 @@
   ]
  },
  {
+  "name": "Hangover Bar & Grill",
+  "address": "800 South 7th Street",
+  "start": 2023,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "A January 2023 report announced the Waco location, and KSSM confirmed it was open by August 30, 2023.",
+  "lat": 31.5494896,
+  "lng": -97.1265452,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://mykiss1031.com/move-over-austin-waco-texas-is-the-new-party-city-and-heres-why/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://texreporter.com/2023/01/19/hangover-bar-grill-opening-soon-in-waco/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
