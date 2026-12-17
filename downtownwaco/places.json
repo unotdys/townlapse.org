@@ -907,6 +907,36 @@
   ]
  },
  {
+  "name": "Bertie's on the Rooftop",
+  "address": "701 Washington Avenue",
+  "start": 2023,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "The rooftop restaurant at Hotel 1928 opened with the hotel in November 2023 and overlooks downtown Waco. It serves a seasonal menu and cocktails.",
+  "lat": 31.5562807,
+  "lng": -97.1350853,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://destinationwaco.org/?p=129707",
+    "kind": "Article"
+   },
+   {
+    "url": "https://destinationwaco.org/blog/new-hotels-coming-to-waco/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hotel1928.com/eat-drink",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kwtx.com/2023/11/01/chip-joanna-gaines-recent-project-hotel-1928-set-open-public-this-week/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
