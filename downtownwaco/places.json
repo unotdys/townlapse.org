@@ -937,6 +937,32 @@
   ]
  },
  {
+  "name": "Be Kind Coffee",
+  "address": "1534 Washington Avenue",
+  "start": 2023,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Be Kind Coffee opened its Washington Avenue shop in 2023 with indoor seating and a drive-through.",
+  "lat": 31.5493032,
+  "lng": -97.1420791,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://baylorlariat.com/2023/01/23/be-kind-coffee-grinds-out-new-location/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://bekindcoffeecrew.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.restaurantji.com/tx/waco/be-kind-coffee-downtown-/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,

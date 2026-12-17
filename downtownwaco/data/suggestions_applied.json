@@ -518,6 +518,20 @@
     "https://www.hotel1928.com/eat-drink",
     "https://www.kwtx.com/2023/11/01/chip-joanna-gaines-recent-project-hotel-1928-set-open-public-this-week/"
    ]
+  },
+  {
+   "name": "Be Kind Coffee",
+   "address": "1534 Washington Avenue",
+   "note": "Be Kind Coffee opened its Washington Avenue shop in 2023 with indoor seating and a drive-through.",
+   "start": 2023,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://baylorlariat.com/2023/01/23/be-kind-coffee-grinds-out-new-location/",
+    "https://bekindcoffeecrew.com/",
+    "https://www.restaurantji.com/tx/waco/be-kind-coffee-downtown-/"
+   ]
   }
  ],
  "corrections": [
