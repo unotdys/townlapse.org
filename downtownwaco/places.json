@@ -981,6 +981,36 @@
   ]
  },
  {
+  "name": "PNC Bank Waco Downtown",
+  "address": "900 Washington Avenue",
+  "start": 2021,
+  "end": 2023,
+  "category": "services",
+  "approx": false,
+  "note": "Downtown bank branch that became PNC Bank in October 2021, when PNC converted the BBVA USA branches it had acquired. Federal regulators recorded its closure effective June 23, 2023.",
+  "lat": 31.554358,
+  "lng": -97.136364,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://comptrollerofthecurrency.gov/topics/charters-and-licensing/weekly-bulletin/2023/wb-03192023-03252023.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.occ.gov/topics/charters-and-licensing/weekly-bulletin/2023/wb-06182023-06242023.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.federalreserve.gov/foia/files/public-exhibits-to-the-application-by-the-pnc-to-acquire-bbva-usa-volume-II-20201229.pdf#page=215",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.occ.gov/topics/charters-and-licensing/weekly-bulletin/2023/wb-06182023-06242023.pdf#page=1",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,

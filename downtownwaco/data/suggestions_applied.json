@@ -544,6 +544,22 @@
    "links": [
     "https://baylorlariat.com/2023/09/07/new-brunch-spot-finds-warm-waco-welcome/"
    ]
+  },
+  {
+   "name": "PNC Bank Waco Downtown",
+   "address": "900 Washington Avenue",
+   "note": "Downtown bank branch that became PNC Bank in October 2021, when PNC converted the BBVA USA branches it had acquired. Federal regulators recorded its closure effective June 23, 2023.",
+   "start": 2021,
+   "end": 2023,
+   "category": "services",
+   "approx": false,
+   "links": [
+    "https://comptrollerofthecurrency.gov/topics/charters-and-licensing/weekly-bulletin/2023/wb-03192023-03252023.pdf",
+    "https://www.federalreserve.gov/foia/files/public-exhibits-to-the-application-by-the-pnc-to-acquire-bbva-usa-volume-II-20201229.pdf#page=215",
+    "https://www.occ.gov/topics/charters-and-licensing/weekly-bulletin/2023/wb-06182023-06242023.pdf",
+    "https://www.occ.gov/topics/charters-and-licensing/weekly-bulletin/2023/wb-06182023-06242023.pdf#page=1",
+    "https://www.sec.gov/Archives/edgar/data/713676/000071367621000106/a2021_1012xrlsxpncbbvaco.htm"
+   ]
   }
  ],
  "corrections": [
