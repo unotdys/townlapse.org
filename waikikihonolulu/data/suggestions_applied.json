@@ -3500,6 +3500,20 @@
     "https://www.honolulumagazine.com/?p=43309",
     "https://www.queerhistoriesofhawaii.org/kuhiodistrict"
    ]
+  },
+  {
+   "name": "Michel's at the Colony Surf",
+   "address": "2895 Kalakaua Ave",
+   "note": "Oceanfront French restaurant at the Colony Surf near Kaimana (Sans Souci) Beach, opened in 1962 with restaurateur Michel Martin running it. It is still open today.",
+   "start": 1962,
+   "end": null,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://healthylocavore.substack.com/p/62-years-later-at-michels",
+    "https://hiluxury.com/pure-palate/my-michels",
+    "https://www.businesswire.com/news/home/20201201005059/en/Michels-at-the-Colony-Surf-the-Waikiki-French-Restaurant-Beloved-the-World-Over-Is-Set-to-Re-Open-on-Tuesday-December-1-2020"
+   ]
   }
  ],
  "corrections": [
