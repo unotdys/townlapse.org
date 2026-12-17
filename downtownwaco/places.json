@@ -707,6 +707,32 @@
   "start_unknown": true
  },
  {
+  "name": "McAlister's Deli",
+  "address": "812 South 6th Street",
+  "start": 2010,
+  "end": 2023,
+  "category": "food",
+  "approx": true,
+  "note": "McAlister's Deli operated at 812 South 6th Street until it closed in March 2023. The space was then renovated for CAVA.",
+  "lat": 31.5503976,
+  "lng": -97.1259858,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.tdlr.texas.gov/TABS/Search/Print/TABS2023013945",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.nokidhungry.org/sites/default/files/pdfs/GADO/backup_map.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.onwardrealestateteam.com/posts/word-on-the-street-cava-coming-to-waco",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,

@@ -393,6 +393,20 @@
     "https://www.restaurantji.com/tx/waco/wine-bars/",
     "https://www.segoviawinebar.com/event-details-registration/grand-opening-w-brazos-bros"
    ]
+  },
+  {
+   "name": "McAlister's Deli",
+   "address": "812 South 6th Street",
+   "note": "McAlister's Deli operated at 812 South 6th Street until it closed in March 2023. The space was then renovated for CAVA.",
+   "start": 2010,
+   "end": 2023,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.nokidhungry.org/sites/default/files/pdfs/GADO/backup_map.html",
+    "https://www.onwardrealestateteam.com/posts/word-on-the-street-cava-coming-to-waco",
+    "https://www.tdlr.texas.gov/TABS/Search/Print/TABS2023013945"
+   ]
   }
  ],
  "corrections": [
