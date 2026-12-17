@@ -489,6 +489,20 @@
     "https://www.hotel1928.com/eat-drink",
     "https://www.kwtx.com/2023/11/01/chip-joanna-gaines-recent-project-hotel-1928-set-open-public-this-week/"
    ]
+  },
+  {
+   "name": "The Caf\u00e9 at Hotel 1928",
+   "address": "701 Washington Avenue",
+   "note": "The first-floor caf\u00e9 opened with Hotel 1928 in 2023 and served coffee and baked goods.",
+   "start": 2023,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://destinationwaco.org/blog/new-hotels-coming-to-waco/",
+    "https://www.hotel1928.com/eat-drink",
+    "https://www.kwtx.com/2023/11/01/chip-joanna-gaines-recent-project-hotel-1928-set-open-public-this-week/"
+   ]
   }
  ],
  "corrections": [
