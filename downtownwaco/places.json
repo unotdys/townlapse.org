@@ -733,6 +733,28 @@
   ]
  },
  {
+  "name": "CAVA",
+  "address": "812 South 6th Street",
+  "start": 2023,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "The Mediterranean restaurant replaced McAlister's Deli and hosted a community day in December 2023 ahead of its regular opening.",
+  "lat": 31.5503976,
+  "lng": -97.1259858,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.tdlr.texas.gov/TABS/Search/Print/TABS2023013945",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.kwtx.com/2023/12/07/cava-hosts-community-day-waco/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,

@@ -407,6 +407,19 @@
     "https://www.onwardrealestateteam.com/posts/word-on-the-street-cava-coming-to-waco",
     "https://www.tdlr.texas.gov/TABS/Search/Print/TABS2023013945"
    ]
+  },
+  {
+   "name": "CAVA",
+   "address": "812 South 6th Street",
+   "note": "The Mediterranean restaurant replaced McAlister's Deli and hosted a community day in December 2023 ahead of its regular opening.",
+   "start": 2023,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.kwtx.com/2023/12/07/cava-hosts-community-day-waco/",
+    "https://www.tdlr.texas.gov/TABS/Search/Print/TABS2023013945"
+   ]
   }
  ],
  "corrections": [
