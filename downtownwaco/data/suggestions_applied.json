@@ -461,6 +461,20 @@
     "https://destinationwaco.org/listing/blvd-steakhouse/",
     "https://www.wacoan.com/the-grackle/waco-wrapped/"
    ]
+  },
+  {
+   "name": "Allsup's Express",
+   "address": "315 South University Parks Drive",
+   "note": "Small-format Allsup's convenience store near Baylor, opened in a remodeled retail space. It closed in 2024 after less than a year in business.",
+   "start": 2023,
+   "end": 2024,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://www.cstoredive.com/news/yesway-allsups-express-concept/748379/",
+    "https://www.lottoreport.com/Promo%20YesWay%20Retailer%20May%202024.pdf#page=6",
+    "https://www.tdlr.texas.gov/TABS/Projects/TABS2022026731"
+   ]
   }
  ],
  "corrections": [

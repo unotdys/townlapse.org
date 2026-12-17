@@ -829,6 +829,32 @@
   ]
  },
  {
+  "name": "Allsup's Express",
+  "address": "315 South University Parks Drive",
+  "start": 2023,
+  "end": 2024,
+  "category": "retail",
+  "approx": true,
+  "note": "Small-format Allsup's convenience store near Baylor, opened in a remodeled retail space. It closed in 2024 after less than a year in business.",
+  "lat": 31.5580937,
+  "lng": -97.1260761,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.tdlr.texas.gov/TABS/Projects/TABS2022026731",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.cstoredive.com/news/yesway-allsups-express-concept/748379/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.lottoreport.com/Promo%20YesWay%20Retailer%20May%202024.pdf#page=6",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
