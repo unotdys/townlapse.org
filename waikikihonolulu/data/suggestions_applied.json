@@ -3514,6 +3514,18 @@
     "https://hiluxury.com/pure-palate/my-michels",
     "https://www.businesswire.com/news/home/20201201005059/en/Michels-at-the-Colony-Surf-the-Waikiki-French-Restaurant-Beloved-the-World-Over-Is-Set-to-Re-Open-on-Tuesday-December-1-2020"
    ]
+  },
+  {
+   "name": "Canlis Restaurant",
+   "address": "2100 Kalakaua Ave",
+   "note": "Peter Canlis Waikiki restaurant at 2100 Kalakaua Avenue, opened March 1954 and closed March 1989.",
+   "start": 1954,
+   "end": 1989,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.watg.com/pete-re-petes-a-story-about-pete/"
+   ]
   }
  ],
  "corrections": [
