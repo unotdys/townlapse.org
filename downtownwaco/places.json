@@ -807,6 +807,28 @@
   ]
  },
  {
+  "name": "BLVD Steakhouse",
+  "address": "110 South Martin Luther King Jr Boulevard",
+  "start": 2023,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Wacoan reported that this public steakhouse inside the new Cambria Hotel was serving breakfast and dinner in late 2023. It is in Building A.",
+  "lat": 31.5627795,
+  "lng": -97.1251571,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://destinationwaco.org/listing/blvd-steakhouse/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.wacoan.com/the-grackle/waco-wrapped/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,

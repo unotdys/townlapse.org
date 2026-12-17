@@ -448,6 +448,19 @@
     "https://www.hotelmanagement.net/openings/cambria-hotels-grows-texas-portfolio-waco-opening",
     "https://www.prnewswire.com/news-releases/cambria-hotels-grows-texas-portfolio-with-waco-opening-301988998.html"
    ]
+  },
+  {
+   "name": "BLVD Steakhouse",
+   "address": "110 South Martin Luther King Jr Boulevard",
+   "note": "Wacoan reported that this public steakhouse inside the new Cambria Hotel was serving breakfast and dinner in late 2023. It is in Building A.",
+   "start": 2023,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://destinationwaco.org/listing/blvd-steakhouse/",
+    "https://www.wacoan.com/the-grackle/waco-wrapped/"
+   ]
   }
  ],
  "corrections": [
