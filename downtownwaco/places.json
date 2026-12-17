@@ -963,6 +963,24 @@
   ]
  },
  {
+  "name": "The Toasted Yolk Cafe",
+  "address": "1725 Washington Avenue",
+  "start": 2023,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Jerry and Melissa Doerr opened this breakfast and brunch restaurant in 2023.",
+  "lat": 31.5477392,
+  "lng": -97.1441406,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://baylorlariat.com/2023/09/07/new-brunch-spot-finds-warm-waco-welcome/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,

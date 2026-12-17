@@ -532,6 +532,18 @@
     "https://bekindcoffeecrew.com/",
     "https://www.restaurantji.com/tx/waco/be-kind-coffee-downtown-/"
    ]
+  },
+  {
+   "name": "The Toasted Yolk Cafe",
+   "address": "1725 Washington Avenue",
+   "note": "Jerry and Melissa Doerr opened this breakfast and brunch restaurant in 2023.",
+   "start": 2023,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://baylorlariat.com/2023/09/07/new-brunch-spot-finds-warm-waco-welcome/"
+   ]
   }
  ],
  "corrections": [
