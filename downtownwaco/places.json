@@ -650,6 +650,32 @@
   ]
  },
  {
+  "name": "Vintage Mío Records & Things",
+  "address": "108 South 6th Street",
+  "start": 2023,
+  "end": null,
+  "category": "retail",
+  "approx": false,
+  "note": "Independent record shop selling new and used vinyl, opened by Armando Cardoso in September 2023 next to the Texas Music Café. It is known for supporting local nonprofits through its sales.",
+  "lat": 31.5558799,
+  "lng": -97.1325093,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://baylorlariat.com/2024/02/28/a-record-achievement-vintage-mo-serves-nonprofits-through-vinyl-music-sales",
+    "kind": "Article"
+   },
+   {
+    "url": "https://destinationwaco.org/places/vintage-mio-records-things/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.wacoan.com/waco-chat/armando-cardoso/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
