@@ -1167,6 +1167,40 @@
   ]
  },
  {
+  "name": "Pho My",
+  "address": "720 Franklin Avenue",
+  "start": 2022,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Vietnamese pho counter inside the Union Hall food hall, reported as newly open in late 2022. A second location, Pho My 2, later opened in Woodway.",
+  "lat": 31.5535934,
+  "lng": -97.1330378,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://destinationwaco.org/listing/union-hall/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://texreporter.com/2022/12/15/98-new-dining-options-now-open-in-waco-temple-killeen/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://ubereats.com/store/pho-my/a-6tq4ztX4mdduhgFgfK3w",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.restaurantji.com/tx/waco/pho-my-1111-/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.toasttab.com/phomy",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
