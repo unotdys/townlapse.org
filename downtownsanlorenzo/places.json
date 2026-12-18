@@ -190,6 +190,40 @@
   ]
  },
  {
+  "name": "Kavanagh Liquors",
+  "address": "500 Via Mercado",
+  "start": 1964,
+  "end": 2016,
+  "category": "retail",
+  "approx": true,
+  "note": "Liquor store known as a lucky lottery outlet, which sold several million-dollar winning tickets. It closed in late 2016 after about 52 years in San Lorenzo, when its property was sold.",
+  "lat": 37.6780805,
+  "lng": -122.1262999,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.abc.ca.gov/wp-content/uploads/reports/SurrenderedLicenses.pdf#page=149",
+    "kind": "History"
+   },
+   {
+    "url": "https://0201.nccdn.net/4_2/000/000/010/19b/SLT-10-27-16-ISSUE.pdf#page=1",
+    "kind": "Article"
+   },
+   {
+    "url": "https://patch.com/california/castrovalley/local-woman-wins-11-million-superlotto-in-san-lorenzo",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.ktvu.com/news/bay-areas-luckiest-lotto-store-to-close",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.lotterypost.com/news/73553",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "San Lorenzo Post Office",
   "address": "address not listed",
   "start": 2026,
