@@ -1059,6 +1059,36 @@
   ]
  },
  {
+  "name": "Luna Juice Bar",
+  "address": "1516 Austin Avenue",
+  "start": 2018,
+  "end": 2025,
+  "category": "food",
+  "approx": true,
+  "note": "A cold-pressed juice bar founded in 2013 that opened its downtown storefront in March 2018. Its founder bought the business back in 2022, and by late 2025 the space was run by new owners as Luna Clean Food Café.",
+  "lat": 31.548566,
+  "lng": -97.141031,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://baylorlariat.com/2018/09/06/luna-juice-owner-shares-story-celebrates-five-years-sobriety/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://texreporter.com/2022/03/09/original-founder-acquires-luna-juice-bar-in-waco/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.happycow.net/reviews/luna-juice-bar-waco-122739",
+    "kind": "Article"
+   },
+   {
+    "url": "https://startpage.mapquest.com/us/texas/luna-clean-food-cafe-371707372",
+    "kind": "Listing"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
