@@ -1089,6 +1089,36 @@
   ]
  },
  {
+  "name": "Yaki Texas Teriyaki food truck",
+  "address": "618 Columbus Avenue",
+  "start": 2020,
+  "end": 2022,
+  "category": "food",
+  "approx": true,
+  "note": "Yaki served Texas-style teriyaki from a food truck in One Day Bar’s parking lot beginning in 2020. The Baylor Lariat still listed the truck at 618 Columbus Avenue in February 2022, and Wacoan's 2022 Editors’ Picks listed it at Pinewood after the move.",
+  "lat": 31.5569657,
+  "lng": -97.1349556,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://baylorlariat.com/2022/02/16/weekly-review-yaki-drive-in-offers-unique-high-quality-food/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://baylorline.com/yaki-jake-patterson/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://downtownwacotx.com/downtown-waco-food-truck-update-11-20-20/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.wacoan.com/editors-picks-2022/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
