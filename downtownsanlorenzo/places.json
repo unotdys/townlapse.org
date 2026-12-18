@@ -224,6 +224,36 @@
   ]
  },
  {
+  "name": "Taco Bell",
+  "address": "15550 Via Granada",
+  "start": 1991,
+  "end": 2011,
+  "category": "food",
+  "approx": true,
+  "note": "Taco Bell restaurant on Via Granada near East Lewelling Boulevard, said to date from about 1991. It was still operating in 2011, when a new Taco Bell opened nearby on Hesperian Boulevard.",
+  "lat": 37.6860393,
+  "lng": -122.1254576,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://dehpra.acgov.org/Lop/Lopinfo/ReadFile?record=RO0000498%5CGWM_R_1991-09-11.pdf#page=16",
+    "kind": "Article"
+   },
+   {
+    "url": "https://patch.com/california/castrovalley/taco-bell-to-ring-in-new-restaurant-on-hesperian-boulevard",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.allmenus.com/ca/san-lorenzo/-/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.allmenus.com/ca/san-lorenzo/214257-taco-bell/menu/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "San Lorenzo Post Office",
   "address": "address not listed",
   "start": 2026,

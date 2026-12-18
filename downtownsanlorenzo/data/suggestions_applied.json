@@ -115,6 +115,21 @@
     "https://www.ktvu.com/news/bay-areas-luckiest-lotto-store-to-close",
     "https://www.lotterypost.com/news/73553"
    ]
+  },
+  {
+   "name": "Taco Bell",
+   "address": "15550 Via Granada",
+   "note": "Taco Bell restaurant on Via Granada near East Lewelling Boulevard, said to date from about 1991. It was still operating in 2011, when a new Taco Bell opened nearby on Hesperian Boulevard.",
+   "start": 1991,
+   "end": 2011,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://dehpra.acgov.org/Lop/Lopinfo/ReadFile?record=RO0000498%5CGWM_R_1991-09-11.pdf#page=16",
+    "https://patch.com/california/castrovalley/taco-bell-to-ring-in-new-restaurant-on-hesperian-boulevard",
+    "https://www.allmenus.com/ca/san-lorenzo/-/",
+    "https://www.allmenus.com/ca/san-lorenzo/214257-taco-bell/menu/"
+   ]
   }
  ],
  "corrections": [
