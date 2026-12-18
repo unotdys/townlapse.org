@@ -617,6 +617,19 @@
     "https://downtownwacotx.com/downtown-waco-food-truck-update-11-20-20/",
     "https://www.wacoan.com/editors-picks-2022/"
    ]
+  },
+  {
+   "name": "Roni's Mac Bar",
+   "address": "720 Franklin Avenue",
+   "note": "Frank and Mary Senese opened this build-your-own macaroni and cheese counter at Union Hall in February 2022.",
+   "start": 2022,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.kwtx.com/2022/02/08/new-waco-restaurant-serves-endless-variety-delicious-peculiar-macaroni-dishes/",
+    "https://www.ronismacbar.com/locations/"
+   ]
   }
  ],
  "corrections": [
