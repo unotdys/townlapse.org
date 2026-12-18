@@ -1227,6 +1227,44 @@
   ]
  },
  {
+  "name": "Honky Tonk Kid BBQ",
+  "address": "112 Mary Avenue",
+  "start": 2018,
+  "end": 2022,
+  "category": "food",
+  "approx": true,
+  "note": "David Gorham's barbecue started as a food truck and moved into a restaurant here after a 2018 build-out, with a menu that mixed Texas barbecue with global flavors. Its last day was April 17, 2022, and Huaco Lounge later took over the space.",
+  "lat": 31.5581574,
+  "lng": -97.126371,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.tdlr.texas.gov/TABS/Search/Print/EABPRJB8814564",
+    "kind": "History"
+   },
+   {
+    "url": "https://tbretexas.com/wp-content/uploads/2019/11/UParks_TBRE.pdf#page=4",
+    "kind": "Article"
+   },
+   {
+    "url": "https://wacoinsider.com/2022/03/09/the-honky-tonk-kids-world-tour/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://wacoinsider.substack.com/p/waco-insider-61",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kellyrealtors.com/blog/2022/05/11/national-bbq-month-mouthwatering-waco-bbq-spots",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kxxv.com/hometown/mclennan-county/waco-predicted-to-become-barbecue-destination",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
