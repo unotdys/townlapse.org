@@ -1037,6 +1037,28 @@
   ]
  },
  {
+  "name": "Collect 'Em Cards Comics and Collectibles",
+  "address": "610 Austin Avenue",
+  "start": 2022,
+  "end": 2023,
+  "category": "retail",
+  "approx": false,
+  "note": "A collectibles shop selling sports and gaming cards, comic books and supplies, open by October 2022. It closed in 2023 and later reopened as Collect 'Em Again at 930 Austin Avenue.",
+  "lat": 31.5557619,
+  "lng": -97.1328316,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://texreporter.com/2022/10/01/collect-em-cards-comics-and-collectibles-opens-on-austin-avenue/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kwtx.com/2025/09/04/new-collectibles-store-collect-em-again-opens-austin-avenue-waco-texas/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
