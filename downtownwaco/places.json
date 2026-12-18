@@ -1141,6 +1141,32 @@
   ]
  },
  {
+  "name": "King's Chicken Wings",
+  "address": "720 Franklin Avenue",
+  "start": 2022,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Wing counter inside the Union Hall food hall, founded by Leo Spann; the business says it opened in January 2022. It serves jumbo wings with house-made sauces and later added a second location in Waco.",
+  "lat": 31.5535934,
+  "lng": -97.1330378,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://baylorlariat.com/2025/02/05/review-flavorful-seasoned-chicken-is-just-a-dip-away-at-kings-wings/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://kingschickenwings.com/page/locations",
+    "kind": "Article"
+   },
+   {
+    "url": "https://swordfish-apricots-8zmz.squarespace.com/kingschickenwings",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,

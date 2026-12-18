@@ -630,6 +630,20 @@
     "https://www.kwtx.com/2022/02/08/new-waco-restaurant-serves-endless-variety-delicious-peculiar-macaroni-dishes/",
     "https://www.ronismacbar.com/locations/"
    ]
+  },
+  {
+   "name": "King's Chicken Wings",
+   "address": "720 Franklin Avenue",
+   "note": "Wing counter inside the Union Hall food hall, founded by Leo Spann; the business says it opened in January 2022. It serves jumbo wings with house-made sauces and later added a second location in Waco.",
+   "start": 2022,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://baylorlariat.com/2025/02/05/review-flavorful-seasoned-chicken-is-just-a-dip-away-at-kings-wings/",
+    "https://kingschickenwings.com/page/locations",
+    "https://swordfish-apricots-8zmz.squarespace.com/kingschickenwings"
+   ]
   }
  ],
  "corrections": [
