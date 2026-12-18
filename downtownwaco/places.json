@@ -1201,6 +1201,32 @@
   ]
  },
  {
+  "name": "Tiny Pies",
+  "address": "720 Franklin Avenue",
+  "start": 2022,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Austin bakery known for miniature sweet and savory pies that opened its first location outside Austin inside the Union Hall food hall in summer 2022. Destination Waco's undated page lists it among the hall's vendors; whether it is still open is unconfirmed.",
+  "lat": 31.5535934,
+  "lng": -97.1330378,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://austin.culturemap.com/news/restaurants-bars/05-20-22-austin-popular-tiny-pies-shop-expanding-waco/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://destinationwaco.org/listing/union-hall/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://texreporter.com/2022/12/15/98-new-dining-options-now-open-in-waco-temple-killeen/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,

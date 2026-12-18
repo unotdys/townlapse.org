@@ -660,6 +660,20 @@
     "https://www.restaurantji.com/tx/waco/pho-my-1111-/",
     "https://www.toasttab.com/phomy"
    ]
+  },
+  {
+   "name": "Tiny Pies",
+   "address": "720 Franklin Avenue",
+   "note": "Austin bakery known for miniature sweet and savory pies that opened its first location outside Austin inside the Union Hall food hall in summer 2022. Destination Waco's undated page lists it among the hall's vendors; whether it is still open is unconfirmed.",
+   "start": 2022,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://austin.culturemap.com/news/restaurants-bars/05-20-22-austin-popular-tiny-pies-shop-expanding-waco/",
+    "https://destinationwaco.org/listing/union-hall/",
+    "https://texreporter.com/2022/12/15/98-new-dining-options-now-open-in-waco-temple-killeen/"
+   ]
   }
  ],
  "corrections": [
