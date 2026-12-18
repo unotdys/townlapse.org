@@ -6442,6 +6442,36 @@
   ]
  },
  {
+  "name": "Waikiki Fire Station (HFD Station 7)",
+  "address": "381 Kapahulu Ave",
+  "start": 1927,
+  "end": null,
+  "category": "civic",
+  "approx": false,
+  "note": "Honolulu Fire Department station on Kapahulu Avenue, built in 1927 in the same style as other early Oahu fire stations. It was extensively remodeled in a Hawaiian style in 1963 and is still Station 7, the main station serving Waikiki.",
+  "lat": 21.2730551,
+  "lng": -157.8163415,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://dod.hawaii.gov/hiema/news-release-state-of-hawaii-mitigation-and-resiliency-project-honolulu-fire-department-station-7-hurricane-retrofit/",
+    "kind": "History"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Fire_Stations_of_Oahu",
+    "kind": "Article"
+   },
+   {
+    "url": "https://wiki.radioreference.com/index.php/Honolulu_County_(HI)_Fire",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.countyoffice.org/hi-honolulu-county-fire-departments/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,

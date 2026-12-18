@@ -3540,6 +3540,21 @@
     "https://elks.org/lodges/home.cfm?lodge=616",
     "https://www.elkslodge616.org/the-many-homes-of-honolulu-elks-lodge-616/"
    ]
+  },
+  {
+   "name": "Waikiki Fire Station (HFD Station 7)",
+   "address": "381 Kapahulu Ave",
+   "note": "Honolulu Fire Department station on Kapahulu Avenue, built in 1927 in the same style as other early Oahu fire stations. It was extensively remodeled in a Hawaiian style in 1963 and is still Station 7, the main station serving Waikiki.",
+   "start": 1927,
+   "end": null,
+   "category": "civic",
+   "approx": false,
+   "links": [
+    "https://dod.hawaii.gov/hiema/news-release-state-of-hawaii-mitigation-and-resiliency-project-honolulu-fire-department-station-7-hurricane-retrofit/",
+    "https://en.wikipedia.org/wiki/Fire_Stations_of_Oahu",
+    "https://wiki.radioreference.com/index.php/Honolulu_County_(HI)_Fire",
+    "https://www.countyoffice.org/hi-honolulu-county-fire-departments/"
+   ]
   }
  ],
  "corrections": [
