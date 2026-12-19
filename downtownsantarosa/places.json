@@ -66,6 +66,28 @@
   ]
  },
  {
+  "name": "Touch Lash & Body Studio",
+  "address": "509 1/2 4th St",
+  "start": 2013,
+  "end": null,
+  "category": "services",
+  "approx": true,
+  "note": "First shown in 2013: its Vagaro listing at 509 1/2 4th St carries a December 2013 customer review. The studio's own site confirms Touch Lash & Body Studio at 509 1/2 4th Street, Santa Rosa.",
+  "lat": 38.44175,
+  "lng": -122.7111956,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.touchlashandbodystudio.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.vagaro.com/touchlashandbodystudio",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
