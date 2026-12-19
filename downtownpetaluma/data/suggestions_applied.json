@@ -424,6 +424,23 @@
      "https://placewing.com/quickly-94952/"
     ]
    }
+  },
+  {
+   "target": "Lucky",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "1000 Petaluma Blvd North",
+    "note": "Lucky supermarket on Petaluma Boulevard North, listed at this address by 1971 and still open today. City records suggest Lucky Stores applied for a liquor license here in late 1968.",
+    "start": 1971,
+    "end": null,
+    "approx": true,
+    "links": [
+     "https://career.com/job/lucky-supermarkets/multi-purpose-clerk-grocery-petaluma-blvd-n-petaluma-ca/j202501160351283601572",
+     "https://petalumadocs.cityofpetaluma.net/WebLink/DocView.aspx?id=28423&dbid=0&repo=Petaluma",
+     "https://www.groceteria.com/place/california/santa-rosa/petaluma-and-rohnert-park/",
+     "https://www.scrapehero.com/location-reports/Lucky%20Supermarkets-USA/"
+    ]
+   }
   }
  ]
 }

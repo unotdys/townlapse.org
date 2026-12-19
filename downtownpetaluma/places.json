@@ -1124,16 +1124,33 @@
  },
  {
   "name": "Lucky",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "1000 Petaluma Blvd North",
+  "start": 1971,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (supermarket). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.2454624,
-  "lng": -122.6431783
+  "note": "Lucky supermarket on Petaluma Boulevard North, listed at this address by 1971 and still open today. City records suggest Lucky Stores applied for a liquor license here in late 1968.",
+  "lat": 38.2457768,
+  "lng": -122.6448833,
+  "links": [
+   {
+    "url": "https://career.com/job/lucky-supermarkets/multi-purpose-clerk-grocery-petaluma-blvd-n-petaluma-ca/j202501160351283601572",
+    "kind": "Article"
+   },
+   {
+    "url": "https://petalumadocs.cityofpetaluma.net/WebLink/DocView.aspx?id=28423&dbid=0&repo=Petaluma",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.groceteria.com/place/california/santa-rosa/petaluma-and-rohnert-park/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.scrapehero.com/location-reports/Lucky%20Supermarkets-USA/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Hoppy Hopkins Memorial Research Library",
