@@ -145,15 +145,24 @@
  {
   "name": "Jade Palace Restaurant",
   "address": "36601 Newark Blvd",
-  "start": 2026,
-  "end": null,
+  "start": 1970,
+  "end": 2023,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 37.5385148,
-  "lng": -122.0336498
+  "lng": -122.0336498,
+  "links": [
+   {
+    "url": "https://cities-index.com/newark/2023-12-14-city-council/agenda-packet.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sfgate.com/food/article/newark-chinese-restaurant-closure-jade-palace-18552564.php",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Carl's Jr.",

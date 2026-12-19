@@ -1,1 +1,18 @@
-{"additions": [], "corrections": []}
+{
+ "additions": [],
+ "corrections": [
+  {
+   "target": "Jade Palace Restaurant",
+   "target_address": "36601 Newark Blvd",
+   "fields": {
+    "start": 1970,
+    "end": 2023,
+    "approx": true,
+    "links": [
+     "https://cities-index.com/newark/2023-12-14-city-council/agenda-packet.html",
+     "https://www.sfgate.com/food/article/newark-chinese-restaurant-closure-jade-palace-18552564.php"
+    ]
+   }
+  }
+ ]
+}
