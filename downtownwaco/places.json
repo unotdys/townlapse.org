@@ -1299,6 +1299,32 @@
   ]
  },
  {
+  "name": "Ramble & Company",
+  "address": "216 South 11th Street",
+  "start": 2022,
+  "end": null,
+  "category": "retail",
+  "approx": false,
+  "note": "Women-run shop selling hand-printed graphic tees, sweatshirts and gifts. It opened in October 2022 in a restored 1920s building as the second location of a Wichita Falls business.",
+  "lat": 31.5510835,
+  "lng": -97.1359737,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://admissions.web.baylor.edu/ways-connect/visit-resources/weekend-waco/shopping",
+    "kind": "Article"
+   },
+   {
+    "url": "https://destinationwaco.org/places_categories/shop/page/2",
+    "kind": "Article"
+   },
+   {
+    "url": "https://shop.rambleandcompany.com/pages/visit-us",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
