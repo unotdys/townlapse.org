@@ -419,6 +419,18 @@
      "https://www.christiansciencesantarosa.net/contact-us"
     ]
    }
+  },
+  {
+   "target": "The Batcave Comics and Toys",
+   "target_address": "100 4th St",
+   "fields": {
+    "start": 2017,
+    "approx": true,
+    "links": [
+     "https://bohemian.com/retro-rapture-1/",
+     "https://karkoshomes.com/blog/on-fourth-street-railroad-squares-next-chapter-is-already-in-the-basement"
+    ]
+   }
   }
  ]
 }

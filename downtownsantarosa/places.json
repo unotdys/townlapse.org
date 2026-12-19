@@ -1902,15 +1902,24 @@
  {
   "name": "The Batcave Comics and Toys",
   "address": "100 4th St",
-  "start": 2026,
+  "start": 2017,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (toys). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4373021,
-  "lng": -122.7204679
+  "lng": -122.7204679,
+  "links": [
+   {
+    "url": "https://bohemian.com/retro-rapture-1/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://karkoshomes.com/blog/on-fourth-street-railroad-squares-next-chapter-is-already-in-the-basement",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Aroma de Café",
