@@ -1510,6 +1510,20 @@
      "https://www.usbanklocations.com/the-first-national-bank-of-mcgregor-downtown-waco-branch.html"
     ]
    }
+  },
+  {
+   "target": "Cafe Cappuccino",
+   "target_address": "100 North 6th St",
+   "fields": {
+    "note": "Downtown branch of a local cafe whose original location is on Bosque Boulevard. It opened on Sixth Street near Austin Avenue around 2008 and is still open.",
+    "start": 2008,
+    "approx": true,
+    "links": [
+     "https://cafecappuccino.com/",
+     "https://wacoan5.rssing.com/chan-7506576/all_p1.html",
+     "https://wacotrib.com/entertainment/accesswaco/food_restaurants/nibbles-recent-waco-eatery-profiles/article_ee01da74-dcb6-59c8-afe5-f83a29148cfd.html"
+    ]
+   }
   }
  ]
 }

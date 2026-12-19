@@ -1664,15 +1664,28 @@
  {
   "name": "Cafe Cappuccino",
   "address": "100 North 6th St",
-  "start": 2026,
+  "start": 2008,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Downtown branch of a local cafe whose original location is on Bosque Boulevard. It opened on Sixth Street near Austin Avenue around 2008 and is still open.",
   "lat": 31.5562172,
-  "lng": -97.1333356
+  "lng": -97.1333356,
+  "links": [
+   {
+    "url": "https://cafecappuccino.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://wacoan5.rssing.com/chan-7506576/all_p1.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://wacotrib.com/entertainment/accesswaco/food_restaurants/nibbles-recent-waco-eatery-profiles/article_ee01da74-dcb6-59c8-afe5-f83a29148cfd.html",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Spice Village",
