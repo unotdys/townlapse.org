@@ -1073,15 +1073,28 @@
  {
   "name": "Quickly",
   "address": "8 East Washington St",
-  "start": 2026,
+  "start": 2018,
   "end": null,
   "category": "food",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Bubble tea and snack cafe that held its grand opening in late August 2018. Still open today.",
   "lat": 38.2355307,
-  "lng": -122.6394598
+  "lng": -122.6394598,
+  "links": [
+   {
+    "url": "http://quicklyusa.com/petaluma.html",
+    "kind": "Article"
+   },
+   {
+    "url": "http://www.quicklyusa.com/petaluma.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://placewing.com/quickly-94952/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Food Mart",

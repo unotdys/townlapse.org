@@ -409,6 +409,21 @@
      "https://www.sonomacounty.com/profiles/once-upon-a-slush"
     ]
    }
+  },
+  {
+   "target": "Quickly",
+   "target_address": "8 East Washington St",
+   "fields": {
+    "note": "Bubble tea and snack cafe that held its grand opening in late August 2018. Still open today.",
+    "start": 2018,
+    "approx": false,
+    "links": [
+     "http://quicklyusa.com/petaluma.html",
+     "http://www.quicklyusa.com/petaluma.html",
+     "https://m.facebook.com/quicklysantarosa/photos/quickly-petaluma-grand-opening-monday-27th-at-1130-am-grand-opening-special099-b/2208950716052922/",
+     "https://placewing.com/quickly-94952/"
+    ]
+   }
   }
  ]
 }
