@@ -44,6 +44,28 @@
   ]
  },
  {
+  "name": "Best Collateral",
+  "address": "509 4th St",
+  "start": 2017,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "Best Collateral announced the grand opening of its Santa Rosa store on June 9, 2017. ThreeBestRated lists Best Collateral at 509 4th Street, Santa Rosa, since 2017.",
+  "lat": 38.4401458,
+  "lng": -122.7154146,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://threebestrated.com/pawn-shops-in-santa-rosa-ca",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.prweb.com/releases/best_collateral_pawn_shop_expands_to_santa_rosa_san_jose/prweb14413964.htm",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
@@ -1477,19 +1499,6 @@
   "note": "Open today (hairdresser). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4400506,
   "lng": -122.7152036
- },
- {
-  "name": "Best Collateral",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (pawnbroker). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4399851,
-  "lng": -122.7153636
  },
  {
   "name": "Belly Left Coast Kitchen & Taproom",
