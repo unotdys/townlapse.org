@@ -395,6 +395,20 @@
      "https://www.sonomamag.com/petalumas-wild-goat-bistro-is-a-hidden-treasure/"
     ]
    }
+  },
+  {
+   "target": "Wicked Slush Petaluma",
+   "target_address": "122 American Alley",
+   "fields": {
+    "note": "Slush and soft-serve shop that opened in 2019 as a Wicked Slush franchise at 122B American Alley. About three years later the owners left the franchise and renamed it Once Upon a Slush.",
+    "start": 2019,
+    "end": 2022,
+    "approx": true,
+    "links": [
+     "https://patch.com/california/petaluma/farewell-petaluma-sweet-shop-know-whimsical-brainfreezers",
+     "https://www.sonomacounty.com/profiles/once-upon-a-slush"
+    ]
+   }
   }
  ]
 }

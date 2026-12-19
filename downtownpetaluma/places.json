@@ -1051,15 +1051,24 @@
  {
   "name": "Wicked Slush Petaluma",
   "address": "122 American Alley",
-  "start": 2026,
-  "end": null,
+  "start": 2019,
+  "end": 2022,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (ice cream). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Slush and soft-serve shop that opened in 2019 as a Wicked Slush franchise at 122B American Alley. About three years later the owners left the franchise and renamed it Once Upon a Slush.",
   "lat": 38.2344879,
-  "lng": -122.6410736
+  "lng": -122.6410736,
+  "links": [
+   {
+    "url": "https://patch.com/california/petaluma/farewell-petaluma-sweet-shop-know-whimsical-brainfreezers",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomacounty.com/profiles/once-upon-a-slush",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Quickly",
