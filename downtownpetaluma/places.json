@@ -1660,16 +1660,29 @@
  },
  {
   "name": "The Find",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "322 Western Ave",
+  "start": 2011,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (antiques). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.2331062,
-  "lng": -122.6436192
+  "note": "Multi-vendor antiques, vintage and consignment shop that opened around April 2011 in a former thrift store space. It was voted Best Antique Store in the Petaluma People's Choice Awards in 2017–2019.",
+  "lat": 38.2331522,
+  "lng": -122.6433048,
+  "links": [
+   {
+    "url": "https://www.visitpetaluma.com/wp-content/uploads/Consignment-and-Thrift-Stores.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://baselocal.com/ca/petaluma/best/antiques-thrift-and-vintage/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://patch.com/california/petaluma/found-it-at-the-find",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "HomeGoods",

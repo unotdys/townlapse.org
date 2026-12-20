@@ -741,6 +741,21 @@
      "https://bohemian.com/vinyl-destinations-record-stores-keep-spinning-in-the-north-bay/"
     ]
    }
+  },
+  {
+   "target": "The Find",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "322 Western Ave",
+    "note": "Multi-vendor antiques, vintage and consignment shop that opened around April 2011 in a former thrift store space. It was voted Best Antique Store in the Petaluma People's Choice Awards in 2017\u20132019.",
+    "start": 2011,
+    "approx": true,
+    "links": [
+     "https://baselocal.com/ca/petaluma/best/antiques-thrift-and-vintage/",
+     "https://patch.com/california/petaluma/found-it-at-the-find",
+     "https://www.visitpetaluma.com/wp-content/uploads/Consignment-and-Thrift-Stores.pdf"
+    ]
+   }
   }
  ]
 }
