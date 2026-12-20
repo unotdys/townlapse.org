@@ -2082,6 +2082,28 @@
   ]
  },
  {
+  "name": "Petaluma Yacht Club",
+  "address": "10 C Street",
+  "start": 1948,
+  "end": null,
+  "category": "community",
+  "approx": true,
+  "note": "Boating club formed around 1948, when waterfront land behind the Van Bebber steel property was donated for its clubhouse, boat ramp and dock. Its riverside clubhouse at 10 C Street is still open on Friday and Saturday evenings.",
+  "lat": 38.2344444,
+  "lng": -122.6376223,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://petalumayachtclub.com/?page_id=73",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.vanbebbersteel.com/argus-courier-write-up",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

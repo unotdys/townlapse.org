@@ -1092,6 +1092,19 @@
     "https://bohemian.com/heart-work-1/",
     "https://www.sonomamag.com/sonoma-county-restaurants-locals-like-to-keep-secret/"
    ]
+  },
+  {
+   "name": "Petaluma Yacht Club",
+   "address": "10 C Street",
+   "note": "Boating club formed around 1948, when waterfront land behind the Van Bebber steel property was donated for its clubhouse, boat ramp and dock. Its riverside clubhouse at 10 C Street is still open on Friday and Saturday evenings.",
+   "start": 1948,
+   "end": null,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "https://petalumayachtclub.com/?page_id=73",
+    "https://www.vanbebbersteel.com/argus-courier-write-up"
+   ]
   }
  ],
  "corrections": [
