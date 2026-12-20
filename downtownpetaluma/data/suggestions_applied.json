@@ -1210,6 +1210,22 @@
     "https://www.hotelpetaluma.com/history",
     "https://www.sonomamag.com/hotel-petaluma/"
    ]
+  },
+  {
+   "name": "Petaluma People Services Center (Adult Day Program)",
+   "address": "25 Howard Street",
+   "note": "Site of the Petaluma People Services Center's licensed adult day respite program for older adults, now branded Aging Well Together, which also serves senior caf\u00e9 lunches. It is still in use, but the year the program opened here hasn't been confirmed.",
+   "start": null,
+   "end": null,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "https://cityofpetaluma.org/senior-services-resource-list",
+    "https://edge.sitecorecloud.io/partnership666d-partnershipd87c-devab51-685a/media/Project/partnership-sites/partnershiphp/files/PDF/Sonoma_Senior.pdf",
+    "https://lizard-arugula-x5t5.squarespace.com/aging-well-together/adult-day-respite",
+    "https://petalumadocs.cityofpetaluma.net/WebLink/CookieCheck.aspx?redirect=%2FWebLink%2FDocView.aspx%3Fid%3D9700%26dbid%3D0%26repo%3DPetaluma",
+    "https://www.1degree.org/opp/get-adult-day-care-services-for-petaluma-people-services-center?s=related"
+   ]
   }
  ],
  "corrections": [

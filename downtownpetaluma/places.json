@@ -2310,6 +2310,41 @@
   ]
  },
  {
+  "name": "Petaluma People Services Center (Adult Day Program)",
+  "address": "25 Howard Street",
+  "start": 2026,
+  "end": null,
+  "category": "community",
+  "approx": true,
+  "note": "Site of the Petaluma People Services Center's licensed adult day respite program for older adults, now branded Aging Well Together, which also serves senior café lunches. It is still in use, but the year the program opened here hasn't been confirmed.",
+  "lat": 38.2322881,
+  "lng": -122.6432427,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://edge.sitecorecloud.io/partnership666d-partnershipd87c-devab51-685a/media/Project/partnership-sites/partnershiphp/files/PDF/Sonoma_Senior.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://cityofpetaluma.org/senior-services-resource-list",
+    "kind": "Article"
+   },
+   {
+    "url": "https://lizard-arugula-x5t5.squarespace.com/aging-well-together/adult-day-respite",
+    "kind": "Article"
+   },
+   {
+    "url": "https://petalumadocs.cityofpetaluma.net/WebLink/CookieCheck.aspx?redirect=%2FWebLink%2FDocView.aspx%3Fid%3D9700%26dbid%3D0%26repo%3DPetaluma",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.1degree.org/opp/get-adult-day-care-services-for-petaluma-people-services-center?s=related",
+    "kind": "Article"
+   }
+  ],
+  "start_unknown": true
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
