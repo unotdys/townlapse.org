@@ -1676,6 +1676,32 @@
   ]
  },
  {
+  "name": "Kirk House Preschool",
+  "address": "1148 Johnson St",
+  "start": 1955,
+  "end": null,
+  "category": "community",
+  "approx": true,
+  "note": "Play-based preschool for children aged 2 to 5 run by Menlo Church, which marked its 70th anniversary in 2025 (some listings give 1953 as its start). It is still open on Johnson Street.",
+  "lat": 37.4491697,
+  "lng": -122.1878442,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://childcarecenter.us/california/94026_childcare",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.almanacnews.com/?p=509864",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kirkhousepreschool.org/about-us",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,

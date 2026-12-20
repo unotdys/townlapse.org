@@ -911,6 +911,20 @@
     "https://www.paloaltoonline.com/morgue/2001/2001_10_05.minis002.html",
     "https://www.paloaltoonline.com/morgue/restaurants/1995_May_12.EATOUT12.html"
    ]
+  },
+  {
+   "name": "Kirk House Preschool",
+   "address": "1148 Johnson St",
+   "note": "Play-based preschool for children aged 2 to 5 run by Menlo Church, which marked its 70th anniversary in 2025 (some listings give 1953 as its start). It is still open on Johnson Street.",
+   "start": 1955,
+   "end": null,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "https://childcarecenter.us/california/94026_childcare",
+    "https://www.almanacnews.com/?p=509864",
+    "https://www.kirkhousepreschool.org/about-us"
+   ]
   }
  ],
  "corrections": [
