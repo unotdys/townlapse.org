@@ -445,6 +445,19 @@
     "https://www.sonomacounty.com/lodging/courtyard-petaluma-sonoma-county",
     "https://www.zola.com/wedding/pvt/katandnick2021/travel"
    ]
+  },
+  {
+   "name": "Stellina Pronto",
+   "address": "23 Kentucky Street",
+   "note": "Italian bakery and cafe that opened in the summer of 2021 in the former Bovine Bakery space, run by the chef-owners of Osteria Stellina. Its website still listed this address in 2026.",
+   "start": 2021,
+   "end": null,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "http://www.stellinapronto.com/",
+    "https://www.sonomamag.com/osteria-stellina-chef-opens-italian-bakery-and-cafe-in-petaluma/"
+   ]
   }
  ],
  "corrections": [

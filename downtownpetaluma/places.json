@@ -856,6 +856,28 @@
   ]
  },
  {
+  "name": "Stellina Pronto",
+  "address": "23 Kentucky Street",
+  "start": 2021,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Italian bakery and cafe that opened in the summer of 2021 in the former Bovine Bakery space, run by the chef-owners of Osteria Stellina. Its website still listed this address in 2026.",
+  "lat": 38.2330843,
+  "lng": -122.6408458,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://www.stellinapronto.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/osteria-stellina-chef-opens-italian-bakery-and-cafe-in-petaluma/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
