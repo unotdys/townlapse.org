@@ -2024,6 +2024,19 @@
      "https://www.hmdb.org/m.asp?m=316178"
     ]
    }
+  },
+  {
+   "target": "McDonald's",
+   "target_address": "906 South 6th St",
+   "fields": {
+    "note": "Fast-food restaurant that opened in 1972, soon after Waco's first McDonald's on Valley Mills Drive. The original building was torn down and rebuilt in 2007, and the restaurant is still open.",
+    "start": 1972,
+    "approx": false,
+    "links": [
+     "https://www.carbon-izer.com/aerostar/waco/baylorfast.html",
+     "https://www.doordash.com/en/store/mcdonalds-waco-657393/"
+    ]
+   }
   }
  ]
 }
