@@ -2021,7 +2021,7 @@
   "category": "food",
   "approx": false,
   "source": "osm",
-  "note": "Coffee shop and bar that opened its 508 Austin Avenue storefront in late November 2013, after about a year inside Croft Art Gallery down the street. Still open today.",
+  "note": "Coffee shop and bar that opened its 508 Austin Avenue storefront in late November 2013, after about a year inside Croft Art Gallery down the street. It ended bar service at the end of January 2026 but is still open as a coffee shop.",
   "lat": 31.5563573,
   "lng": -97.1320438,
   "links": [
@@ -2031,6 +2031,18 @@
    },
    {
     "url": "https://baylorlariat.com/2013/12/03/dichotomys-downtown-shop-offers-new-brew-for-wacoans/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://baylorfocusmagazine.com/2013/12/04/beans-to-brew-on-austin-avenue/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kxxv.com/news/local-news/in-your-neighborhood/wacos-dichotomy-coffee-and-spirits-closing-bar-operations-after-12-years",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.thewacobuzz.com/p/must-visit-coffee-shops-in-waco",
     "kind": "Article"
    }
   ]
