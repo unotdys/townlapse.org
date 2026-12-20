@@ -1118,6 +1118,21 @@
     "https://petalumaartscenter.org/about",
     "https://www.petalumaartscenter.org/about/mission-and-history"
    ]
+  },
+  {
+   "name": "Casa Grande Motel",
+   "address": "307 Petaluma Boulevard South",
+   "note": "Streamline Moderne motor court on old U.S. 101, opened in 1948 and photographed around 1954. The city acquired the property and demolished it around 2005, and its sign was saved by collectors.",
+   "start": 1948,
+   "end": 2005,
+   "category": "hotel",
+   "approx": true,
+   "links": [
+    "https://calisphere.org/item/961173e365ba3d16655231fcd68d4460",
+    "https://cityofpetaluma.org/community-update-for-february-6-2026",
+    "https://digital.sonomalibrary.org/documents/detail/55881",
+    "https://www.roadsidepeek.com/roadusa/southwest/california/nocal/nocalmotel/nocalmiscmotel/index2.htm"
+   ]
   }
  ],
  "corrections": [
