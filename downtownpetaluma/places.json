@@ -1687,15 +1687,36 @@
  {
   "name": "HomeGoods",
   "address": "401 Kenilworth Dr",
-  "start": 2026,
+  "start": 2013,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (houseware). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Home furnishings store in the East Washington Place shopping center, which signed it as a tenant in 2012 along with T.J. Maxx. It likely opened around 2013, when the center opened, and is still open.",
   "lat": 38.245564,
-  "lng": -122.6273125
+  "lng": -122.6273125,
+  "links": [
+   {
+    "url": "https://chainstoreage.com/news/new-normal-1",
+    "kind": "Article"
+   },
+   {
+    "url": "https://maps.apple.com/place?place-id=I935153334839BC37&address=401+Kenilworth+Dr%2C+Petaluma%2C+CA++94952%2C+United+States&coordinate=38.243973%2C-122.624882&name=HomeGoods&_provider=9902",
+    "kind": "Article"
+   },
+   {
+    "url": "https://rebusinessonline.com/east-washington-place-secures-new-tenants/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.pressdemocrat.com/north-bay-business-journal/article/industry-news/top-real-estate-projects-2013-east-washington-place-fills-retail-gap/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.mapquest.com/us/california/homegoods-289626164",
+    "kind": "Listing"
+   }
+  ]
  },
  {
   "name": "Pinky's Pizza Parlor",

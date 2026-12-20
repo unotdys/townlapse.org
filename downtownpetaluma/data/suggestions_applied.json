@@ -756,6 +756,22 @@
      "https://www.visitpetaluma.com/wp-content/uploads/Consignment-and-Thrift-Stores.pdf"
     ]
    }
+  },
+  {
+   "target": "HomeGoods",
+   "target_address": "401 Kenilworth Dr",
+   "fields": {
+    "note": "Home furnishings store in the East Washington Place shopping center, which signed it as a tenant in 2012 along with T.J. Maxx. It likely opened around 2013, when the center opened, and is still open.",
+    "start": 2013,
+    "approx": true,
+    "links": [
+     "https://chainstoreage.com/news/new-normal-1",
+     "https://maps.apple.com/place?place-id=I935153334839BC37&address=401+Kenilworth+Dr%2C+Petaluma%2C+CA++94952%2C+United+States&coordinate=38.243973%2C-122.624882&name=HomeGoods&_provider=9902",
+     "https://rebusinessonline.com/east-washington-place-secures-new-tenants/",
+     "https://www.mapquest.com/us/california/homegoods-289626164",
+     "https://www.pressdemocrat.com/north-bay-business-journal/article/industry-news/top-real-estate-projects-2013-east-washington-place-fills-retail-gap/"
+    ]
+   }
   }
  ]
 }
