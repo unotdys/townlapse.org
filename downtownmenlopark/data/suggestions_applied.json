@@ -884,6 +884,20 @@
     "https://patch.com/california/menlopark-atherton/peets-coffee-closing-menlo-park-shop-2-others-peninsula",
     "https://www.paloaltoonline.com/blogs/2019/11/18/peets-cafes-in-palo-alto-menlo-park-los-altos-to-close-nov-24/"
    ]
+  },
+  {
+   "name": "Lisa's Tea Treasures",
+   "address": "1145 Merrill Street",
+   "note": "Victorian-themed tea room across from the Menlo Park train station, opened around December 1994 as part of a franchise founded in San Jose. It was still serving high teas in 2013 (then listed at 1175 Merrill) and had closed by October 2014.",
+   "start": 1994,
+   "end": 2014,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.paloaltoonline.com/blogs/2014/10/21/sneak-peek-bradleys-fine-diner-in-menlo-park/",
+    "https://www.paloaltoonline.com/morgue/restaurants/1995_Feb_3.EATOUT03.html",
+    "https://www.paloaltoonline.com/uncategorized/2013/01/11/shop-talk-124/"
+   ]
   }
  ],
  "corrections": [

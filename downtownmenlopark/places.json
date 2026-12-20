@@ -1624,6 +1624,32 @@
   ]
  },
  {
+  "name": "Lisa's Tea Treasures",
+  "address": "1145 Merrill Street",
+  "start": 1994,
+  "end": 2014,
+  "category": "food",
+  "approx": true,
+  "note": "Victorian-themed tea room across from the Menlo Park train station, opened around December 1994 as part of a franchise founded in San Jose. It was still serving high teas in 2013 (then listed at 1175 Merrill) and had closed by October 2014.",
+  "lat": 37.4546339,
+  "lng": -122.1830149,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/morgue/restaurants/1995_Feb_3.EATOUT03.html",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/blogs/2014/10/21/sneak-peek-bradleys-fine-diner-in-menlo-park/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/uncategorized/2013/01/11/shop-talk-124/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
