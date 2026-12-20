@@ -213,6 +213,36 @@
   ]
  },
  {
+  "name": "Hampton Inn Petaluma",
+  "address": "450 Jefferson St",
+  "start": 2018,
+  "end": null,
+  "category": "hotel",
+  "approx": false,
+  "note": "Hotel with about 75 rooms in the restored brick Carlson-Currier Silk Mill, built in 1892. It opened in late June 2018 and is still open.",
+  "lat": 38.2361484,
+  "lng": -122.6309176,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.franchising.com/amp/news/20180711_midscale_segment_leader_hampton_by_hilton_opens_15.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hilton.com/en/hotels/oakpchx-hampton-petaluma/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.petaluma360.com/news/8520166-181/new-hotel-opens-in-petalumas?ref=TSM",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.pressdemocrat.com/news/8334692-181/hampton-inn-petaluma-set-to?ref=TSM",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
@@ -2589,19 +2619,6 @@
     "kind": "Article"
    }
   ]
- },
- {
-  "name": "Hampton Inn Petaluma",
-  "address": "450 Jefferson St",
-  "start": 2026,
-  "end": null,
-  "category": "hotel",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (hotel). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.2361444,
-  "lng": -122.6308278
  },
  {
   "name": "Wendy's",

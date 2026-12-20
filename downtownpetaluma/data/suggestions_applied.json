@@ -112,6 +112,21 @@
     "https://oac.cdlib.org/findaid/ark:/13030/c80g3s57/entire_text/",
     "https://www.comstocksmag.com/article/have-cheese-will-travel"
    ]
+  },
+  {
+   "name": "Hampton Inn Petaluma",
+   "address": "450 Jefferson St",
+   "note": "Hotel with about 75 rooms in the restored brick Carlson-Currier Silk Mill, built in 1892. It opened in late June 2018 and is still open.",
+   "start": 2018,
+   "end": null,
+   "category": "hotel",
+   "approx": false,
+   "links": [
+    "https://www.franchising.com/amp/news/20180711_midscale_segment_leader_hampton_by_hilton_opens_15.html",
+    "https://www.hilton.com/en/hotels/oakpchx-hampton-petaluma/",
+    "https://www.petaluma360.com/news/8520166-181/new-hotel-opens-in-petalumas?ref=TSM",
+    "https://www.pressdemocrat.com/news/8334692-181/hampton-inn-petaluma-set-to?ref=TSM"
+   ]
   }
  ],
  "corrections": [
