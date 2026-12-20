@@ -2445,6 +2445,36 @@
   ]
  },
  {
+  "name": "Planned Parenthood Waco Health Center",
+  "address": "1121 Ross Avenue",
+  "start": 1963,
+  "end": 2017,
+  "category": "services",
+  "approx": true,
+  "note": "Planned Parenthood's Waco health center ran on Ross Avenue for more than 50 years. It was the city's only abortion provider after 2011, and the new Audre Rapoport center on Highway 6 replaced it around 2017.",
+  "lat": 31.5463903,
+  "lng": -97.1310629,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://abortiondocs.org/wp-content/uploads/2017/01/PP-Waco-License-Details-2017.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://abortiondocs.org/wp-content/uploads/2017/11/Audre-Rapoport-Planned-Parenthood-Waco-TX-2017-11-16-Planned-Parenthood-announces-expansion-to-new-Highway-6-Waco-Tribune-Herald.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://baylorlariat.com/2014/10/08/abortion-in-waco-no-longer-an-option/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://plannedparenthood.org/planned-parenthood-greater-texas/get-involved/waco-healthcare",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
