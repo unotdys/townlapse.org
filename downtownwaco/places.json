@@ -2181,6 +2181,36 @@
   ]
  },
  {
+  "name": "Reed's Flowers",
+  "address": "1029 Austin Avenue",
+  "start": 1930,
+  "end": null,
+  "category": "retail",
+  "approx": false,
+  "note": "Family florist founded by Albert and Blanche Reed, opened at 1025 Austin Avenue in 1930. It moved a few doors down to 1029 Austin Avenue in the late 1950s and is still run there by the Reed family.",
+  "lat": 31.5526452,
+  "lng": -97.1366523,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://wacohistory.org/items/show/61",
+    "kind": "History"
+   },
+   {
+    "url": "https://baylorlariat.com/2016/05/04/blooming-for-decades",
+    "kind": "Article"
+   },
+   {
+    "url": "https://kxxv.com/open/local-florist-manages-to-blossom-into-90th-year-despite-pandemic",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.wacoan.com/the-grackle/tried-and-true-waco/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
