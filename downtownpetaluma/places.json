@@ -2853,6 +2853,28 @@
   ]
  },
  {
+  "name": "Central Animal Hospital",
+  "address": "203 D Street",
+  "start": 1950,
+  "end": null,
+  "category": "services",
+  "approx": true,
+  "note": "Veterinary hospital at Second and D Streets, in a building designed in 1949 that has cared for pets since about 1950. It is still open today.",
+  "lat": 38.2328721,
+  "lng": -122.6363801,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://centralanimalhosp.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.petzooie.com/vets/petaluma/california/central-animal-hospital/203-d-st",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

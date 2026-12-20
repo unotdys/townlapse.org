@@ -1486,6 +1486,19 @@
     "https://www.hotel-online.com/index.php/news/hotel-in-petaluma-silk-mill-building-set-to-open-in-september",
     "https://www.northbaybiz.com/2018/09/05/the-old-silk-mill/"
    ]
+  },
+  {
+   "name": "Central Animal Hospital",
+   "address": "203 D Street",
+   "note": "Veterinary hospital at Second and D Streets, in a building designed in 1949 that has cared for pets since about 1950. It is still open today.",
+   "start": 1950,
+   "end": null,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://centralanimalhosp.com/",
+    "https://www.petzooie.com/vets/petaluma/california/central-animal-hospital/203-d-st"
+   ]
   }
  ],
  "corrections": [
