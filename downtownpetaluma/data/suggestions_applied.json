@@ -587,6 +587,23 @@
     "https://www.porches.app/petaluma/posts/last-word-at-mario-john-s-5mi4",
     "https://www.sonomacounty.com/profiles/mario-johns-tavern"
    ]
+  },
+  {
+   "name": "Hospice of Petaluma",
+   "address": "416 Payran Street",
+   "note": "Nonprofit hospice on Payran Street, listed in state records by 2005, which offered end-of-life care and held grief support groups at its Hospice House. It later operated under St. Joseph Health and Providence names and is still listed as a hospice provider at this address.",
+   "start": 2005,
+   "end": null,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "https://allianceforcareathome.org/nahc_provider/providence-at-home-with-compassus-3/",
+    "https://hcai.ca.gov/facility/hospice-of-petaluma/",
+    "https://healthy.kaiserpermanente.org/northern-california/facilities/providence-hospice-sonoma-county-461077",
+    "https://lfis.hcai.ca.gov/Utilization/Report/18249",
+    "https://online.flipbuilder.com/opcf/hyxu/files/basic-html/page58.html",
+    "https://www.providence.org/locations/norcal/hospice-of-petaluma?ls=location"
+   ]
   }
  ],
  "corrections": [

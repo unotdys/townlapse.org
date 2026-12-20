@@ -1125,6 +1125,44 @@
   ]
  },
  {
+  "name": "Hospice of Petaluma",
+  "address": "416 Payran Street",
+  "start": 2005,
+  "end": null,
+  "category": "community",
+  "approx": true,
+  "note": "Nonprofit hospice on Payran Street, listed in state records by 2005, which offered end-of-life care and held grief support groups at its Hospice House. It later operated under St. Joseph Health and Providence names and is still listed as a hospice provider at this address.",
+  "lat": 38.2383404,
+  "lng": -122.6268188,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://hcai.ca.gov/facility/hospice-of-petaluma/",
+    "kind": "History"
+   },
+   {
+    "url": "https://lfis.hcai.ca.gov/Utilization/Report/18249",
+    "kind": "History"
+   },
+   {
+    "url": "https://allianceforcareathome.org/nahc_provider/providence-at-home-with-compassus-3/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://healthy.kaiserpermanente.org/northern-california/facilities/providence-hospice-sonoma-county-461077",
+    "kind": "Article"
+   },
+   {
+    "url": "https://online.flipbuilder.com/opcf/hyxu/files/basic-html/page58.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.providence.org/locations/norcal/hospice-of-petaluma?ls=location",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
