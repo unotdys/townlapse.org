@@ -1274,15 +1274,24 @@
  {
   "name": "Cravin's Candy Emporium",
   "address": "151 Petaluma Blvd South",
-  "start": 2026,
+  "start": 2021,
   "end": null,
-  "category": "food",
+  "category": "retail",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (confectionery). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Candy store that opened in downtown Petaluma in July 2021, at 151 Petaluma Blvd South. Still open today.",
   "lat": 38.2329851,
-  "lng": -122.6374613
+  "lng": -122.6374613,
+  "links": [
+   {
+    "url": "https://www.sonomamag.com/a-sweet-trip-down-memory-lane-at-new-petaluma-candy-store/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/things-to-do-in-petaluma-ca/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Wicked Slush Petaluma",

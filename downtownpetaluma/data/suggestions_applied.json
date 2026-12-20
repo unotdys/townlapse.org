@@ -1228,6 +1228,20 @@
      "https://www.wholefoodsmarket.com/stores/petaluma"
     ]
    }
+  },
+  {
+   "target": "Cravin's Candy Emporium",
+   "target_address": "151 Petaluma Blvd South",
+   "fields": {
+    "note": "Candy store that opened in downtown Petaluma in July 2021, at 151 Petaluma Blvd South. Still open today.",
+    "start": 2021,
+    "category": "retail",
+    "approx": false,
+    "links": [
+     "https://www.sonomamag.com/a-sweet-trip-down-memory-lane-at-new-petaluma-candy-store/",
+     "https://www.sonomamag.com/things-to-do-in-petaluma-ca/"
+    ]
+   }
   }
  ]
 }
