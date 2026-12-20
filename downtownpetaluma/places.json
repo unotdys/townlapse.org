@@ -2748,15 +2748,24 @@
  {
   "name": "Taco Bell",
   "address": "406 East Washington St",
-  "start": 2026,
+  "start": 2012,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (fast food). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Fast-food restaurant with a drive-thru, still open. It was operating by 2012, when city planning records mentioned its existing use permit, and probably opened earlier.",
   "lat": 38.2381017,
-  "lng": -122.6355416
+  "lng": -122.6355416,
+  "links": [
+   {
+    "url": "https://locations.tacobell.com/ca/petaluma/406-east-washington-street/drive-thru.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://petaluma.granicus.com/player/clip/1358?view_id=5&meta_id=252991&redirect=true",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Wishbone",
