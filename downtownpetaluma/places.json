@@ -1988,6 +1988,40 @@
   ]
  },
  {
+  "name": "McNear Park",
+  "address": "1008 G Street",
+  "start": 1926,
+  "end": null,
+  "category": "landmark",
+  "approx": true,
+  "note": "City park on land given by grain merchant George P. McNear in the late 1920s; sources date the gift to 1926 or 1929. Golden Gate Park's John McLaren helped plan it, and it is still a city park with sports fields and picnic areas.",
+  "lat": 38.2242044,
+  "lng": -122.6371284,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://goodoldsandlotdays.com/medley/memories-of-the-game/30-petaluma-history",
+    "kind": "History"
+   },
+   {
+    "url": "https://petalumahistorian.com/tag/hill-plaza/",
+    "kind": "History"
+   },
+   {
+    "url": "https://cityofpetaluma.org/mcnear-park",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.petaluma360.com/article/entertainment/a-walk-around-petalumas-wickersham-and-mcnear-parks/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonoma.com/businesses/?category=Things%20To%20Do&tags=parks-and-nature",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

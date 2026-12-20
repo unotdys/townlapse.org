@@ -1046,6 +1046,22 @@
     "https://www.sonomacounty.com/food-drink/restaurants/volpis-ristorante-bar/",
     "https://www.sonomamag.com/petalumas-historic-volpis-gets-its-moment-on-check-please-bay-area/"
    ]
+  },
+  {
+   "name": "McNear Park",
+   "address": "1008 G Street",
+   "note": "City park on land given by grain merchant George P. McNear in the late 1920s; sources date the gift to 1926 or 1929. Golden Gate Park's John McLaren helped plan it, and it is still a city park with sports fields and picnic areas.",
+   "start": 1926,
+   "end": null,
+   "category": "landmark",
+   "approx": true,
+   "links": [
+    "https://cityofpetaluma.org/mcnear-park",
+    "https://goodoldsandlotdays.com/medley/memories-of-the-game/30-petaluma-history",
+    "https://petalumahistorian.com/tag/hill-plaza/",
+    "https://www.petaluma360.com/article/entertainment/a-walk-around-petalumas-wickersham-and-mcnear-parks/",
+    "https://www.sonoma.com/businesses/?category=Things%20To%20Do&tags=parks-and-nature"
+   ]
   }
  ],
  "corrections": [
