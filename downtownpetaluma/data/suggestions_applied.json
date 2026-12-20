@@ -892,6 +892,22 @@
      "https://s3.amazonaws.com/NARAprodstorage/lz/electronic-records/rg-079/NPS_CA/85000140.pdf"
     ]
    }
+  },
+  {
+   "target": "Bank of America",
+   "target_address": "200 Kentucky St",
+   "fields": {
+    "note": "Bank of America built this branch around 1969 to replace its two older offices at Main and Washington streets. The branch closed in August 2024, and Exchange Bank moved into the building in December 2025.",
+    "start": 1969,
+    "end": 2024,
+    "approx": true,
+    "links": [
+     "https://digital.sonomalibrary.org/Documents/Detail/bank-of-americas-petaluma-california-branch-at-the-corner-of-washington-and-main-streets-with-crane-at-the-new-bank-construction-site-at-200-kentucky-street-march-1969/74237",
+     "https://petalumahistorian.com/derby-building/",
+     "https://www.exchangebank.com/petalumamoves",
+     "https://www.yahoo.com/news/nearly-two-dozen-bank-america-192451459.html"
+    ]
+   }
   }
  ]
 }
