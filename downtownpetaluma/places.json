@@ -2268,6 +2268,48 @@
   ]
  },
  {
+  "name": "Hotel Petaluma",
+  "address": "106 Washington Street",
+  "start": 1924,
+  "end": null,
+  "category": "hotel",
+  "approx": false,
+  "note": "Hotel at Washington and Kentucky streets, paid for by hundreds of local investors and built in 1923. It opened in April 1924, later spent years as a residential hotel, and after a restoration it is still a hotel, now entered from 205 Kentucky Street.",
+  "lat": 38.2354736,
+  "lng": -122.6422421,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://calisphere.org/item/1ef22117655845dab26a247e2a6a75a1",
+    "kind": "Photo"
+   },
+   {
+    "url": "https://petalumahistorian.com/?p=4677",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.hotelpetaluma.com/history",
+    "kind": "History"
+   },
+   {
+    "url": "https://noehill.com/sonoma/nat1995000354.aspx",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.cvent.com/venues/en-US/petaluma/hotel/hotel-petaluma/venue-6d89f867-76f7-4cb3-a6f8-6d1299e0f75c?p=52",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hilton.com/en/hotels/stsbbup-hotel-petaluma",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/hotel-petaluma/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

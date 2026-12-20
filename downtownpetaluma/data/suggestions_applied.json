@@ -1192,6 +1192,24 @@
     "https://www.sonomacounty.com/arts-culture/petaluma-historical-library-museum/",
     "https://www.visitpetaluma.com/wp-content/uploads/2019/04/2019_Petaluma_Historical_Sites2pgs.pdf"
    ]
+  },
+  {
+   "name": "Hotel Petaluma",
+   "address": "106 Washington Street",
+   "note": "Hotel at Washington and Kentucky streets, paid for by hundreds of local investors and built in 1923. It opened in April 1924, later spent years as a residential hotel, and after a restoration it is still a hotel, now entered from 205 Kentucky Street.",
+   "start": 1924,
+   "end": null,
+   "category": "hotel",
+   "approx": false,
+   "links": [
+    "https://calisphere.org/item/1ef22117655845dab26a247e2a6a75a1",
+    "https://noehill.com/sonoma/nat1995000354.aspx",
+    "https://petalumahistorian.com/?p=4677",
+    "https://www.cvent.com/venues/en-US/petaluma/hotel/hotel-petaluma/venue-6d89f867-76f7-4cb3-a6f8-6d1299e0f75c?p=52",
+    "https://www.hilton.com/en/hotels/stsbbup-hotel-petaluma",
+    "https://www.hotelpetaluma.com/history",
+    "https://www.sonomamag.com/hotel-petaluma/"
+   ]
   }
  ],
  "corrections": [
