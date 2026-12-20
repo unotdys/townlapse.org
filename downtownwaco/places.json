@@ -1613,6 +1613,32 @@
   ]
  },
  {
+  "name": "SpringHill Suites by Marriott Waco",
+  "address": "115 South Jack Kultgen Expressway",
+  "start": 2020,
+  "end": null,
+  "category": "hotel",
+  "approx": true,
+  "note": "Seven-story, 123-room all-suite Marriott hotel built beside Interstate 35 on the edge of downtown, planned from 2016 and open by about 2020. It is still open.",
+  "lat": 31.5540809,
+  "lng": -97.1224306,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.tdlr.texas.gov/TABS/Search/Print/EABPRJB7800265",
+    "kind": "History"
+   },
+   {
+    "url": "https://au.trip.com/hotels/waco-hotel-detail-2879730/springhill-suites-waco",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.cvent.com/venues/en-US/waco/hotel/springhill-suites-by-marriott-waco/venue-52843b91-a5c4-46c6-b474-ca950dffdc80",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
