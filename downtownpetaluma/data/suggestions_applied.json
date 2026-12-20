@@ -524,6 +524,20 @@
      "https://www.rareseeds.com/pages/petaluma-seed-bank"
     ]
    }
+  },
+  {
+   "target": "What A Chicken",
+   "target_address": "706 East Washington St",
+   "fields": {
+    "note": "Grilled chicken restaurant mixing Mexican and Southern flavors, open on East Washington Street since early 2018. Sonoma Magazine listed it as a new restaurant in February 2018.",
+    "start": 2018,
+    "approx": false,
+    "links": [
+     "https://coolgri.wixsite.com/website",
+     "https://www.sonomamag.com/bbq-chicken-spot-is-firing-up-petalumans/",
+     "https://www.sonomamag.com/new-or-soon-to-open-sonoma-restaurants-wineries-breweries-hotels/"
+    ]
+   }
   }
  ]
 }

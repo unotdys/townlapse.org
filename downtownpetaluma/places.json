@@ -1446,15 +1446,28 @@
  {
   "name": "What A Chicken",
   "address": "706 East Washington St",
-  "start": 2026,
+  "start": 2018,
   "end": null,
   "category": "food",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Grilled chicken restaurant mixing Mexican and Southern flavors, open on East Washington Street since early 2018. Sonoma Magazine listed it as a new restaurant in February 2018.",
   "lat": 38.2412258,
-  "lng": -122.6329889
+  "lng": -122.6329889,
+  "links": [
+   {
+    "url": "https://coolgri.wixsite.com/website",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/bbq-chicken-spot-is-firing-up-petalumans/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/new-or-soon-to-open-sonoma-restaurants-wineries-breweries-hotels/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Grand Central",
