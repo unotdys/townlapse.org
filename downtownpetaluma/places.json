@@ -2811,6 +2811,48 @@
   ]
  },
  {
+  "name": "Petaluma Silk Mill (Carlson-Currier / Sunset Line & Twine)",
+  "address": "450 Jefferson Street",
+  "start": 1892,
+  "end": 2006,
+  "category": "landmark",
+  "approx": true,
+  "note": "Brick silk mill built by the Carlson-Currier Company in 1892, once among the largest silk mills in the West. Sunset Line & Twine bought it around 1940 and made cord and twine there until production stopped around 2006, and the building later became a hotel.",
+  "lat": 38.2361484,
+  "lng": -122.6309176,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://digital.sonomalibrary.org/Documents/Detail/sunset-line-and-twine-company-manufacturing-plant-in-petaluma-california-1940s/55783",
+    "kind": "History"
+   },
+   {
+    "url": "https://npgallery.nps.gov/AssetDetail/NRIS/86000386",
+    "kind": "History"
+   },
+   {
+    "url": "https://petaluma.granicus.com/MetaViewer.php?view_id=31&clip_id=3782&meta_id=539927",
+    "kind": "Article"
+   },
+   {
+    "url": "https://petalumadocs.cityofpetaluma.net/WebLink/DocView.aspx?id=11844&dbid=0&repo=Petaluma",
+    "kind": "Article"
+   },
+   {
+    "url": "https://watershed-classroom.squarespace.com/blog/2015/8/21/petaluma-silk-mill-sunset-line-twine",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hotel-online.com/index.php/news/hotel-in-petaluma-silk-mill-building-set-to-open-in-september",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.northbaybiz.com/2018/09/05/the-old-silk-mill/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

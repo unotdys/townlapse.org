@@ -1468,6 +1468,24 @@
     "https://edition.pagesuite.com/tribune/article_popover.aspx?guid=2f9d2dc7-fd02-4629-90de-8454405a682c",
     "https://petalumahistorian.com/petalumas-lessons-from-the-1918-pandemic/"
    ]
+  },
+  {
+   "name": "Petaluma Silk Mill (Carlson-Currier / Sunset Line & Twine)",
+   "address": "450 Jefferson Street",
+   "note": "Brick silk mill built by the Carlson-Currier Company in 1892, once among the largest silk mills in the West. Sunset Line & Twine bought it around 1940 and made cord and twine there until production stopped around 2006, and the building later became a hotel.",
+   "start": 1892,
+   "end": 2006,
+   "category": "landmark",
+   "approx": true,
+   "links": [
+    "https://digital.sonomalibrary.org/Documents/Detail/sunset-line-and-twine-company-manufacturing-plant-in-petaluma-california-1940s/55783",
+    "https://npgallery.nps.gov/AssetDetail/NRIS/86000386",
+    "https://petaluma.granicus.com/MetaViewer.php?view_id=31&clip_id=3782&meta_id=539927",
+    "https://petalumadocs.cityofpetaluma.net/WebLink/DocView.aspx?id=11844&dbid=0&repo=Petaluma",
+    "https://watershed-classroom.squarespace.com/blog/2015/8/21/petaluma-silk-mill-sunset-line-twine",
+    "https://www.hotel-online.com/index.php/news/hotel-in-petaluma-silk-mill-building-set-to-open-in-september",
+    "https://www.northbaybiz.com/2018/09/05/the-old-silk-mill/"
+   ]
   }
  ],
  "corrections": [
