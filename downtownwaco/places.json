@@ -2123,6 +2123,28 @@
   ]
  },
  {
+  "name": "Curry Office Supply",
+  "address": "611 Washington Avenue",
+  "start": 1947,
+  "end": 1999,
+  "category": "retail",
+  "approx": true,
+  "note": "Office-supply store founded in 1939 that moved to Washington Avenue downtown in 1947 and lost its roof but kept its thick brick walls in the 1953 tornado. Perry Office Plus bought the business in 1999, and the building at 611 Washington Avenue is still known as the Curry Building.",
+  "lat": 31.5566994,
+  "lng": -97.1339499,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://perryturns100.com/100-second-history-curry-office-supply-versus-the-1953-waco-tornado/",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.commercialcafe.com/commercial-property/us/tx/waco/the-curry-building-downtown-waco-1/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
