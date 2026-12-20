@@ -1562,6 +1562,18 @@
     "https://archive.org/stream/729268825/729268825_djvu.txt",
     "https://en.wikipedia.org/wiki/Old_Petaluma_Opera_House"
    ]
+  },
+  {
+   "name": "Chenault's Shoeshine Stand",
+   "address": "18 Western Avenue",
+   "note": "Henry Chenault had shined shoes downtown since the early 1930s. After World War II he ran his stand outside the Arcade Barbershop at 18 Western Avenue for about two decades, until his death in 1969.",
+   "start": 1948,
+   "end": 1969,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://petalumahistorian.com/the-secret-life-of-a-petaluma-shoeshine-man/"
+   ]
   }
  ],
  "corrections": [

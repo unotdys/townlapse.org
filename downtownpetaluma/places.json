@@ -2977,6 +2977,24 @@
   ]
  },
  {
+  "name": "Chenault's Shoeshine Stand",
+  "address": "18 Western Avenue",
+  "start": 1948,
+  "end": 1969,
+  "category": "services",
+  "approx": true,
+  "note": "Henry Chenault had shined shoes downtown since the early 1930s. After World War II he ran his stand outside the Arcade Barbershop at 18 Western Avenue for about two decades, until his death in 1969.",
+  "lat": 38.2339105,
+  "lng": -122.6409453,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://petalumahistorian.com/the-secret-life-of-a-petaluma-shoeshine-man/",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
