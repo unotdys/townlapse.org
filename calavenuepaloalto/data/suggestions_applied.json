@@ -1971,6 +1971,21 @@
      "https://www.paloaltoonline.com/morgue/real_estate/1996_May_3.building_permits.html"
     ]
    }
+  },
+  {
+   "target": "Square Pie Guys",
+   "target_address": "369 South California Ave",
+   "fields": {
+    "note": "Detroit-style pizzeria that opened on September 30, 2025, in the former Local Kitchens space. It closed after about a year, serving its last pizzas on October 30, 2026.",
+    "start": 2025,
+    "end": 2026,
+    "approx": false,
+    "links": [
+     "https://thecallof.com/square-pie-guys-closes-its-first-location-in-palo-alto",
+     "https://www.paloaltoonline.com/palo-alto/2025/09/30/square-pie-guys-brings-its-detroit-style-pizza-to-palo-altos-cal-ave/",
+     "https://www.paloaltoonline.com/palo-alto/2026/10/28/square-pie-guys-to-shutter-cal-ave-pizza-joint/"
+    ]
+   }
   }
  ]
 }
