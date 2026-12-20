@@ -905,6 +905,21 @@
     "https://www.ed-data.org/school/sonoma/petaluma-city-elementary/live-oak-charter",
     "https://www.liveoakcharter.org/new-charter-new-chapter.html"
    ]
+  },
+  {
+   "name": "Sax's Joint",
+   "address": "317 Petaluma Boulevard South",
+   "note": "Family-run 1950s-style diner opened in 2013 by the Saxelby family on the former Marvin's Restaurant site. It is still open, serving breakfast and lunch daily.",
+   "start": 2013,
+   "end": null,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://saxsjoint.com/",
+    "https://sonomacountyfeatures.substack.com/p/the-makers-pancakes-worth-noticing",
+    "https://www.petaluma360.com/news/7584309-181/saxs-joint-in-petaluma-a?artslide=0",
+    "https://www.toasttab.com/local/saxs-joint/r-361f4ee8-03d1-41bc-a855-9be6f965951f"
+   ]
   }
  ],
  "corrections": [

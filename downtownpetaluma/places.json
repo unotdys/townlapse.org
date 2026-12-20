@@ -1738,6 +1738,36 @@
   ]
  },
  {
+  "name": "Sax's Joint",
+  "address": "317 Petaluma Boulevard South",
+  "start": 2013,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Family-run 1950s-style diner opened in 2013 by the Saxelby family on the former Marvin's Restaurant site. It is still open, serving breakfast and lunch daily.",
+  "lat": 38.231904,
+  "lng": -122.6348493,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://saxsjoint.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://sonomacountyfeatures.substack.com/p/the-makers-pancakes-worth-noticing",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.petaluma360.com/news/7584309-181/saxs-joint-in-petaluma-a?artslide=0",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.toasttab.com/local/saxs-joint/r-361f4ee8-03d1-41bc-a855-9be6f965951f",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
