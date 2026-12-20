@@ -1163,6 +1163,40 @@
   ]
  },
  {
+  "name": "De Schmire",
+  "address": "304 Bodega Ave",
+  "start": 1981,
+  "end": 2013,
+  "category": "food",
+  "approx": true,
+  "note": "Small French restaurant on Bodega Avenue with an open kitchen, known for its French onion soup. In 2011 it had been running for about 30 years under several owners, and it took part in Sonoma County Restaurant Week in 2013.",
+  "lat": 38.2346678,
+  "lng": -122.6513897,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://patch.com/california/petaluma/de-schmire-is-a-petaluma-classic-2",
+    "kind": "Article"
+   },
+   {
+    "url": "https://petalumadocs.cityofpetaluma.net/WebLink/DocView.aspx?id=9701&dbid=0&repo=Petaluma",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.northbaybiz.com/?p=29652",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/dining-3/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/sonoma-county-restaurant-week-2013/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

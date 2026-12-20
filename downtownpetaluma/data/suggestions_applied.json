@@ -604,6 +604,22 @@
     "https://online.flipbuilder.com/opcf/hyxu/files/basic-html/page58.html",
     "https://www.providence.org/locations/norcal/hospice-of-petaluma?ls=location"
    ]
+  },
+  {
+   "name": "De Schmire",
+   "address": "304 Bodega Ave",
+   "note": "Small French restaurant on Bodega Avenue with an open kitchen, known for its French onion soup. In 2011 it had been running for about 30 years under several owners, and it took part in Sonoma County Restaurant Week in 2013.",
+   "start": 1981,
+   "end": 2013,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://patch.com/california/petaluma/de-schmire-is-a-petaluma-classic-2",
+    "https://petalumadocs.cityofpetaluma.net/WebLink/DocView.aspx?id=9701&dbid=0&repo=Petaluma",
+    "https://www.northbaybiz.com/?p=29652",
+    "https://www.sonomamag.com/dining-3/",
+    "https://www.sonomamag.com/sonoma-county-restaurant-week-2013/"
+   ]
   }
  ],
  "corrections": [
