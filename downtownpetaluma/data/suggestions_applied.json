@@ -1389,6 +1389,19 @@
     "https://npgallery.nps.gov/AssetDetail/93df9bd6-e019-410e-a9b8-0bd02bbb3bd3",
     "https://www.visitpetaluma.com/wp-content/uploads/2019/04/2019_Petaluma_Historical_Sites2pgs.pdf"
    ]
+  },
+  {
+   "name": "Andresen's Tavern",
+   "address": "19 Western Ave",
+   "note": "A family-run bar on Western Avenue that opened in 1934, just after Prohibition ended, and is often called Petaluma's oldest bar. The third generation of the Andresen family runs it.",
+   "start": 1934,
+   "end": null,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://www.sonomamag.com/5-nightlife-spots-visit-petaluma/",
+    "https://www.sonomamag.com/petaluma-old-school-bars/"
+   ]
   }
  ],
  "corrections": [

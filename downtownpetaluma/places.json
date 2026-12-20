@@ -2667,6 +2667,28 @@
   ]
  },
  {
+  "name": "Andresen's Tavern",
+  "address": "19 Western Ave",
+  "start": 1934,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "A family-run bar on Western Avenue that opened in 1934, just after Prohibition ended, and is often called Petaluma's oldest bar. The third generation of the Andresen family runs it.",
+  "lat": 38.2334735,
+  "lng": -122.6417283,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.sonomamag.com/5-nightlife-spots-visit-petaluma/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/petaluma-old-school-bars/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
