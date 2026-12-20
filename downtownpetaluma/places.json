@@ -2253,16 +2253,29 @@
  },
  {
   "name": "ABC @ Home",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "203 Western Ave",
+  "start": 2013,
   "end": null,
   "category": "retail",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (charity). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.2331956,
-  "lng": -122.6422767
+  "note": "Charity home-goods store, also known as Alphabet Soup @ Home, run by the Petaluma Educational Foundation to raise money for local schools. It opened at 203 Western Ave in 2013.",
+  "lat": 38.2333231,
+  "lng": -122.6421901,
+  "links": [
+   {
+    "url": "https://patch.com/california/petaluma/ev--alphabet-soup-home-opens",
+    "kind": "Article"
+   },
+   {
+    "url": "https://patch.com/california/petaluma/petalumas-downtown-alphabet-soup-stores-unveil-new-logo-0",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.petalumavoice.org/alphabet-soup-expanding/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Petaluma Coffee & Tea Co.",
