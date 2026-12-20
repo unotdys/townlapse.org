@@ -2637,6 +2637,36 @@
   ]
  },
  {
+  "name": "Petaluma Post Office",
+  "address": "120 4th Street",
+  "start": 1933,
+  "end": null,
+  "category": "civic",
+  "approx": false,
+  "note": "Downtown post office in the Spanish Colonial Revival style, built in 1933 and listed on the National Register of Historic Places in 1985. It is still in use, and in 2022 it was renamed the Lynn C. Woolsey Postal Building.",
+  "lat": 38.2317261,
+  "lng": -122.6377415,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.visitpetaluma.com/wp-content/uploads/2019/04/2019_Petaluma_Historical_Sites2pgs.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://npgallery.nps.gov/AssetDetail/93df9bd6-e019-410e-a9b8-0bd02bbb3bd3",
+    "kind": "History"
+   },
+   {
+    "url": "https://about.usps.com/newsroom/local-releases/ca/2022/1018-petaluma-po-dedicated-former-representative-lynn-c-woolsey.htm",
+    "kind": "Article"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/United_States_Post_Office_(Petaluma,_California",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
@@ -4733,40 +4763,6 @@
   "note": "Open today (supermarket). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.233873,
   "lng": -122.6430011
- },
- {
-  "name": "Petaluma Post Office",
-  "address": "120 4th St",
-  "start": 1933,
-  "end": null,
-  "category": "civic",
-  "approx": false,
-  "source": "osm",
-  "note": "Spanish Colonial Revival federal post office completed in 1933 and listed on the National Register of Historic Places in 1985. It is still in use as Petaluma's post office.",
-  "lat": 38.2317261,
-  "lng": -122.6377415,
-  "links": [
-   {
-    "url": "https://s3.amazonaws.com/NARAprodstorage/lz/electronic-records/rg-079/NPS_CA/85000140.pdf",
-    "kind": "Ad / newspaper"
-   },
-   {
-    "url": "https://npgallery.nps.gov/AssetDetail/93df9bd6-e019-410e-a9b8-0bd02bbb3bd3",
-    "kind": "History"
-   },
-   {
-    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/85000140_text",
-    "kind": "History"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/United_States_Post_Office_(Petaluma,_California",
-    "kind": "Article"
-   },
-   {
-    "url": "https://noehill.com/sonoma/nat1985000140.asp",
-    "kind": "Article"
-   }
-  ]
  },
  {
   "name": "AutoZone",
