@@ -234,6 +234,32 @@
   ]
  },
  {
+  "name": "Cooperage Brewing Company",
+  "address": "575 Ross Street",
+  "start": 2024,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Brewery/taproom opened new downtown location at 575 Ross Street in December 2024 in a former printing-press building.",
+  "lat": 38.4419641,
+  "lng": -122.7159632,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.downtownsantarosa.org/go/cooperage",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.keegancoppin.com/category/general/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/best-sonoma-county-breweries/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,

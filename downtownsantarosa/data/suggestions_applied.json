@@ -140,6 +140,20 @@
     "https://www.sonomamag.com/these-sonoma-county-restaurants-closed-in-2024/",
     "https://www.sonomamag.com/townes-restaurant-opens-in-santa-rosa/"
    ]
+  },
+  {
+   "name": "Cooperage Brewing Company",
+   "address": "575 Ross Street",
+   "note": "Brewery/taproom opened new downtown location at 575 Ross Street in December 2024 in a former printing-press building.",
+   "start": 2024,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.downtownsantarosa.org/go/cooperage",
+    "https://www.keegancoppin.com/category/general/",
+    "https://www.sonomamag.com/best-sonoma-county-breweries/"
+   ]
   }
  ],
  "corrections": [
