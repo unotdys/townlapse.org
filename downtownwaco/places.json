@@ -1893,6 +1893,32 @@
   ]
  },
  {
+  "name": "La Quinta Inn & Suites by Wyndham Waco Downtown - Baylor",
+  "address": "911 South 10th Street",
+  "start": 2018,
+  "end": null,
+  "category": "hotel",
+  "approx": true,
+  "note": "Four-story La Quinta hotel with about 118 rooms on South 10th Street at the southern edge of downtown. Travel listings say it opened in 2018, and it is still open.",
+  "lat": 31.5458413,
+  "lng": -97.1283646,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://ph.trip.com/hotels/waco-hotel-detail-23800435/la-quinta-inn-ste-waco-downtown-baylor/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.successfulmeetings.com/Meeting-Event-Venues/Waco-TX/Convention-Hotel/La-Quinta-Inn-Sts-Waco-Downtown-Baylor-p52894393",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.waco-texas.com/Departments/Police-Department/Crime-Free-Programs/Crime-Free-Hotel-Motel-Program",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
