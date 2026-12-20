@@ -2612,6 +2612,28 @@
   ]
  },
  {
+  "name": "Sheraton Inn (later Clarion Hotel Waco)",
+  "address": "801 South 4th Street",
+  "start": 1972,
+  "end": 2014,
+  "category": "hotel",
+  "approx": false,
+  "note": "Hotel built in 1972 that opened as a Sheraton Inn and later operated as a Quality Inn and then, from about 1997, as the Clarion. It closed in August 2014 and was demolished in early 2015.",
+  "lat": 31.5511513,
+  "lng": -97.1240207,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://baylorlariat.com/2014/08/25/local-hotel-closure-stresses-incoming-baylor-families/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.carbon-izer.com/aerostar/waco/clarion.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,

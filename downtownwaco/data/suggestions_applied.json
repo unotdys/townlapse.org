@@ -1421,6 +1421,19 @@
     "https://wacohistory.org/items/show/31",
     "https://www.historic-structures.com/tx/waco/waco_high_school1.php"
    ]
+  },
+  {
+   "name": "Sheraton Inn (later Clarion Hotel Waco)",
+   "address": "801 South 4th Street",
+   "note": "Hotel built in 1972 that opened as a Sheraton Inn and later operated as a Quality Inn and then, from about 1997, as the Clarion. It closed in August 2014 and was demolished in early 2015.",
+   "start": 1972,
+   "end": 2014,
+   "category": "hotel",
+   "approx": false,
+   "links": [
+    "https://baylorlariat.com/2014/08/25/local-hotel-closure-stresses-incoming-baylor-families/",
+    "https://www.carbon-izer.com/aerostar/waco/clarion.html"
+   ]
   }
  ],
  "corrections": [
