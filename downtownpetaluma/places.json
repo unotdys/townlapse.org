@@ -2915,6 +2915,24 @@
   ]
  },
  {
+  "name": "DeLuxe Cleaners",
+  "address": "145 Keller Street",
+  "start": 1948,
+  "end": 1962,
+  "category": "services",
+  "approx": true,
+  "note": "Dry cleaners on Keller Street whose neon sign was installed by Barber Sign Company in 1948. It was still among the neighborhood's cleaners in 1962, and Art Luma now occupies the space.",
+  "lat": 38.2341954,
+  "lng": -122.6425902,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://kjrinehart.com/2025/07/11/the-quick-clean-sign-a-small-loss-in-petalumas-commercial-history/",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
