@@ -1009,6 +1009,21 @@
     "https://www.menlopark.gov/Government/Departments/Library-and-Community-Services/About-us",
     "https://www.mphistory.org/exhibits/public-library/"
    ]
+  },
+  {
+   "name": "Menlo-Atherton Cooperative Nursery School",
+   "address": "802 Middle Avenue",
+   "note": "Parent-participation preschool founded in 1951 that moved into its own building at Nealon Park on Middle Avenue around 1961. The building was rebuilt after a 1992 fire, and the school is still open.",
+   "start": 1961,
+   "end": null,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "https://docaccess.com/docs/a1c554f0db002a95f3c47156a9b87eed/document.pdf?v=a049e0e76a6696850ac4b39269c95e4c8ab209cbf67c22565c4c835fdabb2de5",
+    "https://enrichment.kids/ca/menlo-park/menlo-atherton-cooperative-nursery-school",
+    "https://www.almanacnews.com/news/2026/04/24/still-playful-at-75-menlo-atherton-co-op-nursery-celebrates-a-milestone/",
+    "https://www.maco-op.org/"
+   ]
   }
  ],
  "corrections": [
