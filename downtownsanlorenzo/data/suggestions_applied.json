@@ -206,6 +206,22 @@
     "https://www.bluepageswiki.org/wiki/Mervyn%27s",
     "https://www.fundinguniverse.com/company-histories/mervyn-s-california-history/"
    ]
+  },
+  {
+   "name": "Grant Elementary School",
+   "address": "879 Grant Avenue",
+   "note": "Public K-5 elementary school in the San Lorenzo Unified School District, with enrollment records going back to at least 1999. It is still open today.",
+   "start": null,
+   "end": null,
+   "category": "civic",
+   "approx": true,
+   "links": [
+    "https://caschooltrends.com/schools/grant-elementary-san-lorenzo.md",
+    "https://www.cde.ca.gov/sdprofile/details.aspx?cds=01613096002604",
+    "https://www.city-data.com/school/grant-elementary-school4-ca.html",
+    "https://www.ed-data.org/school/Alameda/San-Lorenzo-Unified/Grant-Elementary",
+    "https://www.publicschoolreview.com/grant-elementary-school-profile/94580"
+   ]
   }
  ],
  "corrections": [
