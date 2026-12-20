@@ -749,6 +749,20 @@
     "https://www.paloaltoonline.com/business/2025/02/06/talo-yoga-woos-locals-with-boutique-vibe/",
     "https://www.taloyoga.com/"
    ]
+  },
+  {
+   "name": "Pastis Bistro",
+   "address": "447 South California Ave",
+   "note": "Casual French bistro that opened in late 2011 in the space Joanie's Cafe left when it moved up the street. It closed in October 2022 after more than a decade on California Avenue.",
+   "start": 2011,
+   "end": 2022,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://www.paloaltoonline.com/news/2022/10/21/around-town-819/",
+    "https://www.paloaltoonline.com/peninsula-foodist/2022/10/14/palo-altos-pastis-a-french-bistro-shutters-on-california-avenue/",
+    "https://www.paloaltoonline.com/uncategorized/2012/04/20/practically-parisian/"
+   ]
   }
  ],
  "corrections": [
