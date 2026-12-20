@@ -1568,6 +1568,40 @@
   ]
  },
  {
+  "name": "Italian-American Social Club",
+  "address": "958 Oak Lane",
+  "start": 1929,
+  "end": null,
+  "category": "community",
+  "approx": true,
+  "note": "Members' social club whose 33 founding members built a clubhouse on Oak Lane in 1929; it has a dining hall, a bar room and bocce courts. It hosted monthly dinners in 2010 and is still listed at this address.",
+  "lat": 37.4477041,
+  "lng": -122.1852672,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://assets-global.website-files.com/616f8c0322684497201c170a/63324718bfb875b4c423b95b_XLIII.1.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://frankiapp.com/business/italian-american-social-club-169106",
+    "kind": "Article"
+   },
+   {
+    "url": "https://inmenlo.com/2010/02/15/italian-american-social-club-hub-of-a-community-for-80-plus-years/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://inmenlo.com/2010/06/25/joining-the-italian-american-social-club-for-monthly-dinner/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://obituaries.paloaltoonline.com/obituaries/memorials/thomas-d-del-sarto?o=729",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
