@@ -2345,15 +2345,28 @@
  {
   "name": "Wilibees Wines & Spirits",
   "address": "309 Lakeville St",
-  "start": 2026,
+  "start": 2008,
   "end": null,
-  "category": "food",
+  "category": "retail",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (alcohol). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Wine, beer and spirits shop that opened in 2008, when its owners took over the former Lakeville Liquors at this address. It later opened more stores in Santa Rosa and Mill Valley.",
   "lat": 38.2370421,
-  "lng": -122.6333983
+  "lng": -122.6333983,
+  "links": [
+   {
+    "url": "https://madelocalmagazine.com/2023/11/eat-shopping-guide/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://patch.com/california/petaluma/wine-for-the-bees",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.pressdemocrat.com/article/business/bottle-shops-taprooms-springing-up-in-sonoma-county-for-beer-and-wine-love/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Petaluma Swim Center",

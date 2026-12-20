@@ -951,6 +951,21 @@
      "https://www.legacy.com/us/obituaries/pressdemocrat/name/dorothy-bertucci-obituary?id=15616626"
     ]
    }
+  },
+  {
+   "target": "Wilibees Wines & Spirits",
+   "target_address": "309 Lakeville St",
+   "fields": {
+    "note": "Wine, beer and spirits shop that opened in 2008, when its owners took over the former Lakeville Liquors at this address. It later opened more stores in Santa Rosa and Mill Valley.",
+    "start": 2008,
+    "category": "retail",
+    "approx": false,
+    "links": [
+     "https://madelocalmagazine.com/2023/11/eat-shopping-guide/",
+     "https://patch.com/california/petaluma/wine-for-the-bees",
+     "https://www.pressdemocrat.com/article/business/bottle-shops-taprooms-springing-up-in-sonoma-county-for-beer-and-wine-love/"
+    ]
+   }
   }
  ]
 }
