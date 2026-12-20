@@ -110,13 +110,21 @@
   "end": null,
   "category": "entertainment",
   "approx": true,
-  "note": "Former Showcase Theater at 201 Washington St was purchased in 1982 and named The Phoenix.",
+  "note": "Built in 1904 as the Hill Opera House and later run as the California and then the Showcase movie theater, the building was bought in 1982 and renamed The Phoenix. It is now a nonprofit live-music venue and community center.",
   "lat": 38.2348603,
   "lng": -122.6430795,
   "source": "suggestion",
   "links": [
    {
     "url": "https://www.sonomamag.com/5-nightlife-spots-visit-petaluma/",
+    "kind": "Article"
+   },
+   {
+    "url": "http://cinematreasures.org/theaters/4638",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.thephoenixtheater.com/about",
     "kind": "Article"
    }
   ]

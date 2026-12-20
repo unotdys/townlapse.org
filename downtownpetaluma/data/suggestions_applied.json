@@ -2678,6 +2678,17 @@
      "https://www.saintjohnsepiscopalpetaluma.org/history"
     ]
    }
+  },
+  {
+   "target": "Phoenix Theater",
+   "target_address": "201 Washington St",
+   "fields": {
+    "note": "Built in 1904 as the Hill Opera House and later run as the California and then the Showcase movie theater, the building was bought in 1982 and renamed The Phoenix. It is now a nonprofit live-music venue and community center.",
+    "links": [
+     "http://cinematreasures.org/theaters/4638",
+     "https://www.thephoenixtheater.com/about"
+    ]
+   }
   }
  ]
 }
