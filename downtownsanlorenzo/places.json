@@ -472,6 +472,40 @@
   ]
  },
  {
+  "name": "San Lorenzo Community Church",
+  "address": "945 Paseo Grande",
+  "start": 1947,
+  "end": null,
+  "category": "worship",
+  "approx": true,
+  "note": "Church in a Quonset-hut building remodeled by architect Bruce Goff, first used as a Navy chapel at Camp Parks and moved to Paseo Grande in the mid-to-late 1940s. It was still active in the 2020s and hosted community events such as COVID-19 testing in 2020.",
+  "lat": 37.6774803,
+  "lng": -122.1346229,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://pcad.lib.washington.edu/building/695/",
+    "kind": "Photo"
+   },
+   {
+    "url": "https://www.homesinalamedacounty.com/HistoryOfSanLorenzo.html",
+    "kind": "History"
+   },
+   {
+    "url": "https://content.govdelivery.com/accounts/CAALAME/bulletins/2a5ac27",
+    "kind": "Article"
+   },
+   {
+    "url": "https://oppsearch.ucc.org/web/fastsearch.aspx",
+    "kind": "Article"
+   },
+   {
+    "url": "https://roadarch.com/modarch/cachurch11.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "San Lorenzo Post Office",
   "address": "address not listed",
   "start": 2026,

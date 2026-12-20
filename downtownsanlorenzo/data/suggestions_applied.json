@@ -252,6 +252,22 @@
     "https://cinematreasures.org/theaters/1456",
     "https://www.savethelorenzo.org/about/about_the_lorenzo.html"
    ]
+  },
+  {
+   "name": "San Lorenzo Community Church",
+   "address": "945 Paseo Grande",
+   "note": "Church in a Quonset-hut building remodeled by architect Bruce Goff, first used as a Navy chapel at Camp Parks and moved to Paseo Grande in the mid-to-late 1940s. It was still active in the 2020s and hosted community events such as COVID-19 testing in 2020.",
+   "start": 1947,
+   "end": null,
+   "category": "worship",
+   "approx": true,
+   "links": [
+    "https://content.govdelivery.com/accounts/CAALAME/bulletins/2a5ac27",
+    "https://oppsearch.ucc.org/web/fastsearch.aspx",
+    "https://pcad.lib.washington.edu/building/695/",
+    "https://roadarch.com/modarch/cachurch11.html",
+    "https://www.homesinalamedacounty.com/HistoryOfSanLorenzo.html"
+   ]
   }
  ],
  "corrections": [
