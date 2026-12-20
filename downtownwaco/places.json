@@ -2590,6 +2590,28 @@
   ]
  },
  {
+  "name": "Waco High School",
+  "address": "815 Columbus Avenue",
+  "start": 1912,
+  "end": 1971,
+  "category": "civic",
+  "approx": false,
+  "note": "Waco High School's Classical Revival building, designed by Milton W. Scott and built from 1910 to 1912, opened to students on April 8, 1912. It stopped serving as the high school in 1971, when new high school buildings opened, and was later used for an alternative school and other school district programs.",
+  "lat": 31.5561778,
+  "lng": -97.1374275,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://wacohistory.org/items/show/31",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.historic-structures.com/tx/waco/waco_high_school1.php",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,

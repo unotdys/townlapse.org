@@ -1408,6 +1408,19 @@
     "https://wacotrib.com/news/business/preservationists-hope-magnolia-can-rescue-123-year-old-waco-church/article_d520f517-59b8-5c59-b840-dd571eae4831.html",
     "https://wacotrib.com/news/government/magnolia-church-restoration-plans-pass-historical-panels-muster-but-move-raises-questions/article_07a496cc-1ad6-52bd-9eb2-526f6c0e244c.html"
    ]
+  },
+  {
+   "name": "Waco High School",
+   "address": "815 Columbus Avenue",
+   "note": "Waco High School's Classical Revival building, designed by Milton W. Scott and built from 1910 to 1912, opened to students on April 8, 1912. It stopped serving as the high school in 1971, when new high school buildings opened, and was later used for an alternative school and other school district programs.",
+   "start": 1912,
+   "end": 1971,
+   "category": "civic",
+   "approx": false,
+   "links": [
+    "https://wacohistory.org/items/show/31",
+    "https://www.historic-structures.com/tx/waco/waco_high_school1.php"
+   ]
   }
  ],
  "corrections": [
