@@ -1012,6 +1012,41 @@
   ]
  },
  {
+  "name": "Everest Indian Restaurant",
+  "address": "56 East Washington St",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Himalayan and Indian restaurant in the Golden Eagle Shopping Center. Under later owners it shifted toward Nepalese food and now goes by Everest Restaurant.",
+  "lat": 38.2361329,
+  "lng": -122.6394588,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://everestpetaluma.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.loopnet.co.uk/listing/6-80-e-washington-st-petaluma-ca/41176909/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonoma.com/businesses/4733/everest-indian-restaurant",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/best-indian-restaurants-in-sonoma-county/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/in-californias-wine-country-sherpa-restaurateurs-celebrate-and-share-nepalese-culture/",
+    "kind": "Article"
+   }
+  ],
+  "start_unknown": true
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

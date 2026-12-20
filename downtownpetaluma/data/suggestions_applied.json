@@ -529,6 +529,22 @@
     "https://www.sonomamag.com/chili-joes-cooks-up-a-bowl-of-love-in-petaluma/",
     "https://www.sonomamag.com/gone-but-not-forgotten-closed-sonoma-county-restaurants-we-miss/"
    ]
+  },
+  {
+   "name": "Everest Indian Restaurant",
+   "address": "56 East Washington St",
+   "note": "Himalayan and Indian restaurant in the Golden Eagle Shopping Center. Under later owners it shifted toward Nepalese food and now goes by Everest Restaurant.",
+   "start": null,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "http://everestpetaluma.com/",
+    "https://www.loopnet.co.uk/listing/6-80-e-washington-st-petaluma-ca/41176909/",
+    "https://www.sonoma.com/businesses/4733/everest-indian-restaurant",
+    "https://www.sonomamag.com/best-indian-restaurants-in-sonoma-county/",
+    "https://www.sonomamag.com/in-californias-wine-country-sherpa-restaurateurs-celebrate-and-share-nepalese-culture/"
+   ]
   }
  ],
  "corrections": [
