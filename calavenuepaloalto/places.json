@@ -436,7 +436,7 @@
   "end": 2013,
   "category": "retail",
   "approx": true,
-  "note": "A family-run neighborhood grocery market in College Terrace. It was founded in 1948 and had to leave in September 2013 when its lease ended for redevelopment.",
+  "note": "Family-run neighborhood grocery in College Terrace, founded around 1948 and long owned by the Garcia family. The Khoury family ran it from 2011 until 2013, when they had to leave so the site could be redeveloped as College Terrace Centre.",
   "lat": 37.425938,
   "lng": -122.147901,
   "source": "suggestion",
@@ -447,6 +447,14 @@
    },
    {
     "url": "https://www.paloaltoonline.com/uncategorized/2007/04/25/jjf-when-family-community-ties-are-stronger-than-chains/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/news/2011/03/14/new-family-to-run-jjf-grocery-in-palo-alto/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/news/2018/08/31/new-market-to-open-in-college-terrace/",
     "kind": "Article"
    }
   ]
