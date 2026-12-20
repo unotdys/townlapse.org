@@ -2634,6 +2634,24 @@
   ]
  },
  {
+  "name": "Standard Hat Works",
+  "address": "622 Washington Avenue",
+  "start": 1915,
+  "end": 1988,
+  "category": "retail",
+  "approx": false,
+  "note": "Hatmaker William Gross opened Standard Hat Works' first Waco storefront here in 1915, and the shop made and sold hats here for decades. It moved to West Waco Drive in 1988.",
+  "lat": 31.5565184,
+  "lng": -97.1338863,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://wacohistory.org/items/show/181",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,

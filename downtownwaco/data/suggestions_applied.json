@@ -1434,6 +1434,18 @@
     "https://baylorlariat.com/2014/08/25/local-hotel-closure-stresses-incoming-baylor-families/",
     "https://www.carbon-izer.com/aerostar/waco/clarion.html"
    ]
+  },
+  {
+   "name": "Standard Hat Works",
+   "address": "622 Washington Avenue",
+   "note": "Hatmaker William Gross opened Standard Hat Works' first Waco storefront here in 1915, and the shop made and sold hats here for decades. It moved to West Waco Drive in 1988.",
+   "start": 1915,
+   "end": 1988,
+   "category": "retail",
+   "approx": false,
+   "links": [
+    "https://wacohistory.org/items/show/181"
+   ]
   }
  ],
  "corrections": [
