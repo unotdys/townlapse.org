@@ -1800,6 +1800,21 @@
      "https://www.yahoo.com/news/articles/waco-jamaican-restaurant-rises-ashes-050100411.html"
     ]
    }
+  },
+  {
+   "target": "Whataburger",
+   "target_address": "928 South 7th St",
+   "fields": {
+    "note": "Whataburger has operated at this corner since 1975. The original restaurant was torn down and replaced by a new building that opened in October 2016.",
+    "start": 1975,
+    "end": null,
+    "approx": false,
+    "links": [
+     "https://locations.whataburger.com/tx/waco/928-s-7th-st.html",
+     "https://www.carbon-izer.com/aerostar/waco/baylorfast.html",
+     "https://www.tdlr.texas.gov/TABS/Projects/EABPRJB6813996"
+    ]
+   }
   }
  ]
 }

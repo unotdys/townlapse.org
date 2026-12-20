@@ -2397,15 +2397,28 @@
  {
   "name": "Whataburger",
   "address": "928 South 7th St",
-  "start": 2026,
+  "start": 1975,
   "end": null,
   "category": "food",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (fast food). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Whataburger has operated at this corner since 1975. The original restaurant was torn down and replaced by a new building that opened in October 2016.",
   "lat": 31.5485703,
-  "lng": -97.1251993
+  "lng": -97.1251993,
+  "links": [
+   {
+    "url": "https://www.tdlr.texas.gov/TABS/Projects/EABPRJB6813996",
+    "kind": "History"
+   },
+   {
+    "url": "https://locations.whataburger.com/tx/waco/928-s-7th-st.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.carbon-izer.com/aerostar/waco/baylorfast.html",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Fazoli's",
