@@ -2208,6 +2208,32 @@
   ]
  },
  {
+  "name": "Ellwood Opportunity Center",
+  "address": "303 Payran Street",
+  "start": 1996,
+  "end": 1999,
+  "category": "community",
+  "approx": true,
+  "note": "Daytime center for homeless people, run by the Committee on the Shelterless (COTS) at the city's Ellwood site by the fairgrounds, with showers, laundry, phones and job and housing counseling. It opened around 1996 on a three-year city lease; the exact year it closed isn't known.",
+  "lat": 38.2408111,
+  "lng": -122.6302218,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://bohemian.com/homeless-task-force-1/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://petalumadocs.cityofpetaluma.net/WebLink/DocView.aspx?id=7982&dbid=0&repo=Petaluma",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.cots-homeless.org/cots_fact_sheet.htm",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

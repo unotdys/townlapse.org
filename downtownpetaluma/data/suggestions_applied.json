@@ -1162,6 +1162,20 @@
     "https://www.mapquest.com/us/california/hunt-behrens-11963609",
     "https://www.zoominfo.com/c/hunt--behrens-inc/83706907"
    ]
+  },
+  {
+   "name": "Ellwood Opportunity Center",
+   "address": "303 Payran Street",
+   "note": "Daytime center for homeless people, run by the Committee on the Shelterless (COTS) at the city's Ellwood site by the fairgrounds, with showers, laundry, phones and job and housing counseling. It opened around 1996 on a three-year city lease; the exact year it closed isn't known.",
+   "start": 1996,
+   "end": 1999,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "https://bohemian.com/homeless-task-force-1/",
+    "https://petalumadocs.cityofpetaluma.net/WebLink/DocView.aspx?id=7982&dbid=0&repo=Petaluma",
+    "https://www.cots-homeless.org/cots_fact_sheet.htm"
+   ]
   }
  ],
  "corrections": [
