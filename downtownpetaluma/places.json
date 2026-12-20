@@ -1798,6 +1798,32 @@
   ]
  },
  {
+  "name": "Risibisi",
+  "address": "154 Petaluma Boulevard North",
+  "start": 2006,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Contemporary Italian restaurant that opened in downtown Petaluma in 2006 and is still operating.",
+  "lat": 38.235151,
+  "lng": -122.640716,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://bohemian.com/rice-peas-1/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://risibisirestaurant.com/about",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.opentable.com/r/risibisi-petaluma",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

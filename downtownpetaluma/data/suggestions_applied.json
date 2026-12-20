@@ -935,6 +935,20 @@
     "https://www.petaluma360.com/article/news/inside-petalumas-new-cocktail-lounge-whisper-sisters/",
     "https://www.sonomamag.com/petalumas-drawing-board-a-menu-for-anyone-everyone/"
    ]
+  },
+  {
+   "name": "Risibisi",
+   "address": "154 Petaluma Boulevard North",
+   "note": "Contemporary Italian restaurant that opened in downtown Petaluma in 2006 and is still operating.",
+   "start": 2006,
+   "end": null,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://bohemian.com/rice-peas-1/",
+    "https://risibisirestaurant.com/about",
+    "https://www.opentable.com/r/risibisi-petaluma"
+   ]
   }
  ],
  "corrections": [
