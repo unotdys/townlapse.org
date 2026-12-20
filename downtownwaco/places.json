@@ -1957,6 +1957,32 @@
   ]
  },
  {
+  "name": "Tres Mexican Restaurant",
+  "address": "723 South 6th Street",
+  "start": 2011,
+  "end": 2015,
+  "category": "food",
+  "approx": true,
+  "note": "Two-level Mexican restaurant near Baylor that opened in June 2011, with a bar upstairs that hosted weekly salsa nights. It closed around 2015, and Fortune Cookie Express later took over the building.",
+  "lat": 31.5508985,
+  "lng": -97.126857,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://baylorlariat.com/2012/08/20/tres-mexican-restaurant-spices-up-community-with-free-salsa-lessons",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.carbon-izer.com/aerostar/waco/baylorfast.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://wwweats.blogspot.com/2011/12",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,

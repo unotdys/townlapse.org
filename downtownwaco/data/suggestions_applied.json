@@ -1040,6 +1040,20 @@
     "https://www.museumsusa.org/museums/info/15644",
     "https://www.tdlr.texas.gov/TABS/Projects/TABS2026007516"
    ]
+  },
+  {
+   "name": "Tres Mexican Restaurant",
+   "address": "723 South 6th Street",
+   "note": "Two-level Mexican restaurant near Baylor that opened in June 2011, with a bar upstairs that hosted weekly salsa nights. It closed around 2015, and Fortune Cookie Express later took over the building.",
+   "start": 2011,
+   "end": 2015,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://baylorlariat.com/2012/08/20/tres-mexican-restaurant-spices-up-community-with-free-salsa-lessons",
+    "https://www.carbon-izer.com/aerostar/waco/baylorfast.html",
+    "https://wwweats.blogspot.com/2011/12"
+   ]
   }
  ],
  "corrections": [
