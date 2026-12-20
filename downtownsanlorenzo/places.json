@@ -254,6 +254,37 @@
   ]
  },
  {
+  "name": "Classic Burger",
+  "address": "15927 Hesperian Boulevard",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "A neighborhood burger restaurant on Hesperian Boulevard serving burgers, hot sandwiches and milkshakes. Its opening year is not documented, and it remains open.",
+  "lat": 37.6804788,
+  "lng": -122.1276721,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://usarestaurants.info/explore/united-states/california/alameda-county/san-lorenzo/737849-classic-burger.htm",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.gotodestinations.com/best-burger-spot-san-lorenzo-juicy-comfort-food/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.ubereats.com/store/classic-burger/RnY2QpGaVX2dPyy2HEzuog",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.mapquest.com/us/california/classic-burger-11889351",
+    "kind": "Listing"
+   }
+  ],
+  "start_unknown": true
+ },
+ {
   "name": "San Lorenzo Post Office",
   "address": "address not listed",
   "start": 2026,

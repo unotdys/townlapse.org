@@ -130,6 +130,21 @@
     "https://www.allmenus.com/ca/san-lorenzo/-/",
     "https://www.allmenus.com/ca/san-lorenzo/214257-taco-bell/menu/"
    ]
+  },
+  {
+   "name": "Classic Burger",
+   "address": "15927 Hesperian Boulevard",
+   "note": "A neighborhood burger restaurant on Hesperian Boulevard serving burgers, hot sandwiches and milkshakes. Its opening year is not documented, and it remains open.",
+   "start": null,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://usarestaurants.info/explore/united-states/california/alameda-county/san-lorenzo/737849-classic-burger.htm",
+    "https://www.gotodestinations.com/best-burger-spot-san-lorenzo-juicy-comfort-food/",
+    "https://www.mapquest.com/us/california/classic-burger-11889351",
+    "https://www.ubereats.com/store/classic-burger/RnY2QpGaVX2dPyy2HEzuog"
+   ]
   }
  ],
  "corrections": [
