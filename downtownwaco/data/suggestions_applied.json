@@ -996,6 +996,19 @@
     "https://www.tdlr.texas.gov/TABS/Projects/EABPRJB8809504",
     "https://www.wacowise.com/burgers"
    ]
+  },
+  {
+   "name": "Gospel Cafe",
+   "address": "825 South 10th Street",
+   "note": "Church-run cafe that opened in 1996 in a renovated house at 10th Street and Cleveland Avenue and serves free meals cooked by church volunteers. It was still operating in late 2026.",
+   "start": 1996,
+   "end": null,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://feedam.org/resource/209705",
+    "https://www.thewacobuzz.com/p/a-seat-at-the-table-gospel-cafe-serves-waco-community"
+   ]
   }
  ],
  "corrections": [
