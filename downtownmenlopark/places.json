@@ -1478,6 +1478,36 @@
   ]
  },
  {
+  "name": "Ann's Coffee Shop",
+  "address": "728 Santa Cruz Ave",
+  "start": 1946,
+  "end": 1962,
+  "category": "food",
+  "approx": true,
+  "note": "Ann's Coffee Shop first opened in 1946 at 728 Santa Cruz Avenue, the space later used by Le Boulanger. Around 1962 it moved to 772 Santa Cruz Avenue, where it stayed until closing in 2021.",
+  "lat": 37.4515271,
+  "lng": -122.1848804,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://sites.google.com/site/mphistorical/home/businesses-in-mp-50-yrs/ann-s",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.mphistory.org/exhibits/historic-menlo-park-businesses/",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.almanacnews.com/real-estate/2021/04/08/after-75-years-of-breakfasts-free-rent-couldnt-save-anns-coffee-shop-in-menlo-park/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/news/2021/04/07/the-end-of-an-era-anns-coffee-shop-to-close/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
