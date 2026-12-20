@@ -2371,6 +2371,40 @@
   ]
  },
  {
+  "name": "Sonoma-Marin Fairgrounds",
+  "address": "175 Fairgrounds Drive",
+  "start": 1936,
+  "end": null,
+  "category": "community",
+  "approx": false,
+  "note": "Fairgrounds on the former Kenilworth Park, where the first Sonoma-Marin Fourth District Agricultural Fair opened in August 1936. The fair has run every year since, except 1943-1945 during World War II, and the grounds still host events.",
+  "lat": 38.2410967,
+  "lng": -122.6224694,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.planpetaluma.org/s/48-Hazards-and-Hazardous-Materials.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://kjrinehart.com/2020/09/19/history-of-the-sonoma-marin-fair/",
+    "kind": "History"
+   },
+   {
+    "url": "https://cityofpetaluma.org/healthydemocracy/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://detour.songkick.com/venues/56695-sonomamarin-fairgrounds-and-event-center",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.partyslate.com/venues/sonoma-marin-fairgrounds",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
