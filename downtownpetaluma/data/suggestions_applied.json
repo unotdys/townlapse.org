@@ -990,6 +990,21 @@
    "links": [
     "https://kjrinehart.com/2023/10/01/mid-century-modern-commercial-architecture-represented-in-petalumas-neilsen-building/"
    ]
+  },
+  {
+   "name": "Petaluma Historical Library and Museum",
+   "address": "20 Fourth Street",
+   "note": "Local history museum and research library in Petaluma's 1906 Carnegie library building, converted after the public library moved out in 1976 and re-dedicated in 1978. It shows exhibits on the city's poultry, dairy and Miwok history and is still open.",
+   "start": 1976,
+   "end": null,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "https://diamondgroupestates.com/blog/petaluma-carnegie-library-museum-glass-dome/",
+    "https://en.wikipedia.org/wiki/Free_Public_Library_of_Petaluma",
+    "https://npgallery.nps.gov/GetAsset/f9e7adc3-8e17-4bd1-bde3-cf50a8687057",
+    "https://www.hmdb.org/m.asp?m=17580"
+   ]
   }
  ],
  "corrections": [
