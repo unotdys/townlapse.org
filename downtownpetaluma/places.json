@@ -1877,16 +1877,41 @@
  },
  {
   "name": "Petaluma City Hall",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "11 English Street",
+  "start": 1957,
   "end": null,
   "category": "civic",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (townhall). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.2318597,
-  "lng": -122.6444194
+  "note": "Petaluma's City Hall on English Street, still in use today. Library photos show it in use by 1957, after the old Fourth Street City Hall was demolished in 1955, and an east wing was added later.",
+  "lat": 38.2325471,
+  "lng": -122.6442306,
+  "links": [
+   {
+    "url": "https://calisphere.org/item/4852c54d40260341178a5b457103f8e7",
+    "kind": "Photo"
+   },
+   {
+    "url": "https://calisphere.org/item/6274c4285d21cb73453c0693a69c0019",
+    "kind": "Photo"
+   },
+   {
+    "url": "https://cityofpetaluma.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=7fe561a5-4099-44cd-836a-5e3aa3f43c24",
+    "kind": "History"
+   },
+   {
+    "url": "https://cityofpetaluma.org/city-manager-faqs/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://projects.constructconnect.com/details/6901075-city-hall-east-wing-finance-offices-acoustical-retrofit%26find_loc=california-94952",
+    "kind": "Article"
+   },
+   {
+    "url": "https://waymarking.com/waymarks/wm6JG6_Petaluma_CA",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Exchange Bank",

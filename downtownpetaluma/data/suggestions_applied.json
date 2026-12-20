@@ -787,6 +787,24 @@
      "https://www.tripadvisor.ca/Restaurant_Review-g32874-d15661143-Reviews-Pho_Sonoma_Vietnamese_Cuisine-Petaluma_Sonoma_County_California.html"
     ]
    }
+  },
+  {
+   "target": "Petaluma City Hall",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "11 English Street",
+    "note": "Petaluma's City Hall on English Street, still in use today. Library photos show it in use by 1957, after the old Fourth Street City Hall was demolished in 1955, and an east wing was added later.",
+    "start": 1957,
+    "approx": true,
+    "links": [
+     "https://calisphere.org/item/4852c54d40260341178a5b457103f8e7",
+     "https://calisphere.org/item/6274c4285d21cb73453c0693a69c0019",
+     "https://cityofpetaluma.org/city-manager-faqs/",
+     "https://cityofpetaluma.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=7fe561a5-4099-44cd-836a-5e3aa3f43c24",
+     "https://projects.constructconnect.com/details/6901075-city-hall-east-wing-finance-offices-acoustical-retrofit%26find_loc=california-94952",
+     "https://waymarking.com/waymarks/wm6JG6_Petaluma_CA"
+    ]
+   }
   }
  ]
 }
