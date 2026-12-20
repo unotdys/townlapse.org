@@ -1484,6 +1484,20 @@
    "links": [
     "https://blogs.baylor.edu/texascollection/category/urban-renewal/"
    ]
+  },
+  {
+   "name": "Bird-Kultgen Ford",
+   "address": "1225 Franklin Avenue",
+   "note": "The Ford dealership moved from its original 5th Street building to a new showroom at 13th and Franklin in 1947, one of the first air-conditioned buildings in Waco. It grew to fill nearly two city blocks and moved to Loop 340 in 1992.",
+   "start": 1947,
+   "end": 1992,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://dealers-choice.mbr-connect.com/bird-kultgen-celebrates-85-years/",
+    "https://www.bkford.com/blog/bird-kultgen-celebrates-85-years",
+    "https://www.bkford.com/our-legacy.html"
+   ]
   }
  ],
  "corrections": [
