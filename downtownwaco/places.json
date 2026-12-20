@@ -2475,6 +2475,37 @@
   ]
  },
  {
+  "name": "Caritas of Waco",
+  "address": "300 South 15th Street",
+  "start": 2026,
+  "end": null,
+  "category": "community",
+  "approx": true,
+  "note": "Nonprofit food pantry and emergency-services agency founded in 1967. Its building on South 15th Street was renovated in 2012–2013, and it still operates there.",
+  "lat": 31.547091,
+  "lng": -97.138827,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.tdlr.texas.gov/TABS/Projects/EABPRJB2813956",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.wacohistory.org/items/show/84",
+    "kind": "History"
+   },
+   {
+    "url": "https://news.web.baylor.edu/news/story/2013/caritas-renovation-provides-office-space-platform-collaboration-baylors-texas",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.caritas-waco.org/about/",
+    "kind": "Article"
+   }
+  ],
+  "start_unknown": true
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
