@@ -2355,9 +2355,9 @@
   "start": 2025,
   "end": null,
   "category": "food",
-  "approx": true,
+  "approx": false,
   "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "All-day cafe serving organic coffee, breakfast, lunch and dinner, which opened June 9, 2025. It replaced Pizza Boulevard, which had earlier been Legends Pizza Co.",
   "lat": 37.4280962,
   "lng": -122.142798,
   "links": [
@@ -2367,6 +2367,10 @@
    },
    {
     "url": "https://www.restaurantji.com/ca/palo-alto/the-farm-/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://joe.coffee/locations/ca/palo-alto/the-farm-palo-alto-a950964c-6891-4e59-a1ab-c8cd60ba0486/",
     "kind": "Article"
    }
   ]

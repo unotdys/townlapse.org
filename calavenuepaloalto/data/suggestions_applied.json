@@ -1999,6 +1999,19 @@
      "https://www.paloaltoonline.com/palo-alto/2026/10/28/square-pie-guys-to-shutter-cal-ave-pizza-joint/"
     ]
    }
+  },
+  {
+   "target": "The Farm",
+   "target_address": "2450 Park Blvd",
+   "fields": {
+    "note": "All-day cafe serving organic coffee, breakfast, lunch and dinner, which opened June 9, 2025. It replaced Pizza Boulevard, which had earlier been Legends Pizza Co.",
+    "start": 2025,
+    "approx": false,
+    "links": [
+     "https://joe.coffee/locations/ca/palo-alto/the-farm-palo-alto-a950964c-6891-4e59-a1ab-c8cd60ba0486/",
+     "https://www.paloaltoonline.com/palo-alto/2025/06/24/the-farm-brings-organic-coffee-and-healthy-all-day-food-options-near-palo-altos-california-avenue/"
+    ]
+   }
   }
  ]
 }
