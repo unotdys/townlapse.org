@@ -67,6 +67,20 @@
    "links": [
     "https://www.sonomamag.com/5-nightlife-spots-visit-petaluma/"
    ]
+  },
+  {
+   "name": "Petaluma Coffee & Tea Co.",
+   "address": "212 2nd St",
+   "note": "Coffee roaster and cafe in a red brick building in the downtown Warehouse District, founded in 1989 as Petaluma Coffee Company and renamed after it added tea in 1998. It reportedly began on H Street before moving to Second Street, and it is still open.",
+   "start": 1989,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.sonomacounty.com/food-drink/restaurants/petaluma-coffee-tea-co/",
+    "https://www.sonomamag.com/best-sonoma-county-coffee-shops/",
+    "https://www.visitpetaluma.com/?p=7300"
+   ]
   }
  ],
  "corrections": [
