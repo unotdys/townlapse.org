@@ -1527,6 +1527,21 @@
     "https://community.village.virginia.edu/greenbooks/content/b-ashford-tourist-home",
     "https://community.village.virginia.edu/greenbooks/node/9013"
    ]
+  },
+  {
+   "name": "Earle-Napier-Kinnard House Museum",
+   "address": "814 S 4th St",
+   "note": "House begun in 1858 by John Baylis Earle and enlarged by the Napier family after 1868, given furnished to the Waco Perpetual Growth Foundation in 1967. It is now a house museum run by Historic Waco Foundation and is listed on the National Register of Historic Places.",
+   "start": 1967,
+   "end": null,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "https://atlas.thc.state.tx.us/Details/5309001335",
+    "https://npgallery.nps.gov/AssetDetail/NRIS/71001017",
+    "https://wacohistory.org/items/show/76",
+    "https://www.historicwaco.org/houses-and-collections"
+   ]
   }
  ],
  "corrections": [
