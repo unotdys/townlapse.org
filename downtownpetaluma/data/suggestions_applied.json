@@ -186,6 +186,19 @@
     "https://www.sonomacounty.com/wine/wineries/portworks-wine-lounge-by-heringer-estates/",
     "https://www.sonomamag.com/portworks-wine-lounge-in-petaluma-expands-offerings-under-new-ownership/"
    ]
+  },
+  {
+   "name": "Bubbles & Delights Cafe",
+   "address": "359 East Washington Street",
+   "note": "Opened September 28, 2025 in former Mary's Pizza space; Visit Petaluma list still lists it at this address.",
+   "start": 2025,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://jenbirmingham.com/blog/where-to-get-breakfast-in-petaluma-this-thanksgiving-weekend",
+    "https://www.visitpetaluma.com/wp-content/uploads/Monday-restaurants.pdf"
+   ]
   }
  ],
  "corrections": [

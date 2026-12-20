@@ -360,6 +360,28 @@
   ]
  },
  {
+  "name": "Bubbles & Delights Cafe",
+  "address": "359 East Washington Street",
+  "start": 2025,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Opened September 28, 2025 in former Mary's Pizza space; Visit Petaluma list still lists it at this address.",
+  "lat": 38.237944,
+  "lng": -122.6374848,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.visitpetaluma.com/wp-content/uploads/Monday-restaurants.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://jenbirmingham.com/blog/where-to-get-breakfast-in-petaluma-this-thanksgiving-weekend",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
