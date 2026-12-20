@@ -98,6 +98,20 @@
     "https://www.swimmersguide.com/locations/21318",
     "https://www.yelp.com/biz/petaluma-swim-center-petaluma?start=10"
    ]
+  },
+  {
+   "name": "Petaluma Creamery",
+   "address": "621 Western Ave",
+   "note": "Local dairy farmers founded the Petaluma Cooperative Creamery in 1913, and its plant on Western Avenue was known for Clover-brand dairy products. After Spring Hill bought it in 2004, it was renamed Petaluma Creamery and opened a retail shop.",
+   "start": 1913,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://as.sonomalibrary.org/repositories/5/resources/621",
+    "https://oac.cdlib.org/findaid/ark:/13030/c80g3s57/entire_text/",
+    "https://www.comstocksmag.com/article/have-cheese-will-travel"
+   ]
   }
  ],
  "corrections": [
