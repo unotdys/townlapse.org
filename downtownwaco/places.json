@@ -2273,17 +2273,30 @@
   "lng": -97.1273055
  },
  {
-  "name": "Teriyaki Park Sushi",
-  "address": "address not listed",
-  "start": 2026,
+  "name": "Teriyaki Park",
+  "address": "220 South 2nd Street",
+  "start": 2005,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 31.5582546,
-  "lng": -97.1270684
+  "note": "Small restaurant serving Japanese teriyaki, sushi and bubble tea, reported as open since about 2005. Business listings still show it open with current hours.",
+  "lat": 31.5413181,
+  "lng": -97.1079274,
+  "links": [
+   {
+    "url": "https://destinationwaco.org/?p=84311",
+    "kind": "Article"
+   },
+   {
+    "url": "https://threebestrated.com/sushi-in-waco-tx",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.wacowise.com/ethnic",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Milo",
