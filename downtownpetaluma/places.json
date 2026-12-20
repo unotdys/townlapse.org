@@ -1559,15 +1559,20 @@
  {
   "name": "Sol Food",
   "address": "151 #129 Petaluma Blvd South",
-  "start": 2026,
+  "start": 2022,
   "end": null,
   "category": "food",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Puerto Rican restaurant that opened its Petaluma location in March 2022, in the building at 151 Petaluma Blvd South. Still open today.",
   "lat": 38.2329072,
-  "lng": -122.6368473
+  "lng": -122.6368473,
+  "links": [
+   {
+    "url": "https://www.sonomamag.com/sol-food-has-finally-opened-in-petaluma/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "BlendCraft",
