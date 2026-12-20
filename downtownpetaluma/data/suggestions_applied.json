@@ -441,6 +441,21 @@
      "https://www.scrapehero.com/location-reports/Lucky%20Supermarkets-USA/"
     ]
    }
+  },
+  {
+   "target": "Jupiter Foods",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "100 Petaluma Blvd North",
+    "note": "Greengrocer that opened in October 2021 as an outdoor produce market beside Water Street Bistro, then moved indoors. It sells farm-fresh produce and groceries.",
+    "start": 2021,
+    "approx": false,
+    "links": [
+     "https://edition.pagesuite.com/popovers/dynamic_article_popover.aspx?guid=e7ce5ca8-c171-47d0-8142-ebbeb864e435",
+     "https://madelocalmagazine.com/2026/11/eat-local-fresh-finds/",
+     "https://petaluma-ca.yiftee.com/business/jupiter-foods-523819"
+    ]
+   }
   }
  ]
 }

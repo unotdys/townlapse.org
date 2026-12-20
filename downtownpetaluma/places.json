@@ -1167,16 +1167,29 @@
  },
  {
   "name": "Jupiter Foods",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "100 Petaluma Blvd North",
+  "start": 2021,
   "end": null,
   "category": "retail",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (greengrocer). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.2342401,
-  "lng": -122.6401464
+  "note": "Greengrocer that opened in October 2021 as an outdoor produce market beside Water Street Bistro, then moved indoors. It sells farm-fresh produce and groceries.",
+  "lat": 38.2343196,
+  "lng": -122.6399359,
+  "links": [
+   {
+    "url": "https://edition.pagesuite.com/popovers/dynamic_article_popover.aspx?guid=e7ce5ca8-c171-47d0-8142-ebbeb864e435",
+    "kind": "Article"
+   },
+   {
+    "url": "https://madelocalmagazine.com/2026/11/eat-local-fresh-finds/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://petaluma-ca.yiftee.com/business/jupiter-foods-523819",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "FedEx Office",
