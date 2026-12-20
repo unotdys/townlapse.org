@@ -898,6 +898,19 @@
     "https://www.paloaltoonline.com/morgue/restaurants/1995_Feb_3.EATOUT03.html",
     "https://www.paloaltoonline.com/uncategorized/2013/01/11/shop-talk-124/"
    ]
+  },
+  {
+   "name": "Garden Grill",
+   "address": "1026 Alma St",
+   "note": "Restaurant across Alma Street from the train station, opened in 1988 by the owners of Iberia; a pub called the Red Terrier Public House was added by 1995. Iberia moved into the former Garden Grill space in 2000.",
+   "start": 1988,
+   "end": 2000,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.paloaltoonline.com/morgue/2001/2001_10_05.minis002.html",
+    "https://www.paloaltoonline.com/morgue/restaurants/1995_May_12.EATOUT12.html"
+   ]
   }
  ],
  "corrections": [
