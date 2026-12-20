@@ -1456,6 +1456,28 @@
   ]
  },
  {
+  "name": "Repeter Consignment",
+  "address": "1142 Chestnut Lane",
+  "start": 2022,
+  "end": 2022,
+  "category": "retail",
+  "approx": true,
+  "note": "Consignment shop selling used women's clothing, shoes and accessories, opened in 2022 as a second store of a Los Altos shop. The shop's website now lists only the Los Altos store, and the year the Menlo Park store closed isn't known.",
+  "lat": 37.4523377,
+  "lng": -122.1850485,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://padailypost.com/2022/12/01/offers-latest-fashions-secondhand-in-menlo-park/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.repeterconsignment.com/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
