@@ -1477,6 +1477,28 @@
   ]
  },
  {
+  "name": "Bargain Box",
+  "address": "318 Cambridge Avenue",
+  "start": 1962,
+  "end": 1996,
+  "category": "retail",
+  "approx": false,
+  "note": "Nonprofit thrift store that raised money for the Children's Health Council, in a large gray barn-like building from 1962. In September 1996 it moved around the corner to a smaller space on California Avenue.",
+  "lat": 37.4283862,
+  "lng": -122.1448283,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/morgue/monthly/1996_Sep_25.BARGAIN.html",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/news/2014/06/20/bargain-box-outlasted-other-palo-alto-thrift-stores/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Rara",
   "address": "201 South California Ave",
   "start": 2023,
