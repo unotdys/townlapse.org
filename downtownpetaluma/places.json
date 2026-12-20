@@ -1261,6 +1261,36 @@
   ]
  },
  {
+  "name": "Fourth and Sea Fish & Chips",
+  "address": "101 4th Street",
+  "start": 2005,
+  "end": 2019,
+  "category": "food",
+  "approx": true,
+  "note": "Fish and chips shop at 4th and C Streets in a former Foster's Freeze, which kept the soft serve. Open by at least 2005 and still hosting cruise-ins in 2019; it has since closed.",
+  "lat": 38.2323078,
+  "lng": -122.6381814,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.buickcluboftheredwoods.com/uploads/1/2/6/3/12637035/bcr_newsletter_july_2013.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://online.flipbuilder.com/opcf/zbqm/files/basic-html/page18.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://sesameteaeats.blogspot.com/2011/04/fourth-and-sea-fish-chips-petaluma.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/best-cheap-eats-in-sonoma-county/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
