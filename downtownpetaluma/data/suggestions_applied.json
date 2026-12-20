@@ -371,6 +371,20 @@
     "https://www.sonomamag.com/how-to-spend-a-perfect-day-in-petaluma-around-the-holidays/",
     "https://www.sonomamag.com/taste-petaluma-is-a-new-hub-for-local-wine-food-and-drinks/"
    ]
+  },
+  {
+   "name": "Luma Bar & Eatery",
+   "address": "50 E Washington St",
+   "note": "Plant-focused riverfront restaurant and cocktail bar in the former Dempsey's brewpub space. It opened in December 2022.",
+   "start": 2022,
+   "end": null,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://www.petaluma360.com/article/entertainment/luma-bar-and-eatery-to-open-soon-at-old-dempseys-location/",
+    "https://www.sonomamag.com/luma-bar-and-eatery-opens-in-petaluma/",
+    "https://www.visitpetaluma.com/blog/california-cuisine/"
+   ]
   }
  ],
  "corrections": [

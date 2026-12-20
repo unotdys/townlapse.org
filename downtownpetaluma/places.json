@@ -710,6 +710,32 @@
   ]
  },
  {
+  "name": "Luma Bar & Eatery",
+  "address": "50 E Washington St",
+  "start": 2022,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Plant-focused riverfront restaurant and cocktail bar in the former Dempsey's brewpub space. It opened in December 2022.",
+  "lat": 38.2348199,
+  "lng": -122.6391907,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.petaluma360.com/article/entertainment/luma-bar-and-eatery-to-open-soon-at-old-dempseys-location/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/luma-bar-and-eatery-opens-in-petaluma/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.visitpetaluma.com/blog/california-cuisine/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
