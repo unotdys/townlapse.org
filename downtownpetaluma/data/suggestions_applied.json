@@ -966,6 +966,21 @@
      "https://www.pressdemocrat.com/article/business/bottle-shops-taprooms-springing-up-in-sonoma-county-for-beer-and-wine-love/"
     ]
    }
+  },
+  {
+   "target": "Hallie's Diner",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "125 Keller St",
+    "note": "Breakfast and lunch diner on Keller Street next to the downtown parking garage, first recorded in 2003 and at 125 Keller St by 2007. It is still open.",
+    "start": 2003,
+    "approx": true,
+    "links": [
+     "https://bohemian.com/street-fight-1/",
+     "https://www.sonomamag.com/mothers-day-2/",
+     "https://www.visitpetaluma.com/blog/petaluma-retro-diners/"
+    ]
+   }
   }
  ]
 }

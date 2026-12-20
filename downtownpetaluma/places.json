@@ -2305,16 +2305,29 @@
  },
  {
   "name": "Hallie's Diner",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "125 Keller St",
+  "start": 2003,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.2341869,
-  "lng": -122.6427166
+  "note": "Breakfast and lunch diner on Keller Street next to the downtown parking garage, first recorded in 2003 and at 125 Keller St by 2007. It is still open.",
+  "lat": 38.2338894,
+  "lng": -122.6424322,
+  "links": [
+   {
+    "url": "https://bohemian.com/street-fight-1/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/mothers-day-2/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.visitpetaluma.com/blog/petaluma-retro-diners/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Jack in the Box",
