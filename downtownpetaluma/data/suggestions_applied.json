@@ -516,6 +516,19 @@
     "https://www.sonomamag.com/new-sonoma-county-restaurants-december-2019/",
     "https://www.wineorlose.com/games"
    ]
+  },
+  {
+   "name": "Chili Joe's",
+   "address": "312 Petaluma Boulevard South",
+   "note": "Small cafe serving chili, burgers and hot dogs, opened in summer 2018 by a French-trained chef and his wife. It closed in spring 2020, briefly reopened in June 2021 and closed for good about a month later, after which Table Culture Provisions moved in.",
+   "start": 2018,
+   "end": 2021,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://www.sonomamag.com/chili-joes-cooks-up-a-bowl-of-love-in-petaluma/",
+    "https://www.sonomamag.com/gone-but-not-forgotten-closed-sonoma-county-restaurants-we-miss/"
+   ]
   }
  ],
  "corrections": [

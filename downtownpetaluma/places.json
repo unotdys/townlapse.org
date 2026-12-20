@@ -990,6 +990,28 @@
   ]
  },
  {
+  "name": "Chili Joe's",
+  "address": "312 Petaluma Boulevard South",
+  "start": 2018,
+  "end": 2021,
+  "category": "food",
+  "approx": false,
+  "note": "Small cafe serving chili, burgers and hot dogs, opened in summer 2018 by a French-trained chef and his wife. It closed in spring 2020, briefly reopened in June 2021 and closed for good about a month later, after which Table Culture Provisions moved in.",
+  "lat": 38.2316135,
+  "lng": -122.6352356,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.sonomamag.com/chili-joes-cooks-up-a-bowl-of-love-in-petaluma/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/gone-but-not-forgotten-closed-sonoma-county-restaurants-we-miss/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
