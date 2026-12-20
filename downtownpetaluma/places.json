@@ -2282,9 +2282,9 @@
   "start": 1991,
   "end": 2020,
   "category": "food",
-  "approx": true,
+  "approx": false,
   "source": "osm",
-  "note": "Riverfront brewpub in the Golden Eagle Shopping Center that brewed its own ales and served them with its food. It opened around 1991, closed during the COVID-19 pandemic around 2020, and the space became Luma Bar and Eatery in 2022.",
+  "note": "Riverfront brewpub in the Golden Eagle Shopping Center that brewed its own ales and served them with its food. It opened in 1991, closed in November 2020 during the COVID-19 pandemic, and the space became Luma Bar and Eatery in 2022.",
   "lat": 38.2348199,
   "lng": -122.6391907,
   "links": [
@@ -2306,6 +2306,18 @@
    },
    {
     "url": "https://www.sonomamag.com/luma-bar-and-eatery-opens-in-petaluma/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.metroactive.com/archives/dining/sonoma/south-county.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.petaluma360.com/article/news/shuckery-owner-to-launch-new-petaluma-restaurant-at-former-dempseys-locati/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/gone-but-not-forgotten-closed-sonoma-county-restaurants-we-miss/",
     "kind": "Article"
    }
   ]
