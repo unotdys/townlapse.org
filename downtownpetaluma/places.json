@@ -2423,6 +2423,40 @@
   ]
  },
  {
+  "name": "A&W Root Beer",
+  "address": "600 East Washington Street",
+  "start": 1969,
+  "end": 2001,
+  "category": "food",
+  "approx": true,
+  "note": "A&W drive-in that moved here in 1969 from 501 E. Washington, after the city changed its drive-in policy. It later moved a block east to 701 E. Washington, and the site is now Plaza Tequila.",
+  "lat": 38.2399992,
+  "lng": -122.6337252,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://calisphere.org/item/f5c18e8ae63515a0bb42ec9b2d6d5021",
+    "kind": "Photo"
+   },
+   {
+    "url": "https://www.petalumamuseum.com/wp-content/uploads/2019/09/Summer-Fall-Newsletter-2019-for-the-web-1.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://digital.sonomalibrary.org/local-history-culture/not-just-chickens/driving-in-and-eating-out-petaluma-1950s-and-60s",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.petaluma360.com/article/news/drive-ins-have-long-been-debated-in-petaluma/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/margaritas-in-sonoma-county/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
