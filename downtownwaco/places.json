@@ -2323,6 +2323,40 @@
   ]
  },
  {
+  "name": "St. James United Methodist Church",
+  "address": "600 South 2nd Street",
+  "start": 1924,
+  "end": 2016,
+  "category": "worship",
+  "approx": true,
+  "note": "This historically Black congregation, organized in 1874, finished its Gothic Revival church at Second Street and Clay Avenue in 1924, and the building became a Recorded Texas Historic Landmark in 1986. The shrinking congregation put the building up for sale around 2015 and moved out about 2016, and the new owners renamed it 2nd and Clay.",
+  "lat": 31.5551988,
+  "lng": -97.1237549,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://baylorlariat.com/2017/02/13/doors-close-of-historically-black-church/",
+    "kind": "History"
+   },
+   {
+    "url": "https://atlas.thc.texas.gov/Details?fn=print&atlasnumber=5309004444",
+    "kind": "History"
+   },
+   {
+    "url": "https://library.web.baylor.edu/news/story/2023/historic-black-church-archive-finds-new-home-texas-collection",
+    "kind": "History"
+   },
+   {
+    "url": "https://wacohistory.org/items/show/226",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.2ndandclay.com/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
