@@ -104,6 +104,24 @@
   ]
  },
  {
+  "name": "Phoenix Theater",
+  "address": "201 Washington St",
+  "start": 1982,
+  "end": null,
+  "category": "entertainment",
+  "approx": true,
+  "note": "Former Showcase Theater at 201 Washington St was purchased in 1982 and named The Phoenix.",
+  "lat": 38.2348603,
+  "lng": -122.6430795,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.sonomamag.com/5-nightlife-spots-visit-petaluma/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
@@ -2219,19 +2237,6 @@
     "kind": "Article"
    }
   ]
- },
- {
-  "name": "Phoenix Theater",
-  "address": "201 Washington St.",
-  "start": 2026,
-  "end": null,
-  "category": "entertainment",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (theatre). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.2348608,
-  "lng": -122.6430791
  },
  {
   "name": "AutoZone",

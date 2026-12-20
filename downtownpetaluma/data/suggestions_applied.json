@@ -55,6 +55,18 @@
     "https://www.exchangebank.com/news-room/exchange-bank-announces-grand-opening-of-marin-and-petaluma-branches",
     "https://www.exchangebank.com/petalumamoves"
    ]
+  },
+  {
+   "name": "Phoenix Theater",
+   "address": "201 Washington St",
+   "note": "Former Showcase Theater at 201 Washington St was purchased in 1982 and named The Phoenix.",
+   "start": 1982,
+   "end": null,
+   "category": "entertainment",
+   "approx": true,
+   "links": [
+    "https://www.sonomamag.com/5-nightlife-spots-visit-petaluma/"
+   ]
   }
  ],
  "corrections": [
