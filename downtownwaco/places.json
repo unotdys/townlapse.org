@@ -1467,6 +1467,32 @@
   ]
  },
  {
+  "name": "Fortune Cookie Express",
+  "address": "723 South 6th Street",
+  "start": 2016,
+  "end": 2021,
+  "category": "food",
+  "approx": true,
+  "note": "Chinese restaurant that opened in December 2016 in the two-level former Tres Mexican Restaurant building, with a boba milk tea bar upstairs popular with Baylor students. It closed around 2021.",
+  "lat": 31.5508985,
+  "lng": -97.126857,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://baylorlariat.com/2017/01/17/fortune-cookie-opens-its-doors/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.carbon-izer.com/aerostar/waco/baylorfast.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.loopnet.com/property/723-s-6th-st-waco-tx-76706/48309-480021210001010",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
