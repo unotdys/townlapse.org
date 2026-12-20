@@ -316,6 +316,36 @@
   "start_unknown": true
  },
  {
+  "name": "Alameda County District 3 Supervisor Field Office",
+  "address": "15903 Hesperian Boulevard",
+  "start": 2001,
+  "end": null,
+  "category": "civic",
+  "approx": false,
+  "note": "The Alameda County District 3 supervisor's district office has served constituents at this Hesperian Boulevard location since December 2001, according to county records. The county still lists it as the district office.",
+  "lat": 37.6805444,
+  "lng": -122.1282297,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.acgov.org/board/bos_calendar/documents/DocsAgendaReg_10_22_24/GENERAL%20ADMINISTRATION/Regular%20Calendar/GSA_377757.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.acgov.org/board/bos_calendar/documents/DocsAgendaReg_11_16_21/GENERAL%20ADMINISTRATION/Regular%20Calendar/GSA_321187.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://acgov.org/board//district3/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.acgov.org/board/bos_calendar/documents/DocsAgendaReg_11_16_21/GENERAL%20ADMINISTRATION/Regular%20Calendar/GSA_321187.pdf#page=1",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "San Lorenzo Post Office",
   "address": "address not listed",
   "start": 2026,
