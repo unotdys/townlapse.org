@@ -878,6 +878,28 @@
   ]
  },
  {
+  "name": "Table Culture Provisions",
+  "address": "841 Petaluma Boulevard North",
+  "start": 2021,
+  "end": 2021,
+  "category": "food",
+  "approx": true,
+  "note": "Restaurant run by chef-owners Stéphane Saint Louis and Steven Vargas, which used the former Wishbone space for about six months in 2021. It left that summer for another Petaluma location, and Wishbone returned in September 2021.",
+  "lat": 38.2447134,
+  "lng": -122.6452054,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.opentable.com/r/table-culture-provisions-petaluma",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/wishbone-restaurant-returns-to-petaluma/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
