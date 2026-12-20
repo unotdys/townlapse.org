@@ -1284,6 +1284,18 @@
     "https://www.petalumamuseum.com/wp-content/uploads/2019/09/Summer-Fall-Newsletter-2019-for-the-web-1.pdf",
     "https://www.sonomamag.com/margaritas-in-sonoma-county/"
    ]
+  },
+  {
+   "name": "Dixie's Flowers",
+   "address": "100 Petaluma Blvd North",
+   "note": "Flower kiosk that opened in 1980 on the parking lot where the Montgomery Ward store had stood until 1968. In 1989 it moved to the Mill while the La Mancha building was built on the site.",
+   "start": 1980,
+   "end": 1989,
+   "category": "retail",
+   "approx": false,
+   "links": [
+    "https://kjrinehart.com/2023/12/04/100-petaluma-blvd-north-then-now/"
+   ]
   }
  ],
  "corrections": [

@@ -2457,6 +2457,24 @@
   ]
  },
  {
+  "name": "Dixie's Flowers",
+  "address": "100 Petaluma Blvd North",
+  "start": 1980,
+  "end": 1989,
+  "category": "retail",
+  "approx": false,
+  "note": "Flower kiosk that opened in 1980 on the parking lot where the Montgomery Ward store had stood until 1968. In 1989 it moved to the Mill while the La Mancha building was built on the site.",
+  "lat": 38.2343196,
+  "lng": -122.6399359,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://kjrinehart.com/2023/12/04/100-petaluma-blvd-north-then-now/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
