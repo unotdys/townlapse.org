@@ -908,6 +908,21 @@
      "https://www.yahoo.com/news/nearly-two-dozen-bank-america-192451459.html"
     ]
    }
+  },
+  {
+   "target": "Copperfields Books",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "140 Kentucky St",
+    "note": "Independent bookstore in a restored brick building on Kentucky Street, part of the regional Copperfield's chain. Local press says it opened in Petaluma around 1986, and it is still open.",
+    "start": 1986,
+    "approx": true,
+    "links": [
+     "https://casarevista.com/8020/features/exploring-the-timeless-charms-of-three-of-petalumas-staple-stores/",
+     "https://www.sonomacounty.com/profiles/copperfields-books-petaluma",
+     "https://www.sonomamag.com/best-sonoma-county-bookstores-because-reading-is-good-for-you/"
+    ]
+   }
   }
  ]
 }
