@@ -659,8 +659,8 @@
   "start": 2013,
   "end": 2023,
   "category": "food",
-  "approx": true,
-  "note": "Gastropub known for pastrami sandwiches and Belgian beer. It expanded to Menlo Park in 2013 and closed this location in January 2023.",
+  "approx": false,
+  "note": "Gastropub known for pastrami sandwiches and Belgian beer. It expanded from San Carlos to Menlo Park in 2013, and this location closed on January 20, 2023.",
   "lat": 37.4513995,
   "lng": -122.1858475,
   "source": "suggestion",
@@ -671,6 +671,14 @@
    },
    {
     "url": "https://www.paloaltoonline.com/blogs/2023/01/13/we-didnt-rebound-after-10-years-in-menlo-park-the-refuge-will-close-its-doors-jan-20/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/ae/2023/01/18/we-didnt-rebound-after-10-years-in-menlo-park-the-refuge-will-close-on-friday/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/uncategorized/2015/01/23/reubens-and-brews-menlo-parks-refuge-pairs-pastrami-belgian-beer/",
     "kind": "Article"
    }
   ]

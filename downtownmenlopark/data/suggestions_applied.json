@@ -2665,6 +2665,18 @@
      "https://www.toasttab.com/local/order/son-garden-menlopark"
     ]
    }
+  },
+  {
+   "target": "The Refuge",
+   "target_address": "1143 Crane St",
+   "fields": {
+    "note": "Gastropub known for pastrami sandwiches and Belgian beer. It expanded from San Carlos to Menlo Park in 2013, and this location closed on January 20, 2023.",
+    "approx": false,
+    "links": [
+     "https://www.paloaltoonline.com/ae/2023/01/18/we-didnt-rebound-after-10-years-in-menlo-park-the-refuge-will-close-on-friday/",
+     "https://www.paloaltoonline.com/uncategorized/2015/01/23/reubens-and-brews-menlo-parks-refuge-pairs-pastrami-belgian-beer/"
+    ]
+   }
   }
  ]
 }
