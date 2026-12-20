@@ -1639,6 +1639,32 @@
   ]
  },
  {
+  "name": "1424 Bistro",
+  "address": "1424 Washington Avenue",
+  "start": 2003,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Privately owned downtown restaurant serving European and Mediterranean-inspired dishes, including seafood and steaks. A local guide says it has been serving since about 2003.",
+  "lat": 31.5501064,
+  "lng": -97.1411746,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://1424bistro.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://destinationwaco.org/places/1424-bistro/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://waconewsnow.com/best-international-restaurants-in-waco/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
