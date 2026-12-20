@@ -1303,6 +1303,19 @@
      "https://www.sonomacounty.com/arts-culture/gallery-one/"
     ]
    }
+  },
+  {
+   "target": "Acme Burger",
+   "target_address": "330 Western Ave",
+   "fields": {
+    "note": "Acme Burger opened its first Petaluma restaurant here in 2022, in a former 1950s gas station on Western Avenue. The local chain started in Cotati in 2019.",
+    "start": 2022,
+    "approx": false,
+    "links": [
+     "https://www.sonomamag.com/acme-burger-coming-to-petaluma/",
+     "https://www.sonomamag.com/second-acme-burger-coming-to-petaluma/"
+    ]
+   }
   }
  ]
 }

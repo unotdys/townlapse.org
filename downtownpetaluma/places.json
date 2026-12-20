@@ -3031,15 +3031,24 @@
  {
   "name": "Acme Burger",
   "address": "330 Western Ave",
-  "start": 2026,
+  "start": 2022,
   "end": null,
   "category": "food",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Acme Burger opened its first Petaluma restaurant here in 2022, in a former 1950s gas station on Western Avenue. The local chain started in Cotati in 2019.",
   "lat": 38.2330894,
-  "lng": -122.6438764
+  "lng": -122.6438764,
+  "links": [
+   {
+    "url": "https://www.sonomamag.com/acme-burger-coming-to-petaluma/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/second-acme-burger-coming-to-petaluma/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Saint Vincent de Paul Catholic Church",
