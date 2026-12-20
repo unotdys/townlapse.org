@@ -2826,6 +2826,28 @@
   ]
  },
  {
+  "name": "Evangelia Settlement",
+  "address": "510 South 12th Street",
+  "start": 1958,
+  "end": 2007,
+  "category": "community",
+  "approx": false,
+  "note": "A settlement house founded in 1908 that cared for children and families, including 24-hour day care. It opened its larger building here in June 1958 and stopped operating in 2007 when the state denied its licence.",
+  "lat": 31.5478313,
+  "lng": -97.1340202,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://atlas.thc.texas.gov/Details?fn=print&atlasnumber=5000022706",
+    "kind": "History"
+   },
+   {
+    "url": "https://wacohistory.org/items/show/234",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
