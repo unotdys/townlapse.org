@@ -154,6 +154,23 @@
     "https://www.petalumafirst.com/edits-page.html",
     "https://www.slideserve.com/francesca/petaluma-1877"
    ]
+  },
+  {
+   "name": "Petaluma Fire Station No. 1",
+   "address": "198 D Street",
+   "note": "Petaluma's downtown fire station, built in 1938 at D and Second streets, with truck bays added in the 1970s. Crews moved to a temporary station in early 2026 during a seismic renovation that keeps the historic exterior and bell tower.",
+   "start": 1938,
+   "end": null,
+   "category": "civic",
+   "approx": false,
+   "links": [
+    "https://ceqanet.lci.ca.gov/2025071266",
+    "https://ceqanet.lci.ca.gov/2026020717",
+    "https://cityofpetaluma.org/firestation1",
+    "https://cityofpetaluma.org/firestation1/",
+    "https://nixle.us/H2Q8Z",
+    "https://storage.googleapis.com/proudcity/petalumaca/2024/07/Petaluma-FS1_Historic-SPAR-Report.pdf"
+   ]
   }
  ],
  "corrections": [
