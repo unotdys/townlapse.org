@@ -346,6 +346,37 @@
   ]
  },
  {
+  "name": "Emanuelu Samoan Free Methodist Church (ESF Methodist Church)",
+  "address": "520 Grant Avenue",
+  "start": 2026,
+  "end": null,
+  "category": "worship",
+  "approx": true,
+  "note": "Samoan Free Methodist congregation at 520 Grant Avenue, listed as ESF Methodist Church in Alameda County's 2008 Eden Area Community Profile. Later nonprofit and church directories show it still active in the 2020s, but its opening year is unknown.",
+  "lat": 37.6824155,
+  "lng": -122.129463,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://churchfinder.com/churches/ca/san-lorenzo/emanuelu-first-samoan-free-methodist-church",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.acgov.org/edenareavision/documents/CommunityProfile.pdf#page=129",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.bizprofile.net/ca/san-lorenzo/san-lorenzo-emanuelu-samoan",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.taxexemptworld.com/organizations/san_lorenzo_ca_94580.asp",
+    "kind": "Article"
+   }
+  ],
+  "start_unknown": true
+ },
+ {
   "name": "San Lorenzo Post Office",
   "address": "address not listed",
   "start": 2026,
