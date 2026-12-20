@@ -969,6 +969,19 @@
     "https://www.cromwellcommercialgroup.com/news/historic-downtown-waco-building-is-on-the-market",
     "https://www.weddingwire.com/reviews/the-phoenix-ballroom-waco/76a84717e8c90a1f.html"
    ]
+  },
+  {
+   "name": "Fabled Bookshop & Cafe",
+   "address": "215 South 4th Street",
+   "note": "Independent bookstore and cafe that opened downtown in 2019, with a grand opening that October. It was still open in late 2026.",
+   "start": 2019,
+   "end": null,
+   "category": "retail",
+   "approx": false,
+   "links": [
+    "https://baylorlariat.com/2019/10/11/recently-opened-eateries-expand-their-options/",
+    "https://baylorlariat.com/2026/12/02/literature-meets-lattes-at-students-top-local-business/"
+   ]
   }
  ],
  "corrections": [
