@@ -1403,6 +1403,28 @@
   ]
  },
  {
+  "name": "Bistro Basia",
+  "address": "201 California Ave",
+  "start": 2007,
+  "end": 2009,
+  "category": "food",
+  "approx": true,
+  "note": "French restaurant that opened around mid-2007 in the corner space formerly occupied by Nora's Cafe, first announced as Basia's Bistro. It closed in July 2009 after about two years and was known for its apricot souffle.",
+  "lat": 37.4282105,
+  "lng": -122.1430557,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/news/2007/03/14/shop-talk-14/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/uncategorized/2009/10/02/shop-talk-59/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Rara",
   "address": "201 South California Ave",
   "start": 2023,

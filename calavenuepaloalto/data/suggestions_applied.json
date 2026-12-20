@@ -777,6 +777,19 @@
     "https://www.paloalto.gov/Departments/Public-Works/Engineering-Services/Engineering-Projects/Public-Safety-Building-Project",
     "https://www.paloaltoonline.com/news/2020/10/21/with-new-parking-garage-palo-alto-looks-to-drive-workers-out-of-residential-neighborhoods"
    ]
+  },
+  {
+   "name": "Bistro Basia",
+   "address": "201 California Ave",
+   "note": "French restaurant that opened around mid-2007 in the corner space formerly occupied by Nora's Cafe, first announced as Basia's Bistro. It closed in July 2009 after about two years and was known for its apricot souffle.",
+   "start": 2007,
+   "end": 2009,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.paloaltoonline.com/news/2007/03/14/shop-talk-14/",
+    "https://www.paloaltoonline.com/uncategorized/2009/10/02/shop-talk-59/"
+   ]
   }
  ],
  "corrections": [
