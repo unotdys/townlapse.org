@@ -1398,15 +1398,28 @@
  {
   "name": "Smythe's Accordion Center",
   "address": "442 Petaluma Blvd North",
-  "start": 2026,
+  "start": 2024,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (musical instrument). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Accordion shop that moved to Petaluma Blvd North from the East Bay around 2024. An August 2024 accordion festival newsletter named this as its new location, and it is still listed here today.",
   "lat": 38.2405526,
-  "lng": -122.6433115
+  "lng": -122.6433115,
+  "links": [
+   {
+    "url": "https://preview.mailerlite.com/i2x9p2o9d3",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.checkbook.org/ca/petaluma/musical-instrument-stores/smythe-s-accordion-center/yqa2b",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.concertina.info/tina.faq/conc-sho.htm",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Petaluma Seed Bank",

@@ -497,6 +497,20 @@
      "https://www.ulta.com/stores/petaluma-ca-606"
     ]
    }
+  },
+  {
+   "target": "Smythe's Accordion Center",
+   "target_address": "442 Petaluma Blvd North",
+   "fields": {
+    "note": "Accordion shop that moved to Petaluma Blvd North from the East Bay around 2024. An August 2024 accordion festival newsletter named this as its new location, and it is still listed here today.",
+    "start": 2024,
+    "approx": true,
+    "links": [
+     "https://preview.mailerlite.com/i2x9p2o9d3",
+     "https://www.checkbook.org/ca/petaluma/musical-instrument-stores/smythe-s-accordion-center/yqa2b",
+     "https://www.concertina.info/tina.faq/conc-sho.htm"
+    ]
+   }
   }
  ]
 }
