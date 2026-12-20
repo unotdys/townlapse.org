@@ -2392,6 +2392,22 @@
      "https://www.travelmag.com/down-a-quiet-street-in-petaluma-this-tiny-california-creamery-churns-butter-the-slow-way-1c25f77c/"
     ]
    }
+  },
+  {
+   "target": "Taqueria Los Potrillos",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "355 East Washington Street",
+    "note": "Family-owned Mexican taqueria serving tacos, burritos and plates on East Washington Street since 1993, and still open today.",
+    "start": 1993,
+    "approx": false,
+    "links": [
+     "https://taquerialospotrillos.com/menu",
+     "https://visitpetaluma.com/wp-content/uploads/Latin-Cuisine.pdf",
+     "https://www.doordash.com/store/taqueria-los-potrillos-petaluma-973283/",
+     "https://www.sonomamag.com/where-to-find-the-best-breakfast-burritos-in-sonoma-county/"
+    ]
+   }
   }
  ]
 }
