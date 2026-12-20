@@ -2947,17 +2947,38 @@
   "lng": -122.636674
  },
  {
-  "name": "Cavanugh Recreation Center",
+  "name": "Cavanagh Recreation Center",
   "address": "426 8th St",
-  "start": 2026,
+  "start": 1958,
   "end": null,
   "category": "community",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (community centre). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "City recreation center and pool at 8th and G streets, built around 1958 as the Petaluma Boys Club and later named for longtime city councilmember Jack Cavanagh. It is still in use by the city today.",
   "lat": 38.2257866,
-  "lng": -122.6366422
+  "lng": -122.6366422,
+  "links": [
+   {
+    "url": "https://cityofpetaluma.org/cavanagh-center-roof-repair",
+    "kind": "Article"
+   },
+   {
+    "url": "https://dailyacts.org/cavanagh-center-food-forest/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://petaluma.granicus.com/MetaViewer.php?clip_id=2984&meta_id=454695&view_id=3",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.1degree.org/org/mentor-me",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.pressdemocrat.com/article/news/breathing-new-life-into-petaluma-center/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Whole Foods Market",

@@ -1331,6 +1331,23 @@
      "https://www.waymarking.com/waymarks/WM6JG7_St_Vicent_De_Paul_Church_Petaluma_CA"
     ]
    }
+  },
+  {
+   "target": "Cavanugh Recreation Center",
+   "target_address": "426 8th St",
+   "fields": {
+    "name": "Cavanagh Recreation Center",
+    "note": "City recreation center and pool at 8th and G streets, built around 1958 as the Petaluma Boys Club and later named for longtime city councilmember Jack Cavanagh. It is still in use by the city today.",
+    "start": 1958,
+    "approx": true,
+    "links": [
+     "https://cityofpetaluma.org/cavanagh-center-roof-repair",
+     "https://dailyacts.org/cavanagh-center-food-forest/",
+     "https://petaluma.granicus.com/MetaViewer.php?clip_id=2984&meta_id=454695&view_id=3",
+     "https://www.1degree.org/org/mentor-me",
+     "https://www.pressdemocrat.com/article/news/breathing-new-life-into-petaluma-center/"
+    ]
+   }
   }
  ]
 }
