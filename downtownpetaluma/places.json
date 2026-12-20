@@ -3052,16 +3052,29 @@
  },
  {
   "name": "Saint Vincent de Paul Catholic Church",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "35 Liberty St",
+  "start": 1927,
   "end": null,
   "category": "worship",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (place of worship). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.2325764,
-  "lng": -122.6430075
+  "note": "Catholic church built around 1926–27 in a Mission Revival / Spanish Romanesque style designed by Leo J. Devlin, with twin towers and Munich art-glass windows. It still holds services today.",
+  "lat": 38.2328828,
+  "lng": -122.6431467,
+  "links": [
+   {
+    "url": "https://digital.sonomalibrary.org/Documents/Detail/st.-vincents-catholic-church-petaluma-california/86183",
+    "kind": "History"
+   },
+   {
+    "url": "https://researchworks.oclc.org/archivegrid/archiveComponent/704432510",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.waymarking.com/waymarks/WM6JG7_St_Vicent_De_Paul_Church_Petaluma_CA",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Java Hut",

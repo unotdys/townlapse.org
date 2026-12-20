@@ -1316,6 +1316,21 @@
      "https://www.sonomamag.com/second-acme-burger-coming-to-petaluma/"
     ]
    }
+  },
+  {
+   "target": "Saint Vincent de Paul Catholic Church",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "35 Liberty St",
+    "note": "Catholic church built around 1926\u201327 in a Mission Revival / Spanish Romanesque style designed by Leo J. Devlin, with twin towers and Munich art-glass windows. It still holds services today.",
+    "start": 1927,
+    "approx": true,
+    "links": [
+     "https://digital.sonomalibrary.org/Documents/Detail/st.-vincents-catholic-church-petaluma-california/86183",
+     "https://researchworks.oclc.org/archivegrid/archiveComponent/704432510",
+     "https://www.waymarking.com/waymarks/WM6JG7_St_Vicent_De_Paul_Church_Petaluma_CA"
+    ]
+   }
   }
  ]
 }
