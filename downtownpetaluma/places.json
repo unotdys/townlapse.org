@@ -486,6 +486,28 @@
   ]
  },
  {
+  "name": "Life On Art",
+  "address": "133 Copeland Street",
+  "start": 2024,
+  "end": null,
+  "category": "community",
+  "approx": true,
+  "note": "Public art gallery and maker space at 133 Copeland Street changed its name from Life On Earth Art to Life On Art in 2024. Its current site still lists gallery hours at this address.",
+  "lat": 38.2380548,
+  "lng": -122.6390974,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://lifeonart.org/121-days-2024-jan-dec",
+    "kind": "Article"
+   },
+   {
+    "url": "https://lifeonart.org/news/petaluma-maker-space-art-membership",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
