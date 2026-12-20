@@ -212,6 +212,28 @@
   ]
  },
  {
+  "name": "Townes",
+  "address": "610 3rd Street",
+  "start": 2023,
+  "end": 2024,
+  "category": "food",
+  "approx": true,
+  "note": "Townes restaurant opened at 610 Third Street in November 2023 in the former Third Street Aleworks space. It closed abruptly in September 2024 after nine months and reopened as Downtown BBQ in November 2024.",
+  "lat": 38.4398907,
+  "lng": -122.7125197,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.sonomamag.com/these-sonoma-county-restaurants-closed-in-2024/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/townes-restaurant-opens-in-santa-rosa/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,

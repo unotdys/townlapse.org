@@ -127,6 +127,19 @@
     "https://idiomstudio.com/blogs/feed/these-sonoma-county-restaurants-put-the-joy-back-into-dining-out",
     "https://www.sonomamag.com/19ten-closes-in-santa-rosas-railroad-square/"
    ]
+  },
+  {
+   "name": "Townes",
+   "address": "610 3rd Street",
+   "note": "Townes restaurant opened at 610 Third Street in November 2023 in the former Third Street Aleworks space. It closed abruptly in September 2024 after nine months and reopened as Downtown BBQ in November 2024.",
+   "start": 2023,
+   "end": 2024,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.sonomamag.com/these-sonoma-county-restaurants-closed-in-2024/",
+    "https://www.sonomamag.com/townes-restaurant-opens-in-santa-rosa/"
+   ]
   }
  ],
  "corrections": [
