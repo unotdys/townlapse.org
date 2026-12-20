@@ -2083,6 +2083,28 @@
   ]
  },
  {
+  "name": "The China Grill",
+  "address": "200 South Jack Kultgen Expressway",
+  "start": 2000,
+  "end": 2010,
+  "category": "food",
+  "approx": true,
+  "note": "Chinese restaurant in the Ivy Square block on the I-35 frontage road, which replaced Cafe China in 2000 in a building that first opened as a Bonanza steakhouse. It closed around 2010, when Baylor cleared most of Ivy Square.",
+  "lat": 31.5000915,
+  "lng": -97.1468311,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://baylorline.com/ivy-square-moves-on-to-greener-pastures/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.carbon-izer.com/aerostar/waco/ivysquare.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,

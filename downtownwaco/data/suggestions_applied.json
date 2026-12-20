@@ -1109,6 +1109,19 @@
     "https://www.carbon-izer.com/aerostar/waco/clarion.html",
     "https://www.hotel-online.com/news/purchased-by-curzon-group-the-clarion-hotel-waco-now-managed-by-richfield-hospitality-inc-steve-fisher-named-general-manager-may-2004"
    ]
+  },
+  {
+   "name": "The China Grill",
+   "address": "200 South Jack Kultgen Expressway",
+   "note": "Chinese restaurant in the Ivy Square block on the I-35 frontage road, which replaced Cafe China in 2000 in a building that first opened as a Bonanza steakhouse. It closed around 2010, when Baylor cleared most of Ivy Square.",
+   "start": 2000,
+   "end": 2010,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://baylorline.com/ivy-square-moves-on-to-greener-pastures/",
+    "https://www.carbon-izer.com/aerostar/waco/ivysquare.html"
+   ]
   }
  ],
  "corrections": [
