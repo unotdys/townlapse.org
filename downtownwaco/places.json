@@ -1385,6 +1385,40 @@
   ]
  },
  {
+  "name": "Stay Classy Waco",
+  "address": "723 Austin Ave",
+  "start": 2021,
+  "end": 2023,
+  "category": "food",
+  "approx": true,
+  "note": "Bar and kitchen with live music and weekend brunch, which took over from the earlier Klassy Glass wine bar at 723 Austin Ave around 2021. It had closed by fall 2023.",
+  "lat": 31.5550897,
+  "lng": -97.1338548,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://downtownwacotx.com/locations/stay-classy-waco/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://issuu.com/wacochamber/docs/2q23_issuu_gwb/s/30374870",
+    "kind": "Article"
+   },
+   {
+    "url": "https://texreporter.com/2021/10/20/stay-classy-waco-a-modern-bar-and-kitchen-opens-in-downtown-waco/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://wacotrib.com/news/local/business/mike-copeland-coachs-smoke-up-for-lease-stay-classy-permit-hewitt-drive-walmart-news/article_17e26150-78fa-11ee-be4f-0ffc12cd617d.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://wacotrib.com/news/local/govt-and-politics/waco-glass-recycling-program-kicks-off-with-ceremony-first-drop-off-spot/article_e2d1ea56-9846-11ed-bec0-2f043011b406.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
