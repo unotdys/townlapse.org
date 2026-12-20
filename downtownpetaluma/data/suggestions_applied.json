@@ -1172,6 +1172,19 @@
      "https://petaluma.granicus.com/player/clip/1358?view_id=5&meta_id=252991&redirect=true"
     ]
    }
+  },
+  {
+   "target": "Mi Pueblo",
+   "target_address": "800 Petaluma Blvd North",
+   "fields": {
+    "note": "Mexican restaurant, open by 2003, when the Bohemian listed it as Taqueria Mi Pueblo at this address. It is still open today; the exact opening year isn't known.",
+    "start": 2003,
+    "approx": true,
+    "links": [
+     "https://bohemian.com/papers/sonoma/03.20.03/food-picks-0312.html",
+     "https://sesameteaeats.blogspot.com/2010/08/mi-pueblo-mexican-petaluma-novato.html"
+    ]
+   }
   }
  ]
 }
