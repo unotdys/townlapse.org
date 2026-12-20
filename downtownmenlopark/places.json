@@ -1508,6 +1508,32 @@
   ]
  },
  {
+  "name": "Flegel's Home Furnishings",
+  "address": "1010 El Camino Real",
+  "start": 2020,
+  "end": 2024,
+  "category": "retail",
+  "approx": true,
+  "note": "The family furniture and interior-design store moved from its longtime Santa Cruz Avenue home to a smaller showroom next to Kepler's Books, which opened March 9, 2020. After a closing sale that began in late 2023, it held a final retirement sale in April 2024 and closed the showroom.",
+  "lat": 37.4536669,
+  "lng": -122.1823053,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/ae/2020/03/17/shop-talk-palo-alto-says-goodbye-to-last-24-hour-restaurant/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/real-estate/2023/10/31/flegels-design-likely-to-shutter-menlo-park-showroom-by-end-of-year/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.rwcpulse.com/business/2024/04/01/flegels-to-hold-great-retirement-sale/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,

@@ -825,6 +825,20 @@
     "https://www.mphistory.org/exhibits/historic-menlo-park-businesses/",
     "https://www.paloaltoonline.com/news/2021/04/07/the-end-of-an-era-anns-coffee-shop-to-close/"
    ]
+  },
+  {
+   "name": "Flegel's Home Furnishings",
+   "address": "1010 El Camino Real",
+   "note": "The family furniture and interior-design store moved from its longtime Santa Cruz Avenue home to a smaller showroom next to Kepler's Books, which opened March 9, 2020. After a closing sale that began in late 2023, it held a final retirement sale in April 2024 and closed the showroom.",
+   "start": 2020,
+   "end": 2024,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://www.paloaltoonline.com/ae/2020/03/17/shop-talk-palo-alto-says-goodbye-to-last-24-hour-restaurant/",
+    "https://www.paloaltoonline.com/real-estate/2023/10/31/flegels-design-likely-to-shutter-menlo-park-showroom-by-end-of-year/",
+    "https://www.rwcpulse.com/business/2024/04/01/flegels-to-hold-great-retirement-sale/"
+   ]
   }
  ],
  "corrections": [
