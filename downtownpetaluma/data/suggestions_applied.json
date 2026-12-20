@@ -555,6 +555,19 @@
      "https://www.petalumavoice.org/speedway-and-city-agree-to-lease/"
     ]
    }
+  },
+  {
+   "target": "Sugo Trattoria",
+   "target_address": "5 Petaluma Blvd South",
+   "fields": {
+    "note": "Italian restaurant founded in Petaluma in the early 2000s and reviewed at this address in 2006; family members took it over in 2007 and it is still open.",
+    "start": 2006,
+    "approx": true,
+    "links": [
+     "https://bohemian.com/first-bite-1-57/",
+     "https://www.sugotrattoria.com/about"
+    ]
+   }
   }
  ]
 }

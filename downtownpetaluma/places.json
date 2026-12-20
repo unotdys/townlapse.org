@@ -1402,15 +1402,24 @@
  {
   "name": "Sugo Trattoria",
   "address": "5 Petaluma Blvd South",
-  "start": 2026,
+  "start": 2006,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Italian restaurant founded in Petaluma in the early 2000s and reviewed at this address in 2006; family members took it over in 2007 and it is still open.",
   "lat": 38.2334086,
-  "lng": -122.6386481
+  "lng": -122.6386481,
+  "links": [
+   {
+    "url": "https://bohemian.com/first-bite-1-57/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sugotrattoria.com/about",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Smythe's Accordion Center",
