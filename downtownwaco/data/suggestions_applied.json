@@ -927,6 +927,19 @@
     "https://us.trip.com/hotels/waco-hotel-detail-2216173/hotel-indigo-waco-baylor-by-ihg/",
     "https://www.ihg.com/hotelindigo/hotels/us/en/waco/actin/hoteldetail?cm_mmc=googlemaps-_-in-_-us-_-actin"
    ]
+  },
+  {
+   "name": "Magic China",
+   "address": "221 South Jack Kultgen Expressway",
+   "note": "Chinese restaurant in the former Tanglewood Farms restaurant building, built in 1979, on the I-35 frontage road. It closed in 2015, and the building was later demolished to make way for an emergency and urgent care clinic.",
+   "start": 2001,
+   "end": 2015,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.carbon-izer.com/aerostar/waco/i35waco.html",
+    "https://www.solvhealth.com/premier-er--urgent-care-waco-tx-Aa8yJ0"
+   ]
   }
  ],
  "corrections": [

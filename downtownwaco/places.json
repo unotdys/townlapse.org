@@ -1729,6 +1729,28 @@
   ]
  },
  {
+  "name": "Magic China",
+  "address": "221 South Jack Kultgen Expressway",
+  "start": 2001,
+  "end": 2015,
+  "category": "food",
+  "approx": true,
+  "note": "Chinese restaurant in the former Tanglewood Farms restaurant building, built in 1979, on the I-35 frontage road. It closed in 2015, and the building was later demolished to make way for an emergency and urgent care clinic.",
+  "lat": 31.5527604,
+  "lng": -97.122776,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.carbon-izer.com/aerostar/waco/i35waco.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.solvhealth.com/premier-er--urgent-care-waco-tx-Aa8yJ0",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
