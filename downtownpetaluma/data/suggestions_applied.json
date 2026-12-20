@@ -708,6 +708,20 @@
     "http://www.theshuckeryca.com/",
     "https://www.sonomamag.com/2016s-biggest-restaurant-openings-and-closings-in-sonoma-county/"
    ]
+  },
+  {
+   "name": "Steamer Landing Park",
+   "address": "6 Copeland Street",
+   "note": "City-owned public park on the McNear Peninsula along the Petaluma River, opened in 1996. It is home to the David Yearsley River Heritage Center and is managed with the Friends of the Petaluma River.",
+   "start": 1996,
+   "end": null,
+   "category": "landmark",
+   "approx": false,
+   "links": [
+    "https://cityofpetaluma.org/community-update-for-september-17-2026",
+    "https://cityofpetaluma.org/steamer-landing-park",
+    "https://www.sfstation.com/mcnear-peninsula-steamer-landing-park-b39008911"
+   ]
   }
  ],
  "corrections": [

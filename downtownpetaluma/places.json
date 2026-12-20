@@ -1369,6 +1369,32 @@
   ]
  },
  {
+  "name": "Steamer Landing Park",
+  "address": "6 Copeland Street",
+  "start": 1996,
+  "end": null,
+  "category": "landmark",
+  "approx": false,
+  "note": "City-owned public park on the McNear Peninsula along the Petaluma River, opened in 1996. It is home to the David Yearsley River Heritage Center and is managed with the Friends of the Petaluma River.",
+  "lat": 38.2342429,
+  "lng": -122.6327277,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://cityofpetaluma.org/community-update-for-september-17-2026",
+    "kind": "Article"
+   },
+   {
+    "url": "https://cityofpetaluma.org/steamer-landing-park",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sfstation.com/mcnear-peninsula-steamer-landing-park-b39008911",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
