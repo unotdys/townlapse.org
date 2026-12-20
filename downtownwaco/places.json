@@ -2305,6 +2305,24 @@
   ]
  },
  {
+  "name": "Pizza Inn",
+  "address": "919 South 6th St",
+  "start": 1974,
+  "end": 1991,
+  "category": "food",
+  "approx": true,
+  "note": "Built in 1974 as a Pizza Inn and still one as of 1991. It closed sometime in the 1990s and the building was renovated as a Fazoli's; the end year is the last one on record.",
+  "lat": 31.548922,
+  "lng": -97.1249331,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.carbon-izer.com/aerostar/waco/baylorfast.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
