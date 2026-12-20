@@ -148,6 +148,45 @@
   ]
  },
  {
+  "name": "Petaluma Swim Center",
+  "address": "900 East Washington Street",
+  "start": 2026,
+  "end": null,
+  "category": "fitness",
+  "approx": true,
+  "note": "The city's public swim center on East Washington Street, with a 50-meter outdoor competition pool and a smaller teaching pool. It was replastered in 2024-25 and is still open, but the year it opened isn't known yet.",
+  "lat": 38.2432646,
+  "lng": -122.6312016,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://ceqanet.lci.ca.gov/2024110817",
+    "kind": "History"
+   },
+   {
+    "url": "https://cityofpetaluma.org/making-progress-public-art",
+    "kind": "Article"
+   },
+   {
+    "url": "https://petalumadocs.cityofpetaluma.net/WebLink/DocView.aspx?id=28696&dbid=0&repo=Petaluma",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.petalumanews.com/2016/09/29/petaluma-swimmers-unite-to-keep-citys-lone-public-lap-pool-open/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.swimmersguide.com/locations/21318",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.yelp.com/biz/petaluma-swim-center-petaluma?start=10",
+    "kind": "Listing"
+   }
+  ],
+  "start_unknown": true
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
