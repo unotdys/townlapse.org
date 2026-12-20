@@ -1194,15 +1194,20 @@
  {
   "name": "FedEx Office",
   "address": "901 East Washington St",
-  "start": 2026,
+  "start": 2015,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (copyshop). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Copy and print shop, listed at this address in a June 2015 FedEx racing article. It was open by then and is still open today, but the year it opened isn't known.",
   "lat": 38.2443131,
-  "lng": -122.6308416
+  "lng": -122.6308416,
+  "links": [
+   {
+    "url": "https://speedwaymedia.com/2015/06/24/fedex-racing-express-facts-sonoma-raceway-2/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Fox and the Hair",

@@ -456,6 +456,18 @@
      "https://petaluma-ca.yiftee.com/business/jupiter-foods-523819"
     ]
    }
+  },
+  {
+   "target": "FedEx Office",
+   "target_address": "901 East Washington St",
+   "fields": {
+    "note": "Copy and print shop, listed at this address in a June 2015 FedEx racing article. It was open by then and is still open today, but the year it opened isn't known.",
+    "start": 2015,
+    "approx": true,
+    "links": [
+     "https://speedwaymedia.com/2015/06/24/fedex-racing-express-facts-sonoma-raceway-2/"
+    ]
+   }
   }
  ]
 }
