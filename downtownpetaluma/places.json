@@ -736,6 +736,40 @@
   ]
  },
  {
+  "name": "People's Village",
+  "address": "900 Hopper St",
+  "start": 2022,
+  "end": null,
+  "category": "community",
+  "approx": false,
+  "note": "A tiny-home interim shelter on the COTS Mary Isaak Center campus, run by the City of Petaluma, Sonoma County and COTS. Its first nine homes opened to residents in February 2022, and it is still accepting applications.",
+  "lat": 38.233565,
+  "lng": -122.6220974,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://sonomacounty.gov/petaluma-county-of-sonoma-cots-announce-completion-of-phase-one-of-peoples-village-project",
+    "kind": "History"
+   },
+   {
+    "url": "https://cityofpetaluma.org/peoplesvillage",
+    "kind": "Article"
+   },
+   {
+    "url": "https://cots.org/peoples-village-application/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://localnewsmatters.org/2022/02/27/petaluma-welcomes-first-nine-homes-at-peoples-village-emergency-shelter-site/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.northbaybiz.com/2022/02/18/city-of-petaluma-county-of-sonoma-and-cots-announce-the-completion-of-phase-one-of-peoples-village-project/amp/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

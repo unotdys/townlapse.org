@@ -385,6 +385,22 @@
     "https://www.sonomamag.com/luma-bar-and-eatery-opens-in-petaluma/",
     "https://www.visitpetaluma.com/blog/california-cuisine/"
    ]
+  },
+  {
+   "name": "People's Village",
+   "address": "900 Hopper St",
+   "note": "A tiny-home interim shelter on the COTS Mary Isaak Center campus, run by the City of Petaluma, Sonoma County and COTS. Its first nine homes opened to residents in February 2022, and it is still accepting applications.",
+   "start": 2022,
+   "end": null,
+   "category": "community",
+   "approx": false,
+   "links": [
+    "https://cityofpetaluma.org/peoplesvillage",
+    "https://cots.org/peoples-village-application/",
+    "https://localnewsmatters.org/2022/02/27/petaluma-welcomes-first-nine-homes-at-peoples-village-emergency-shelter-site/",
+    "https://sonomacounty.gov/petaluma-county-of-sonoma-cots-announce-completion-of-phase-one-of-peoples-village-project",
+    "https://www.northbaybiz.com/2022/02/18/city-of-petaluma-county-of-sonoma-and-cots-announce-the-completion-of-phase-one-of-peoples-village-project/amp/"
+   ]
   }
  ],
  "corrections": [
