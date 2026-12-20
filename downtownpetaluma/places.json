@@ -1612,6 +1612,28 @@
   "start_unknown": true
  },
  {
+  "name": "Petaluma Wildlife & Natural Science Museum",
+  "address": "201 Fair Street",
+  "start": 1992,
+  "end": null,
+  "category": "community",
+  "approx": false,
+  "note": "Natural history museum on the Petaluma High School campus, started by a science teacher in the school's old bus garage with a donated collection of preserved animals. It opened in fall 1992 and is still open to the public on most Saturdays during the school year.",
+  "lat": 38.2272545,
+  "lng": -122.6470406,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.petalumawildlifemuseum.org/visit-us.html",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.phstrojantribune.com/trojan-tribune-home/feature/pwm-30th-anniversary",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
