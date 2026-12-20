@@ -637,6 +637,20 @@
     "https://www.tripadvisor.co.nz/ShowUserReviews-g32874-d14887866-r618066882-River_Front_Cafe-Petaluma_Sonoma_County_California.html",
     "https://www.visitpetaluma.com/wp-content/uploads/2021/02/Dining-Guide-AMER-02.08.21.pdf"
    ]
+  },
+  {
+   "name": "Lunchette",
+   "address": "25 4th St",
+   "note": "Lunch spot that opened in early April 2017 next to Acre Coffee, serving chef-driven takeout lunches. County tourism listings still showed it at 25 Fourth St. in 2026.",
+   "start": 2017,
+   "end": null,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://alicedishes.com/5-ways-enjoy-morning-petaluma/",
+    "https://www.petaluma360.com/article/entertainment/lunchette-is-petalumas-go-to-lunch-spot/",
+    "https://www.sonomacounty.com/food-drink/18-sonoma-county-restaurants-only-locals-know-about/"
+   ]
   }
  ],
  "corrections": [

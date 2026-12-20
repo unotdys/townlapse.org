@@ -1235,6 +1235,32 @@
   ]
  },
  {
+  "name": "Lunchette",
+  "address": "25 4th St",
+  "start": 2017,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Lunch spot that opened in early April 2017 next to Acre Coffee, serving chef-driven takeout lunches. County tourism listings still showed it at 25 Fourth St. in 2026.",
+  "lat": 38.2328898,
+  "lng": -122.6397105,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://alicedishes.com/5-ways-enjoy-morning-petaluma/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.petaluma360.com/article/entertainment/lunchette-is-petalumas-go-to-lunch-spot/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomacounty.com/food-drink/18-sonoma-county-restaurants-only-locals-know-about/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
