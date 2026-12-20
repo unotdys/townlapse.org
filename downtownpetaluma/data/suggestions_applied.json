@@ -1590,6 +1590,18 @@
     "https://www.sonomamag.com/sonoma-county-dive-bars/",
     "https://www.waymarking.com/waymarks/WMH05M_Volpis_Grocery_Petaluma_CA"
    ]
+  },
+  {
+   "name": "Hotel Rose Cort",
+   "address": "508 Petaluma Blvd South",
+   "note": "Hotel that opened in 1939 in place of the former Hotel Redwood, known for a giant neon rooster sign added around 1949. In 1966 the sign was removed and the hotel was remodeled and renamed the Cort Room.",
+   "start": 1939,
+   "end": 1966,
+   "category": "hotel",
+   "approx": false,
+   "links": [
+    "https://kjrinehart.com/2025/07/22/chicken-in-the-bowl-neon-sign/"
+   ]
   }
  ],
  "corrections": [
