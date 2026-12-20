@@ -1291,6 +1291,40 @@
   ]
  },
  {
+  "name": "Stockhome",
+  "address": "220 Western Avenue",
+  "start": 2018,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Counter-service restaurant serving Swedish comfort food and Turkish and Middle Eastern street food, opened in 2018 by the owners of a San Francisco Swedish restaurant. Still operating.",
+  "lat": 38.2333663,
+  "lng": -122.6426267,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://book.perfectvenue.com/venues/stockhome",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonoma.com/blog/sonoma-county-vegan-and-vegetarian-restaurants/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomacounty.com/profiles/stockhome-restaurant-petaluma",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/biggest-sonoma-county-restaurant-openings-and-closings-2018/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.visitpetaluma.com/blog/family-friendly-international-fare-at-stockhome/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

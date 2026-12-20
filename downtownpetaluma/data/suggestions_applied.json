@@ -666,6 +666,22 @@
     "https://www.buickcluboftheredwoods.com/uploads/1/2/6/3/12637035/bcr_newsletter_july_2013.pdf",
     "https://www.sonomamag.com/best-cheap-eats-in-sonoma-county/"
    ]
+  },
+  {
+   "name": "Stockhome",
+   "address": "220 Western Avenue",
+   "note": "Counter-service restaurant serving Swedish comfort food and Turkish and Middle Eastern street food, opened in 2018 by the owners of a San Francisco Swedish restaurant. Still operating.",
+   "start": 2018,
+   "end": null,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://book.perfectvenue.com/venues/stockhome",
+    "https://www.sonoma.com/blog/sonoma-county-vegan-and-vegetarian-restaurants/",
+    "https://www.sonomacounty.com/profiles/stockhome-restaurant-petaluma",
+    "https://www.sonomamag.com/biggest-sonoma-county-restaurant-openings-and-closings-2018/",
+    "https://www.visitpetaluma.com/blog/family-friendly-international-fare-at-stockhome/"
+   ]
   }
  ],
  "corrections": [
