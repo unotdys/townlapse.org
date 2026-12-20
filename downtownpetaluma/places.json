@@ -2405,6 +2405,24 @@
   ]
  },
  {
+  "name": "Cort Room",
+  "address": "508 Petaluma Blvd South",
+  "start": 1966,
+  "end": 1995,
+  "category": "hotel",
+  "approx": true,
+  "note": "Hotel and nightclub created in 1966 when the Hotel Rose Cort was renamed and remodeled. After city code violations and a 1994 tenant lawsuit, the property was condemned in 1995.",
+  "lat": 38.2306117,
+  "lng": -122.6327332,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://kjrinehart.com/2025/07/22/chicken-in-the-bowl-neon-sign/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

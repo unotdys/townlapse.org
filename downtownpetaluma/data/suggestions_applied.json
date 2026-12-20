@@ -1256,6 +1256,18 @@
     "https://www.partyslate.com/venues/sonoma-marin-fairgrounds",
     "https://www.planpetaluma.org/s/48-Hazards-and-Hazardous-Materials.pdf"
    ]
+  },
+  {
+   "name": "Cort Room",
+   "address": "508 Petaluma Blvd South",
+   "note": "Hotel and nightclub created in 1966 when the Hotel Rose Cort was renamed and remodeled. After city code violations and a 1994 tenant lawsuit, the property was condemned in 1995.",
+   "start": 1966,
+   "end": 1995,
+   "category": "hotel",
+   "approx": true,
+   "links": [
+    "https://kjrinehart.com/2025/07/22/chicken-in-the-bowl-neon-sign/"
+   ]
   }
  ],
  "corrections": [
