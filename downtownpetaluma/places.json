@@ -2955,6 +2955,28 @@
   ]
  },
  {
+  "name": "Nielsen Furniture Company",
+  "address": "145 Kentucky Street",
+  "start": 1944,
+  "end": 1960,
+  "category": "retail",
+  "approx": false,
+  "note": "Furniture and floor-covering store that occupied the Old Petaluma Opera House building on Kentucky Street from 1944 to 1960. The 1954-55 city directory lists it at 145 Kentucky.",
+  "lat": 38.2344917,
+  "lng": -122.6416642,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://archive.org/stream/729268825/729268825_djvu.txt",
+    "kind": "Article"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Old_Petaluma_Opera_House",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

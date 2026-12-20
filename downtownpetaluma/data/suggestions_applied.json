@@ -1549,6 +1549,19 @@
     "https://petalumahistorian.com/category/who-built-this-house/",
     "https://petalumahistorian.com/who-built-this-house-the-murphy-building/"
    ]
+  },
+  {
+   "name": "Nielsen Furniture Company",
+   "address": "145 Kentucky Street",
+   "note": "Furniture and floor-covering store that occupied the Old Petaluma Opera House building on Kentucky Street from 1944 to 1960. The 1954-55 city directory lists it at 145 Kentucky.",
+   "start": 1944,
+   "end": 1960,
+   "category": "retail",
+   "approx": false,
+   "links": [
+    "https://archive.org/stream/729268825/729268825_djvu.txt",
+    "https://en.wikipedia.org/wiki/Old_Petaluma_Opera_House"
+   ]
   }
  ],
  "corrections": [
