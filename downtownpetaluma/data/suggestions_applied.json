@@ -1512,6 +1512,18 @@
     "https://www.petaluma360.com/entertainment/9121744-181/toolin-around-town-the-long",
     "https://www.vanbebbersteel.com/argus-courier-write-up"
    ]
+  },
+  {
+   "name": "U-Do-It Laundry",
+   "address": "125 Keller St",
+   "note": "Self-service laundry on Keller Street, recorded as operating in 1962 among several downtown cleaning businesses; its opening and closing dates are unknown. The building is now home to Hallie's Diner.",
+   "start": 1962,
+   "end": 1962,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://kjrinehart.com/2025/07/11/the-quick-clean-sign-a-small-loss-in-petalumas-commercial-history/"
+   ]
   }
  ],
  "corrections": [

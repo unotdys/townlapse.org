@@ -2897,6 +2897,24 @@
   ]
  },
  {
+  "name": "U-Do-It Laundry",
+  "address": "125 Keller St",
+  "start": 1962,
+  "end": 1962,
+  "category": "services",
+  "approx": true,
+  "note": "Self-service laundry on Keller Street, recorded as operating in 1962 among several downtown cleaning businesses; its opening and closing dates are unknown. The building is now home to Hallie's Diner.",
+  "lat": 38.2338894,
+  "lng": -122.6424322,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://kjrinehart.com/2025/07/11/the-quick-clean-sign-a-small-loss-in-petalumas-commercial-history/",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
