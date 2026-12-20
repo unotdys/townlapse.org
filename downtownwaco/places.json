@@ -1359,6 +1359,32 @@
   ]
  },
  {
+  "name": "Casket and Cauldron",
+  "address": "1601 Washington Avenue",
+  "start": 2022,
+  "end": 2023,
+  "category": "food",
+  "approx": true,
+  "note": "A spooky-themed coffeehouse and beer and wine bar that opened in fall 2022. It was listed among open downtown businesses in January 2023.",
+  "lat": 31.548786,
+  "lng": -97.1429426,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://texreporter.com/2022/10/06/casket-and-cauldron-will-serve-coffee-beer-wine-spooky-vibes-in-downtown-waco/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://texreporter.com/2023/01/07/43-new-tastes-to-try-in-waco/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://texreporter.com/2023/01/15/40-new-downtown-waco-businesses-now-open-or-coming-soon/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,

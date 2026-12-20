@@ -737,6 +737,20 @@
     "https://destinationwaco.org/listing/pivovar-hotel/",
     "https://www.tdlr.texas.gov/TABS/Search/Print/TABS2019018887"
    ]
+  },
+  {
+   "name": "Casket and Cauldron",
+   "address": "1601 Washington Avenue",
+   "note": "A spooky-themed coffeehouse and beer and wine bar that opened in fall 2022. It was listed among open downtown businesses in January 2023.",
+   "start": 2022,
+   "end": 2023,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://texreporter.com/2022/10/06/casket-and-cauldron-will-serve-coffee-beer-wine-spooky-vibes-in-downtown-waco/",
+    "https://texreporter.com/2023/01/07/43-new-tastes-to-try-in-waco/",
+    "https://texreporter.com/2023/01/15/40-new-downtown-waco-businesses-now-open-or-coming-soon/"
+   ]
   }
  ],
  "corrections": [
