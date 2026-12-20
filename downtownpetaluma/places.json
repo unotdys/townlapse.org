@@ -330,6 +330,36 @@
   ]
  },
  {
+  "name": "Portworks Wine Lounge by Heringer Estates",
+  "address": "613 2nd Street",
+  "start": 2025,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "A port wine tasting room in the Foundry Wharf complex that carries on Sonoma Portworks, founded in 1994. Its founders retired in 2025 and sold the business to Heringer Estates, a Clarksburg winery family.",
+  "lat": 38.2311838,
+  "lng": -122.6311409,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://wineindustryadvisor.com/2025/04/10/a-new-chapter-for-sonoma-portworks-legacy-continues-under-heringer-family-leadership/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.bienchauffeured.com/sonoma-wineries/portworks",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomacounty.com/wine/wineries/portworks-wine-lounge-by-heringer-estates/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/portworks-wine-lounge-in-petaluma-expands-offerings-under-new-ownership/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
