@@ -408,6 +408,28 @@
   ]
  },
  {
+  "name": "Bijou",
+  "address": "190 Kentucky Street",
+  "start": 2025,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Sonoma Magazine (published 2025-07-03) reports Bijou's June 13 opening at 190 Kentucky St., Petaluma, in former Easy Rider space; 2026 source says still running there since June 2025, open Thu-Tue.",
+  "lat": 38.2352435,
+  "lng": -122.6418286,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://ogrealtors.com/blog/petalumas-newest-restaurants-arent-on-kentucky-street",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/petalumas-new-bijou-restaurant-is-california-inspired-with-a-french-accent/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

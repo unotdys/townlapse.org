@@ -213,6 +213,19 @@
     "https://mytiki.life/collectors/dj-dangerpdx/journal/kapu-bar",
     "https://www.sonomamag.com/sonoma-county-restaurants-that-closed-in-2025/"
    ]
+  },
+  {
+   "name": "Bijou",
+   "address": "190 Kentucky Street",
+   "note": "Sonoma Magazine (published 2025-07-03) reports Bijou's June 13 opening at 190 Kentucky St., Petaluma, in former Easy Rider space; 2026 source says still running there since June 2025, open Thu-Tue.",
+   "start": 2025,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://ogrealtors.com/blog/petalumas-newest-restaurants-arent-on-kentucky-street",
+    "https://www.sonomamag.com/petalumas-new-bijou-restaurant-is-california-inspired-with-a-french-accent/"
+   ]
   }
  ],
  "corrections": [
