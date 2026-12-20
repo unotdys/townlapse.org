@@ -2733,6 +2733,17 @@
      "https://www.paloaltoonline.com/uncategorized/2015/01/23/reubens-and-brews-menlo-parks-refuge-pairs-pastrami-belgian-beer/"
     ]
    }
+  },
+  {
+   "target": "La Stanza",
+   "target_address": "651 Oak Grove Ave",
+   "fields": {
+    "note": "Neighborhood Italian restaurant (La Stanza Cucina Italiana) that replaced Piccolo Ristorante in January 2020 under new owners and a new name. Piccolo had opened in the space in 2012.",
+    "approx": false,
+    "links": [
+     "https://www.paloaltoonline.com/ae/2020/01/16/the-latest-openings-and-closings-in-midpeninsula-dining/"
+    ]
+   }
   }
  ]
 }

@@ -2980,9 +2980,9 @@
   "start": 2020,
   "end": null,
   "category": "food",
-  "approx": true,
+  "approx": false,
   "source": "osm",
-  "note": "Italian restaurant (La Stanza Cucina Italiana), reported to have opened in January 2020 and still operating.",
+  "note": "Neighborhood Italian restaurant (La Stanza Cucina Italiana) that replaced Piccolo Ristorante in January 2020 under new owners and a new name. Piccolo had opened in the space in 2012.",
   "lat": 37.4535966,
   "lng": -122.1845397,
   "links": [
@@ -3004,6 +3004,10 @@
    },
    {
     "url": "https://www.restaurantji.com/ca/menlo-park/piccolo-ristorante-italiano-/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/ae/2020/01/16/the-latest-openings-and-closings-in-midpeninsula-dining/",
     "kind": "Article"
    }
   ]
