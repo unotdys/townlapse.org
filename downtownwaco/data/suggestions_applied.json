@@ -1083,6 +1083,19 @@
     "https://texashighways.com/travel-news/hip-hip-hooray-waco-hippodrome/",
     "https://thc.texas.gov/blog/reopening-waco-landmark"
    ]
+  },
+  {
+   "name": "Columbus Avenue Baptist Church",
+   "address": "1300 Columbus Avenue",
+   "note": "Organized in January 1901 as North Waco Baptist Church, the congregation bought land at this site in March 1901 and built a small frame sanctuary that October. It later took the Columbus Avenue name and is still an active church here.",
+   "start": 1901,
+   "end": null,
+   "category": "worship",
+   "approx": false,
+   "links": [
+    "http://cabcwaco.org/im-new",
+    "https://texashistoricalmarkers.weebly.com/columbus-avenue-baptist-church.html"
+   ]
   }
  ],
  "corrections": [

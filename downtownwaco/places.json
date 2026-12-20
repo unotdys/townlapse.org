@@ -2039,6 +2039,28 @@
   ]
  },
  {
+  "name": "Columbus Avenue Baptist Church",
+  "address": "1300 Columbus Avenue",
+  "start": 1901,
+  "end": null,
+  "category": "worship",
+  "approx": false,
+  "note": "Organized in January 1901 as North Waco Baptist Church, the congregation bought land at this site in March 1901 and built a small frame sanctuary that October. It later took the Columbus Avenue name and is still an active church here.",
+  "lat": 31.5513683,
+  "lng": -97.1412096,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://texashistoricalmarkers.weebly.com/columbus-avenue-baptist-church.html",
+    "kind": "History"
+   },
+   {
+    "url": "http://cabcwaco.org/im-new",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
