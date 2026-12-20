@@ -2095,6 +2095,21 @@
      "https://saintapedia.org/wiki/St._Vincent_de_Paul_Church_(Diocese_of_Santa_Rosa_in_California)"
     ]
    }
+  },
+  {
+   "target": "Boulevard 14 Cinemas",
+   "target_address": "200 C St",
+   "fields": {
+    "note": "Cinema West opened this multiplex in May 2005 with 12 screens, and it later grew to 14. It is still open, now as CinemaWest Boulevard, with ScreenX and IMAX auditoriums added in 2025-2026.",
+    "start": 2005,
+    "approx": false,
+    "links": [
+     "https://casarevista.com/9842/reviews/heading-to-the-big-screen-the-movie-theater-upgrades/",
+     "https://cinematreasures.org/theaters/17593",
+     "https://www.imax.com/md/theatre/cinemawest-boulevard-and-imax",
+     "https://www.sonomamag.com/explore-the-charming-town-of-petaluma-with-an-outdoor-art-tour/"
+    ]
+   }
   }
  ]
 }

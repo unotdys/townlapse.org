@@ -2097,9 +2097,9 @@
   "start": 2005,
   "end": null,
   "category": "entertainment",
-  "approx": true,
+  "approx": false,
   "source": "osm",
-  "note": "Open today (cinema). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Cinema West opened this multiplex in May 2005 with 12 screens, and it later grew to 14. It is still open, now as CinemaWest Boulevard, with ScreenX and IMAX auditoriums added in 2025-2026.",
   "lat": 38.2333435,
   "lng": -122.6381123,
   "links": [
@@ -2109,6 +2109,18 @@
    },
    {
     "url": "https://casarevista.com/9842/reviews/heading-to-the-big-screen-the-movie-theater-upgrades/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://cinematreasures.org/theaters/17593",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.imax.com/md/theatre/cinemawest-boulevard-and-imax",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/explore-the-charming-town-of-petaluma-with-an-outdoor-art-tour/",
     "kind": "Article"
    }
   ]
