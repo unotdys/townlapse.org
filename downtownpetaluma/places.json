@@ -2104,6 +2104,28 @@
   ]
  },
  {
+  "name": "Petaluma Arts Center",
+  "address": "230 Lakeville Street",
+  "start": 2008,
+  "end": null,
+  "category": "community",
+  "approx": false,
+  "note": "Nonprofit arts center and gallery in the historic Railroad Depot Freight Building, next to the Petaluma Visitors Center and the downtown SMART station. It opened in September 2008 and is still open.",
+  "lat": 38.2371773,
+  "lng": -122.6349333,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.petalumaartscenter.org/about/mission-and-history",
+    "kind": "History"
+   },
+   {
+    "url": "https://petalumaartscenter.org/about",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
@@ -2556,28 +2578,6 @@
    },
    {
     "url": "https://www.southernsonomacountrylife.com/blogs/shopping",
-    "kind": "Article"
-   }
-  ]
- },
- {
-  "name": "Petaluma Arts Center",
-  "address": "230 Lakeville St",
-  "start": 2008,
-  "end": null,
-  "category": "community",
-  "approx": true,
-  "source": "osm",
-  "note": "Open today (arts centre). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.2371773,
-  "lng": -122.6349333,
-  "links": [
-   {
-    "url": "https://www.petalumaartscenter.org/about/mission-and-history",
-    "kind": "History"
-   },
-   {
-    "url": "https://www.metroactive.com/bohemian/08.20.08/fallarts-listings-0834.html",
     "kind": "Article"
    }
   ]

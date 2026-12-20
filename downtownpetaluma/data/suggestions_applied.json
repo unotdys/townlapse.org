@@ -1105,6 +1105,19 @@
     "https://petalumayachtclub.com/?page_id=73",
     "https://www.vanbebbersteel.com/argus-courier-write-up"
    ]
+  },
+  {
+   "name": "Petaluma Arts Center",
+   "address": "230 Lakeville Street",
+   "note": "Nonprofit arts center and gallery in the historic Railroad Depot Freight Building, next to the Petaluma Visitors Center and the downtown SMART station. It opened in September 2008 and is still open.",
+   "start": 2008,
+   "end": null,
+   "category": "community",
+   "approx": false,
+   "links": [
+    "https://petalumaartscenter.org/about",
+    "https://www.petalumaartscenter.org/about/mission-and-history"
+   ]
   }
  ],
  "corrections": [
