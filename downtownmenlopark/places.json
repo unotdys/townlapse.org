@@ -1430,6 +1430,32 @@
   ]
  },
  {
+  "name": "Santa Cruz Avenue Public Plaza",
+  "address": "600 Santa Cruz Ave",
+  "start": 2023,
+  "end": null,
+  "category": "community",
+  "approx": false,
+  "note": "In August 2023 the city closed the eastbound lanes of Santa Cruz Avenue between Curtis and Doyle streets to make a public plaza with outdoor dining and picnic seating. In October 2026 the council voted to shrink the plaza and reopen the eastbound lane as a pilot.",
+  "lat": 37.4533878,
+  "lng": -122.1833566,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.menlopark.gov/Government/Departments/City-Managers-Office/Economic-development/Public-Plaza-on-the-600-block-of-Santa-Cruz-Ave",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.menlopark.gov/News-articles/City-news/20250602City-Council-to-discuss-Santa-Cruz-Avenue-600-Block-Closure-on-June-10",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.menlopark.gov/News-articles/City-news/20251006-Share-your-feedback-Public-plaza-on-the-600-block",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,

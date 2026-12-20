@@ -783,6 +783,20 @@
     "https://www.paloaltoonline.com/ae/2024/05/23/longtime-peninsula-gallery-opens-new-chapter-in-menlo-park/",
     "https://www.paloaltoonline.com/ae/news-events/2026/11/19/artistic-gifts-local-galleries-hold-holiday-shows/"
    ]
+  },
+  {
+   "name": "Santa Cruz Avenue Public Plaza",
+   "address": "600 Santa Cruz Ave",
+   "note": "In August 2023 the city closed the eastbound lanes of Santa Cruz Avenue between Curtis and Doyle streets to make a public plaza with outdoor dining and picnic seating. In October 2026 the council voted to shrink the plaza and reopen the eastbound lane as a pilot.",
+   "start": 2023,
+   "end": null,
+   "category": "community",
+   "approx": false,
+   "links": [
+    "https://www.menlopark.gov/Government/Departments/City-Managers-Office/Economic-development/Public-Plaza-on-the-600-block-of-Santa-Cruz-Ave",
+    "https://www.menlopark.gov/News-articles/City-news/20250602City-Council-to-discuss-Santa-Cruz-Avenue-600-Block-Closure-on-June-10",
+    "https://www.menlopark.gov/News-articles/City-news/20251006-Share-your-feedback-Public-plaza-on-the-600-block"
+   ]
   }
  ],
  "corrections": [
