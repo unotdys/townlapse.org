@@ -2287,6 +2287,24 @@
   ]
  },
  {
+  "name": "Wimpy's Hamburgers",
+  "address": "812 South 6th Street",
+  "start": 1998,
+  "end": 2000,
+  "category": "food",
+  "approx": true,
+  "note": "Hamburger restaurant on the fast-food strip near Baylor, open from about 1998 to 2000. It followed Golden Fried Chicken at this address and was succeeded by Raymond's 6th Street Grill.",
+  "lat": 31.5503976,
+  "lng": -97.1259858,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.carbon-izer.com/aerostar/waco/baylorfast.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
