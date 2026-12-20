@@ -2178,6 +2178,36 @@
   ]
  },
  {
+  "name": "Hunt & Behrens",
+  "address": "30 Lakeville Street",
+  "start": 1947,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "Feed mill and store founded in Petaluma in 1921 that moved from the foot of C Street to Lakeville Street by 1947. It makes and sells feed for livestock and poultry, along with pet feed and supplies.",
+  "lat": 38.2401677,
+  "lng": -122.641212,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://digital.sonomalibrary.org/Documents/Detail/hunt-behrens-located-at-30-lakeville-street-petaluma-california-sept.-6-2006/61962",
+    "kind": "History"
+   },
+   {
+    "url": "https://kjrinehart.com/2022/06/09/100-year-old-railroad-trestle-to-riverwalk/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://ocia.org/2015/02/12/ocia-family-spotlight-hunt-behrens/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.mapquest.com/us/california/hunt-behrens-11963609",
+    "kind": "Listing"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
