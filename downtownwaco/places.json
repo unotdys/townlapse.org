@@ -2740,6 +2740,40 @@
   ]
  },
  {
+  "name": "Artesian Manufacturing and Bottling Company",
+  "address": "300 South 5th Street",
+  "start": 1906,
+  "end": 1965,
+  "category": "landmark",
+  "approx": true,
+  "note": "Three-story plant at Fifth Street and Mary Avenue, built in 1906 as the first plant made specifically for Dr Pepper. Bottling continued there until the mid-1960s, when production moved to a newer plant, and the building later became the Dr Pepper Museum.",
+  "lat": 31.5547738,
+  "lng": -97.1289184,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://npgallery.nps.gov/AssetDetail/NRIS/83003152",
+    "kind": "History"
+   },
+   {
+    "url": "https://thetexasporch.com/dr-pepper-museum-waco-visitor-guide/",
+    "kind": "History"
+   },
+   {
+    "url": "https://wacohistory.org/items/show/36",
+    "kind": "History"
+   },
+   {
+    "url": "https://blogs.baylor.edu/texascollection/?p=7944",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hmdb.org/m.asp?m=316178",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,

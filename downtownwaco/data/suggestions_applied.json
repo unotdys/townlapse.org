@@ -1498,6 +1498,22 @@
     "https://www.bkford.com/blog/bird-kultgen-celebrates-85-years",
     "https://www.bkford.com/our-legacy.html"
    ]
+  },
+  {
+   "name": "Artesian Manufacturing and Bottling Company",
+   "address": "300 South 5th Street",
+   "note": "Three-story plant at Fifth Street and Mary Avenue, built in 1906 as the first plant made specifically for Dr Pepper. Bottling continued there until the mid-1960s, when production moved to a newer plant, and the building later became the Dr Pepper Museum.",
+   "start": 1906,
+   "end": 1965,
+   "category": "landmark",
+   "approx": true,
+   "links": [
+    "https://blogs.baylor.edu/texascollection/?p=7944",
+    "https://npgallery.nps.gov/AssetDetail/NRIS/83003152",
+    "https://thetexasporch.com/dr-pepper-museum-waco-visitor-guide/",
+    "https://wacohistory.org/items/show/36",
+    "https://www.hmdb.org/m.asp?m=316178"
+   ]
   }
  ],
  "corrections": [
