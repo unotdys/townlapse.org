@@ -576,6 +576,28 @@
   ]
  },
  {
+  "name": "Brigitte Bistro",
+  "address": "841 Petaluma Boulevard North",
+  "start": 2024,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "French bistro opened March 2024 at 841 Petaluma Boulevard North in former Wishbone space.",
+  "lat": 38.2447134,
+  "lng": -122.6452054,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.sonomamag.com/french-chef-behind-brigitte-bistro-finds-a-new-life-in-petaluma/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/petalumas-brigitte-bistro-is-the-real-french-deal/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

@@ -300,6 +300,19 @@
     "https://www.svhs-pet.org/?p=2043",
     "https://www.svhs-pet.org/wp-content/uploads/2026/07/SV-Profile-final-2026-2027.pdf"
    ]
+  },
+  {
+   "name": "Brigitte Bistro",
+   "address": "841 Petaluma Boulevard North",
+   "note": "French bistro opened March 2024 at 841 Petaluma Boulevard North in former Wishbone space.",
+   "start": 2024,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.sonomamag.com/french-chef-behind-brigitte-bistro-finds-a-new-life-in-petaluma/",
+    "https://www.sonomamag.com/petalumas-brigitte-bistro-is-the-real-french-deal/"
+   ]
   }
  ],
  "corrections": [
