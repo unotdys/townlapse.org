@@ -1686,6 +1686,28 @@
   ]
  },
  {
+  "name": "The Spring Hill School (Webster Street campus)",
+  "address": "705 North Webster Street",
+  "start": 2019,
+  "end": null,
+  "category": "civic",
+  "approx": false,
+  "note": "Middle-school campus of The Spring Hill School, a private school founded in 1975, which opened for the 2019-20 school year. In late 2026 the school announced its TK-8 program here would end in June 2027, with its preschool programs moving to this campus.",
+  "lat": 38.2310659,
+  "lng": -122.653709,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.architectmagazine.com/project-gallery/the-spring-hill-school-middle-school/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.petalumavoice.org/talk-of-p-town-a-balloon-crashes/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
