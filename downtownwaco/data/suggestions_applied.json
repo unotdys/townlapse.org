@@ -808,6 +808,21 @@
     "https://www.carbon-izer.com/aerostar/waco/baylorfast.html",
     "https://www.loopnet.com/property/723-s-6th-st-waco-tx-76706/48309-480021210001010"
    ]
+  },
+  {
+   "name": "Art Center Waco",
+   "address": "701 South 8th Street",
+   "note": "Art Center Waco, a nonprofit gallery founded in 1973, opened its renovated downtown home in the Silo District on October 20, 2021. Its first show here featured Waco painter Kermit Oliver, and it is still open.",
+   "start": 2021,
+   "end": null,
+   "category": "community",
+   "approx": false,
+   "links": [
+    "https://artcenterwaco.org/about/",
+    "https://destinationwaco.org/places/art-center-of-waco-3/",
+    "https://glasstire.com/events/2021/10/01/kermit-oliver-new-narratives-new-beginnings/",
+    "https://www.tdlr.texas.gov/TABS/Projects/TABS2020020137"
+   ]
   }
  ],
  "corrections": [

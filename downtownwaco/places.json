@@ -1493,6 +1493,36 @@
   ]
  },
  {
+  "name": "Art Center Waco",
+  "address": "701 South 8th Street",
+  "start": 2021,
+  "end": null,
+  "category": "community",
+  "approx": false,
+  "note": "Art Center Waco, a nonprofit gallery founded in 1973, opened its renovated downtown home in the Silo District on October 20, 2021. Its first show here featured Waco painter Kermit Oliver, and it is still open.",
+  "lat": 31.549192,
+  "lng": -97.1287288,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.tdlr.texas.gov/TABS/Projects/TABS2020020137",
+    "kind": "History"
+   },
+   {
+    "url": "https://artcenterwaco.org/about/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://destinationwaco.org/places/art-center-of-waco-3/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://glasstire.com/events/2021/10/01/kermit-oliver-new-narratives-new-beginnings/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
@@ -2944,28 +2974,6 @@
    {
     "url": "https://www.historicwaco.org/houses-and-collections/",
     "kind": "History"
-   }
-  ]
- },
- {
-  "name": "Art Center Waco",
-  "address": "701 South 8th St",
-  "start": 2021,
-  "end": null,
-  "category": "community",
-  "approx": false,
-  "source": "osm",
-  "note": "Art Center Waco, a decades-old visual arts group, opened in a renovated empty building near the Magnolia Silos on October 20, 2021, after leaving its old home in a Cameron house on the McLennan Community College campus. Its opening exhibit featured Waco artist Kermit Oliver.",
-  "lat": 31.5491965,
-  "lng": -97.1287259,
-  "links": [
-   {
-    "url": "https://destinationwaco.org/listing/art-center-of-waco-3/",
-    "kind": "Article"
-   },
-   {
-    "url": "https://www.kxxv.com/news/traveling-texas-with-ann-harder/traveling-texas-waco-art-center",
-    "kind": "Article"
    }
   ]
  },
