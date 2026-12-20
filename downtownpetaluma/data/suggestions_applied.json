@@ -890,6 +890,21 @@
     "https://www.architectmagazine.com/project-gallery/the-spring-hill-school-middle-school/",
     "https://www.petalumavoice.org/talk-of-p-town-a-balloon-crashes/"
    ]
+  },
+  {
+   "name": "Live Oak Charter School",
+   "address": "100 Gnoss Concourse",
+   "note": "Public TK-8 Waldorf-inspired charter school, founded in 2001, with its campus at the Sonoma-Marin Fairgrounds. In June 2025 it merged with Valley Vista Elementary and moved to that campus as Valley Vista Public Waldorf.",
+   "start": 2005,
+   "end": 2025,
+   "category": "civic",
+   "approx": true,
+   "links": [
+    "https://petaluma.granicus.com/MetaViewer.php?clip_id=2693&meta_id=420976&view_id=3",
+    "https://petalumacityschools.org/valleyvista/enroll/school-tours-info-night",
+    "https://www.ed-data.org/school/sonoma/petaluma-city-elementary/live-oak-charter",
+    "https://www.liveoakcharter.org/new-charter-new-chapter.html"
+   ]
   }
  ],
  "corrections": [

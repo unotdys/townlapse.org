@@ -1708,6 +1708,36 @@
   ]
  },
  {
+  "name": "Live Oak Charter School",
+  "address": "100 Gnoss Concourse",
+  "start": 2005,
+  "end": 2025,
+  "category": "civic",
+  "approx": true,
+  "note": "Public TK-8 Waldorf-inspired charter school, founded in 2001, with its campus at the Sonoma-Marin Fairgrounds. In June 2025 it merged with Valley Vista Elementary and moved to that campus as Valley Vista Public Waldorf.",
+  "lat": 38.240427,
+  "lng": -122.627497,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://petaluma.granicus.com/MetaViewer.php?clip_id=2693&meta_id=420976&view_id=3",
+    "kind": "Article"
+   },
+   {
+    "url": "https://petalumacityschools.org/valleyvista/enroll/school-tours-info-night",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.ed-data.org/school/sonoma/petaluma-city-elementary/live-oak-charter",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.liveoakcharter.org/new-charter-new-chapter.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
