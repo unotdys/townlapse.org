@@ -1750,6 +1750,28 @@
   ]
  },
  {
+  "name": "Bank of California",
+  "address": "716 Santa Cruz Ave",
+  "start": 1961,
+  "end": 1996,
+  "category": "services",
+  "approx": false,
+  "note": "Bank of California opened its Menlo Park office at the corner of Santa Cruz Avenue and Chestnut Street in 1961, according to Federal Reserve branch records. Local history records place it here until 1996, when the bank merged into what became Union Bank of California.",
+  "lat": 37.4520323,
+  "lng": -122.1847753,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.mphistory.org/exhibits/historic-menlo-park-businesses/",
+    "kind": "History"
+   },
+   {
+    "url": "https://fraser.stlouisfed.org/title/g45-changes-status-banks-branches-1070/november-21-1961-42044/fulltext",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
