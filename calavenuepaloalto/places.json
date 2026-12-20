@@ -1259,6 +1259,24 @@
   ]
  },
  {
+  "name": "Mini Cat Town",
+  "address": "429 California Ave",
+  "start": 2025,
+  "end": null,
+  "category": "community",
+  "approx": false,
+  "note": "Nonprofit cat lounge and adoption center that moved here from Stanford Shopping Center and opened in August 2025. It occupies the former Fine Arts theater building, which Zombie Runner used most recently.",
+  "lat": 37.4260315,
+  "lng": -122.144839,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/business/2025/11/19/mini-cat-town-celebrates-its-new-home-on-cal-ave/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Rara",
   "address": "201 South California Ave",
   "start": 2023,

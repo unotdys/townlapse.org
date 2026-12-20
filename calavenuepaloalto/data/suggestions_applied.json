@@ -696,6 +696,18 @@
     "https://www.paloalto.gov/Events-Directory/City-Manager/Public-Safety-Building-Grand-Opening",
     "https://www.paloalto.gov/News-Articles/City-Manager/City-Marks-Opening-of-the-Public-Safety-Building"
    ]
+  },
+  {
+   "name": "Mini Cat Town",
+   "address": "429 California Ave",
+   "note": "Nonprofit cat lounge and adoption center that moved here from Stanford Shopping Center and opened in August 2025. It occupies the former Fine Arts theater building, which Zombie Runner used most recently.",
+   "start": 2025,
+   "end": null,
+   "category": "community",
+   "approx": false,
+   "links": [
+    "https://www.paloaltoonline.com/business/2025/11/19/mini-cat-town-celebrates-its-new-home-on-cal-ave/"
+   ]
   }
  ],
  "corrections": [
