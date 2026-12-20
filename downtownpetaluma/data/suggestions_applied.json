@@ -634,6 +634,19 @@
      "https://www.tripadvisor.in/Restaurant_Review-g32874-d19574998-Reviews-Chipotle_Mexican_Grill-Petaluma_Sonoma_County_California.html"
     ]
    }
+  },
+  {
+   "target": "Five Guys",
+   "target_address": "401 Kenilworth Dr",
+   "fields": {
+    "note": "Burger chain restaurant in the East Washington Place shopping center. A local newspaper listed it at this address in May 2018, and it is still open; the exact opening year is not known.",
+    "start": 2018,
+    "approx": true,
+    "links": [
+     "https://bohemian.com/drive-on-1-4/",
+     "https://restaurants.fiveguys.com/401-kenilworth-drive"
+    ]
+   }
   }
  ]
 }

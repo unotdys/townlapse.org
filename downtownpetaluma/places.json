@@ -1346,15 +1346,24 @@
  {
   "name": "Five Guys",
   "address": "401 Kenilworth Dr",
-  "start": 2026,
+  "start": 2018,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (fast food). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Burger chain restaurant in the East Washington Place shopping center. A local newspaper listed it at this address in May 2018, and it is still open; the exact opening year is not known.",
   "lat": 38.2438082,
-  "lng": -122.6262324
+  "lng": -122.6262324,
+  "links": [
+   {
+    "url": "https://bohemian.com/drive-on-1-4/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://restaurants.fiveguys.com/401-kenilworth-drive",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Jersey Mike's Subs",
