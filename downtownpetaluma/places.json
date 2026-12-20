@@ -1525,6 +1525,40 @@
   ]
  },
  {
+  "name": "Quilted Angel",
+  "address": "200 G St",
+  "start": 2014,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "A large quilt and fabric shop in downtown Petaluma that is still open. It was operating by 2014 at the latest, and its exact opening year isn't known.",
+  "lat": 38.231581,
+  "lng": -122.632773,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://mtqg.org/wp-content/uploads/2012/10/august-2014.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.generations-quilt-patterns.com/california-quilt-shops.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.petaluma360.com/article/news/quilting-a-popular-pandemic-pastime/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.quiltedangel.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomacounty.com/profiles/quilted-angel/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
