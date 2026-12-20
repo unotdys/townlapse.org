@@ -28,6 +28,19 @@
     "https://legacy.gibson.com/Support/Dealers/North-America/United-States/California/Tall-Toad-Music.aspx",
     "https://sunset.com/travel/california/time-travel-petaluma-0"
    ]
+  },
+  {
+   "name": "Buckhorn",
+   "address": "615 Petaluma Boulevard South",
+   "note": "Sonoma Magazine calls The Buckhorn a 1938 tavern at 615 Petaluma Blvd. S.; Sonoma.com confirms it was founded in 1938 at that address.",
+   "start": 1938,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.sonoma.com/businesses/?tags=petaluma&category=",
+    "https://www.sonomamag.com/sonoma-county-dive-bars/"
+   ]
   }
  ],
  "corrections": [

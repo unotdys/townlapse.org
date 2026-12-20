@@ -56,6 +56,28 @@
   ]
  },
  {
+  "name": "Buckhorn",
+  "address": "615 Petaluma Boulevard South",
+  "start": 1938,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Sonoma Magazine calls The Buckhorn a 1938 tavern at 615 Petaluma Blvd. S.; Sonoma.com confirms it was founded in 1938 at that address.",
+  "lat": 38.2304652,
+  "lng": -122.6310035,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.sonoma.com/businesses/?tags=petaluma&category=",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/sonoma-county-dive-bars/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
@@ -1683,19 +1705,6 @@
     "kind": "Article"
    }
   ]
- },
- {
-  "name": "Buckhorn",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (bar). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.230374,
-  "lng": -122.6310582
  },
  {
   "name": "The Cafe at Metro",
