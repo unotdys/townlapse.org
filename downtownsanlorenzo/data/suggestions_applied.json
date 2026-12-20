@@ -222,6 +222,23 @@
     "https://www.ed-data.org/school/Alameda/San-Lorenzo-Unified/Grant-Elementary",
     "https://www.publicschoolreview.com/grant-elementary-school-profile/94580"
    ]
+  },
+  {
+   "name": "St. Christopher's Episcopal Church",
+   "address": "18651 Via Toledo",
+   "note": "Episcopal church at Via Toledo and Hacienda Avenue, active by the late 1960s. It bought San Lorenzo's old library building and moved it to the church grounds, where it became St. Christopher's Community Hall.",
+   "start": 1967,
+   "end": null,
+   "category": "worship",
+   "approx": true,
+   "links": [
+    "https://acgov.org/cda/meetings/documents/PRHCmins12-03-09.pdf",
+    "https://b2bhint.com/en/company/us-ca/st-christophers-episcopal-church-in-san-lorenzo-california--1291252",
+    "https://newspaperarchive.com/daily-review-jan-07-1967-p-6/",
+    "https://www.7cups.com/local/us/ca/san-lorenzo/faith/st-christophers-epi-66127584106",
+    "https://www.acgov.org/cda/meetings/documents/07-11-Westr.pdf",
+    "https://www.homesinalamedacounty.com/HistoryOfSanLorenzo.html"
+   ]
   }
  ],
  "corrections": [

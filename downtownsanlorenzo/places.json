@@ -412,6 +412,44 @@
   "start_unknown": true
  },
  {
+  "name": "St. Christopher's Episcopal Church",
+  "address": "18651 Via Toledo",
+  "start": 1967,
+  "end": null,
+  "category": "worship",
+  "approx": true,
+  "note": "Episcopal church at Via Toledo and Hacienda Avenue, active by the late 1960s. It bought San Lorenzo's old library building and moved it to the church grounds, where it became St. Christopher's Community Hall.",
+  "lat": 37.6773136,
+  "lng": -122.1165256,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://acgov.org/cda/meetings/documents/PRHCmins12-03-09.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://newspaperarchive.com/daily-review-jan-07-1967-p-6/",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.acgov.org/cda/meetings/documents/07-11-Westr.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.homesinalamedacounty.com/HistoryOfSanLorenzo.html",
+    "kind": "History"
+   },
+   {
+    "url": "https://b2bhint.com/en/company/us-ca/st-christophers-episcopal-church-in-san-lorenzo-california--1291252",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.7cups.com/local/us/ca/san-lorenzo/faith/st-christophers-epi-66127584106",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "San Lorenzo Post Office",
   "address": "address not listed",
   "start": 2026,
