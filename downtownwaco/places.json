@@ -1325,6 +1325,40 @@
   ]
  },
  {
+  "name": "Pivovar Hotel",
+  "address": "320 South 8th Street",
+  "start": 2021,
+  "end": null,
+  "category": "hotel",
+  "approx": true,
+  "note": "Czech-themed boutique hotel with a brewery, restaurant, bakery, beer garden and beer spa near the Silos District. Construction finished around late 2021, and it is still open.",
+  "lat": 31.55268,
+  "lng": -97.1321752,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.tdlr.texas.gov/TABS/Search/Print/TABS2019018887",
+    "kind": "History"
+   },
+   {
+    "url": "https://baylorlariat.com/2022/05/04/pivovar-hotel-brings-czech-culture-to-waco/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://czechtexas.org/wp-content/uploads/2025/12/NCZ-SPRING-2022.pdf#page=14",
+    "kind": "Article"
+   },
+   {
+    "url": "https://destinationwaco.org/blog/new-hotels-coming-to-waco/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://destinationwaco.org/listing/pivovar-hotel/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,

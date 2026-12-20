@@ -721,6 +721,22 @@
     "https://destinationwaco.org/places_categories/shop/page/2",
     "https://shop.rambleandcompany.com/pages/visit-us"
    ]
+  },
+  {
+   "name": "Pivovar Hotel",
+   "address": "320 South 8th Street",
+   "note": "Czech-themed boutique hotel with a brewery, restaurant, bakery, beer garden and beer spa near the Silos District. Construction finished around late 2021, and it is still open.",
+   "start": 2021,
+   "end": null,
+   "category": "hotel",
+   "approx": true,
+   "links": [
+    "https://baylorlariat.com/2022/05/04/pivovar-hotel-brings-czech-culture-to-waco/",
+    "https://czechtexas.org/wp-content/uploads/2025/12/NCZ-SPRING-2022.pdf#page=14",
+    "https://destinationwaco.org/blog/new-hotels-coming-to-waco/",
+    "https://destinationwaco.org/listing/pivovar-hotel/",
+    "https://www.tdlr.texas.gov/TABS/Search/Print/TABS2019018887"
+   ]
   }
  ],
  "corrections": [
