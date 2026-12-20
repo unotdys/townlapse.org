@@ -2251,6 +2251,24 @@
   ]
  },
  {
+  "name": "Archie's Hamburgers",
+  "address": "812 South 6th Street",
+  "start": 1985,
+  "end": 1995,
+  "category": "food",
+  "approx": true,
+  "note": "Hamburger restaurant on the fast-food strip near Baylor, open from about 1985 to 1995. Golden Fried Chicken took over the site next.",
+  "lat": 31.5503976,
+  "lng": -97.1259858,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.carbon-izer.com/aerostar/waco/baylorfast.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,

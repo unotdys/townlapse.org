@@ -1211,6 +1211,18 @@
     "https://baylorlariat.com/2019/01/27/ihop-near-baylor-closes-thursday/",
     "https://www.carbon-izer.com/aerostar/waco/ivysquare.html"
    ]
+  },
+  {
+   "name": "Archie's Hamburgers",
+   "address": "812 South 6th Street",
+   "note": "Hamburger restaurant on the fast-food strip near Baylor, open from about 1985 to 1995. Golden Fried Chicken took over the site next.",
+   "start": 1985,
+   "end": 1995,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.carbon-izer.com/aerostar/waco/baylorfast.html"
+   ]
   }
  ],
  "corrections": [
