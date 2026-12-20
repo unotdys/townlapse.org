@@ -2115,16 +2115,37 @@
  },
  {
   "name": "Petaluma Post Office",
-  "address": "108 4th St",
-  "start": 2026,
+  "address": "120 4th St",
+  "start": 1933,
   "end": null,
   "category": "civic",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (post office). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.2317176,
-  "lng": -122.6377415
+  "note": "Spanish Colonial Revival federal post office completed in 1933 and listed on the National Register of Historic Places in 1985. It is still in use as Petaluma's post office.",
+  "lat": 38.2317261,
+  "lng": -122.6377415,
+  "links": [
+   {
+    "url": "https://s3.amazonaws.com/NARAprodstorage/lz/electronic-records/rg-079/NPS_CA/85000140.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://npgallery.nps.gov/AssetDetail/93df9bd6-e019-410e-a9b8-0bd02bbb3bd3",
+    "kind": "History"
+   },
+   {
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/85000140_text",
+    "kind": "History"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/United_States_Post_Office_(Petaluma,_California",
+    "kind": "Article"
+   },
+   {
+    "url": "https://noehill.com/sonoma/nat1985000140.asp",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Phoenix Theater",

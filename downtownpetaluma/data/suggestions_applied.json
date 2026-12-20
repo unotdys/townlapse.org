@@ -861,6 +861,23 @@
      "https://www.usbanklocations.com/wells-fargo-bank-petaluma-ca.htm"
     ]
    }
+  },
+  {
+   "target": "Petaluma Post Office",
+   "target_address": "108 4th St",
+   "fields": {
+    "address": "120 4th St",
+    "note": "Spanish Colonial Revival federal post office completed in 1933 and listed on the National Register of Historic Places in 1985. It is still in use as Petaluma's post office.",
+    "start": 1933,
+    "approx": false,
+    "links": [
+     "https://en.wikipedia.org/wiki/United_States_Post_Office_(Petaluma,_California)",
+     "https://noehill.com/sonoma/nat1985000140.asp",
+     "https://npgallery.nps.gov/AssetDetail/93df9bd6-e019-410e-a9b8-0bd02bbb3bd3",
+     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/85000140_text",
+     "https://s3.amazonaws.com/NARAprodstorage/lz/electronic-records/rg-079/NPS_CA/85000140.pdf"
+    ]
+   }
   }
  ]
 }
