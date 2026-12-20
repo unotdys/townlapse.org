@@ -1503,6 +1503,28 @@
   ]
  },
  {
+  "name": "Sacks Thrift Shoppe",
+  "address": "128 Liberty Street",
+  "start": 2008,
+  "end": 2026,
+  "category": "retail",
+  "approx": false,
+  "note": "Thrift shop whose proceeds benefited Hospice of Petaluma, at 128 Liberty Street from 2008 until it closed in May 2026 after earlier years on Western Avenue. The Alphabet Soup thrift store later announced plans to move into the space.",
+  "lat": 38.2337347,
+  "lng": -122.6431629,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.petalumavoice.org/a-community-thread-unravels/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.petalumavoice.org/alphabet-soup-expanding/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
