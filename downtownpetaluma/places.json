@@ -2539,6 +2539,36 @@
   ]
  },
  {
+  "name": "Kmart",
+  "address": "261 North McDowell Boulevard",
+  "start": 1980,
+  "end": 2020,
+  "category": "retail",
+  "approx": false,
+  "note": "Discount department store that opened in 1980 as the anchor of the Plaza North center at North McDowell Boulevard and East Washington Street, across from Lucchesi Park. It closed in early 2020 when Transformco shut its remaining California Kmarts, and the building was later split among several retailers.",
+  "lat": 38.2496819,
+  "lng": -122.6314149,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://transformco.com/docs/110719-store-closing-list.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://patch.com/california/petaluma/more-kmart-sears-stores-close-including-petaluma",
+    "kind": "Article"
+   },
+   {
+    "url": "https://socoproperty.com/blog/the-old-kmart-corner-finally-filled-up-now-the-store-next-door-is-leaving",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.petaluma360.com/article/news/home-depot-slated-for-former-petaluma-kmart-location/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

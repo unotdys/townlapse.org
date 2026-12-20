@@ -1327,6 +1327,21 @@
     "https://petalumahistorian.com/who-built-this-house-335-bassett-street/",
     "https://www.publicschoolreview.com/petaluma-high-school-profile"
    ]
+  },
+  {
+   "name": "Kmart",
+   "address": "261 North McDowell Boulevard",
+   "note": "Discount department store that opened in 1980 as the anchor of the Plaza North center at North McDowell Boulevard and East Washington Street, across from Lucchesi Park. It closed in early 2020 when Transformco shut its remaining California Kmarts, and the building was later split among several retailers.",
+   "start": 1980,
+   "end": 2020,
+   "category": "retail",
+   "approx": false,
+   "links": [
+    "https://patch.com/california/petaluma/more-kmart-sears-stores-close-including-petaluma",
+    "https://socoproperty.com/blog/the-old-kmart-corner-finally-filled-up-now-the-store-next-door-is-leaving",
+    "https://transformco.com/docs/110719-store-closing-list.pdf",
+    "https://www.petaluma360.com/article/news/home-depot-slated-for-former-petaluma-kmart-location/"
+   ]
   }
  ],
  "corrections": [
