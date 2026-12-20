@@ -2038,15 +2038,28 @@
  {
   "name": "Wells Fargo",
   "address": "333 South McDowell Blvd",
-  "start": 2026,
+  "start": 1988,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (bank). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Wells Fargo's Washington Square branch, which FDIC-based branch records date to about 1988 and which is still open. Those records sometimes carry over the opening date of a bank Wells Fargo later took over.",
   "lat": 38.2481296,
-  "lng": -122.6228931
+  "lng": -122.6228931,
+  "links": [
+   {
+    "url": "https://bankbranchlocator.com/wells-fargo-bank-petaluma-washington-square-branch.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://banrox.com/banks/ca/petaluma",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.usbanklocations.com/wells-fargo-bank-petaluma-ca.htm",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Petaluma Branch Sonoma County Library",

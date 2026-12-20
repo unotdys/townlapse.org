@@ -847,6 +847,20 @@
      "https://bohemian.com/papers/sonoma/03.21.02/best-staff-stuff-0212.html"
     ]
    }
+  },
+  {
+   "target": "Wells Fargo",
+   "target_address": "333 South McDowell Blvd",
+   "fields": {
+    "note": "Wells Fargo's Washington Square branch, which FDIC-based branch records date to about 1988 and which is still open. Those records sometimes carry over the opening date of a bank Wells Fargo later took over.",
+    "start": 1988,
+    "approx": true,
+    "links": [
+     "https://bankbranchlocator.com/wells-fargo-bank-petaluma-washington-square-branch.html",
+     "https://banrox.com/banks/ca/petaluma",
+     "https://www.usbanklocations.com/wells-fargo-bank-petaluma-ca.htm"
+    ]
+   }
   }
  ]
 }
