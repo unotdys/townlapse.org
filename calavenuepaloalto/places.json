@@ -1307,6 +1307,28 @@
   ]
  },
  {
+  "name": "California Cafe",
+  "address": "320 South California Ave",
+  "start": 2024,
+  "end": 2025,
+  "category": "food",
+  "approx": false,
+  "note": "Coffee shop that opened as a pop-up on Aug. 24, 2024 in the former Printers Cafe space, run by the owners of the Palo Alto Fit gym. It closed in March 2025.",
+  "lat": 37.4272421,
+  "lng": -122.1442706,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/palo-alto/2024/09/17/palo-alto-residents-open-california-cafe-at-former-site-of-printers-cafe/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/palo-alto/2025/06/24/the-farm-brings-organic-coffee-and-healthy-all-day-food-options-near-palo-altos-california-avenue/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Rara",
   "address": "201 South California Ave",
   "start": 2023,
