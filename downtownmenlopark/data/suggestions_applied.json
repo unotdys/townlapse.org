@@ -925,6 +925,19 @@
     "https://www.almanacnews.com/?p=509864",
     "https://www.kirkhousepreschool.org/about-us"
    ]
+  },
+  {
+   "name": "Cancer Support and Education Center",
+   "address": "1035 Pine St",
+   "note": "Nonprofit support and education center for people living with cancer, listed at 1035 Pine Street in local obituary donation notices from 1995 to 1998.",
+   "start": 1995,
+   "end": 1998,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "https://www.paloaltoonline.com/morgue/community_pulse/1995_Apr_19.OBIT19.html",
+    "https://www.paloaltoonline.com/morgue/community_pulse/1998_Jun_24.OBITS24.html"
+   ]
   }
  ],
  "corrections": [

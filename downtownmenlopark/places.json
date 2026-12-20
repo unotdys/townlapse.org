@@ -1702,6 +1702,28 @@
   ]
  },
  {
+  "name": "Cancer Support and Education Center",
+  "address": "1035 Pine St",
+  "start": 1995,
+  "end": 1998,
+  "category": "community",
+  "approx": true,
+  "note": "Nonprofit support and education center for people living with cancer, listed at 1035 Pine Street in local obituary donation notices from 1995 to 1998.",
+  "lat": 37.456617,
+  "lng": -122.1791116,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/morgue/community_pulse/1995_Apr_19.OBIT19.html",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/morgue/community_pulse/1998_Jun_24.OBITS24.html",
+    "kind": "Ad / newspaper"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
