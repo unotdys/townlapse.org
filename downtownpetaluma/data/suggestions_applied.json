@@ -963,6 +963,21 @@
     "https://www.sonoma.com/businesses/2613?page=7",
     "https://www.sonomacounty.com/profiles/best-western-petaluma-inn"
    ]
+  },
+  {
+   "name": "Sonoma Portworks",
+   "address": "613 2nd Street",
+   "note": "Port winery founded in Sonoma Valley in 1994. It moved its winemaking to Petaluma's Foundry Wharf in 2003 and opened a tasting room here in 2007, which was sold in 2025 and renamed Portworks Wine Lounge.",
+   "start": 2007,
+   "end": 2025,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://sonomacounty.com/wineries/sonoma-portworks",
+    "https://www.northbaybiz.com/2017/05/01/sonoma-portworks-petaluma/",
+    "https://www.sonomamag.com/page/49/?search=Marin",
+    "https://www.sonomamag.com/portworks-wine-lounge-in-petaluma-expands-offerings-under-new-ownership/"
+   ]
   }
  ],
  "corrections": [

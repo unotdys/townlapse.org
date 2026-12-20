@@ -1850,6 +1850,36 @@
   ]
  },
  {
+  "name": "Sonoma Portworks",
+  "address": "613 2nd Street",
+  "start": 2007,
+  "end": 2025,
+  "category": "food",
+  "approx": false,
+  "note": "Port winery founded in Sonoma Valley in 1994. It moved its winemaking to Petaluma's Foundry Wharf in 2003 and opened a tasting room here in 2007, which was sold in 2025 and renamed Portworks Wine Lounge.",
+  "lat": 38.2311838,
+  "lng": -122.6311409,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://sonomacounty.com/wineries/sonoma-portworks",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.northbaybiz.com/2017/05/01/sonoma-portworks-petaluma/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/page/49/?search=Marin",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/portworks-wine-lounge-in-petaluma-expands-offerings-under-new-ownership/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
