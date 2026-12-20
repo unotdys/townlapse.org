@@ -792,6 +792,36 @@
   ]
  },
  {
+  "name": "The Floathouse Petaluma",
+  "address": "222 Weller Street",
+  "start": 2022,
+  "end": null,
+  "category": "community",
+  "approx": true,
+  "note": "Nonprofit floating boat rental dock in the downtown Turning Basin, renting kayaks, paddleboards, rowboats and water bikes. It opened in fall 2022 as Petaluma's first waterfront boat rental, is reached from the Weller Street ramp, and is still open.",
+  "lat": 38.2355211,
+  "lng": -122.636971,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://bohemian.com/?p=435044",
+    "kind": "Article"
+   },
+   {
+    "url": "https://bohemian.com/page/256/?p=lklwggodghwyiytc",
+    "kind": "Article"
+   },
+   {
+    "url": "https://myemail.constantcontact.com/PDA-Newsletter---November-2022.html?soid=1102619974733&aid=qFoe8L2VHB8",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.thefloathousepetaluma.org/faqs",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
