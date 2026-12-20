@@ -2767,6 +2767,24 @@
   ]
  },
  {
+  "name": "Allied Radio Shack",
+  "address": "316 B Street",
+  "start": 1971,
+  "end": 1973,
+  "category": "retail",
+  "approx": false,
+  "note": "Electronics store in the 1950 Neilsen Building that sold record players and other goods from 1971 to 1973. Empire Paint & Wallpaper moved into the space in 1974.",
+  "lat": 38.2332157,
+  "lng": -122.6393975,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://kjrinehart.com/2023/10/01/mid-century-modern-commercial-architecture-represented-in-petalumas-neilsen-building/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
