@@ -581,6 +581,20 @@
      "https://www.sonomamag.com/the-best-outdoor-dining-patios-in-sonoma-county/"
     ]
    }
+  },
+  {
+   "target": "Pink Owl Coffee",
+   "target_address": "617 East Washington St",
+   "fields": {
+    "note": "Plant-based coffee shop that opened in May 2021 as the chain's second location, in a small building in the Whole Foods parking lot on East Washington Street. Its first shop opened in San Rafael in 2020.",
+    "start": 2021,
+    "approx": false,
+    "links": [
+     "https://bohemian.com/pink-owl-coffee-replaces-starbucks/",
+     "https://pacificsun.com/pink-owl-coffee-replaces-starbucks/",
+     "https://whatnowsf.com/pink-owl-coffee-is-coming-to-a-whole-foods-parking-lot-near-you/"
+    ]
+   }
   }
  ]
 }
