@@ -1699,6 +1699,36 @@
   ]
  },
  {
+  "name": "Hotel Indigo Waco - Baylor",
+  "address": "211 Clay Avenue",
+  "start": 2012,
+  "end": null,
+  "category": "hotel",
+  "approx": true,
+  "note": "IHG boutique hotel in downtown Waco's business district, with the Brazos Bistro restaurant and bar. Travel listings give 2012 as its opening year, and it is still open.",
+  "lat": 31.5553957,
+  "lng": -97.1253781,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://destinationwaco.org/places/hotel-indigo/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://texasescapes.com/hotels/hotelinfo/139694.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://us.trip.com/hotels/waco-hotel-detail-2216173/hotel-indigo-waco-baylor-by-ihg/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.ihg.com/hotelindigo/hotels/us/en/waco/actin/hoteldetail?cm_mmc=googlemaps-_-in-_-us-_-actin",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
@@ -3067,32 +3097,6 @@
    },
    {
     "url": "https://www.robinsontexas.org/DocumentCenter/View/4691/Project-and-Financing-Plan-for-TIRZ-2#page=31",
-    "kind": "Article"
-   }
-  ]
- },
- {
-  "name": "Hotel Indigo Waco - Baylor",
-  "address": "211 Clay Ave",
-  "start": 2012,
-  "end": null,
-  "category": "hotel",
-  "approx": false,
-  "source": "osm",
-  "note": "Boutique hotel at 211 Clay Avenue near the Waco Convention Center. It opened in the first half of 2012 and is still open.",
-  "lat": 31.5553586,
-  "lng": -97.1254173,
-  "links": [
-   {
-    "url": "https://destinationwaco.org/places/hotel-indigo/",
-    "kind": "Article"
-   },
-   {
-    "url": "https://www.ihg.com/hotelindigo/hotels/us/en/waco/actin/hoteldetail",
-    "kind": "Article"
-   },
-   {
-    "url": "https://www.ihgplc.com/news-and-media/news-releases/2012/hotel-indigo-global-expansion-sees-hotels-open-in-six-countries-in-first-six-months-of-2012",
     "kind": "Article"
    }
   ]

@@ -912,6 +912,21 @@
     "https://www.sacurrent.com/food-drink/balcones-distilling-is-a-small-craft-distillery-in-the-heart-of-waco-tx-that-you-must-try-6815532/",
     "https://www.tdlr.texas.gov/TABS/Projects/EABPRJB5807313"
    ]
+  },
+  {
+   "name": "Hotel Indigo Waco - Baylor",
+   "address": "211 Clay Avenue",
+   "note": "IHG boutique hotel in downtown Waco's business district, with the Brazos Bistro restaurant and bar. Travel listings give 2012 as its opening year, and it is still open.",
+   "start": 2012,
+   "end": null,
+   "category": "hotel",
+   "approx": true,
+   "links": [
+    "https://destinationwaco.org/places/hotel-indigo/",
+    "https://texasescapes.com/hotels/hotelinfo/139694.html",
+    "https://us.trip.com/hotels/waco-hotel-detail-2216173/hotel-indigo-waco-baylor-by-ihg/",
+    "https://www.ihg.com/hotelindigo/hotels/us/en/waco/actin/hoteldetail?cm_mmc=googlemaps-_-in-_-us-_-actin"
+   ]
   }
  ],
  "corrections": [
