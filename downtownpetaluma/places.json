@@ -1962,6 +1962,32 @@
   ]
  },
  {
+  "name": "Volpi's Ristorante & Bar",
+  "address": "124 Washington Street",
+  "start": 1992,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Family-run Italian restaurant and bar that opened in 1992 in a building the Volpi family has run since 1925, earlier as a grocery, deli and Prohibition-era speakeasy. It is still open after a closure from 2020 to 2021.",
+  "lat": 38.2354633,
+  "lng": -122.6422756,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.sonomamag.com/petalumas-historic-volpis-gets-its-moment-on-check-please-bay-area/",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.petaluma360.com/article/lifestyle/after-a-nearly-14-month-closure-volpis-reopens-in-petaluma/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomacounty.com/food-drink/restaurants/volpis-ristorante-bar/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

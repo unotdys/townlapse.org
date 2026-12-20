@@ -1032,6 +1032,20 @@
     "https://ngrr.org/uploaded_files/pdf/article/f29c24ad1ad20b52d77f8a5847efc8e1.pdf",
     "https://watershed-classroom.squarespace.com/blog/2015/8/21/m-vonsen-company-rivertown-feed-pet-country-store"
    ]
+  },
+  {
+   "name": "Volpi's Ristorante & Bar",
+   "address": "124 Washington Street",
+   "note": "Family-run Italian restaurant and bar that opened in 1992 in a building the Volpi family has run since 1925, earlier as a grocery, deli and Prohibition-era speakeasy. It is still open after a closure from 2020 to 2021.",
+   "start": 1992,
+   "end": null,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://www.petaluma360.com/article/lifestyle/after-a-nearly-14-month-closure-volpis-reopens-in-petaluma/",
+    "https://www.sonomacounty.com/food-drink/restaurants/volpis-ristorante-bar/",
+    "https://www.sonomamag.com/petalumas-historic-volpis-gets-its-moment-on-check-please-bay-area/"
+   ]
   }
  ],
  "corrections": [
