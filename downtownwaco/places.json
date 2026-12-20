@@ -3015,9 +3015,9 @@
   "start": 1991,
   "end": null,
   "category": "community",
-  "approx": true,
+  "approx": false,
   "source": "osm",
-  "note": "Open today (museum). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Museum in the 1906 Artesian Manufacturing and Bottling Company building at Fifth Street and Mary Avenue. It opened to the public on May 11, 1991, and is still open.",
   "lat": 31.5547738,
   "lng": -97.1289184,
   "links": [
@@ -3028,6 +3028,10 @@
    {
     "url": "https://drpeppermuseum.com/winds-of-change/",
     "kind": "History"
+   },
+   {
+    "url": "https://www.hmdb.org/m.asp?m=316178",
+    "kind": "Article"
    }
   ]
  },
