@@ -1514,6 +1514,19 @@
     "https://wacohistory.org/items/show/36",
     "https://www.hmdb.org/m.asp?m=316178"
    ]
+  },
+  {
+   "name": "B. Ashford Tourist Home",
+   "address": "902 North 8th Street",
+   "note": "Tourist home run by Benjamin G. Ashford, listed in the Negro Motorist Green Book from 1940 to 1966 as lodging for Black travelers. The building has since been demolished.",
+   "start": 1940,
+   "end": 1966,
+   "category": "hotel",
+   "approx": true,
+   "links": [
+    "https://community.village.virginia.edu/greenbooks/content/b-ashford-tourist-home",
+    "https://community.village.virginia.edu/greenbooks/node/9013"
+   ]
   }
  ],
  "corrections": [

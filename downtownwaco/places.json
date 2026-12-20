@@ -2774,6 +2774,28 @@
   ]
  },
  {
+  "name": "B. Ashford Tourist Home",
+  "address": "902 North 8th Street",
+  "start": 1940,
+  "end": 1966,
+  "category": "hotel",
+  "approx": true,
+  "note": "Tourist home run by Benjamin G. Ashford, listed in the Negro Motorist Green Book from 1940 to 1966 as lodging for Black travelers. The building has since been demolished.",
+  "lat": 31.5572552,
+  "lng": -97.1377663,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://community.village.virginia.edu/greenbooks/content/b-ashford-tourist-home",
+    "kind": "Article"
+   },
+   {
+    "url": "https://community.village.virginia.edu/greenbooks/node/9013",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
