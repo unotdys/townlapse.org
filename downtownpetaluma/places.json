@@ -2893,15 +2893,28 @@
  {
   "name": "Whole Foods Market",
   "address": "621 East Washington St",
-  "start": 2026,
+  "start": 2000,
   "end": null,
   "category": "retail",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (supermarket). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Natural foods grocery that began as a Food for Thought store and became Whole Foods Market after Whole Foods bought the Food for Thought chain in 2000. It is still open today.",
   "lat": 38.241263,
-  "lng": -122.6346391
+  "lng": -122.6346391,
+  "links": [
+   {
+    "url": "https://wfm.amazon.com/company-info/whole-foods-market-history",
+    "kind": "History"
+   },
+   {
+    "url": "https://bohemian.com/best-of-local-everyday-stuff-1/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.wholefoodsmarket.com/stores/petaluma",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Gallery One",
