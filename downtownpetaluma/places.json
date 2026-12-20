@@ -2432,15 +2432,24 @@
  {
   "name": "Trader Joe's",
   "address": "169 North McDowell Blvd",
-  "start": 2026,
+  "start": 2002,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (supermarket). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Grocery store in the shopping plaza on North McDowell Blvd. A December 2002 newspaper review mentions it, so it was open by then and may have opened earlier; it is still open today.",
   "lat": 38.2488022,
-  "lng": -122.6294005
+  "lng": -122.6294005,
+  "links": [
+   {
+    "url": "https://bohemian.com/vy-vythang-long-1/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://locations.traderjoes.com/ca/petaluma/107/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Wilibees Wines & Spirits",

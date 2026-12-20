@@ -1045,6 +1045,19 @@
      "https://www.plazasparksandplaygrounds.com/lucchesi-park-deep-history"
     ]
    }
+  },
+  {
+   "target": "Trader Joe's",
+   "target_address": "169 North McDowell Blvd",
+   "fields": {
+    "note": "Grocery store in the shopping plaza on North McDowell Blvd. A December 2002 newspaper review mentions it, so it was open by then and may have opened earlier; it is still open today.",
+    "start": 2002,
+    "approx": true,
+    "links": [
+     "https://bohemian.com/vy-vythang-long-1/",
+     "https://locations.traderjoes.com/ca/petaluma/107/"
+    ]
+   }
   }
  ]
 }
