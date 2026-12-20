@@ -2749,6 +2749,24 @@
   ]
  },
  {
+  "name": "Best Service Cleaners",
+  "address": "316 B Street",
+  "start": 1951,
+  "end": 1970,
+  "category": "services",
+  "approx": false,
+  "note": "Dry cleaners in the 1950 Neilsen Building at 316 B Street from 1951 to 1970. Allied Radio Shack took over the space next.",
+  "lat": 38.2332157,
+  "lng": -122.6393975,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://kjrinehart.com/2023/10/01/mid-century-modern-commercial-architecture-represented-in-petalumas-neilsen-building/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
