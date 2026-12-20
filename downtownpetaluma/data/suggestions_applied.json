@@ -1348,6 +1348,21 @@
      "https://www.pressdemocrat.com/article/news/breathing-new-life-into-petaluma-center/"
     ]
    }
+  },
+  {
+   "target": "Java Hut",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "100 Fairgrounds Dr",
+    "note": "Walk-up coffee kiosk on Fairgrounds Drive, listed among Petaluma coffee shops by January 2012. It is still open.",
+    "start": 2012,
+    "approx": true,
+    "links": [
+     "https://sonomacountygazette.blogspot.com/2012/01/sonoma-county-coffee-shops.html",
+     "https://visitpetaluma.com/wp-content/uploads/Dining-Guide-Coffee-Deli-updated-8-26-2024.pdf",
+     "https://www.awmtb.com/sponsors"
+    ]
+   }
   }
  ]
 }

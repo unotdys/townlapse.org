@@ -3099,15 +3099,28 @@
  },
  {
   "name": "Java Hut",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "100 Fairgrounds Dr",
+  "start": 2012,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.2434261,
-  "lng": -122.6306967
+  "note": "Walk-up coffee kiosk on Fairgrounds Drive, listed among Petaluma coffee shops by January 2012. It is still open.",
+  "lat": 38.2410967,
+  "lng": -122.6224694,
+  "links": [
+   {
+    "url": "https://visitpetaluma.com/wp-content/uploads/Dining-Guide-Coffee-Deli-updated-8-26-2024.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://sonomacountygazette.blogspot.com/2012/01/sonoma-county-coffee-shops.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.awmtb.com/sponsors",
+    "kind": "Article"
+   }
+  ]
  }
 ]
