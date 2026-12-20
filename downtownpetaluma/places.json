@@ -2766,16 +2766,29 @@
  },
  {
   "name": "FairWest Grocery",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "741 Western Ave",
+  "start": 1973,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (convenience). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.2308875,
-  "lng": -122.6495691
+  "note": "Neighborhood grocery and convenience store on Western Avenue, still open today. Sonoma County Library photographs show it already operating here in 1973, and a store record lists it at this address in 1997.",
+  "lat": 38.230931,
+  "lng": -122.649476,
+  "links": [
+   {
+    "url": "https://calisphere.org/item/85d810b52b4b667c756cf604cd258f54",
+    "kind": "Photo"
+   },
+   {
+    "url": "https://calisphere.org/item/d3a26791da384123d9666e2d75a90b4a",
+    "kind": "Photo"
+   },
+   {
+    "url": "https://benefitsexplorer.com/wic-store/california/petaluma",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Taco Bell",

@@ -1199,6 +1199,21 @@
      "https://sesameteaeats.blogspot.com/2010/08/mi-pueblo-mexican-petaluma-novato.html"
     ]
    }
+  },
+  {
+   "target": "FairWest Grocery",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "741 Western Ave",
+    "note": "Neighborhood grocery and convenience store on Western Avenue, still open today. Sonoma County Library photographs show it already operating here in 1973, and a store record lists it at this address in 1997.",
+    "start": 1973,
+    "approx": true,
+    "links": [
+     "https://benefitsexplorer.com/wic-store/california/petaluma",
+     "https://calisphere.org/item/85d810b52b4b667c756cf604cd258f54",
+     "https://calisphere.org/item/d3a26791da384123d9666e2d75a90b4a"
+    ]
+   }
   }
  ]
 }
