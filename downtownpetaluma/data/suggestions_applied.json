@@ -620,6 +620,23 @@
     "https://www.sonomamag.com/dining-3/",
     "https://www.sonomamag.com/sonoma-county-restaurant-week-2013/"
    ]
+  },
+  {
+   "name": "River Front Cafe",
+   "address": "224 B Street",
+   "note": "Mediterranean-American cafe with a deck over the Petaluma River, serving breakfast and lunch and hosting live music. It opened around 2018 and appears in Visit Petaluma dining guides from 2021 and 2024.",
+   "start": 2018,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://restaurantjump.com/river-front-cafe-94952/",
+    "https://songkick.com/venues/4468457-river-front-cafe",
+    "https://visitpetaluma.com/wp-content/uploads/Dining-Guide-AMERI-updated-7-15-2024.pdf",
+    "https://www.mapquest.com/us/california/river-front-cafe-387546439",
+    "https://www.tripadvisor.co.nz/ShowUserReviews-g32874-d14887866-r618066882-River_Front_Cafe-Petaluma_Sonoma_County_California.html",
+    "https://www.visitpetaluma.com/wp-content/uploads/2021/02/Dining-Guide-AMER-02.08.21.pdf"
+   ]
   }
  ],
  "corrections": [

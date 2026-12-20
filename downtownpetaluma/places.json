@@ -1197,6 +1197,44 @@
   ]
  },
  {
+  "name": "River Front Cafe",
+  "address": "224 B Street",
+  "start": 2018,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Mediterranean-American cafe with a deck over the Petaluma River, serving breakfast and lunch and hosting live music. It opened around 2018 and appears in Visit Petaluma dining guides from 2021 and 2024.",
+  "lat": 38.2338251,
+  "lng": -122.6390152,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://visitpetaluma.com/wp-content/uploads/Dining-Guide-AMERI-updated-7-15-2024.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.visitpetaluma.com/wp-content/uploads/2021/02/Dining-Guide-AMER-02.08.21.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://restaurantjump.com/river-front-cafe-94952/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://songkick.com/venues/4468457-river-front-cafe",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.mapquest.com/us/california/river-front-cafe-387546439",
+    "kind": "Listing"
+   },
+   {
+    "url": "https://www.tripadvisor.co.nz/ShowUserReviews-g32874-d14887866-r618066882-River_Front_Cafe-Petaluma_Sonoma_County_California.html",
+    "kind": "Listing"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
