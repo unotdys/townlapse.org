@@ -2731,6 +2731,24 @@
   ]
  },
  {
+  "name": "Dunaway Auto Parts",
+  "address": "271 Petaluma Boulevard North",
+  "start": 1952,
+  "end": 1996,
+  "category": "retail",
+  "approx": false,
+  "note": "Jack Dunaway bought the Inwood Auto Parts shop at this address in 1952 and ran it as Dunaway Auto Parts, later joined by his son. It became Dunaway Auto Paints in 1996.",
+  "lat": 38.2371553,
+  "lng": -122.6422197,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://petalumahistorian.com/271-petaluma-boulevard-north/",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

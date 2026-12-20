@@ -1418,6 +1418,18 @@
     "https://www.pressdemocrat.com/1995/10/22/carls-checking-outmarket-closing-building-sold-to-natural-food-store/",
     "https://www.pressdemocrat.com/1995/10/24/food-for-thought-buys-petaluma-market/"
    ]
+  },
+  {
+   "name": "Dunaway Auto Parts",
+   "address": "271 Petaluma Boulevard North",
+   "note": "Jack Dunaway bought the Inwood Auto Parts shop at this address in 1952 and ran it as Dunaway Auto Parts, later joined by his son. It became Dunaway Auto Paints in 1996.",
+   "start": 1952,
+   "end": 1996,
+   "category": "retail",
+   "approx": false,
+   "links": [
+    "https://petalumahistorian.com/271-petaluma-boulevard-north/"
+   ]
   }
  ],
  "corrections": [
