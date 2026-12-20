@@ -923,6 +923,22 @@
      "https://www.sonomamag.com/best-sonoma-county-bookstores-because-reading-is-good-for-you/"
     ]
    }
+  },
+  {
+   "target": "Petaluma Branch Sonoma County Library",
+   "target_address": "100 Fairground Dr",
+   "fields": {
+    "address": "100 Fairgrounds Dr",
+    "note": "Petaluma's main public library, now called the Petaluma Regional Library, at East Washington Street and Fairgrounds Drive. It opened here in 1976, replacing the 1906 Carnegie library on Fourth Street, and is still open.",
+    "start": 1976,
+    "approx": false,
+    "links": [
+     "https://edition.pagesuite.com/tribune/article_popover.aspx?guid=d066ab54-801a-41bf-937c-f0a9fd8f20b2",
+     "https://en.wikipedia.org/wiki/Free_Public_Library_of_Petaluma",
+     "https://sonomalibrary.org/node/240",
+     "https://www.legacy.com/us/obituaries/pressdemocrat/name/dorothy-bertucci-obituary?id=15616626"
+    ]
+   }
   }
  ]
 }
