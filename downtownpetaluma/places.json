@@ -2987,16 +2987,33 @@
  },
  {
   "name": "Gallery One",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "209 Western Ave",
+  "start": 1988,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (art). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.2331406,
-  "lng": -122.6424933
+  "note": "Fine art and American craft gallery, opened in 1988 on Liberty Street. It moved to 209 Western Ave about three years later and is still open.",
+  "lat": 38.2333175,
+  "lng": -122.6422084,
+  "links": [
+   {
+    "url": "https://bohemian.com/sonoma-county-gifts-1-2/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://edition.pagesuite.com/popovers/dynamic_article_popover.aspx?artguid=01692db3-8f70-4488-a638-da07bd1fcc8e&appcode=PRE341&eguid=d203724c-ffd4-46cd-9185-ba806c7d89f9&pnum=22",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.petaluma360.com/article/news/gallery-one-celebrates-its-20th-anniversary-with-a-weekend-of-festivities-s/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomacounty.com/arts-culture/gallery-one/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Neighborhood Church of the Christian and Missionary Alliance",

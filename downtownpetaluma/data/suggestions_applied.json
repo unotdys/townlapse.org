@@ -1287,6 +1287,22 @@
      "https://www.sonomamag.com/popular-santa-rosa-bakery-brings-its-french-treats-to-petaluma/"
     ]
    }
+  },
+  {
+   "target": "Gallery One",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "209 Western Ave",
+    "note": "Fine art and American craft gallery, opened in 1988 on Liberty Street. It moved to 209 Western Ave about three years later and is still open.",
+    "start": 1988,
+    "approx": true,
+    "links": [
+     "https://bohemian.com/sonoma-county-gifts-1-2/",
+     "https://edition.pagesuite.com/popovers/dynamic_article_popover.aspx?artguid=01692db3-8f70-4488-a638-da07bd1fcc8e&appcode=PRE341&eguid=d203724c-ffd4-46cd-9185-ba806c7d89f9&pnum=22",
+     "https://www.petaluma360.com/article/news/gallery-one-celebrates-its-20th-anniversary-with-a-weekend-of-festivities-s/",
+     "https://www.sonomacounty.com/arts-culture/gallery-one/"
+    ]
+   }
   }
  ]
 }
