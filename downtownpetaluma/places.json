@@ -1932,6 +1932,36 @@
   ]
  },
  {
+  "name": "Rivertown Feed & Pet Country Store",
+  "address": "200 1st St",
+  "start": 2009,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "Feed and pet supply store for livestock, poultry, horses and pets, in the historic riverside feed mill on First Street. It was operating by 2009 and possibly earlier, and is still open.",
+  "lat": 38.233673,
+  "lng": -122.635979,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://ngrr.org/uploaded_files/pdf/article/f29c24ad1ad20b52d77f8a5847efc8e1.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://digital.sonomalibrary.org/documents/detail/62192",
+    "kind": "History"
+   },
+   {
+    "url": "http://rivertownfeed.com/canidae/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://watershed-classroom.squarespace.com/blog/2015/8/21/m-vonsen-company-rivertown-feed-pet-country-store",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
