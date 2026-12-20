@@ -2269,6 +2269,24 @@
   ]
  },
  {
+  "name": "Golden Fried Chicken",
+  "address": "812 South 6th Street",
+  "start": 1995,
+  "end": 1997,
+  "category": "food",
+  "approx": true,
+  "note": "Fried chicken restaurant on the fast-food strip near Baylor, open from about 1995 to 1997. It followed Archie's Hamburgers at this address and was later replaced by Wimpy's Hamburgers.",
+  "lat": 31.5503976,
+  "lng": -97.1259858,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.carbon-izer.com/aerostar/waco/baylorfast.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,

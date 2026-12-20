@@ -1223,6 +1223,18 @@
    "links": [
     "https://www.carbon-izer.com/aerostar/waco/baylorfast.html"
    ]
+  },
+  {
+   "name": "Golden Fried Chicken",
+   "address": "812 South 6th Street",
+   "note": "Fried chicken restaurant on the fast-food strip near Baylor, open from about 1995 to 1997. It followed Archie's Hamburgers at this address and was later replaced by Wimpy's Hamburgers.",
+   "start": 1995,
+   "end": 1997,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.carbon-izer.com/aerostar/waco/baylorfast.html"
+   ]
   }
  ],
  "corrections": [
