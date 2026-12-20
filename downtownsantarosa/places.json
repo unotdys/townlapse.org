@@ -168,6 +168,28 @@
   ]
  },
  {
+  "name": "Super Buffet",
+  "address": "450 Mendocino Avenue",
+  "start": 2012,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "First shown as Fu Zhou Super Buffet at this address Dec 2012; current listing Super Buffet same address.",
+  "lat": 38.4419923,
+  "lng": -122.7149354,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.restaurantji.com/ca/santa-rosa/fu-zhou-super-buffet-/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/christmas-dining-in-sonoma-2012/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
@@ -1341,19 +1363,6 @@
   "note": "Open today (place of worship). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4418847,
   "lng": -122.7148827
- },
- {
-  "name": "Super Buffet",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4420176,
-  "lng": -122.7149771
  },
  {
   "name": "vacant?",
