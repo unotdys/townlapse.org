@@ -1047,6 +1047,28 @@
   "start_unknown": true
  },
  {
+  "name": "Lala's Jam Bar and Urban Farmstand",
+  "address": "720 East Washington Street",
+  "start": 2017,
+  "end": null,
+  "category": "retail",
+  "approx": false,
+  "note": "Jam shop and urban farmstand with an on-site kitchen making jams, marmalades and fruit butters. It grew out of a 2013 home jam stand, opened as a shop in July 2017 and was still listed at this address in January 2025.",
+  "lat": 38.2414598,
+  "lng": -122.6327351,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://madelocalmagazine.com/2018/09/her-second-act/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/several-local-places-awarded-slow-foods-coveted-snail-of-approval/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
