@@ -239,6 +239,19 @@
     "https://www.acgov.org/cda/meetings/documents/07-11-Westr.pdf",
     "https://www.homesinalamedacounty.com/HistoryOfSanLorenzo.html"
    ]
+  },
+  {
+   "name": "Lorenzo Theatre",
+   "address": "16080 Hesperian Boulevard",
+   "note": "Streamline Moderne movie theater built by United Artists, which opened on April 5, 1947 and was known for its black-light jungle murals. It closed in 1982 when a five-year foreign-film lease ended, and the building has stood vacant since.",
+   "start": 1947,
+   "end": 1982,
+   "category": "entertainment",
+   "approx": false,
+   "links": [
+    "https://cinematreasures.org/theaters/1456",
+    "https://www.savethelorenzo.org/about/about_the_lorenzo.html"
+   ]
   }
  ],
  "corrections": [

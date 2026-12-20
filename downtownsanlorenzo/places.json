@@ -450,6 +450,28 @@
   ]
  },
  {
+  "name": "Lorenzo Theatre",
+  "address": "16080 Hesperian Boulevard",
+  "start": 1947,
+  "end": 1982,
+  "category": "entertainment",
+  "approx": false,
+  "note": "Streamline Moderne movie theater built by United Artists, which opened on April 5, 1947 and was known for its black-light jungle murals. It closed in 1982 when a five-year foreign-film lease ended, and the building has stood vacant since.",
+  "lat": 37.6784291,
+  "lng": -122.1256134,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://cinematreasures.org/theaters/1456",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.savethelorenzo.org/about/about_the_lorenzo.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "San Lorenzo Post Office",
   "address": "address not listed",
   "start": 2026,
