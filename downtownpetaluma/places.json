@@ -2785,6 +2785,32 @@
   ]
  },
  {
+  "name": "Petaluma General Hospital",
+  "address": "619 6th Street",
+  "start": 1912,
+  "end": 1974,
+  "category": "services",
+  "approx": true,
+  "note": "Privately owned community hospital in a converted house at Sixth and I streets, which offered surgery, maternity care and X-rays. A library photo caption dates it here from 1912, though one local history says the hospital itself was founded in 1906, and it closed in 1974.",
+  "lat": 38.2280494,
+  "lng": -122.6330704,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://calisphere.org/item/efad30e71a77a309518be58b39385b34",
+    "kind": "Photo"
+   },
+   {
+    "url": "https://petalumahistorian.com/petalumas-lessons-from-the-1918-pandemic/",
+    "kind": "History"
+   },
+   {
+    "url": "https://edition.pagesuite.com/tribune/article_popover.aspx?guid=2f9d2dc7-fd02-4629-90de-8454405a682c",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
