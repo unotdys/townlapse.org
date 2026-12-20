@@ -837,6 +837,20 @@
     "https://www.kwtx.com/content/news/Local-Taco-Cabana-among-19-targeted-for-closure-in-Texas-566950161.html",
     "https://www.kxxv.com/hometown/mclennan-county/waco-college-station-taco-cabana-closed-effective-immediately"
    ]
+  },
+  {
+   "name": "202 Beauty Lounge",
+   "address": "215 South 2nd Street",
+   "note": "Full-service salon that opened in November 2020 in the Shops at River Center building. It offers haircuts, coloring, hair extensions, makeup, waxing, facials and eyelash extensions.",
+   "start": 2020,
+   "end": null,
+   "category": "services",
+   "approx": false,
+   "links": [
+    "http://202beautylounge.com/",
+    "https://hellorevelle.com/salons/202-beauty-lounge-waco-tx",
+    "https://www.wacoan.com/special-sections/202-beauty-lounge-5/"
+   ]
   }
  ],
  "corrections": [

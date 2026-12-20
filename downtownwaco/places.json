@@ -1549,6 +1549,32 @@
   ]
  },
  {
+  "name": "202 Beauty Lounge",
+  "address": "215 South 2nd Street",
+  "start": 2020,
+  "end": null,
+  "category": "services",
+  "approx": false,
+  "note": "Full-service salon that opened in November 2020 in the Shops at River Center building. It offers haircuts, coloring, hair extensions, makeup, waxing, facials and eyelash extensions.",
+  "lat": 31.55772,
+  "lng": -97.1276427,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://202beautylounge.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://hellorevelle.com/salons/202-beauty-lounge-waco-tx",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.wacoan.com/special-sections/202-beauty-lounge-5/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
