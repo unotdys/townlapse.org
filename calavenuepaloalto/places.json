@@ -1233,6 +1233,32 @@
   ]
  },
  {
+  "name": "Palo Alto Public Safety Building",
+  "address": "250 Sherman Ave",
+  "start": 2025,
+  "end": null,
+  "category": "civic",
+  "approx": false,
+  "note": "City public safety building next to the California Avenue parking garage, home to the Police Department, 911 dispatch, the Office of Emergency Services and Fire Department administration. Staff began moving in during September 2025, and the city held its public opening on November 16, 2025.",
+  "lat": 37.4274331,
+  "lng": -122.142746,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.paloalto.gov/Departments/Public-Works/Engineering-Services/Engineering-Projects/Public-Safety-Building-Project",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.paloalto.gov/Events-Directory/City-Manager/Public-Safety-Building-Grand-Opening",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.paloalto.gov/News-Articles/City-Manager/City-Marks-Opening-of-the-Public-Safety-Building",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Rara",
   "address": "201 South California Ave",
   "start": 2023,
