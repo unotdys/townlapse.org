@@ -2211,6 +2211,24 @@
   ]
  },
  {
+  "name": "Taco Bueno",
+  "address": "301 Dutton Avenue",
+  "start": 1992,
+  "end": 1999,
+  "category": "food",
+  "approx": true,
+  "note": "Taco Bueno fast-food restaurant near Ivy Square, open from about 1992 to 1999. The building later became Lupita's, a Mexican restaurant.",
+  "lat": 31.550767,
+  "lng": -97.120877,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.carbon-izer.com/aerostar/waco/ivysquare.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,

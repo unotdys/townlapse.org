@@ -1186,6 +1186,18 @@
     "https://wacohistory.org/items/show/61",
     "https://www.wacoan.com/the-grackle/tried-and-true-waco/"
    ]
+  },
+  {
+   "name": "Taco Bueno",
+   "address": "301 Dutton Avenue",
+   "note": "Taco Bueno fast-food restaurant near Ivy Square, open from about 1992 to 1999. The building later became Lupita's, a Mexican restaurant.",
+   "start": 1992,
+   "end": 1999,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.carbon-izer.com/aerostar/waco/ivysquare.html"
+   ]
   }
  ],
  "corrections": [
