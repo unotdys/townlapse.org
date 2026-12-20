@@ -188,14 +188,14 @@
  },
  {
   "name": "Petaluma Creamery",
-  "address": "621 Western Ave",
+  "address": "711 Western Ave",
   "start": 1913,
   "end": null,
   "category": "food",
   "approx": true,
   "note": "Local dairy farmers founded the Petaluma Cooperative Creamery in 1913, and its plant on Western Avenue was known for Clover-brand dairy products. After Spring Hill bought it in 2004, it was renamed Petaluma Creamery and opened a retail shop.",
-  "lat": 38.2311641,
-  "lng": -122.6477006,
+  "lat": 38.2313577,
+  "lng": -122.6482773,
   "source": "suggestion",
   "links": [
    {
@@ -208,6 +208,22 @@
    },
    {
     "url": "https://www.comstocksmag.com/article/have-cheese-will-travel",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.oliversmarket.com/partner/petaluma-creamery-spring-hill/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomacounty.com/food-drink/restaurants/petaluma-creamery/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.springhillcheese.com/our-story-2",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.travelmag.com/down-a-quiet-street-in-petaluma-this-tiny-california-creamery-churns-butter-the-slow-way-1c25f77c/",
     "kind": "Article"
    }
   ]

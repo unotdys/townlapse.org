@@ -2238,6 +2238,19 @@
      "https://www.sonomamag.com/gone-but-not-forgotten-closed-sonoma-county-restaurants-we-miss/"
     ]
    }
+  },
+  {
+   "target": "Petaluma Creamery",
+   "target_address": "621 Western Ave",
+   "fields": {
+    "address": "711 Western Ave",
+    "links": [
+     "https://www.oliversmarket.com/partner/petaluma-creamery-spring-hill/",
+     "https://www.sonomacounty.com/food-drink/restaurants/petaluma-creamery/",
+     "https://www.springhillcheese.com/our-story-2",
+     "https://www.travelmag.com/down-a-quiet-street-in-petaluma-this-tiny-california-creamery-churns-butter-the-slow-way-1c25f77c/"
+    ]
+   }
   }
  ]
 }
