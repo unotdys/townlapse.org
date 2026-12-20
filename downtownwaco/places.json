@@ -1983,6 +1983,28 @@
   ]
  },
  {
+  "name": "Long John Silver's",
+  "address": "901 South 6th St",
+  "start": 1975,
+  "end": 2018,
+  "category": "food",
+  "approx": true,
+  "note": "Fast-food seafood restaurant across I-35 from Baylor, open from about 1975 to 2018. The building was later torn down, and Dutch Bros Coffee opened on the site in 2021.",
+  "lat": 31.5493387,
+  "lng": -97.1251847,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.carbon-izer.com/aerostar/waco/baylorfast.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kcentv.com/article/news/local/dutch-bros-coffee-waco/500-5f8149a1-9c88-4c46-85b6-0e1c77d92b56",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
