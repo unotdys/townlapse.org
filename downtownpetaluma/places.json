@@ -2571,15 +2571,24 @@
  {
   "name": "Metro Hotel",
   "address": "508 Petaluma Blvd South",
-  "start": 2026,
+  "start": 2000,
   "end": null,
   "category": "hotel",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (hotel). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "The building was bought in 2000 and turned into the boutique Metro Hotel and Café, which is still open today. The property had been condemned in 1995.",
   "lat": 38.2306212,
-  "lng": -122.6327314
+  "lng": -122.6327314,
+  "links": [
+   {
+    "url": "https://kjrinehart.com/2025/07/22/chicken-in-the-bowl-neon-sign/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomacounty.com/profiles/metro-hotel-cafe",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Hampton Inn Petaluma",

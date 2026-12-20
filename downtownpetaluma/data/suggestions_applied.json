@@ -1101,6 +1101,19 @@
      "https://www.sonomamag.com/15-favorite-lunch-spots-in-petaluma/"
     ]
    }
+  },
+  {
+   "target": "Metro Hotel",
+   "target_address": "508 Petaluma Blvd South",
+   "fields": {
+    "note": "The building was bought in 2000 and turned into the boutique Metro Hotel and Caf\u00e9, which is still open today. The property had been condemned in 1995.",
+    "start": 2000,
+    "approx": true,
+    "links": [
+     "https://kjrinehart.com/2025/07/22/chicken-in-the-bowl-neon-sign/",
+     "https://www.sonomacounty.com/profiles/metro-hotel-cafe"
+    ]
+   }
   }
  ]
 }
