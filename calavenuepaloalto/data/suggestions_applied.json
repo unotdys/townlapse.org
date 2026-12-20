@@ -669,6 +669,19 @@
     "https://www.equinox.com/clubs/northern-california/paloalto?cid=gmb",
     "https://www.paloaltoonline.com/wp-content/uploads/2008/03/2008_03_05.paw_.section1.pdf"
    ]
+  },
+  {
+   "name": "Shekoh Confections",
+   "address": "2305 El Camino Real",
+   "note": "Shekoh Confections was a chocolate shop that opened near California Avenue in early 2022, selling handmade chocolates, marshmallows and nougats. It closed its Palo Alto shop in January 2025 and moved to San Francisco.",
+   "start": 2022,
+   "end": 2025,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://www.paloaltoonline.com/newsletter/these-eateries-are-donating-to-l-a-s-wildfire-aid-initiatives/",
+    "https://www.paloaltoonline.com/palo-alto/2022/03/16/shekoh-confections/"
+   ]
   }
  ],
  "corrections": [

@@ -1211,6 +1211,28 @@
   "start_unknown": true
  },
  {
+  "name": "Shekoh Confections",
+  "address": "2305 El Camino Real",
+  "start": 2022,
+  "end": 2025,
+  "category": "food",
+  "approx": false,
+  "note": "Shekoh Confections was a chocolate shop that opened near California Avenue in early 2022, selling handmade chocolates, marshmallows and nougats. It closed its Palo Alto shop in January 2025 and moved to San Francisco.",
+  "lat": 37.4257198,
+  "lng": -122.1464687,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/newsletter/these-eateries-are-donating-to-l-a-s-wildfire-aid-initiatives/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/palo-alto/2022/03/16/shekoh-confections/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Rara",
   "address": "201 South California Ave",
   "start": 2023,
