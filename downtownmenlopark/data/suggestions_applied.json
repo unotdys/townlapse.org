@@ -2828,6 +2828,20 @@
      "https://www.mphistory.org/exhibits/historic-menlo-park-businesses/"
     ]
    }
+  },
+  {
+   "target": "Tea Caddy Antiques",
+   "target_address": "1060 Evelyn St",
+   "fields": {
+    "note": "Antique shop that moved to Menlo Park after 22 years in Burlingame and opened at 1060 Evelyn St on July 1, 1996, in the former Book Rack space. It was still listed at this address around 2004.",
+    "start": 1996,
+    "end": 2004,
+    "approx": true,
+    "links": [
+     "https://www.genealogybuff.com/ca/sanmateo/webbbs_config.pl/noframes/read/95",
+     "https://www.paloaltoonline.com/morgue/news/1996_Aug_21.SHOP21.html"
+    ]
+   }
   }
  ]
 }
