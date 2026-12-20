@@ -1806,6 +1806,36 @@
   ]
  },
  {
+  "name": "Menlo Park Funeral Home",
+  "address": "841 Menlo Ave",
+  "start": 1975,
+  "end": null,
+  "category": "services",
+  "approx": true,
+  "note": "Funeral home on Menlo Avenue, now also called Menlo Park Funeral and Cremation Services. It says it has served Menlo Park since 1975 and is still open, but its start at this exact address is not confirmed.",
+  "lat": 37.449335,
+  "lng": -122.184516,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://www.menloparkfunerals.com/about-us/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://find.partingstone.com/partner/menlo-park-funeral-and-cremation-services-CA-94025",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.funeralus.com/directory/funeral-home/menlo-park-funeral-home-menlo-park-ca-7065",
+    "kind": "Article"
+   },
+   {
+    "url": "https://startpage.mapquest.com/us/california/menlo-park-funeral-home-and-cremation-services-635053852",
+    "kind": "Listing"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
