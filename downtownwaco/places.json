@@ -2163,6 +2163,24 @@
   ]
  },
  {
+  "name": "Standard Hat Works",
+  "address": "422 West Waco Drive",
+  "start": 1988,
+  "end": 1997,
+  "category": "retail",
+  "approx": false,
+  "note": "Waco's long-running custom cowboy hat maker, founded in 1909, moved here in 1988. A 1993 fire destroyed most of its machinery, and after a sale in 1997 the business was largely dormant until 2006.",
+  "lat": 31.5620049,
+  "lng": -97.1367668,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://wacohistory.org/items/show/181",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
