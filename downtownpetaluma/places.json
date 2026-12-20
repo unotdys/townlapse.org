@@ -1347,6 +1347,28 @@
   ]
  },
  {
+  "name": "The Shuckery",
+  "address": "100 Washington Street",
+  "start": 2016,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Oyster bar and seafood restaurant that opened in July 2016 in Hotel Petaluma. It plans to leave the hotel at the end of 2026 and reopen on the riverfront at 50 E. Washington Street.",
+  "lat": 38.235477,
+  "lng": -122.642231,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://www.theshuckeryca.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/2016s-biggest-restaurant-openings-and-closings-in-sonoma-county/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
