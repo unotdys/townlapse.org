@@ -808,6 +808,20 @@
     "https://www.quiltedangel.com/",
     "https://www.sonomacounty.com/profiles/quilted-angel/"
    ]
+  },
+  {
+   "name": "Adobe Animal Hospital",
+   "address": "408 Madison Street",
+   "note": "Veterinary hospital that moved into a new purpose-built 4,200 sq ft building here in July 2016. It is still open today.",
+   "start": 2016,
+   "end": null,
+   "category": "services",
+   "approx": false,
+   "links": [
+    "https://aahpetaluma.com/about-us/",
+    "https://petaluma.granicus.com/MetaViewer.php?view_id=5&clip_id=1906&meta_id=321242",
+    "https://www.aaha.org/publications/newstat/articles/2018-10/a-practical-guide-to-veterinary-hospital-design/"
+   ]
   }
  ],
  "corrections": [
