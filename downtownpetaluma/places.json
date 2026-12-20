@@ -2597,15 +2597,32 @@
  {
   "name": "Hermann Sons Hall",
   "address": "860 Western Ave",
-  "start": 2026,
+  "start": 1931,
   "end": null,
   "category": "community",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (community centre). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Lodge hall of the Hermann Sons, a German mutual aid society, built on Western Avenue around 1931 and still used as a community hall. A Hermann Sons museum opened inside in 1979.",
   "lat": 38.2304231,
-  "lng": -122.6525458
+  "lng": -122.6525458,
+  "links": [
+   {
+    "url": "https://calisphere.org/item/63fdc82f61cdee777b32abc382048edf",
+    "kind": "Photo"
+   },
+   {
+    "url": "https://digital.sonomalibrary.org/documents/detail/72516",
+    "kind": "History"
+   },
+   {
+    "url": "https://petalumahistorian.com/petalumas-fascist-past/",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.petalumamuseum.com/?p=5876",
+    "kind": "History"
+   }
+  ]
  },
  {
   "name": "Ray's Delicatessen & Tavern",

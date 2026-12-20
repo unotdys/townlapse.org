@@ -1058,6 +1058,21 @@
      "https://locations.traderjoes.com/ca/petaluma/107/"
     ]
    }
+  },
+  {
+   "target": "Hermann Sons Hall",
+   "target_address": "860 Western Ave",
+   "fields": {
+    "note": "Lodge hall of the Hermann Sons, a German mutual aid society, built on Western Avenue around 1931 and still used as a community hall. A Hermann Sons museum opened inside in 1979.",
+    "start": 1931,
+    "approx": true,
+    "links": [
+     "https://calisphere.org/item/63fdc82f61cdee777b32abc382048edf",
+     "https://digital.sonomalibrary.org/documents/detail/72516",
+     "https://petalumahistorian.com/petalumas-fascist-past/",
+     "https://www.petalumamuseum.com/?p=5876"
+    ]
+   }
   }
  ]
 }
