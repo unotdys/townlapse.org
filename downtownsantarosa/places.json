@@ -150,6 +150,24 @@
   ]
  },
  {
+  "name": "The Hole Thing",
+  "address": "324 Santa Rosa Ave",
+  "start": 1997,
+  "end": null,
+  "category": "services",
+  "approx": true,
+  "note": "Lists The Hole Thing 324 Santa Rosa Avenue, since 1997.",
+  "lat": 38.434711,
+  "lng": -122.7117481,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://threebestrated.com/tattoo-shops-in-santa-rosa-ca",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
@@ -4201,19 +4219,6 @@
   "note": "Open today (tattoo). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4348683,
   "lng": -122.7117267
- },
- {
-  "name": "The Hole Thing",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (tattoo). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4347527,
-  "lng": -122.711738
  },
  {
   "name": "The Astro",

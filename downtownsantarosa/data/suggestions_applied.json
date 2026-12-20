@@ -89,6 +89,18 @@
    "links": [
     "https://westernfarmcenter.com/about/"
    ]
+  },
+  {
+   "name": "The Hole Thing",
+   "address": "324 Santa Rosa Ave",
+   "note": "Lists The Hole Thing 324 Santa Rosa Avenue, since 1997.",
+   "start": 1997,
+   "end": null,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://threebestrated.com/tattoo-shops-in-santa-rosa-ca"
+   ]
   }
  ],
  "corrections": [
