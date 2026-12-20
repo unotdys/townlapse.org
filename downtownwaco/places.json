@@ -1445,6 +1445,28 @@
   ]
  },
  {
+  "name": "Watershed Car Wash",
+  "address": "708 North 9th Street",
+  "start": 2021,
+  "end": null,
+  "category": "services",
+  "approx": false,
+  "note": "Express drive-through car wash with customer vacuum stations, built in 2021 with construction completed that October. It is still operating.",
+  "lat": 31.5577684,
+  "lng": -97.1404487,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.tdlr.texas.gov/TABS/Search/Print/TABS2021014942",
+    "kind": "History"
+   },
+   {
+    "url": "https://watershedcarwash.com/locations/texas/waco/n-9th-street/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
