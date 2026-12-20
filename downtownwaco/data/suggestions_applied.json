@@ -1357,6 +1357,19 @@
     "https://www.tdlr.texas.gov/TABS/Projects/EABPRJB2813956",
     "https://www.wacohistory.org/items/show/84"
    ]
+  },
+  {
+   "name": "Jesse's Tortilla Factory",
+   "address": "1226 Webster Avenue",
+   "note": "A family-run tortilla factory and store that opened here in 1958, when Jesse and Esther Contreras moved from the earlier Ni\u00f1o's Tortilla Factory on South Fifth Street. It began as a corner store in half of a duplex and is still in business.",
+   "start": 1958,
+   "end": null,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://jessestortillafactorytx.com/",
+    "https://wacohistory.org/items/show/259"
+   ]
   }
  ],
  "corrections": [
