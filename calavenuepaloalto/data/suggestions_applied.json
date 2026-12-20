@@ -736,6 +736,19 @@
     "https://www.paloaltoonline.com/palo-alto/2024/09/17/palo-alto-residents-open-california-cafe-at-former-site-of-printers-cafe/",
     "https://www.paloaltoonline.com/palo-alto/2025/06/24/the-farm-brings-organic-coffee-and-healthy-all-day-food-options-near-palo-altos-california-avenue/"
    ]
+  },
+  {
+   "name": "Talo Yoga",
+   "address": "437 Cambridge Avenue",
+   "note": "Boutique yoga studio that opened in late 2024 and teaches small hatha and vinyasa classes.",
+   "start": 2024,
+   "end": null,
+   "category": "fitness",
+   "approx": false,
+   "links": [
+    "https://www.paloaltoonline.com/business/2025/02/06/talo-yoga-woos-locals-with-boutique-vibe/",
+    "https://www.taloyoga.com/"
+   ]
   }
  ],
  "corrections": [

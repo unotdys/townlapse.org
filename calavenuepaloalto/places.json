@@ -1329,6 +1329,28 @@
   ]
  },
  {
+  "name": "Talo Yoga",
+  "address": "437 Cambridge Avenue",
+  "start": 2024,
+  "end": null,
+  "category": "fitness",
+  "approx": false,
+  "note": "Boutique yoga studio that opened in late 2024 and teaches small hatha and vinyasa classes.",
+  "lat": 37.4265557,
+  "lng": -122.1457611,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/business/2025/02/06/talo-yoga-woos-locals-with-boutique-vibe/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.taloyoga.com/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Rara",
   "address": "201 South California Ave",
   "start": 2023,
