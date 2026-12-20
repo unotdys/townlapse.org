@@ -77,6 +77,18 @@
     "https://bohemian.com/what-would-jesus-do-1/",
     "https://stores.claires.com/us/ca/santarosa/6132.html"
    ]
+  },
+  {
+   "name": "Western Farm Center",
+   "address": "21 West 7th Street",
+   "note": "Official history: family run store since 1967, 21 West 7th Street.",
+   "start": 1967,
+   "end": null,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://westernfarmcenter.com/about/"
+   ]
   }
  ],
  "corrections": [

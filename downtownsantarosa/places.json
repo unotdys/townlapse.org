@@ -132,6 +132,24 @@
   ]
  },
  {
+  "name": "Western Farm Center",
+  "address": "21 West 7th Street",
+  "start": 1967,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "Official history: family run store since 1967, 21 West 7th Street.",
+  "lat": 38.4392106,
+  "lng": -122.7233793,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://westernfarmcenter.com/about/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
@@ -4235,19 +4253,6 @@
   "note": "Open today (place of worship). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4489257,
   "lng": -122.7180459
- },
- {
-  "name": "Western Farm Center",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (agrarian). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4394117,
-  "lng": -122.7233563
  },
  {
   "name": "Santa Rosa City Hall",
