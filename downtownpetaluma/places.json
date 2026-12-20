@@ -1768,16 +1768,29 @@
  },
  {
   "name": "Pho Sonoma",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "140 2nd St",
+  "start": 2018,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.2332814,
-  "lng": -122.6376917
+  "note": "Vietnamese restaurant serving pho in the Theatre Square area of downtown Petaluma, open since about 2018 and still operating.",
+  "lat": 38.233272,
+  "lng": -122.637436,
+  "links": [
+   {
+    "url": "https://www.petaluma360.com/article/news/pho-sonoma-spices-up-petalumas-theatre-square/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/best-vegan-vegetarian-restaurants-in-sonoma-county/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.tripadvisor.ca/Restaurant_Review-g32874-d15661143-Reviews-Pho_Sonoma_Vietnamese_Cuisine-Petaluma_Sonoma_County_California.html",
+    "kind": "Listing"
+   }
+  ]
  },
  {
   "name": "Crooked Goat Brewing",

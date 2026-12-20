@@ -772,6 +772,21 @@
      "https://www.pressdemocrat.com/north-bay-business-journal/article/industry-news/top-real-estate-projects-2013-east-washington-place-fills-retail-gap/"
     ]
    }
+  },
+  {
+   "target": "Pho Sonoma",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "140 2nd St",
+    "note": "Vietnamese restaurant serving pho in the Theatre Square area of downtown Petaluma, open since about 2018 and still operating.",
+    "start": 2018,
+    "approx": true,
+    "links": [
+     "https://www.petaluma360.com/article/news/pho-sonoma-spices-up-petalumas-theatre-square/",
+     "https://www.sonomamag.com/best-vegan-vegetarian-restaurants-in-sonoma-county/",
+     "https://www.tripadvisor.ca/Restaurant_Review-g32874-d15661143-Reviews-Pho_Sonoma_Vietnamese_Cuisine-Petaluma_Sonoma_County_California.html"
+    ]
+   }
   }
  ]
 }
