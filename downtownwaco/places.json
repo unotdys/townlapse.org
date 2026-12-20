@@ -2528,6 +2528,24 @@
   ]
  },
  {
+  "name": "Rodeway Inn",
+  "address": "411 Austin Avenue",
+  "start": 1983,
+  "end": 1984,
+  "category": "hotel",
+  "approx": false,
+  "note": "The inn and convention center in the 1966 ALICO Center addition was a Rodeway Inn in 1983-1984 and became the Brazos Inn again in 1985. The building was demolished in the late 1990s, and the site is now a parking lot.",
+  "lat": 31.557476,
+  "lng": -97.1311667,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://blogs.baylor.edu/texascollection/category/urban-renewal/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,

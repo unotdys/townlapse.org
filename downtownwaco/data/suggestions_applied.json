@@ -1370,6 +1370,18 @@
     "https://jessestortillafactorytx.com/",
     "https://wacohistory.org/items/show/259"
    ]
+  },
+  {
+   "name": "Rodeway Inn",
+   "address": "411 Austin Avenue",
+   "note": "The inn and convention center in the 1966 ALICO Center addition was a Rodeway Inn in 1983-1984 and became the Brazos Inn again in 1985. The building was demolished in the late 1990s, and the site is now a parking lot.",
+   "start": 1983,
+   "end": 1984,
+   "category": "hotel",
+   "approx": false,
+   "links": [
+    "https://blogs.baylor.edu/texascollection/category/urban-renewal/"
+   ]
   }
  ],
  "corrections": [
