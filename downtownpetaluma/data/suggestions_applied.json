@@ -199,6 +199,20 @@
     "https://jenbirmingham.com/blog/where-to-get-breakfast-in-petaluma-this-thanksgiving-weekend",
     "https://www.visitpetaluma.com/wp-content/uploads/Monday-restaurants.pdf"
    ]
+  },
+  {
+   "name": "Kapu",
+   "address": "132 Keller Street",
+   "note": "Tiki-themed bar and restaurant that opened in early 2023 and closed in late April 2025.",
+   "start": 2023,
+   "end": 2025,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://abc7news.com/videoClip/14753012/",
+    "https://mytiki.life/collectors/dj-dangerpdx/journal/kapu-bar",
+    "https://www.sonomamag.com/sonoma-county-restaurants-that-closed-in-2025/"
+   ]
   }
  ],
  "corrections": [

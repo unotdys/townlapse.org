@@ -382,6 +382,32 @@
   ]
  },
  {
+  "name": "Kapu",
+  "address": "132 Keller Street",
+  "start": 2023,
+  "end": 2025,
+  "category": "food",
+  "approx": false,
+  "note": "Tiki-themed bar and restaurant that opened in early 2023 and closed in late April 2025.",
+  "lat": 38.234626,
+  "lng": -122.6424031,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://abc7news.com/videoClip/14753012/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://mytiki.life/collectors/dj-dangerpdx/journal/kapu-bar",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/sonoma-county-restaurants-that-closed-in-2025/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
