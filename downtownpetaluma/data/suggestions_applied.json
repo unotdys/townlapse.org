@@ -401,6 +401,19 @@
     "https://sonomacounty.gov/petaluma-county-of-sonoma-cots-announce-completion-of-phase-one-of-peoples-village-project",
     "https://www.northbaybiz.com/2022/02/18/city-of-petaluma-county-of-sonoma-and-cots-announce-the-completion-of-phase-one-of-peoples-village-project/amp/"
    ]
+  },
+  {
+   "name": "Cafe Zazzle",
+   "address": "121 Kentucky Street",
+   "note": "Kentucky Street restaurant known for fish tacos, noodle bowls and salads. It closed in December 2022 after about 17 years.",
+   "start": 2005,
+   "end": 2022,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.sonomamag.com/cafe-zazzle-joins-list-of-closed-sonoma-county-restaurants/",
+    "https://www.sonomamag.com/fish-taco-quest/"
+   ]
   }
  ],
  "corrections": [

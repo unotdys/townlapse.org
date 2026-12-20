@@ -770,6 +770,28 @@
   ]
  },
  {
+  "name": "Cafe Zazzle",
+  "address": "121 Kentucky Street",
+  "start": 2005,
+  "end": 2022,
+  "category": "food",
+  "approx": true,
+  "note": "Kentucky Street restaurant known for fish tacos, noodle bowls and salads. It closed in December 2022 after about 17 years.",
+  "lat": 38.2341321,
+  "lng": -122.6414775,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.sonomamag.com/cafe-zazzle-joins-list-of-closed-sonoma-county-restaurants/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/fish-taco-quest/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
