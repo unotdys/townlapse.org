@@ -1747,16 +1747,29 @@
  },
  {
   "name": "Crooked Goat Brewing",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "110 Howard Street",
+  "start": 2022,
   "end": null,
   "category": "food",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (pub). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.2332985,
-  "lng": -122.6442955
+  "note": "Taproom of the Sebastopol-based Crooked Goat Brewing, which opened in May 2022 in a restored 1880s carriage house at Howard Street and Western Avenue. It is still open.",
+  "lat": 38.2337048,
+  "lng": -122.6450117,
+  "links": [
+   {
+    "url": "https://www.crookedgoatbrewing.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.pressdemocrat.com/article/business/crooked-goat-brewing-expands-into-petaluma-with-the-popularity-of-its-varie/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/crooked-goat-brewing-comes-home-to-petaluma/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Charley's Wine Country Deli",

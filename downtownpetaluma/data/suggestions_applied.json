@@ -700,6 +700,21 @@
      "https://www.visitpetaluma.com/blog/best-pizza-parlors/"
     ]
    }
+  },
+  {
+   "target": "Crooked Goat Brewing",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "110 Howard Street",
+    "note": "Taproom of the Sebastopol-based Crooked Goat Brewing, which opened in May 2022 in a restored 1880s carriage house at Howard Street and Western Avenue. It is still open.",
+    "start": 2022,
+    "approx": false,
+    "links": [
+     "https://www.crookedgoatbrewing.com/",
+     "https://www.pressdemocrat.com/article/business/crooked-goat-brewing-expands-into-petaluma-with-the-popularity-of-its-varie/",
+     "https://www.sonomamag.com/crooked-goat-brewing-comes-home-to-petaluma/"
+    ]
+   }
   }
  ]
 }
