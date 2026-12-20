@@ -2472,6 +2472,20 @@
      "https://www.sonomamag.com/where-to-find-the-best-breakfast-burritos-in-sonoma-county/"
     ]
    }
+  },
+  {
+   "target": "Saint Johns Episcopal Church",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "40 5th Street",
+    "note": "Episcopal church at Fifth and C streets designed by Ernest A. Coxhead and dedicated on April 5, 1891, for a parish founded in Petaluma in the 1850s. The building is largely intact and still holds services.",
+    "start": 1891,
+    "approx": false,
+    "links": [
+     "https://digital.sonomalibrary.org/documents/detail/86440",
+     "https://www.saintjohnsepiscopalpetaluma.org/history"
+    ]
+   }
   }
  ]
 }

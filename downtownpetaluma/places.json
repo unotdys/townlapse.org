@@ -2324,16 +2324,25 @@
  },
  {
   "name": "Saint Johns Episcopal Church",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "40 5th Street",
+  "start": 1891,
   "end": null,
   "category": "worship",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (place of worship). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.2312642,
-  "lng": -122.639369
+  "note": "Episcopal church at Fifth and C streets designed by Ernest A. Coxhead and dedicated on April 5, 1891, for a parish founded in Petaluma in the 1850s. The building is largely intact and still holds services.",
+  "lat": 38.2315892,
+  "lng": -122.6398591,
+  "links": [
+   {
+    "url": "https://digital.sonomalibrary.org/documents/detail/86440",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.saintjohnsepiscopalpetaluma.org/history",
+    "kind": "History"
+   }
+  ]
  },
  {
   "name": "Congregational B'nai Israel",
