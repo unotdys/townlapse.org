@@ -2854,15 +2854,20 @@
  {
   "name": "Sarmentine Bakery",
   "address": "840 Petaluma Blvd North",
-  "start": 2026,
+  "start": 2024,
   "end": null,
   "category": "food",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (bakery). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "French bakery from Santa Rosa that opened its Petaluma shop in summer 2024. Still open today.",
   "lat": 38.2443825,
-  "lng": -122.644214
+  "lng": -122.644214,
+  "links": [
+   {
+    "url": "https://www.sonomamag.com/popular-santa-rosa-bakery-brings-its-french-treats-to-petaluma/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "ABC Thrift Clothing",

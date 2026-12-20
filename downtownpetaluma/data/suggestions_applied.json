@@ -1258,6 +1258,18 @@
      "https://www.sonomamag.com/wishbone-restaurant-returns-to-petaluma/"
     ]
    }
+  },
+  {
+   "target": "Sarmentine Bakery",
+   "target_address": "840 Petaluma Blvd North",
+   "fields": {
+    "note": "French bakery from Santa Rosa that opened its Petaluma shop in summer 2024. Still open today.",
+    "start": 2024,
+    "approx": false,
+    "links": [
+     "https://www.sonomamag.com/popular-santa-rosa-bakery-brings-its-french-treats-to-petaluma/"
+    ]
+   }
   }
  ]
 }
