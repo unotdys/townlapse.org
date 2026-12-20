@@ -357,6 +357,20 @@
     "https://www.sonomamag.com/mothers-day-brunches-in-sonoma-county-2026/",
     "https://www.sonomamag.com/stellina-alimentari-petaluma-sandwich/"
    ]
+  },
+  {
+   "name": "Petaluma Cheese Shop",
+   "address": "112 Washington St",
+   "note": "European-style cheese market with tastings and a retail counter, opened in late 2023 in Barber Cellars' downtown wine tasting room. In 2026 the owners merged it into their Taste Petaluma collective at 120 Washington St, which opened that July.",
+   "start": 2023,
+   "end": 2026,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://bohemian.com/wine-tasting-room-becomes-cheese-shop/",
+    "https://www.sonomamag.com/how-to-spend-a-perfect-day-in-petaluma-around-the-holidays/",
+    "https://www.sonomamag.com/taste-petaluma-is-a-new-hub-for-local-wine-food-and-drinks/"
+   ]
   }
  ],
  "corrections": [

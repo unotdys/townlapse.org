@@ -684,6 +684,32 @@
   ]
  },
  {
+  "name": "Petaluma Cheese Shop",
+  "address": "112 Washington St",
+  "start": 2023,
+  "end": 2026,
+  "category": "retail",
+  "approx": true,
+  "note": "European-style cheese market with tastings and a retail counter, opened in late 2023 in Barber Cellars' downtown wine tasting room. In 2026 the owners merged it into their Taste Petaluma collective at 120 Washington St, which opened that July.",
+  "lat": 38.2354397,
+  "lng": -122.6423523,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://bohemian.com/wine-tasting-room-becomes-cheese-shop/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/how-to-spend-a-perfect-day-in-petaluma-around-the-holidays/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/taste-petaluma-is-a-new-hub-for-local-wine-food-and-drinks/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
