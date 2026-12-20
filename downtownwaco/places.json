@@ -2229,6 +2229,28 @@
   ]
  },
  {
+  "name": "IHOP",
+  "address": "1000 South 4th Street",
+  "start": 1974,
+  "end": 2019,
+  "category": "food",
+  "approx": false,
+  "note": "International House of Pancakes restaurant at South 4th Street and I-35, on the edge of the Baylor campus, opened in 1974. It closed at the end of January 2019 when its lease was ending and business had been slow.",
+  "lat": 31.55043,
+  "lng": -97.122259,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://baylorlariat.com/2019/01/27/ihop-near-baylor-closes-thursday/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.carbon-izer.com/aerostar/waco/ivysquare.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
