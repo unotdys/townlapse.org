@@ -802,6 +802,20 @@
    "links": [
     "https://www.paloaltoonline.com/blogs/2014/07/17/cal-ave-shakeup-tandoori-oven-shutters-pizza-studio-moves-in/"
    ]
+  },
+  {
+   "name": "The Edge",
+   "address": "260 California Avenue",
+   "note": "Nightclub and alternative-rock venue that replaced the Keystone Palo Alto, run by owner Jacek Rosicki from 1989. It closed for a makeover in spring 2000 and reopened as the Icon.",
+   "start": 1989,
+   "end": 2000,
+   "category": "entertainment",
+   "approx": false,
+   "links": [
+    "https://metrosiliconvalley.com/papers/metro/02.08.01/icon-0106.html",
+    "https://www.cityofpaloalto.org/files/assets/public/v/1/agendas-minutes-reports/agendas-minutes/architectural-review-board/archive-table-layout-2011-and-newer/2012/260-california-avenue-with-all-the-attachments.pdf",
+    "https://www.metrosiliconvalley.com/papers/metro/04.27.00/edge-0017.html"
+   ]
   }
  ],
  "corrections": [
