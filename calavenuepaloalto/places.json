@@ -1377,6 +1377,32 @@
   ]
  },
  {
+  "name": "California Avenue Area Parking Garage",
+  "address": "350 Sherman Ave",
+  "start": 2020,
+  "end": null,
+  "category": "civic",
+  "approx": false,
+  "note": "City-built public parking garage for the California Avenue business district, built on a former surface parking lot. It opened to the public on Dec. 8, 2020, across the street from the new Public Safety Building.",
+  "lat": 37.426547,
+  "lng": -122.1436136,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.paloalto.gov/Departments/Public-Works/Engineering-Services/Engineering-Projects/Cal-Ave-Garage",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.paloalto.gov/Departments/Public-Works/Engineering-Services/Engineering-Projects/Public-Safety-Building-Project",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/news/2020/10/21/with-new-parking-garage-palo-alto-looks-to-drive-workers-out-of-residential-neighborhoods",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Rara",
   "address": "201 South California Ave",
   "start": 2023,

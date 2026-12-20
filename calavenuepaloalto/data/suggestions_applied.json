@@ -763,6 +763,20 @@
     "https://www.paloaltoonline.com/peninsula-foodist/2022/10/14/palo-altos-pastis-a-french-bistro-shutters-on-california-avenue/",
     "https://www.paloaltoonline.com/uncategorized/2012/04/20/practically-parisian/"
    ]
+  },
+  {
+   "name": "California Avenue Area Parking Garage",
+   "address": "350 Sherman Ave",
+   "note": "City-built public parking garage for the California Avenue business district, built on a former surface parking lot. It opened to the public on Dec. 8, 2020, across the street from the new Public Safety Building.",
+   "start": 2020,
+   "end": null,
+   "category": "civic",
+   "approx": false,
+   "links": [
+    "https://www.paloalto.gov/Departments/Public-Works/Engineering-Services/Engineering-Projects/Cal-Ave-Garage",
+    "https://www.paloalto.gov/Departments/Public-Works/Engineering-Services/Engineering-Projects/Public-Safety-Building-Project",
+    "https://www.paloaltoonline.com/news/2020/10/21/with-new-parking-garage-palo-alto-looks-to-drive-workers-out-of-residential-neighborhoods"
+   ]
   }
  ],
  "corrections": [
