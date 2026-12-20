@@ -1634,6 +1634,36 @@
   ]
  },
  {
+  "name": "Brewsters Beer Garden",
+  "address": "229 Water Street North",
+  "start": 2016,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Open-air restaurant and beer garden serving barbecue and local craft beer, with fire pits and live music. It opened on the riverfront in November 2016.",
+  "lat": 38.2365638,
+  "lng": -122.641344,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://brewstersbeergarden.com/the-team",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.einpresswire.com/article-print/356446267/brewsters-beer-garden-opens-in-downtown-petaluma-celebrates-north-bay-roots",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomacounty.com/food-drink/restaurants/brewsters-beer-garden/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/best-sonoma-beer-venues-take-dad-fathers-day/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

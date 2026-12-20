@@ -849,6 +849,21 @@
     "https://www.petalumawildlifemuseum.org/visit-us.html",
     "https://www.phstrojantribune.com/trojan-tribune-home/feature/pwm-30th-anniversary"
    ]
+  },
+  {
+   "name": "Brewsters Beer Garden",
+   "address": "229 Water Street North",
+   "note": "Open-air restaurant and beer garden serving barbecue and local craft beer, with fire pits and live music. It opened on the riverfront in November 2016.",
+   "start": 2016,
+   "end": null,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://brewstersbeergarden.com/the-team",
+    "https://www.einpresswire.com/article-print/356446267/brewsters-beer-garden-opens-in-downtown-petaluma-celebrates-north-bay-roots",
+    "https://www.sonomacounty.com/food-drink/restaurants/brewsters-beer-garden/",
+    "https://www.sonomamag.com/best-sonoma-beer-venues-take-dad-fathers-day/"
+   ]
   }
  ],
  "corrections": [
