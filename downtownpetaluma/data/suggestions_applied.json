@@ -468,6 +468,19 @@
      "https://speedwaymedia.com/2015/06/24/fedex-racing-express-facts-sonoma-raceway-2/"
     ]
    }
+  },
+  {
+   "target": "Baskin-Robbins",
+   "target_address": "60 East Washington St",
+   "fields": {
+    "note": "Ice cream shop, listed at 60 E Washington St in the December 2003 Petaluma Post and still open today. It may have opened earlier; 2003 is the earliest record found.",
+    "start": 2003,
+    "approx": true,
+    "links": [
+     "https://doczz.net/doc/4555271/dec-2003---petaluma-post",
+     "https://locations.baskinrobbins.com/ca/petaluma/60-e-washington-st-361042-br"
+    ]
+   }
   }
  ]
 }

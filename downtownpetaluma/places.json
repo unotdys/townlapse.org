@@ -1238,15 +1238,24 @@
  {
   "name": "Baskin-Robbins",
   "address": "60 East Washington St",
-  "start": 2026,
+  "start": 2003,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (ice cream). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Ice cream shop, listed at 60 E Washington St in the December 2003 Petaluma Post and still open today. It may have opened earlier; 2003 is the earliest record found.",
   "lat": 38.2358184,
-  "lng": -122.6385209
+  "lng": -122.6385209,
+  "links": [
+   {
+    "url": "https://doczz.net/doc/4555271/dec-2003---petaluma-post",
+    "kind": "Article"
+   },
+   {
+    "url": "https://locations.baskinrobbins.com/ca/petaluma/60-e-washington-st-361042-br",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "O'Reilly Auto Parts",
