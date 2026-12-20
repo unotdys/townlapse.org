@@ -481,6 +481,22 @@
      "https://locations.baskinrobbins.com/ca/petaluma/60-e-washington-st-361042-br"
     ]
    }
+  },
+  {
+   "target": "Ulta Beauty",
+   "target_address": "401 Kenilworth Dr",
+   "fields": {
+    "note": "Cosmetics and beauty store in the East Washington Place shopping center, which leased 10,000 square feet in 2012. It likely opened around 2013, when the center opened, and is still open.",
+    "start": 2013,
+    "approx": true,
+    "links": [
+     "https://en.yelp.be/biz/ulta-beauty-petaluma",
+     "https://rebusinessonline.com/east-washington-place-secures-new-tenants/",
+     "https://stores.charlottetilbury.com/us/ca/petaluma/401-kenilworth-dr-ste-520-petaluma-ca-94952",
+     "https://www.pressdemocrat.com/north-bay-business-journal/article/industry-news/top-real-estate-projects-2013-east-washington-place-fills-retail-gap/",
+     "https://www.ulta.com/stores/petaluma-ca-606"
+    ]
+   }
   }
  ]
 }

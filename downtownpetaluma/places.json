@@ -1286,15 +1286,36 @@
  {
   "name": "Ulta Beauty",
   "address": "401 Kenilworth Dr",
-  "start": 2026,
+  "start": 2013,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (cosmetics). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Cosmetics and beauty store in the East Washington Place shopping center, which leased 10,000 square feet in 2012. It likely opened around 2013, when the center opened, and is still open.",
   "lat": 38.2447015,
-  "lng": -122.6259691
+  "lng": -122.6259691,
+  "links": [
+   {
+    "url": "https://rebusinessonline.com/east-washington-place-secures-new-tenants/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://stores.charlottetilbury.com/us/ca/petaluma/401-kenilworth-dr-ste-520-petaluma-ca-94952",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.pressdemocrat.com/north-bay-business-journal/article/industry-news/top-real-estate-projects-2013-east-washington-place-fills-retail-gap/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.ulta.com/stores/petaluma-ca-606",
+    "kind": "Article"
+   },
+   {
+    "url": "https://en.yelp.be/biz/ulta-beauty-petaluma",
+    "kind": "Listing"
+   }
+  ]
  },
  {
   "name": "Chipotle",
