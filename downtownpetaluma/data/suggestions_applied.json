@@ -1626,6 +1626,18 @@
    "links": [
     "https://archive.org/stream/729268825/729268825_djvu.txt"
    ]
+  },
+  {
+   "name": "Oak Hill Hatchery",
+   "address": "335 Howard Street",
+   "note": "Poultry hatchery opened in 1909 by brothers Joel and Juno Doss behind Joel's home, using a 50,000-egg Jamesway incubator. It ran until 1950 under several owners, and after later expansions its address became 330 Pleasant Street.",
+   "start": 1909,
+   "end": 1950,
+   "category": "retail",
+   "approx": false,
+   "links": [
+    "https://www.petalumamuseum.com/wp-content/uploads/2021/06/Spring-Summer-2021-Newsletter-for-the-web.pdf"
+   ]
   }
  ],
  "corrections": [
