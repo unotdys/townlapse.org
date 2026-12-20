@@ -1242,6 +1242,22 @@
      "https://www.sonomamag.com/things-to-do-in-petaluma-ca/"
     ]
    }
+  },
+  {
+   "target": "Wishbone",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "841 Petaluma Blvd North",
+    "note": "Restaurant that opened in fall 2013 in the former Three Cooks Cafe space. After a brief change of owners in 2021, it reopened there that September.",
+    "start": 2013,
+    "approx": false,
+    "links": [
+     "https://www.sonomamag.com/dining/",
+     "https://www.sonomamag.com/petalumas-wishbone-is-not-closing-but-it-is-for-sale/",
+     "https://www.sonomamag.com/three-cooks-to-become-wishbone",
+     "https://www.sonomamag.com/wishbone-restaurant-returns-to-petaluma/"
+    ]
+   }
   }
  ]
 }

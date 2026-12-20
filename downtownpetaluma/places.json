@@ -2823,16 +2823,33 @@
  },
  {
   "name": "Wishbone",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "841 Petaluma Blvd North",
+  "start": 2013,
   "end": null,
   "category": "food",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.2445889,
-  "lng": -122.6449657
+  "note": "Restaurant that opened in fall 2013 in the former Three Cooks Cafe space. After a brief change of owners in 2021, it reopened there that September.",
+  "lat": 38.2447134,
+  "lng": -122.6452054,
+  "links": [
+   {
+    "url": "https://www.sonomamag.com/dining/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/petalumas-wishbone-is-not-closing-but-it-is-for-sale/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/three-cooks-to-become-wishbone",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/wishbone-restaurant-returns-to-petaluma/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Sarmentine Bakery",
