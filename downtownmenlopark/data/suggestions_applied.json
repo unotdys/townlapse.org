@@ -2896,6 +2896,17 @@
      "https://www.paloaltoonline.com/morgue/news/1996_Aug_21.SHOP21.html"
     ]
    }
+  },
+  {
+   "target": "First Church of Christ, Scientist",
+   "target_address": "201 Ravenswood Ave",
+   "fields": {
+    "note": "Christian Science church that bought its Ravenswood Avenue site from Stanford Research Institute in March 1957 and held its first services there on Easter Sunday, April 1958. The present church building was finished in January 1966, and the church is still active at this address.",
+    "links": [
+     "https://www.csbayarea.com/Churches/christiansciencemenlopark/ChurchHistory.html",
+     "https://www.menlopark.gov/Public-notices/CEQA-notices/Notice-of-Availability-the-Draft-Environmental-Impact-Report-for-Parkline-Project"
+    ]
+   }
   }
  ]
 }
