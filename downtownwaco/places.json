@@ -2145,6 +2145,24 @@
   ]
  },
  {
+  "name": "Karem Shrine Temple",
+  "address": "701 Washington Avenue",
+  "start": 1928,
+  "end": 1995,
+  "category": "community",
+  "approx": false,
+  "note": "The Shriners' temple at Seventh and Washington was dedicated in November 1928, with ground-floor stores rented to local businesses. The Karem Shriners stayed until 1995, when McLennan County bought the building, which later became Hotel 1928.",
+  "lat": 31.5562807,
+  "lng": -97.1350853,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://wacohistory.org/items/show/230",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
