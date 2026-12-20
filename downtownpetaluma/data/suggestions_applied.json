@@ -1359,6 +1359,21 @@
     "https://www.northbaybiz.com/2018/09/05/the-old-silk-mill/",
     "https://www.visitpetaluma.com/blog/bringing-a-historic-maker-back-to-life/"
    ]
+  },
+  {
+   "name": "Farrell House Restaurant",
+   "address": "222 Weller Street",
+   "note": "Restaurant in the historic Burns-Farrell House, which was saved from demolition and moved from East Washington and Wilson streets to the Turning Basin around 1979. The restaurant later became the River House.",
+   "start": 1979,
+   "end": 1982,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://petalumadocs.cityofpetaluma.net/WebLink/DocView.aspx?id=17797&dbid=0&repo=Petaluma",
+    "https://petalumadocs.cityofpetaluma.net/WebLink/DocView.aspx?id=335445&dbid=0&repo=Petaluma",
+    "https://petalumahistorian.com/the-birth-of-petalumas-revival/",
+    "https://www.petaluma360.com/news/8789405-181/the-long-history-of-the"
+   ]
   }
  ],
  "corrections": [

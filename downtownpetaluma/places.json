@@ -2607,6 +2607,36 @@
   ]
  },
  {
+  "name": "Farrell House Restaurant",
+  "address": "222 Weller Street",
+  "start": 1979,
+  "end": 1982,
+  "category": "food",
+  "approx": true,
+  "note": "Restaurant in the historic Burns-Farrell House, which was saved from demolition and moved from East Washington and Wilson streets to the Turning Basin around 1979. The restaurant later became the River House.",
+  "lat": 38.2355211,
+  "lng": -122.636971,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://petalumahistorian.com/the-birth-of-petalumas-revival/",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.petaluma360.com/news/8789405-181/the-long-history-of-the",
+    "kind": "History"
+   },
+   {
+    "url": "https://petalumadocs.cityofpetaluma.net/WebLink/DocView.aspx?id=17797&dbid=0&repo=Petaluma",
+    "kind": "Article"
+   },
+   {
+    "url": "https://petalumadocs.cityofpetaluma.net/WebLink/DocView.aspx?id=335445&dbid=0&repo=Petaluma",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
