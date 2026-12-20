@@ -456,6 +456,36 @@
   ]
  },
  {
+  "name": "Hog Island Oyster Co. Petaluma Pick-Up Window",
+  "address": "419 1st St",
+  "start": 2024,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Hog Island Oyster Co. opened this pick-up window on First Street near the river in late summer 2024. Customers order oysters, shellfish, local fish and kitchen goods ahead and collect them here, and it is still open.",
+  "lat": 38.2328271,
+  "lng": -122.6327438,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://hogislandoysters.com/restaurants/petaluma-pick-up",
+    "kind": "Article"
+   },
+   {
+    "url": "https://peterschardt.com/restaurants/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/hog-island-oyster-company-opens-petaluma-pickup-window/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.southernsonomacountrylife.com/blogs/2024/08/big-news-for-hig-island-oysters-fans-the-b-street-petaluma-pick-up-window-is-launched-for-live-shell",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
