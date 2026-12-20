@@ -1498,15 +1498,24 @@
  {
   "name": "Grand Central",
   "address": "226 Weller St",
-  "start": 2026,
+  "start": 2021,
   "end": null,
   "category": "food",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (coffee). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Café serving coffee and empanadas, with waterside seating. It opened in April 2021 in the 1904 Petaluma and Santa Rosa Railway depot, which was moved to Weller Street in 1971.",
   "lat": 38.235328,
-  "lng": -122.6366229
+  "lng": -122.6366229,
+  "links": [
+   {
+    "url": "https://kjrinehart.com/2021/03/21/grand-central-cafe-occupies-former-petaluma-santa-rosa-railway-depot/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/the-best-outdoor-dining-patios-in-sonoma-county/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "El Roy's Express Mex",

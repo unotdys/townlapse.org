@@ -568,6 +568,19 @@
      "https://www.sugotrattoria.com/about"
     ]
    }
+  },
+  {
+   "target": "Grand Central",
+   "target_address": "226 Weller St",
+   "fields": {
+    "note": "Caf\u00e9 serving coffee and empanadas, with waterside seating. It opened in April 2021 in the 1904 Petaluma and Santa Rosa Railway depot, which was moved to Weller Street in 1971.",
+    "start": 2021,
+    "approx": false,
+    "links": [
+     "https://kjrinehart.com/2021/03/21/grand-central-cafe-occupies-former-petaluma-santa-rosa-railway-depot/",
+     "https://www.sonomamag.com/the-best-outdoor-dining-patios-in-sonoma-county/"
+    ]
+   }
   }
  ]
 }
