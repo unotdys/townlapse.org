@@ -1325,6 +1325,28 @@
   ]
  },
  {
+  "name": "Pearl",
+  "address": "500 1st Street",
+  "start": 2018,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Eastern Mediterranean daytime restaurant serving breakfast, brunch and lunch, run by its chef-owners. It opened around 2018 in the former Luma space and is still open.",
+  "lat": 38.232195,
+  "lng": -122.632118,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.pearlpetaluma.com/about.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/pearl-restaurant-brings-the-silk-road-to-petaluma/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

@@ -682,6 +682,19 @@
     "https://www.sonomamag.com/biggest-sonoma-county-restaurant-openings-and-closings-2018/",
     "https://www.visitpetaluma.com/blog/family-friendly-international-fare-at-stockhome/"
    ]
+  },
+  {
+   "name": "Pearl",
+   "address": "500 1st Street",
+   "note": "Eastern Mediterranean daytime restaurant serving breakfast, brunch and lunch, run by its chef-owners. It opened around 2018 in the former Luma space and is still open.",
+   "start": 2018,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.pearlpetaluma.com/about.html",
+    "https://www.sonomamag.com/pearl-restaurant-brings-the-silk-road-to-petaluma/"
+   ]
   }
  ],
  "corrections": [
