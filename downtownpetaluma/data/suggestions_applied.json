@@ -1176,6 +1176,22 @@
     "https://petalumadocs.cityofpetaluma.net/WebLink/DocView.aspx?id=7982&dbid=0&repo=Petaluma",
     "https://www.cots-homeless.org/cots_fact_sheet.htm"
    ]
+  },
+  {
+   "name": "Petaluma Historical Library & Museum",
+   "address": "20 4th Street",
+   "note": "Petaluma's Carnegie library opened in 1906 and served as the city library until 1976. It was then reopened as a research library and history museum, known for its stained-glass dome, and is still open.",
+   "start": 1978,
+   "end": null,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "https://diamondgroupestates.com/blog/petaluma-carnegie-library-museum-glass-dome/",
+    "https://en.wikipedia.org/wiki/Free_Public_Library_of_Petaluma",
+    "https://www.hmdb.org/m.asp?m=17580",
+    "https://www.sonomacounty.com/arts-culture/petaluma-historical-library-museum/",
+    "https://www.visitpetaluma.com/wp-content/uploads/2019/04/2019_Petaluma_Historical_Sites2pgs.pdf"
+   ]
   }
  ],
  "corrections": [
