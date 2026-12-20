@@ -938,6 +938,20 @@
     "https://www.paloaltoonline.com/morgue/community_pulse/1995_Apr_19.OBIT19.html",
     "https://www.paloaltoonline.com/morgue/community_pulse/1998_Jun_24.OBITS24.html"
    ]
+  },
+  {
+   "name": "Cook's Seafood",
+   "address": "751 El Camino Real",
+   "note": "Seafood market and restaurant known for its fish and chips, founded in 1928 by Bill Cook. For decades it was in an old farmhouse on the site, and it was rebuilt in the early 1960s. It closed suddenly on Oct. 28, 2026, after 98 years.",
+   "start": 1928,
+   "end": 2026,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://www.paloaltoonline.com/menlo-park/2026/10/29/after-98-years-in-menlo-park-cooks-seafood-abruptly-shutters-both-locations/",
+    "https://www.paloaltoonline.com/menlo-park/2026/11/04/abrupt-closure-of-98-year-old-cooks-seafood-rattles-menlo-park-community/",
+    "https://www.paloaltoonline.com/news/2006/06/28/shop-talk-esthers-german-bakery-rises-at-last/"
+   ]
   }
  ],
  "corrections": [
