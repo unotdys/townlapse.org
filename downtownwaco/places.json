@@ -2322,12 +2322,12 @@
  {
   "name": "Cricket’s Draft House & Grill",
   "address": "211 Mary Ave",
-  "start": 1996,
+  "start": 1997,
   "end": null,
   "category": "food",
-  "approx": true,
+  "approx": false,
   "source": "osm",
-  "note": "Downtown draft house and grill on Mary Avenue, known for a large selection of beers on tap. It is said to have opened around 1996 and is still open.",
+  "note": "Downtown draft house and grill on Mary Avenue, known for its many beers on tap. It opened in 1997 as the second location after Lubbock, and it is still open.",
   "lat": 31.5575281,
   "lng": -97.1273542,
   "links": [
@@ -2345,6 +2345,14 @@
    },
    {
     "url": "https://www.ratebeer.com/Place/Country/waco/crickets-grill-and-draft-house/5293.htm",
+    "kind": "Article"
+   },
+   {
+    "url": "https://baylorline.com/best-places-to-watch-baylor-football-in-waco-tx/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.prweb.com/releases/quickfire_restaurants_c_e_o_named_one_of_waco_s_premier_business_leaders/prweb12264471.htm",
     "kind": "Article"
    }
   ]

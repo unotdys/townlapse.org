@@ -1903,6 +1903,19 @@
      "https://www.restaurantji.com/tx/waco/taco-bell-/"
     ]
    }
+  },
+  {
+   "target": "Cricket\u2019s Draft House & Grill",
+   "target_address": "211 Mary Ave",
+   "fields": {
+    "note": "Downtown draft house and grill on Mary Avenue, known for its many beers on tap. It opened in 1997 as the second location after Lubbock, and it is still open.",
+    "start": 1997,
+    "approx": false,
+    "links": [
+     "https://baylorline.com/best-places-to-watch-baylor-football-in-waco-tx/",
+     "https://www.prweb.com/releases/quickfire_restaurants_c_e_o_named_one_of_waco_s_premier_business_leaders/prweb12264471.htm"
+    ]
+   }
   }
  ]
 }
