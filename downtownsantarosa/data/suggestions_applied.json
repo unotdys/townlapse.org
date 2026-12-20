@@ -51,6 +51,19 @@
     "https://www.touchlashandbodystudio.com/",
     "https://www.vagaro.com/touchlashandbodystudio"
    ]
+  },
+  {
+   "name": "Mark Allen Jewelers",
+   "address": "611 4th St",
+   "note": "The store's About page says Mark Allen Jewelers was established in Downtown Santa Rosa in 1990 and lists its address as 611 4th Street. Jewelers of America repeats the 1990 establishment and 611 4th St location.",
+   "start": 1990,
+   "end": null,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://www.jewelers.org/profile/75315517-mark-allen-jewelers/",
+    "https://www.markallenjewelers.com/about"
+   ]
   }
  ],
  "corrections": [

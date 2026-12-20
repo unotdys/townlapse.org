@@ -88,6 +88,28 @@
   ]
  },
  {
+  "name": "Mark Allen Jewelers",
+  "address": "611 4th St",
+  "start": 1990,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "The store's About page says Mark Allen Jewelers was established in Downtown Santa Rosa in 1990 and lists its address as 611 4th Street. Jewelers of America repeats the 1990 establishment and 611 4th St location.",
+  "lat": 38.4407681,
+  "lng": -122.7136792,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.jewelers.org/profile/75315517-mark-allen-jewelers/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.markallenjewelers.com/about",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
@@ -3363,19 +3385,6 @@
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4410016,
   "lng": -122.7134874
- },
- {
-  "name": "Mark Allen Jewelers",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (jewelry). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4408982,
-  "lng": -122.7138088
  },
  {
   "name": "California Luggage Co.",
