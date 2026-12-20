@@ -1536,6 +1536,19 @@
    "links": [
     "https://kjrinehart.com/2025/07/11/the-quick-clean-sign-a-small-loss-in-petalumas-commercial-history/"
    ]
+  },
+  {
+   "name": "Ben's Trading Post",
+   "address": "697 Petaluma Boulevard North",
+   "note": "A neighborhood grocery in the Murphy Building that first advertised in June 1964. It was later run by a second owner and closed in 1970.",
+   "start": 1964,
+   "end": 1970,
+   "category": "retail",
+   "approx": false,
+   "links": [
+    "https://petalumahistorian.com/category/who-built-this-house/",
+    "https://petalumahistorian.com/who-built-this-house-the-murphy-building/"
+   ]
   }
  ],
  "corrections": [

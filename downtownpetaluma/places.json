@@ -2933,6 +2933,28 @@
   ]
  },
  {
+  "name": "Ben's Trading Post",
+  "address": "697 Petaluma Boulevard North",
+  "start": 1964,
+  "end": 1970,
+  "category": "retail",
+  "approx": false,
+  "note": "A neighborhood grocery in the Murphy Building that first advertised in June 1964. It was later run by a second owner and closed in 1970.",
+  "lat": 38.2417231,
+  "lng": -122.6442495,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://petalumahistorian.com/category/who-built-this-house/",
+    "kind": "History"
+   },
+   {
+    "url": "https://petalumahistorian.com/who-built-this-house-the-murphy-building/",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
