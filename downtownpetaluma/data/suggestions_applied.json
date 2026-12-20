@@ -1402,6 +1402,22 @@
     "https://www.sonomamag.com/5-nightlife-spots-visit-petaluma/",
     "https://www.sonomamag.com/petaluma-old-school-bars/"
    ]
+  },
+  {
+   "name": "Carl's Market",
+   "address": "628-630 East Washington St",
+   "note": "Eastside grocery shown at 628 East Washington in a 1964 photo, open from about 1960. It later moved across the street to 621 East Washington, where it ran until it closed in 1995 and the building became a Food for Thought natural foods store.",
+   "start": 1960,
+   "end": 1979,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://calisphere.org/item/82cc848e207b4bc5da81ce422ab94e3f/",
+    "https://digital.sonomalibrary.org/documents/detail/74050",
+    "https://researchworks.oclc.org/archivegrid/archiveComponent/828212073",
+    "https://www.pressdemocrat.com/1995/10/22/carls-checking-outmarket-closing-building-sold-to-natural-food-store/",
+    "https://www.pressdemocrat.com/1995/10/24/food-for-thought-buys-petaluma-market/"
+   ]
   }
  ],
  "corrections": [
