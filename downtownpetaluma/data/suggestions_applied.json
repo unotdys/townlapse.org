@@ -766,6 +766,19 @@
     "https://www.petaluma360.com/news/7697463-181/petalumas-new-chicken-pharm-worth?ref=TSM",
     "https://www.sonomamag.com/chicken-pharm-restaurant-comes-to-roost-in-petaluma/"
    ]
+  },
+  {
+   "name": "Petaluma City Ballet / Petaluma School of Ballet",
+   "address": "110 Howard Street",
+   "note": "Ballet company and school on Howard Street, named Sonoma County's best ballet company in a 2008 readers' poll. It was still hosting public dance workshops and events there in 2015.",
+   "start": 2008,
+   "end": 2015,
+   "category": "entertainment",
+   "approx": true,
+   "links": [
+    "https://bohemian.com/bohemian-best-of-culture-2008-readers-choice-1/",
+    "https://www.positivelypetaluma.com/2015/04/"
+   ]
   }
  ],
  "corrections": [

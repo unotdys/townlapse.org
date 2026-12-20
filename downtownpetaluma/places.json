@@ -1481,6 +1481,28 @@
   ]
  },
  {
+  "name": "Petaluma City Ballet / Petaluma School of Ballet",
+  "address": "110 Howard Street",
+  "start": 2008,
+  "end": 2015,
+  "category": "entertainment",
+  "approx": true,
+  "note": "Ballet company and school on Howard Street, named Sonoma County's best ballet company in a 2008 readers' poll. It was still hosting public dance workshops and events there in 2015.",
+  "lat": 38.2337048,
+  "lng": -122.6450117,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://bohemian.com/bohemian-best-of-culture-2008-readers-choice-1/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.positivelypetaluma.com/2015/04/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
