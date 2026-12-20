@@ -934,6 +934,36 @@
   ]
  },
  {
+  "name": "Whisper Sisters Cocktails & Provisions",
+  "address": "190 Kentucky Street",
+  "start": 2019,
+  "end": 2020,
+  "category": "food",
+  "approx": false,
+  "note": "Cocktail lounge serving small plates that opened in February 2019 in the former Drawing Board space. It announced its closure in May 2020, and Easy Rider later took over the space.",
+  "lat": 38.2352435,
+  "lng": -122.6418286,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://dothebay.com/p/permanently-closed-sf-bay-area-businesses-covid-19-2020",
+    "kind": "Article"
+   },
+   {
+    "url": "https://travmedia.com/showPRPreview/100061610",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.petaluma360.com/article/news/inside-petalumas-new-cocktail-lounge-whisper-sisters/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/gone-but-not-forgotten-closed-sonoma-county-restaurants-we-miss/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
