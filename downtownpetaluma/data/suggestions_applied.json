@@ -471,6 +471,22 @@
     "https://www.opentable.com/r/table-culture-provisions-petaluma",
     "https://www.sonomamag.com/wishbone-restaurant-returns-to-petaluma/"
    ]
+  },
+  {
+   "name": "Table Culture Provisions",
+   "address": "312 Petaluma Boulevard South",
+   "note": "Tasting-menu restaurant run by chef-owners St\u00e9phane Saint Louis and Steven Vargas, which opened here in December 2021 in a small former chili restaurant. It moved here after a brief 2021 stint in the former Wishbone space and is listed in the Michelin Guide.",
+   "start": 2021,
+   "end": null,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://guide.michelin.com/en/california/petaluma/restaurant/table-culture-provisions",
+    "https://www.7x7.com/black-michelin-star-chefs-2672419543.html",
+    "https://www.sonomacounty.com/food-drink/restaurants/table-culture-provisions/",
+    "https://www.sonomamag.com/table-culture-provisions-a-fine-dining-success-story-in-petaluma/",
+    "https://www.thebolditalic.com/on-the-novel-tasting-menu-delights-at-table-culture-provisions/"
+   ]
   }
  ],
  "corrections": [
