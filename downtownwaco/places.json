@@ -2546,6 +2546,24 @@
   ]
  },
  {
+  "name": "Brazos Inn",
+  "address": "411 Austin Avenue",
+  "start": 1979,
+  "end": 1991,
+  "category": "hotel",
+  "approx": false,
+  "note": "The motor hotel and conference center in the 1966 ALICO Center addition was listed as the Brazos Inn in city directories for 1979-1982 and 1985-1991, and was a Rodeway Inn from 1983 to 1984. It later became the Brittney Hotel and was demolished in the late 1990s.",
+  "lat": 31.557476,
+  "lng": -97.1311667,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://blogs.baylor.edu/texascollection/category/urban-renewal/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
