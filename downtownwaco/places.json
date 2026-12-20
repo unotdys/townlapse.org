@@ -2696,6 +2696,24 @@
   ]
  },
  {
+  "name": "Waco Plaza Motel",
+  "address": "411 Austin Avenue",
+  "start": 1972,
+  "end": 1978,
+  "category": "hotel",
+  "approx": true,
+  "note": "Waco city directories list the Waco Plaza Motel in the downtown hotel and convention complex at 411 Austin Avenue from 1972 to 1978. The complex was earlier a Hilton Inn and became the Brazos Inn in 1979, and it was demolished around 1998.",
+  "lat": 31.557476,
+  "lng": -97.1311667,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://blogs.baylor.edu/texascollection/category/urban-renewal/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
