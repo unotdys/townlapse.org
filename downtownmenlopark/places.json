@@ -1312,6 +1312,28 @@
   ]
  },
  {
+  "name": "Ren Omakase",
+  "address": "403 El Camino Real",
+  "start": 2025,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Edomae-style omakase sushi restaurant led by Chef Wen Zhao, with its grand opening in June 2025. It took over the space of the former Sweet Orchid dessert shop.",
+  "lat": 37.4481204,
+  "lng": -122.1734935,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/menlo-park/2025/06/12/a-new-omakase-restaurant-by-a-former-chef-at-san-franciscos-omakase-opens-in-menlo-park/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.rensushiomakase.com/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,

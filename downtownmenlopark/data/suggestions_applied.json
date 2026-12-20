@@ -718,6 +718,19 @@
     "https://ohp.parks.ca.gov/listedresources/Detail/P197",
     "https://www.nativitymenlo.org/about-us"
    ]
+  },
+  {
+   "name": "Ren Omakase",
+   "address": "403 El Camino Real",
+   "note": "Edomae-style omakase sushi restaurant led by Chef Wen Zhao, with its grand opening in June 2025. It took over the space of the former Sweet Orchid dessert shop.",
+   "start": 2025,
+   "end": null,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://www.paloaltoonline.com/menlo-park/2025/06/12/a-new-omakase-restaurant-by-a-former-chef-at-san-franciscos-omakase-opens-in-menlo-park/",
+    "https://www.rensushiomakase.com/"
+   ]
   }
  ],
  "corrections": [
