@@ -1772,6 +1772,21 @@
      "https://wacotrib.com/entertainment/accesswaco/food_restaurants/nibbles-recent-waco-eatery-profiles/article_ee01da74-dcb6-59c8-afe5-f83a29148cfd.html"
     ]
    }
+  },
+  {
+   "target": "Tru Jamaica",
+   "target_address": "937 Taylor Street",
+   "fields": {
+    "note": "Family-owned Jamaican restaurant that opened on Taylor Street around 2019 and was operating by 2020. It closed after a December 2022 electrical fire and reopened in its rebuilt building on October 15, 2025.",
+    "start": 2019,
+    "approx": true,
+    "links": [
+     "https://baylorlariat.com/2023/01/27/down-but-not-out-tru-jamaica-finds-temporary-home-on-campus-after-fire/",
+     "https://thetexasbucketlist.com/2020/09/the-texas-bucket-list-tru-jamaica-in-waco/",
+     "https://www.trujamaica.com/blog-from-fire-to-reopening",
+     "https://www.yahoo.com/news/articles/waco-jamaican-restaurant-rises-ashes-050100411.html"
+    ]
+   }
   }
  ]
 }

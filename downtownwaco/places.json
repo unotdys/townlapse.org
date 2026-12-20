@@ -408,11 +408,11 @@
  {
   "name": "Tru Jamaica",
   "address": "937 Taylor Street",
-  "start": 2025,
+  "start": 2019,
   "end": null,
   "category": "food",
   "approx": true,
-  "note": "The Jamaican restaurant reopened at its rebuilt Taylor Street location on October 15, 2025, after a December 2022 fire.",
+  "note": "Family-owned Jamaican restaurant that opened on Taylor Street around 2019 and was operating by 2020. It closed after a December 2022 electrical fire and reopened in its rebuilt building on October 15, 2025.",
   "lat": 31.5688603,
   "lng": -97.1193649,
   "source": "suggestion",
@@ -423,6 +423,22 @@
    },
    {
     "url": "https://www.kwtx.com/2025/10/15/tru-jamaica-reopens-after-three-year-fire-recovery/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://baylorlariat.com/2023/01/27/down-but-not-out-tru-jamaica-finds-temporary-home-on-campus-after-fire/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://thetexasbucketlist.com/2020/09/the-texas-bucket-list-tru-jamaica-in-waco/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.trujamaica.com/blog-from-fire-to-reopening",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.yahoo.com/news/articles/waco-jamaican-restaurant-rises-ashes-050100411.html",
     "kind": "Article"
    }
   ]
