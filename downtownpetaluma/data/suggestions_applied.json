@@ -1984,6 +1984,19 @@
      "https://www.awmtb.com/sponsors"
     ]
    }
+  },
+  {
+   "target": "Saint Vincent de Paul Catholic Church",
+   "target_address": "35 Liberty St",
+   "fields": {
+    "note": "Catholic church at Liberty and Howard streets that opened on Christmas Eve 1926, designed by Leo J. Devlin in a Mission Revival / Spanish Romanesque style with twin towers. It replaced an 1876 church on the site, which was moved and became Elim Lutheran, and it still holds services today.",
+    "start": 1926,
+    "approx": false,
+    "links": [
+     "https://francesrivetti.substack.com/p/through-the-lens-of-time",
+     "https://saintapedia.org/wiki/St._Vincent_de_Paul_Church_(Diocese_of_Santa_Rosa_in_California)"
+    ]
+   }
   }
  ]
 }

@@ -4269,12 +4269,12 @@
  {
   "name": "Saint Vincent de Paul Catholic Church",
   "address": "35 Liberty St",
-  "start": 1927,
+  "start": 1926,
   "end": null,
   "category": "worship",
-  "approx": true,
+  "approx": false,
   "source": "osm",
-  "note": "Catholic church built around 1926–27 in a Mission Revival / Spanish Romanesque style designed by Leo J. Devlin, with twin towers and Munich art-glass windows. It still holds services today.",
+  "note": "Catholic church at Liberty and Howard streets that opened on Christmas Eve 1926, designed by Leo J. Devlin in a Mission Revival / Spanish Romanesque style with twin towers. It replaced an 1876 church on the site, which was moved and became Elim Lutheran, and it still holds services today.",
   "lat": 38.2328828,
   "lng": -122.6431467,
   "links": [
@@ -4288,6 +4288,14 @@
    },
    {
     "url": "https://www.waymarking.com/waymarks/WM6JG7_St_Vicent_De_Paul_Church_Petaluma_CA",
+    "kind": "Article"
+   },
+   {
+    "url": "https://francesrivetti.substack.com/p/through-the-lens-of-time",
+    "kind": "Article"
+   },
+   {
+    "url": "https://saintapedia.org/wiki/St._Vincent_de_Paul_Church_(Diocese_of_Santa_Rosa_in_California",
     "kind": "Article"
    }
   ]
