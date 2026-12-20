@@ -110,6 +110,28 @@
   ]
  },
  {
+  "name": "claire's",
+  "address": "1001 Santa Rosa Plaza",
+  "start": 1998,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "First shown June 1998 article placing Claire's in Santa Rosa Plaza; official page 1001 Santa Rosa Plaza.",
+  "lat": 38.4387767,
+  "lng": -122.7167739,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://bohemian.com/what-would-jesus-do-1/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://stores.claires.com/us/ca/santarosa/6132.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
@@ -4083,19 +4105,6 @@
   "note": "Open today (massage). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.439975,
   "lng": -122.7167515
- },
- {
-  "name": "claire's",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (fashion accessories). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4402014,
-  "lng": -122.7165688
  },
  {
   "name": "Zaza",

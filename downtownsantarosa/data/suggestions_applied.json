@@ -64,6 +64,19 @@
     "https://www.jewelers.org/profile/75315517-mark-allen-jewelers/",
     "https://www.markallenjewelers.com/about"
    ]
+  },
+  {
+   "name": "claire's",
+   "address": "1001 Santa Rosa Plaza",
+   "note": "First shown June 1998 article placing Claire's in Santa Rosa Plaza; official page 1001 Santa Rosa Plaza.",
+   "start": 1998,
+   "end": null,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://bohemian.com/what-would-jesus-do-1/",
+    "https://stores.claires.com/us/ca/santarosa/6132.html"
+   ]
   }
  ],
  "corrections": [
