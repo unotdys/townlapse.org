@@ -2005,6 +2005,40 @@
   ]
  },
  {
+  "name": "Waco Hippodrome Theatre",
+  "address": "724 Austin Ave",
+  "start": 1914,
+  "end": null,
+  "category": "entertainment",
+  "approx": false,
+  "note": "Vaudeville house that opened on February 7, 1914, and was known as the Waco Theatre from 1929 until it stopped showing films in 1974. It reopened as the Hippodrome for live shows in 1987, closed in 2010, and reopened in late 2014 after renovation as a movie theater and live venue with dining.",
+  "lat": 31.5544765,
+  "lng": -97.1339288,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://thc.texas.gov/blog/reopening-waco-landmark",
+    "kind": "History"
+   },
+   {
+    "url": "https://baylorfocusmagazine.com/2013/12/04/the-worlds-stage/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://cinematreasures.org/theaters/1664",
+    "kind": "Article"
+   },
+   {
+    "url": "https://news.pollstar.com/2014/12/03/waco-hippodrome-reopens/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://texashighways.com/travel-news/hip-hip-hooray-waco-hippodrome/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
@@ -3105,40 +3139,6 @@
    },
    {
     "url": "https://livingnewdeal.org/sites/u-s-courthouse-waco-tx/",
-    "kind": "Article"
-   }
-  ]
- },
- {
-  "name": "Hippodrome",
-  "address": "724 Austin Ave",
-  "start": 1914,
-  "end": null,
-  "category": "entertainment",
-  "approx": false,
-  "source": "osm",
-  "note": "Opened February 7, 1914, with a program that included a live seal act, magic and an orchestra. It was renamed the Waco Theatre in 1929, is a cinema and live venue under the Hippodrome name today, and is listed on the National Register of Historic Places.",
-  "lat": 31.5544765,
-  "lng": -97.1339288,
-  "links": [
-   {
-    "url": "https://downtownwacotx.com/the-historic-waco-hippodrome-theatre/",
-    "kind": "History"
-   },
-   {
-    "url": "https://wacohistory.org/items/show/54",
-    "kind": "History"
-   },
-   {
-    "url": "https://cinematreasures.org/theaters/1664",
-    "kind": "Article"
-   },
-   {
-    "url": "https://t.silentera.com/theatres/USA/texas/waco/hippodrome.html",
-    "kind": "Article"
-   },
-   {
-    "url": "https://wacohippodrometheatre.com/wp-content/uploads/2020/06/Hippodrome-THEATER-Final.19.pdf#page=4",
     "kind": "Article"
    }
   ]
