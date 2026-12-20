@@ -982,6 +982,20 @@
     "https://baylorlariat.com/2019/10/11/recently-opened-eateries-expand-their-options/",
     "https://baylorlariat.com/2026/12/02/literature-meets-lattes-at-students-top-local-business/"
    ]
+  },
+  {
+   "name": "Billy Bob's Burgers",
+   "address": "300 South 2nd Street",
+   "note": "Local burger restaurant and bar, a downtown location of a small Waco-area chain. The space was finished out for it in 2018, and it is still open.",
+   "start": 2018,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://startpage.mapquest.com/us/texas/billy-bobs-burgers-bar-grill-420062334",
+    "https://www.tdlr.texas.gov/TABS/Projects/EABPRJB8809504",
+    "https://www.wacowise.com/burgers"
+   ]
   }
  ],
  "corrections": [

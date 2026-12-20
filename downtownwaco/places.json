@@ -1845,6 +1845,32 @@
   ]
  },
  {
+  "name": "Billy Bob's Burgers",
+  "address": "300 South 2nd Street",
+  "start": 2018,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Local burger restaurant and bar, a downtown location of a small Waco-area chain. The space was finished out for it in 2018, and it is still open.",
+  "lat": 31.557591,
+  "lng": -97.126924,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.tdlr.texas.gov/TABS/Projects/EABPRJB8809504",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.wacowise.com/burgers",
+    "kind": "Article"
+   },
+   {
+    "url": "https://startpage.mapquest.com/us/texas/billy-bobs-burgers-bar-grill-420062334",
+    "kind": "Listing"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
