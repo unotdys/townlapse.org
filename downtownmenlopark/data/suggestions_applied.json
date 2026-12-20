@@ -871,6 +871,19 @@
     "https://inmenlo.com/2010/06/25/joining-the-italian-american-social-club-for-monthly-dinner/",
     "https://obituaries.paloaltoonline.com/obituaries/memorials/thomas-d-del-sarto?o=729"
    ]
+  },
+  {
+   "name": "Peet's Coffee & Tea",
+   "address": "515 El Camino Real",
+   "note": "Second Menlo Park Peet's, in the El Camino Real shopping center with Safeway. It opened in 2009 and closed on November 24, 2019, while the Santa Cruz Avenue store stayed open.",
+   "start": 2009,
+   "end": 2019,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://patch.com/california/menlopark-atherton/peets-coffee-closing-menlo-park-shop-2-others-peninsula",
+    "https://www.paloaltoonline.com/blogs/2019/11/18/peets-cafes-in-palo-alto-menlo-park-los-altos-to-close-nov-24/"
+   ]
   }
  ],
  "corrections": [

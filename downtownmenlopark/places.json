@@ -1602,6 +1602,28 @@
   ]
  },
  {
+  "name": "Peet's Coffee & Tea",
+  "address": "515 El Camino Real",
+  "start": 2009,
+  "end": 2019,
+  "category": "food",
+  "approx": false,
+  "note": "Second Menlo Park Peet's, in the El Camino Real shopping center with Safeway. It opened in 2009 and closed on November 24, 2019, while the Santa Cruz Avenue store stayed open.",
+  "lat": 37.4496206,
+  "lng": -122.178235,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://patch.com/california/menlopark-atherton/peets-coffee-closing-menlo-park-shop-2-others-peninsula",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/blogs/2019/11/18/peets-cafes-in-palo-alto-menlo-park-los-altos-to-close-nov-24/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
