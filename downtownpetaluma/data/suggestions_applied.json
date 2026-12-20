@@ -805,6 +805,22 @@
      "https://waymarking.com/waymarks/wm6JG6_Petaluma_CA"
     ]
    }
+  },
+  {
+   "target": "Ilioni Kitchen Store",
+   "target_address": "address not listed",
+   "fields": {
+    "name": "i Leoni",
+    "address": "120 Kentucky St",
+    "note": "Family-run kitchen, tabletop, home decor and gift shop founded by the Leoni family in 2004 at 120 Kentucky St (unit B). It is still open at the same address.",
+    "start": 2004,
+    "approx": false,
+    "links": [
+     "https://ediblemarinandwinecountry.ediblecommunities.com/about-us/more-just-store",
+     "https://ileoni.com/pages/about-us",
+     "https://www.sonomacounty.com/shopping/i-leoni"
+    ]
+   }
   }
  ]
 }

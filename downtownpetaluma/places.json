@@ -1940,17 +1940,30 @@
   "lng": -122.6415974
  },
  {
-  "name": "Ilioni Kitchen Store",
-  "address": "address not listed",
-  "start": 2026,
+  "name": "i Leoni",
+  "address": "120 Kentucky St",
+  "start": 2004,
   "end": null,
   "category": "retail",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (kitchen). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.234481,
-  "lng": -122.6412097
+  "note": "Family-run kitchen, tabletop, home decor and gift shop founded by the Leoni family in 2004 at 120 Kentucky St (unit B). It is still open at the same address.",
+  "lat": 38.2341971,
+  "lng": -122.641285,
+  "links": [
+   {
+    "url": "https://ediblemarinandwinecountry.ediblecommunities.com/about-us/more-just-store",
+    "kind": "Article"
+   },
+   {
+    "url": "https://ileoni.com/pages/about-us",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomacounty.com/shopping/i-leoni",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Grocery Outlet",
