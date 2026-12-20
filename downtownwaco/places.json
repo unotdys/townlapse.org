@@ -1665,6 +1665,40 @@
   ]
  },
  {
+  "name": "Balcones Distilling",
+  "address": "225 South 11th Street",
+  "start": 2016,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Whisky distillery with tours and a tasting room in the restored 1923 Texas Fireproof Storage building. It held a ribbon-cutting in spring 2016 and opened to the public at the end of that year.",
+  "lat": 31.5509129,
+  "lng": -97.1360466,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.tdlr.texas.gov/TABS/Projects/EABPRJB5807313",
+    "kind": "History"
+   },
+   {
+    "url": "https://drinksint.com/news/fullstory.php/aid/6095/.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.balconesdistilling.com/all-posts/the-11th-street-project",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.restaurantji.com/tx/waco/balcones-distilling-/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sacurrent.com/food-drink/balcones-distilling-is-a-small-craft-distillery-in-the-heart-of-waco-tx-that-you-must-try-6815532/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,

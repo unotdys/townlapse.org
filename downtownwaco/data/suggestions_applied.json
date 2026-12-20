@@ -896,6 +896,22 @@
     "https://destinationwaco.org/places/1424-bistro/",
     "https://waconewsnow.com/best-international-restaurants-in-waco/"
    ]
+  },
+  {
+   "name": "Balcones Distilling",
+   "address": "225 South 11th Street",
+   "note": "Whisky distillery with tours and a tasting room in the restored 1923 Texas Fireproof Storage building. It held a ribbon-cutting in spring 2016 and opened to the public at the end of that year.",
+   "start": 2016,
+   "end": null,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://drinksint.com/news/fullstory.php/aid/6095/.html",
+    "https://www.balconesdistilling.com/all-posts/the-11th-street-project",
+    "https://www.restaurantji.com/tx/waco/balcones-distilling-/",
+    "https://www.sacurrent.com/food-drink/balcones-distilling-is-a-small-craft-distillery-in-the-heart-of-waco-tx-that-you-must-try-6815532/",
+    "https://www.tdlr.texas.gov/TABS/Projects/EABPRJB5807313"
+   ]
   }
  ],
  "corrections": [
