@@ -1311,6 +1311,22 @@
     "https://www.sonomacounty.com/lodging/hotel-petaluma-tapestry-collection-by-hilton/",
     "https://www.sonomamag.com/hotel-petaluma/"
    ]
+  },
+  {
+   "name": "Petaluma High School",
+   "address": "201 Fair Street",
+   "note": "Public high school founded in 1873 that moved from Keller Street to a new building on Fair Street in 1915, designed by architect Brainerd Jones. It still operates at this address.",
+   "start": 1915,
+   "end": null,
+   "category": "civic",
+   "approx": false,
+   "links": [
+    "https://digital.sonomalibrary.org/Documents/Detail/petalumas-new-110000-high-school-building-is-the-last-word-in-school-architecture/71920",
+    "https://digital.sonomalibrary.org/local-history-culture/not-just-chickens/petaluma-high-school-1873-2023",
+    "https://petalumacityschools.org/petalumahigh/our-school",
+    "https://petalumahistorian.com/who-built-this-house-335-bassett-street/",
+    "https://www.publicschoolreview.com/petaluma-high-school-profile"
+   ]
   }
  ],
  "corrections": [
