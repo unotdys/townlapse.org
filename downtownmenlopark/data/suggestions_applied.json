@@ -731,6 +731,19 @@
     "https://www.paloaltoonline.com/menlo-park/2025/06/12/a-new-omakase-restaurant-by-a-former-chef-at-san-franciscos-omakase-opens-in-menlo-park/",
     "https://www.rensushiomakase.com/"
    ]
+  },
+  {
+   "name": "Bubbelah",
+   "address": "1300 El Camino Real",
+   "note": "Casual restaurant from Che Fico chef David Nayfeld that serves dishes of the Jewish diaspora, in the Springline development. It took over the space of il Mercato di Che Fico and opened in June 2025.",
+   "start": 2025,
+   "end": null,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://punchmagazine.com/bubbeleh/",
+    "https://www.paloaltoonline.com/menlo-park/2025/05/01/chef-owner-of-che-fico-to-debut-fast-casual-concept-in-menlo-park-celebrating-flavors-of-the-jewish-diaspora/"
+   ]
   }
  ],
  "corrections": [
