@@ -2475,6 +2475,36 @@
   ]
  },
  {
+  "name": "Hotel Petaluma",
+  "address": "205 Kentucky Street",
+  "start": 1924,
+  "end": null,
+  "category": "hotel",
+  "approx": false,
+  "note": "Downtown hotel at Washington and Kentucky streets, built in 1923 with money raised from hundreds of local residents and opened in April 1924. The Elks Lodge owned it in the 1960s and it later housed long-term residents, but it has since been restored as an overnight hotel and is still open as part of Hilton's Tapestry Collection.",
+  "lat": 38.2355984,
+  "lng": -122.642461,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.hotelpetaluma.com/history",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.petaluma360.com/news/8984445-181/from-famous-chefs-to-smorgasbords",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomacounty.com/lodging/hotel-petaluma-tapestry-collection-by-hilton/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/hotel-petaluma/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

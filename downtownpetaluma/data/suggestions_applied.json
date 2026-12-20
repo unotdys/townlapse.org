@@ -1296,6 +1296,21 @@
    "links": [
     "https://kjrinehart.com/2023/12/04/100-petaluma-blvd-north-then-now/"
    ]
+  },
+  {
+   "name": "Hotel Petaluma",
+   "address": "205 Kentucky Street",
+   "note": "Downtown hotel at Washington and Kentucky streets, built in 1923 with money raised from hundreds of local residents and opened in April 1924. The Elks Lodge owned it in the 1960s and it later housed long-term residents, but it has since been restored as an overnight hotel and is still open as part of Hilton's Tapestry Collection.",
+   "start": 1924,
+   "end": null,
+   "category": "hotel",
+   "approx": false,
+   "links": [
+    "https://www.hotelpetaluma.com/history",
+    "https://www.petaluma360.com/news/8984445-181/from-famous-chefs-to-smorgasbords",
+    "https://www.sonomacounty.com/lodging/hotel-petaluma-tapestry-collection-by-hilton/",
+    "https://www.sonomamag.com/hotel-petaluma/"
+   ]
   }
  ],
  "corrections": [
