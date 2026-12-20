@@ -542,6 +542,40 @@
   ]
  },
  {
+  "name": "St. Vincent de Paul College Prep",
+  "address": "849 Keokuk Street",
+  "start": 2024,
+  "end": null,
+  "category": "community",
+  "approx": false,
+  "note": "Independent Catholic college-prep high school that formally began on June 1, 2024, taking over from the parish-run St. Vincent de Paul High School. The school dates its founding to 1918.",
+  "lat": 38.2432746,
+  "lng": -122.6495861,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.svhs-pet.org/wp-content/uploads/2026/07/SV-Profile-final-2026-2027.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/St._Vincent_de_Paul_High_School_(Petaluma,_California",
+    "kind": "Article"
+   },
+   {
+    "url": "https://europeanbusinessmagazine.com/st-vincent-de-paul-college-prep-announces-new-lease-long-term-funding-and-new-principal/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.srdiocese.org/news/st-vincent-de-paul-high-school-in-petaluma-readies-for-title-change",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.svhs-pet.org/?p=2043",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
