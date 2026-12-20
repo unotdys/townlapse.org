@@ -2995,6 +2995,40 @@
   ]
  },
  {
+  "name": "Volpi's Grocery & Bar",
+  "address": "124 Washington Street",
+  "start": 1925,
+  "end": 1992,
+  "category": "food",
+  "approx": false,
+  "note": "Italian grocery and deli run by the Volpi family from 1925, with a back-room bar that served drinks as a speakeasy during Prohibition. In 1992 it became Volpi's Ristorante & Bar.",
+  "lat": 38.2354633,
+  "lng": -122.6422756,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://ww2.kqed.org/bayareabites/134907/25-historic-sonoma-county-restaurants-that-are-still-going-strong",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.petaluma360.com/article/lifestyle/after-a-nearly-14-month-closure-volpis-reopens-in-petaluma/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/petaluma-old-school-bars/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/sonoma-county-dive-bars/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.waymarking.com/waymarks/WMH05M_Volpis_Grocery_Petaluma_CA",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

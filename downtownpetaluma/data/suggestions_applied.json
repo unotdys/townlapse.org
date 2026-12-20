@@ -1574,6 +1574,22 @@
    "links": [
     "https://petalumahistorian.com/the-secret-life-of-a-petaluma-shoeshine-man/"
    ]
+  },
+  {
+   "name": "Volpi's Grocery & Bar",
+   "address": "124 Washington Street",
+   "note": "Italian grocery and deli run by the Volpi family from 1925, with a back-room bar that served drinks as a speakeasy during Prohibition. In 1992 it became Volpi's Ristorante & Bar.",
+   "start": 1925,
+   "end": 1992,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://ww2.kqed.org/bayareabites/134907/25-historic-sonoma-county-restaurants-that-are-still-going-strong",
+    "https://www.petaluma360.com/article/lifestyle/after-a-nearly-14-month-closure-volpis-reopens-in-petaluma/",
+    "https://www.sonomamag.com/petaluma-old-school-bars/",
+    "https://www.sonomamag.com/sonoma-county-dive-bars/",
+    "https://www.waymarking.com/waymarks/WMH05M_Volpis_Grocery_Petaluma_CA"
+   ]
   }
  ],
  "corrections": [
