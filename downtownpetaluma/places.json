@@ -1968,15 +1968,24 @@
  {
   "name": "Grocery Outlet",
   "address": "80 East Washington St",
-  "start": 2026,
+  "start": 2002,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (supermarket). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Discount grocery store, still open today. It was already operating by March 2002, when the North Bay Bohemian listed it at this address, and the paper listed it here again in 2005.",
   "lat": 38.2362593,
-  "lng": -122.6379414
+  "lng": -122.6379414,
+  "links": [
+   {
+    "url": "https://bohemian.com/grocery-outlet-1/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://bohemian.com/papers/sonoma/03.21.02/best-staff-stuff-0212.html",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Copperfields Books",

@@ -834,6 +834,19 @@
      "https://petalumahistorian.com/category/main-street-history-snapshots/page/2/"
     ]
    }
+  },
+  {
+   "target": "Grocery Outlet",
+   "target_address": "80 East Washington St",
+   "fields": {
+    "note": "Discount grocery store, still open today. It was already operating by March 2002, when the North Bay Bohemian listed it at this address, and the paper listed it here again in 2005.",
+    "start": 2002,
+    "approx": true,
+    "links": [
+     "https://bohemian.com/grocery-outlet-1/",
+     "https://bohemian.com/papers/sonoma/03.21.02/best-staff-stuff-0212.html"
+    ]
+   }
   }
  ]
 }
