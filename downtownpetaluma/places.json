@@ -3065,6 +3065,24 @@
   ]
  },
  {
+  "name": "Tivoli Hotel & Cafe",
+  "address": "201 Hopper Street",
+  "start": 1954,
+  "end": 1955,
+  "category": "hotel",
+  "approx": true,
+  "note": "Small hotel and cafe near the Petaluma River warehouse district. It is listed under Hotels in the 1954-1955 Petaluma city directory.",
+  "lat": 38.2348489,
+  "lng": -122.6288645,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://archive.org/stream/729268825/729268825_djvu.txt",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
