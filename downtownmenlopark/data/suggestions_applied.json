@@ -995,6 +995,20 @@
     "https://startpage.mapquest.com/us/california/menlo-park-funeral-home-and-cremation-services-635053852",
     "https://www.funeralus.com/directory/funeral-home/menlo-park-funeral-home-menlo-park-ca-7065"
    ]
+  },
+  {
+   "name": "Menlo Park Library",
+   "address": "800 Alma St",
+   "note": "Menlo Park's main public library, opened in 1957 in a one-story ranch-style building at the new civic center. It was enlarged in 1968 and again in 1992, and is still open.",
+   "start": 1957,
+   "end": null,
+   "category": "civic",
+   "approx": false,
+   "links": [
+    "https://menlopark.gov/Government/Departments/Library-and-Community-Services/Library/About-the-library/Library-history",
+    "https://www.menlopark.gov/Government/Departments/Library-and-Community-Services/About-us",
+    "https://www.mphistory.org/exhibits/public-library/"
+   ]
   }
  ],
  "corrections": [

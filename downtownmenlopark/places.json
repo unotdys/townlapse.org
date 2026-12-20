@@ -1836,6 +1836,32 @@
   ]
  },
  {
+  "name": "Menlo Park Library",
+  "address": "800 Alma St",
+  "start": 1957,
+  "end": null,
+  "category": "civic",
+  "approx": false,
+  "note": "Menlo Park's main public library, opened in 1957 in a one-story ranch-style building at the new civic center. It was enlarged in 1968 and again in 1992, and is still open.",
+  "lat": 37.4531439,
+  "lng": -122.1789573,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://menlopark.gov/Government/Departments/Library-and-Community-Services/Library/About-the-library/Library-history",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.menlopark.gov/Government/Departments/Library-and-Community-Services/About-us",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.mphistory.org/exhibits/public-library/",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
