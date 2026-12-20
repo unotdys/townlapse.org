@@ -502,6 +502,20 @@
     "https://www.petaluma360.com/article/news/inside-petalumas-new-cocktail-lounge-whisper-sisters/",
     "https://www.sonomamag.com/gone-but-not-forgotten-closed-sonoma-county-restaurants-we-miss/"
    ]
+  },
+  {
+   "name": "Wine or Lose Board Game Cafe",
+   "address": "131 Kentucky Street",
+   "note": "Board-game cafe with hundreds of games, serving small plates and wine. It opened around late 2019 and closed in summer 2020 when pandemic distancing rules made its communal format unworkable.",
+   "start": 2019,
+   "end": 2020,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.sonomamag.com/gone-but-not-forgotten-closed-sonoma-county-restaurants-we-miss/",
+    "https://www.sonomamag.com/new-sonoma-county-restaurants-december-2019/",
+    "https://www.wineorlose.com/games"
+   ]
   }
  ],
  "corrections": [

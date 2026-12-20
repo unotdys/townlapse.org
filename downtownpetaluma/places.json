@@ -964,6 +964,32 @@
   ]
  },
  {
+  "name": "Wine or Lose Board Game Cafe",
+  "address": "131 Kentucky Street",
+  "start": 2019,
+  "end": 2020,
+  "category": "food",
+  "approx": true,
+  "note": "Board-game cafe with hundreds of games, serving small plates and wine. It opened around late 2019 and closed in summer 2020 when pandemic distancing rules made its communal format unworkable.",
+  "lat": 38.234282,
+  "lng": -122.6415553,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.sonomamag.com/gone-but-not-forgotten-closed-sonoma-county-restaurants-we-miss/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/new-sonoma-county-restaurants-december-2019/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.wineorlose.com/games",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
