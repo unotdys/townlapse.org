@@ -1534,6 +1534,40 @@
   ]
  },
  {
+  "name": "The Pet Place",
+  "address": "775 Santa Cruz Avenue",
+  "start": 1992,
+  "end": 2020,
+  "category": "retail",
+  "approx": true,
+  "note": "Independent pet supply store on Santa Cruz Avenue that closed in June 2020 after about 28 years in business. Its former 775-777 Santa Cruz Ave. space was later chosen for a Slice House pizza restaurant.",
+  "lat": 37.4509975,
+  "lng": -122.1848206,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://thepetplacemenlopark.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://edition.pagesuite.com/tribune/article_popover.aspx?guid=87fe9d47-7a27-40d3-897a-0e0df7620de3",
+    "kind": "Article"
+   },
+   {
+    "url": "https://n2v.almanacnews.com/square/2020/06/11/after-28-years-menlo-parks-favorite-place-for-pet-supplies-and-friendly-advice-is-closing-down",
+    "kind": "Article"
+   },
+   {
+    "url": "https://whatnow.com/san-francisco/restaurants/tony-gemignanis-slice-house-coming-to-downtown-menlo-park/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltohumane.org/facebook/2020/the-end-of-a-three-decade-era-we-at-pahs-have-been-sad-to-learn-that-the-pet-pl/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
