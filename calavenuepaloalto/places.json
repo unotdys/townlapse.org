@@ -1499,6 +1499,28 @@
   ]
  },
  {
+  "name": "Career Action Center",
+  "address": "445 Sherman Ave",
+  "start": 1973,
+  "end": 1996,
+  "category": "community",
+  "approx": true,
+  "note": "A nonprofit career counseling center with a library and classes, founded on Sherman Avenue in 1973 as the Resource Center for Women. Its Palo Alto site closed in August 1996 when it moved to Cupertino.",
+  "lat": 37.4253195,
+  "lng": -122.143717,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/morgue/2002/2002_06_26.cac26.html",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/morgue/monthly/1996_Jul_24.CAREER.html",
+    "kind": "Ad / newspaper"
+   }
+  ]
+ },
+ {
   "name": "Rara",
   "address": "201 South California Ave",
   "start": 2023,
