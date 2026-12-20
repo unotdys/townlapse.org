@@ -1425,6 +1425,24 @@
   ]
  },
  {
+  "name": "Tandoori Oven",
+  "address": "365 California Ave",
+  "start": 2008,
+  "end": 2014,
+  "category": "food",
+  "approx": false,
+  "note": "Fast-casual Indian restaurant, part of a small South Bay chain, that opened in December 2008. It closed suddenly in July 2014 when its lease ended, and Pizza Studio moved into the space.",
+  "lat": 37.4333702,
+  "lng": -122.1394416,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/blogs/2014/07/17/cal-ave-shakeup-tandoori-oven-shutters-pizza-studio-moves-in/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Rara",
   "address": "201 South California Ave",
   "start": 2023,
