@@ -1751,6 +1751,32 @@
   ]
  },
  {
+  "name": "Second Presbyterian Church",
+  "address": "510 North 13th Street",
+  "start": 1894,
+  "end": 2017,
+  "category": "worship",
+  "approx": true,
+  "note": "This wooden church near Jefferson Avenue was built in 1893 or 1894 for the young Second Presbyterian congregation, and it later stood abandoned. Magnolia, the Gaineses' company, bought it in 2017, and the city approved taking it apart and rebuilding it at Magnolia Market.",
+  "lat": 31.5537259,
+  "lng": -97.1426194,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://blogs.baylor.edu/preserving-waco/magnolia-properties/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://m.washingtontimes.com/news/2017/nov/5/fate-pending-for-ex-waco-church-bought-by-fixer-up/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://magnolia.com/blogs/article/new-at-the-silos-the-old-church",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
