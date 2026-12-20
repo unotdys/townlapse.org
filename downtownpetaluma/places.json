@@ -430,6 +430,32 @@
   ]
  },
  {
+  "name": "XCORE",
+  "address": "214 Western Avenue",
+  "start": 2025,
+  "end": null,
+  "category": "fitness",
+  "approx": true,
+  "note": "XCORE Pilates studio occupied the long-vacant former Quick Clean storefront at 214 Western Avenue by July 2025, when the old sign was removed July 8-9, 2025. Current listings show classes operating at this address.",
+  "lat": 38.2333719,
+  "lng": -122.6426083,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://kjrinehart.com/2025/07/11/the-quick-clean-sign-a-small-loss-in-petalumas-commercial-history/",
+    "kind": "History"
+   },
+   {
+    "url": "https://classpass.com/search/petaluma/all-experiences/5mwmhVB4DD1",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.xcorestudio.com/petaluma-schedule",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

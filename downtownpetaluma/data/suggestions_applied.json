@@ -226,6 +226,20 @@
     "https://ogrealtors.com/blog/petalumas-newest-restaurants-arent-on-kentucky-street",
     "https://www.sonomamag.com/petalumas-new-bijou-restaurant-is-california-inspired-with-a-french-accent/"
    ]
+  },
+  {
+   "name": "XCORE",
+   "address": "214 Western Avenue",
+   "note": "XCORE Pilates studio occupied the long-vacant former Quick Clean storefront at 214 Western Avenue by July 2025, when the old sign was removed July 8-9, 2025. Current listings show classes operating at this address.",
+   "start": 2025,
+   "end": null,
+   "category": "fitness",
+   "approx": true,
+   "links": [
+    "https://classpass.com/search/petaluma/all-experiences/5mwmhVB4DD1",
+    "https://kjrinehart.com/2025/07/11/the-quick-clean-sign-a-small-loss-in-petalumas-commercial-history/",
+    "https://www.xcorestudio.com/petaluma-schedule"
+   ]
   }
  ],
  "corrections": [
