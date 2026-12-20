@@ -722,6 +722,21 @@
     "https://cityofpetaluma.org/steamer-landing-park",
     "https://www.sfstation.com/mcnear-peninsula-steamer-landing-park-b39008911"
    ]
+  },
+  {
+   "name": "Mary Isaak Center",
+   "address": "900 Hopper St",
+   "note": "A 92-bed emergency shelter run by the Committee on the Shelterless (COTS), named for one of the group's founders. It opened in 2004 and is still operating, with a renovation of the three-story building underway in 2026.",
+   "start": 2004,
+   "end": null,
+   "category": "community",
+   "approx": false,
+   "links": [
+    "https://homelessaction.net/homeless-service-organizations/",
+    "https://sonomacounty.gov/petaluma-county-of-sonoma-cots-announce-completion-of-phase-one-of-peoples-village-project",
+    "https://www.homelessshelterdirectory.org/shelter/ca_cots-mary-isaak-center",
+    "https://www.petalumavoice.org/residents-assist-with-renovation/"
+   ]
   }
  ],
  "corrections": [

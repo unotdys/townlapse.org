@@ -1395,6 +1395,36 @@
   ]
  },
  {
+  "name": "Mary Isaak Center",
+  "address": "900 Hopper St",
+  "start": 2004,
+  "end": null,
+  "category": "community",
+  "approx": false,
+  "note": "A 92-bed emergency shelter run by the Committee on the Shelterless (COTS), named for one of the group's founders. It opened in 2004 and is still operating, with a renovation of the three-story building underway in 2026.",
+  "lat": 38.233565,
+  "lng": -122.6220974,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://sonomacounty.gov/petaluma-county-of-sonoma-cots-announce-completion-of-phase-one-of-peoples-village-project",
+    "kind": "History"
+   },
+   {
+    "url": "https://homelessaction.net/homeless-service-organizations/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.homelessshelterdirectory.org/shelter/ca_cots-mary-isaak-center",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.petalumavoice.org/residents-assist-with-renovation/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
