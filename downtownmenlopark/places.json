@@ -1356,6 +1356,28 @@
   ]
  },
  {
+  "name": "Somm Cellars",
+  "address": "720 Santa Cruz Ave",
+  "start": 2025,
+  "end": null,
+  "category": "retail",
+  "approx": false,
+  "note": "Wine shop with small plates and a small market, the West Coast branch of a New York bottle shop. It opened Oct. 28, 2025, next door to its sister restaurant Café Vivant.",
+  "lat": 37.4516617,
+  "lng": -122.1848195,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://inmenlo.com/2025/10/28/cafe-vivant-and-somm-cellars-menlo-park-make-their-debut-today/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.cafevivantca.com/press/caf-vivant-and-somm-cellars-open-in-menlo-park",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
