@@ -737,6 +737,21 @@
     "https://www.homelessshelterdirectory.org/shelter/ca_cots-mary-isaak-center",
     "https://www.petalumavoice.org/residents-assist-with-renovation/"
    ]
+  },
+  {
+   "name": "Social Club",
+   "address": "132 Keller Street",
+   "note": "Rustic American restaurant with a wood-fired oven and grill that opened in late summer 2012 in the former Pazzo space. It closed temporarily after its liquor license was suspended, and the closing year is approximate.",
+   "start": 2012,
+   "end": 2014,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.chefdb.com/prov/7/3450",
+    "https://www.petaluma360.com/article/news/social-club-liquor-license-pulled/",
+    "https://www.sonomamag.com/best-sonoma-county-restaurant-openings-2012/",
+    "https://www.sonomamag.com/social-club-petaluma/"
+   ]
   }
  ],
  "corrections": [

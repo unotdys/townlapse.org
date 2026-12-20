@@ -1425,6 +1425,36 @@
   ]
  },
  {
+  "name": "Social Club",
+  "address": "132 Keller Street",
+  "start": 2012,
+  "end": 2014,
+  "category": "food",
+  "approx": true,
+  "note": "Rustic American restaurant with a wood-fired oven and grill that opened in late summer 2012 in the former Pazzo space. It closed temporarily after its liquor license was suspended, and the closing year is approximate.",
+  "lat": 38.234626,
+  "lng": -122.6424031,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.chefdb.com/prov/7/3450",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.petaluma360.com/article/news/social-club-liquor-license-pulled/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/best-sonoma-county-restaurant-openings-2012/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/social-club-petaluma/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
