@@ -1287,6 +1287,18 @@
    "links": [
     "https://wacohistory.org/items/show/257"
    ]
+  },
+  {
+   "name": "Taco Plaza",
+   "address": "301 Dutton Avenue",
+   "note": "Taco Plaza was a Mexican restaurant from a Dallas-Fort Worth chain that ran here from 1974 to about 1984. The building later held Del Taco, Taco Bueno and Lupita's.",
+   "start": 1974,
+   "end": 1984,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.carbon-izer.com/aerostar/waco/ivysquare.html"
+   ]
   }
  ],
  "corrections": [
