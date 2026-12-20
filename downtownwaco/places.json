@@ -2564,6 +2564,32 @@
   ]
  },
  {
+  "name": "Waco Community Church",
+  "address": "510 North 13th Street",
+  "start": 1964,
+  "end": 1989,
+  "category": "worship",
+  "approx": false,
+  "note": "A nondenominational congregation that met in the former Second Presbyterian Church building, led from 1964 to 1989 by Dallas-based radio preacher German P. Comer. The building stood mostly empty after 1989.",
+  "lat": 31.5537259,
+  "lng": -97.1426194,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://wacotrib.com/news/government/magnolia-church-restoration-plans-pass-historical-panels-muster-but-move-raises-questions/article_07a496cc-1ad6-52bd-9eb2-526f6c0e244c.html",
+    "kind": "History"
+   },
+   {
+    "url": "https://blogs.baylor.edu/preserving-waco/magnolia-properties/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://wacotrib.com/news/business/preservationists-hope-magnolia-can-rescue-123-year-old-waco-church/article_d520f517-59b8-5c59-b840-dd571eae4831.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
