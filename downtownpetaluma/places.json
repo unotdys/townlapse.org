@@ -1664,16 +1664,25 @@
  },
  {
   "name": "Pinky's Pizza Parlor",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "321 Petaluma Blvd South",
+  "start": 1962,
   "end": null,
   "category": "food",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.2318194,
-  "lng": -122.6347413
+  "note": "Pizza parlor established in 1962 and described locally as Petaluma's original pizza parlor. Still open on Petaluma Blvd South.",
+  "lat": 38.2320408,
+  "lng": -122.6346234,
+  "links": [
+   {
+    "url": "https://www.sonomamag.com/historic-restaurants-of-sonoma-county/",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.visitpetaluma.com/blog/best-pizza-parlors/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Buckhorn",
