@@ -821,6 +821,19 @@
      "https://www.sonomacounty.com/shopping/i-leoni"
     ]
    }
+  },
+  {
+   "target": "Wells Fargo",
+   "target_address": "125 Western Ave",
+   "fields": {
+    "note": "Wells Fargo bank branch, which moved here in 1987 from the old American Trust building at 101 Petaluma Blvd North. It took over the former Crocker Bank at Western Avenue and Keller Street and is still open.",
+    "start": 1987,
+    "approx": false,
+    "links": [
+     "https://locations.wellsfargo.com/ca/petaluma/125-western-ave",
+     "https://petalumahistorian.com/category/main-street-history-snapshots/page/2/"
+    ]
+   }
   }
  ]
 }

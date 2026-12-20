@@ -2007,15 +2007,24 @@
  {
   "name": "Wells Fargo",
   "address": "125 Western Ave",
-  "start": 2026,
+  "start": 1987,
   "end": null,
   "category": "services",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (bank). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Wells Fargo bank branch, which moved here in 1987 from the old American Trust building at 101 Petaluma Blvd North. It took over the former Crocker Bank at Western Avenue and Keller Street and is still open.",
   "lat": 38.233318,
-  "lng": -122.6417549
+  "lng": -122.6417549,
+  "links": [
+   {
+    "url": "https://petalumahistorian.com/category/main-street-history-snapshots/page/2/",
+    "kind": "History"
+   },
+   {
+    "url": "https://locations.wellsfargo.com/ca/petaluma/125-western-ave",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Wells Fargo",
