@@ -3519,15 +3519,24 @@
  {
   "name": "AC Hotel by Marriott Santa Rosa Downtown",
   "address": "300 Davis St",
-  "start": 2026,
+  "start": 2020,
   "end": null,
   "category": "hotel",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (hotel). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4384461,
-  "lng": -122.7194492
+  "lng": -122.7194492,
+  "links": [
+   {
+    "url": "https://mobi.hotelnewsresource.com/?p=112234",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.trip.com/hotels/sonoma-county-hotel-detail-58046880/ac-hotel-santa-rosa-sonoma-wine-country/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Starbucks",

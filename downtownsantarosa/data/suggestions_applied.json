@@ -444,6 +444,18 @@
      "https://karkoshomes.com/blog/on-fourth-street-railroad-squares-next-chapter-is-already-in-the-basement"
     ]
    }
+  },
+  {
+   "target": "AC Hotel by Marriott Santa Rosa Downtown",
+   "target_address": "300 Davis St",
+   "fields": {
+    "start": 2020,
+    "approx": true,
+    "links": [
+     "https://mobi.hotelnewsresource.com/?p=112234",
+     "https://www.trip.com/hotels/sonoma-county-hotel-detail-58046880/ac-hotel-santa-rosa-sonoma-wine-country/"
+    ]
+   }
   }
  ]
 }
