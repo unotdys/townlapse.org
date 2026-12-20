@@ -728,6 +728,19 @@
      "https://www.sonomamag.com/15-favorite-lunch-spots-in-petaluma/"
     ]
    }
+  },
+  {
+   "target": "Rain Dog Records",
+   "target_address": "1010 Petaluma Blvd North",
+   "fields": {
+    "note": "Record store that opened in February 2021 at 1060 Petaluma Blvd. North, taking over the former Spin Records space. It has been listed at 1010 Petaluma Blvd. North since at least November 2023 and is still open.",
+    "start": 2021,
+    "approx": false,
+    "links": [
+     "https://bohemian.com/record-store-day-lands-on-black-friday/",
+     "https://bohemian.com/vinyl-destinations-record-stores-keep-spinning-in-the-north-bay/"
+    ]
+   }
   }
  ]
 }

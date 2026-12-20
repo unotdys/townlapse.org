@@ -1796,15 +1796,24 @@
  {
   "name": "Rain Dog Records",
   "address": "1010 Petaluma Blvd North",
-  "start": 2026,
+  "start": 2021,
   "end": null,
   "category": "retail",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (music). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Record store that opened in February 2021 at 1060 Petaluma Blvd. North, taking over the former Spin Records space. It has been listed at 1010 Petaluma Blvd. North since at least November 2023 and is still open.",
   "lat": 38.2457669,
-  "lng": -122.6433459
+  "lng": -122.6433459,
+  "links": [
+   {
+    "url": "https://bohemian.com/record-store-day-lands-on-black-friday/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://bohemian.com/vinyl-destinations-record-stores-keep-spinning-in-the-north-bay/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "In-N-Out Burger",
