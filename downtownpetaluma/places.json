@@ -2060,6 +2060,28 @@
   ]
  },
  {
+  "name": "Real Döner",
+  "address": "307 F Street",
+  "start": 2009,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Family-run Turkish restaurant serving döner, kebabs and lahmacun. It opened in March 2009 and was still listed at this address in 2025.",
+  "lat": 38.2312424,
+  "lng": -122.6344934,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://bohemian.com/heart-work-1/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/sonoma-county-restaurants-locals-like-to-keep-secret/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

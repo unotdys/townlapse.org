@@ -1079,6 +1079,19 @@
     "https://www.svhs-pet.org/wp-content/uploads/2019/10/SVHS-Download-Brochure-10_3_19.pdf",
     "https://www.svhs-pet.org/wp-content/uploads/2026/07/SV-Profile-final-2026-2027.pdf"
    ]
+  },
+  {
+   "name": "Real D\u00f6ner",
+   "address": "307 F Street",
+   "note": "Family-run Turkish restaurant serving d\u00f6ner, kebabs and lahmacun. It opened in March 2009 and was still listed at this address in 2025.",
+   "start": 2009,
+   "end": null,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://bohemian.com/heart-work-1/",
+    "https://www.sonomamag.com/sonoma-county-restaurants-locals-like-to-keep-secret/"
+   ]
   }
  ],
  "corrections": [
