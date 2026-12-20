@@ -1577,15 +1577,24 @@
  {
   "name": "BlendCraft",
   "address": "3 4th St",
-  "start": 2026,
+  "start": 2024,
   "end": null,
   "category": "food",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Smoothie and shake shop that opened in April 2024 in the former Fruit in Motion space, according to Sonoma Magazine.",
   "lat": 38.2331909,
-  "lng": -122.6404699
+  "lng": -122.6404699,
+  "links": [
+   {
+    "url": "https://www.sonomamag.com/best-smoothie-spots-in-sonoma-county/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/page/64/?search=Gallery%20Route%20One",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "The Find",

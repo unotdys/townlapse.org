@@ -607,6 +607,19 @@
      "https://www.sonomamag.com/sol-food-has-finally-opened-in-petaluma/"
     ]
    }
+  },
+  {
+   "target": "BlendCraft",
+   "target_address": "3 4th St",
+   "fields": {
+    "note": "Smoothie and shake shop that opened in April 2024 in the former Fruit in Motion space, according to Sonoma Magazine.",
+    "start": 2024,
+    "approx": false,
+    "links": [
+     "https://www.sonomamag.com/best-smoothie-spots-in-sonoma-county/",
+     "https://www.sonomamag.com/page/64/?search=Gallery%20Route%20One"
+    ]
+   }
   }
  ]
 }
