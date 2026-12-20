@@ -114,6 +114,19 @@
     "https://www.restaurantji.com/ca/santa-rosa/fu-zhou-super-buffet-/",
     "https://www.sonomamag.com/christmas-dining-in-sonoma-2012/"
    ]
+  },
+  {
+   "name": "19Ten Bar & Provisions",
+   "address": "115 4th Street",
+   "note": "Bar and restaurant in the former Jack & Tony's space at 115 4th Street, described as newly opened in June 2023. It permanently closed in early October 2024.",
+   "start": 2023,
+   "end": 2024,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://idiomstudio.com/blogs/feed/these-sonoma-county-restaurants-put-the-joy-back-into-dining-out",
+    "https://www.sonomamag.com/19ten-closes-in-santa-rosas-railroad-square/"
+   ]
   }
  ],
  "corrections": [

@@ -190,6 +190,28 @@
   ]
  },
  {
+  "name": "19Ten Bar & Provisions",
+  "address": "115 4th Street",
+  "start": 2023,
+  "end": 2024,
+  "category": "food",
+  "approx": true,
+  "note": "Bar and restaurant in the former Jack & Tony's space at 115 4th Street, described as newly opened in June 2023. It permanently closed in early October 2024.",
+  "lat": 38.4378118,
+  "lng": -122.7202752,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://idiomstudio.com/blogs/feed/these-sonoma-county-restaurants-put-the-joy-back-into-dining-out",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/19ten-closes-in-santa-rosas-railroad-square/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
