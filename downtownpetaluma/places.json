@@ -628,6 +628,32 @@
   ]
  },
  {
+  "name": "Hoocha Hard Kombucha",
+  "address": "133 Copeland Street",
+  "start": 2023,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Tasting room of the Petaluma hard kombucha maker Hoocha, in Suite B at 133 Copeland Street near The Block. Opened around 2023 as the brand's first tasting room, with limited weekly hours and a covered patio.",
+  "lat": 38.2380548,
+  "lng": -122.6390974,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.visitpetaluma.com/wp-content/uploads/beer-cider-kombucha.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.brewbound.com/news/hoocha-hard-kombucha-opens-first-tasting-room-in-petaluma-ca/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomacounty.com/profiles/hoocha-hard-kombucha",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
