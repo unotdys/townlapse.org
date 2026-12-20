@@ -511,6 +511,19 @@
      "https://www.concertina.info/tina.faq/conc-sho.htm"
     ]
    }
+  },
+  {
+   "target": "Petaluma Seed Bank",
+   "target_address": "110 Petaluma Blvd North",
+   "fields": {
+    "note": "Baker Creek Heirloom Seeds' heirloom seed and garden store, which moved here in spring 2018 from the 1924 Sonoma County National Bank building half a block north. It is still open beside the Petaluma River.",
+    "start": 2018,
+    "approx": false,
+    "links": [
+     "https://online.flipbuilder.com/opcf/nxkz/files/basic-html/page27.html",
+     "https://www.rareseeds.com/pages/petaluma-seed-bank"
+    ]
+   }
   }
  ]
 }
