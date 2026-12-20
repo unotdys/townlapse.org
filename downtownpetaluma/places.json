@@ -508,6 +508,40 @@
   ]
  },
  {
+  "name": "Easy Rider",
+  "address": "190 Kentucky Street",
+  "start": 2022,
+  "end": 2024,
+  "category": "food",
+  "approx": false,
+  "note": "Southern-style restaurant at the corner of Kentucky and Washington streets that opened in 2022 and closed on December 31, 2024. Its space later became Bijou, and some sources list the address as 33 Washington St.",
+  "lat": 38.2352435,
+  "lng": -122.6418286,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://visitpetaluma.com/wp-content/uploads/Dining-Guide-AMERI-updated-7-15-2024.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://ashleymcsweeney.com/blog/why-petalumas-best-chefs-are-trading-tasting-menus-for-tuesday-night-dinners",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.petaluma360.com/article/news/petalumas-newest-restaurant-easy-rider-offers-low-country-elevated/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/fine-dining-chefs-from-table-culture-provisions-taking-over-easy-rider-space-in-petaluma/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/these-sonoma-county-restaurants-closed-in-2024/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
