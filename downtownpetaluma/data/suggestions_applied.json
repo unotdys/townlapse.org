@@ -1087,6 +1087,20 @@
      "https://www.petalumamuseum.com/?p=5876"
     ]
    }
+  },
+  {
+   "target": "Ray's Delicatessen & Tavern",
+   "target_address": "900 Western Ave",
+   "fields": {
+    "note": "A deli and tavern on Western Avenue known for its soft rolls, open since 1947. It went by Larray's for a time before new owners brought back the original name, Ray's.",
+    "start": 1947,
+    "approx": false,
+    "links": [
+     "https://patch.com/california/petaluma/new-larrays-owners-envision-a-simple-deli-with-a-touc805ccb481c",
+     "https://www.petaluma360.com/entertainment/7119223-181/volpis-in-petaluma-beer-deer",
+     "https://www.sonomamag.com/15-favorite-lunch-spots-in-petaluma/"
+    ]
+   }
   }
  ]
 }

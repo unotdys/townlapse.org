@@ -2640,15 +2640,28 @@
  {
   "name": "Ray's Delicatessen & Tavern",
   "address": "900 Western Ave",
-  "start": 2026,
+  "start": 1947,
   "end": null,
   "category": "food",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "A deli and tavern on Western Avenue known for its soft rolls, open since 1947. It went by Larray's for a time before new owners brought back the original name, Ray's.",
   "lat": 38.230151,
-  "lng": -122.6528703
+  "lng": -122.6528703,
+  "links": [
+   {
+    "url": "https://patch.com/california/petaluma/new-larrays-owners-envision-a-simple-deli-with-a-touc805ccb481c",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.petaluma360.com/entertainment/7119223-181/volpis-in-petaluma-beer-deer",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/15-favorite-lunch-spots-in-petaluma/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Mormon Church",
