@@ -1824,6 +1824,32 @@
   ]
  },
  {
+  "name": "Best Western Petaluma Inn",
+  "address": "200 South McDowell Boulevard",
+  "start": 1961,
+  "end": null,
+  "category": "hotel",
+  "approx": true,
+  "note": "Two-story motor inn with about 73 rooms and an outdoor pool on South McDowell Boulevard, about a mile east of downtown. It was built in the early 1960s (listings give 1961 or 1963), and it is still open as a Best Western hotel.",
+  "lat": 38.248749,
+  "lng": -122.6252251,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www-eur.cvent.com/venues/fi-FI/petaluma/hotel/best-western-petaluma-inn/venue-fe8ba17b-0bf4-4444-b599-f544158ebf95",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonoma.com/businesses/2613?page=7",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomacounty.com/profiles/best-western-petaluma-inn",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

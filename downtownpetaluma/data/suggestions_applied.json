@@ -949,6 +949,20 @@
     "https://risibisirestaurant.com/about",
     "https://www.opentable.com/r/risibisi-petaluma"
    ]
+  },
+  {
+   "name": "Best Western Petaluma Inn",
+   "address": "200 South McDowell Boulevard",
+   "note": "Two-story motor inn with about 73 rooms and an outdoor pool on South McDowell Boulevard, about a mile east of downtown. It was built in the early 1960s (listings give 1961 or 1963), and it is still open as a Best Western hotel.",
+   "start": 1961,
+   "end": null,
+   "category": "hotel",
+   "approx": true,
+   "links": [
+    "https://www-eur.cvent.com/venues/fi-FI/petaluma/hotel/best-western-petaluma-inn/venue-fe8ba17b-0bf4-4444-b599-f544158ebf95",
+    "https://www.sonoma.com/businesses/2613?page=7",
+    "https://www.sonomacounty.com/profiles/best-western-petaluma-inn"
+   ]
   }
  ],
  "corrections": [
