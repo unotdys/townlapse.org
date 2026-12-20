@@ -2569,6 +2569,44 @@
   ]
  },
  {
+  "name": "Petaluma Silk Mill (Carlson-Currier Silk Mill)",
+  "address": "420 Jefferson Street",
+  "start": 1892,
+  "end": 2007,
+  "category": "landmark",
+  "approx": true,
+  "note": "Brick silk mill built in 1892 for the Carlson-Currier Silk Manufacturing Co., later run by Belding-Heminway-Corticelli and from 1940 by Sunset Line & Twine Co. It was added to the National Register of Historic Places in 1986, and manufacturing ended when Sunset Line & Twine moved to the Midwest around 2006-07.",
+  "lat": 38.236331,
+  "lng": -122.6312729,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://npgallery.nps.gov/AssetDetail/8ec8f286-ccde-4b32-97e1-dfc94695ae35",
+    "kind": "History"
+   },
+   {
+    "url": "https://npgallery.nps.gov/AssetDetail/NRIS/86000386",
+    "kind": "History"
+   },
+   {
+    "url": "https://npgallery.nps.gov/GetAsset/8ec8f286-ccde-4b32-97e1-dfc94695ae35/",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.visitpetaluma.com/blog/bringing-a-historic-maker-back-to-life/",
+    "kind": "History"
+   },
+   {
+    "url": "https://watershed-classroom.squarespace.com/blog/2015/8/21/petaluma-silk-mill-sunset-line-twine",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.northbaybiz.com/2018/09/05/the-old-silk-mill/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
