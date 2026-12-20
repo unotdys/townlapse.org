@@ -1446,6 +1446,20 @@
    "links": [
     "https://wacohistory.org/items/show/181"
    ]
+  },
+  {
+   "name": "Geyser Ice Company",
+   "address": "927 Webster Avenue",
+   "note": "Ice plant founded in 1892 that drew water from an artesian well on the site and delivered ice across the Waco area. Southland Corporation took it over in 1954, it later operated as Reddy Ice, and ice was made there until about 2014.",
+   "start": 1892,
+   "end": 2014,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://adamcaudill.com/photo/2022/07/22/geyser-ice-company-waco/",
+    "https://wacohistory.org/items/show/135",
+    "https://www.wacohistory.org/files/show/1537"
+   ]
   }
  ],
  "corrections": [
