@@ -598,6 +598,36 @@
   ]
  },
  {
+  "name": "Quinua Cocina Peruana",
+  "address": "500 Petaluma Boulevard South",
+  "start": 2016,
+  "end": 2024,
+  "category": "food",
+  "approx": false,
+  "note": "Peruvian restaurant that opened in early 2016. It closed this location in January 2024 after a lease dispute and later reopened in Santa Rosa.",
+  "lat": 38.230874,
+  "lng": -122.632938,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.sonomamag.com/2016s-biggest-restaurant-openings-and-closings-in-sonoma-county/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/?p=114337",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/popular-petaluma-restaurant-finds-new-home-in-santa-rosa/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/quinua-cocina-new-petaluma-peruvian-restaurant/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

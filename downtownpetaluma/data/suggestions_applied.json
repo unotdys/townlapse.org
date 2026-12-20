@@ -313,6 +313,21 @@
     "https://www.sonomamag.com/french-chef-behind-brigitte-bistro-finds-a-new-life-in-petaluma/",
     "https://www.sonomamag.com/petalumas-brigitte-bistro-is-the-real-french-deal/"
    ]
+  },
+  {
+   "name": "Quinua Cocina Peruana",
+   "address": "500 Petaluma Boulevard South",
+   "note": "Peruvian restaurant that opened in early 2016. It closed this location in January 2024 after a lease dispute and later reopened in Santa Rosa.",
+   "start": 2016,
+   "end": 2024,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://www.sonomamag.com/2016s-biggest-restaurant-openings-and-closings-in-sonoma-county/",
+    "https://www.sonomamag.com/?p=114337",
+    "https://www.sonomamag.com/popular-petaluma-restaurant-finds-new-home-in-santa-rosa/",
+    "https://www.sonomamag.com/quinua-cocina-new-petaluma-peruvian-restaurant/"
+   ]
   }
  ],
  "corrections": [
