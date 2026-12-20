@@ -2105,6 +2105,24 @@
   ]
  },
  {
+  "name": "First Baptist Church of Waco N.B.C.",
+  "address": "611 Jefferson Avenue",
+  "start": 1928,
+  "end": 2023,
+  "category": "worship",
+  "approx": false,
+  "note": "This historically Black Baptist congregation began in 1901 as North Eighth Street Church and built its Jefferson Avenue church in 1928. It held its last service there on New Year's Eve 2023, then swapped buildings with Templo Nueva Vida and moved to North 22nd Street.",
+  "lat": 31.5587157,
+  "lng": -97.1362782,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.homebuilderdeveloper.com/church-construction/historic-black-waco-congregation-growing-hispanic-church-swap-buildings-waco-tribune-herald.php",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,

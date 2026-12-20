@@ -1122,6 +1122,18 @@
     "https://baylorline.com/ivy-square-moves-on-to-greener-pastures/",
     "https://www.carbon-izer.com/aerostar/waco/ivysquare.html"
    ]
+  },
+  {
+   "name": "First Baptist Church of Waco N.B.C.",
+   "address": "611 Jefferson Avenue",
+   "note": "This historically Black Baptist congregation began in 1901 as North Eighth Street Church and built its Jefferson Avenue church in 1928. It held its last service there on New Year's Eve 2023, then swapped buildings with Templo Nueva Vida and moved to North 22nd Street.",
+   "start": 1928,
+   "end": 2023,
+   "category": "worship",
+   "approx": false,
+   "links": [
+    "https://www.homebuilderdeveloper.com/church-construction/historic-black-waco-congregation-growing-hispanic-church-swap-buildings-waco-tribune-herald.php"
+   ]
   }
  ],
  "corrections": [
