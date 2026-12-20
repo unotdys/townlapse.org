@@ -1099,6 +1099,32 @@
   ]
  },
  {
+  "name": "Mario & John's",
+  "address": "428 East D Street",
+  "start": 1946,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "A neighborhood tavern that began as E. Coletti's and was renamed by brothers Mario and John in 1946. New owners bought it in 2013 and turned it into a cocktail bar, keeping its vintage fixtures.",
+  "lat": 38.2376797,
+  "lng": -122.6330809,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://edition.pagesuite.com/tribune/article_popover.aspx?guid=fffea03a-1cef-4d88-ac66-56f20d4b0e98",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.porches.app/petaluma/posts/last-word-at-mario-john-s-5mi4",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomacounty.com/profiles/mario-johns-tavern",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
