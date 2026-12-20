@@ -1585,6 +1585,33 @@
   ]
  },
  {
+  "name": "Empire Automotive, Inc.",
+  "address": "412 Madison Street",
+  "start": 2026,
+  "end": null,
+  "category": "services",
+  "approx": true,
+  "note": "Full-service auto repair shop at 412/416 Madison Street that works on foreign and domestic cars, including diesel and hybrid vehicles. It is still listed at this address.",
+  "lat": 38.2400313,
+  "lng": -122.6383388,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://empireautomotiveinc.mynapatools.com/2012/6/20/deciphering-the-menu-board-at-service-centers-part-2/191896/382/21",
+    "kind": "Article"
+   },
+   {
+    "url": "https://empireautomotiveinc.mynapatools.com/2024/11/17/bump-in-the-road-alignment/5377404/17988/28",
+    "kind": "Article"
+   },
+   {
+    "url": "https://naicslist.com/company-profile/empire-automotive-inc-petaluma-ca-94952",
+    "kind": "Article"
+   }
+  ],
+  "start_unknown": true
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
