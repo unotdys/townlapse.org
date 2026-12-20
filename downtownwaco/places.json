@@ -2393,6 +2393,24 @@
   ]
  },
  {
+  "name": "Del Taco",
+  "address": "301 Dutton Avenue",
+  "start": 1985,
+  "end": 1987,
+  "category": "food",
+  "approx": true,
+  "note": "Del Taco fast-food restaurant near Ivy Square, open from about 1985 to 1987 after Taco Plaza closed. The building later held Taco Bueno and Lupita's.",
+  "lat": 31.550767,
+  "lng": -97.120877,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.carbon-izer.com/aerostar/waco/ivysquare.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
