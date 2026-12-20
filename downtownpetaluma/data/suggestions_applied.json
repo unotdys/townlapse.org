@@ -660,6 +660,19 @@
      "https://www.foodbevg.com/US/Carlsbad/115089114953748/Jersey-Mike%27s-Subs"
     ]
    }
+  },
+  {
+   "target": "Old Chicago Pizza",
+   "target_address": "41 Petaluma Blvd North",
+   "fields": {
+    "note": "Deep-dish pizza restaurant opened in 1978 in a historic 1870s building on Petaluma Blvd North. Still open today.",
+    "start": 1978,
+    "approx": false,
+    "links": [
+     "https://shoppetaluma.com/merchants/old-chicago-pizza/",
+     "https://www.sonomamag.com/historic-restaurants-of-sonoma-county/"
+    ]
+   }
   }
  ]
 }

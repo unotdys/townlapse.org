@@ -1390,15 +1390,24 @@
  {
   "name": "Old Chicago Pizza",
   "address": "41 Petaluma Blvd North",
-  "start": 2026,
+  "start": 1978,
   "end": null,
   "category": "food",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Deep-dish pizza restaurant opened in 1978 in a historic 1870s building on Petaluma Blvd North. Still open today.",
   "lat": 38.2335626,
-  "lng": -122.6403776
+  "lng": -122.6403776,
+  "links": [
+   {
+    "url": "https://www.sonomamag.com/historic-restaurants-of-sonoma-county/",
+    "kind": "History"
+   },
+   {
+    "url": "https://shoppetaluma.com/merchants/old-chicago-pizza/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Petaluma Speedway",
