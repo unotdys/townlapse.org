@@ -1774,15 +1774,24 @@
  {
   "name": "Charley's Wine Country Deli",
   "address": "601 Petaluma Blvd South",
-  "start": 2026,
+  "start": 1975,
   "end": null,
   "category": "food",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (deli). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Opened in 1975 as a discount liquor store and added a deli in the early 1980s. The founding family bought it back in 2015 and reopened it as a wine country deli and taproom.",
   "lat": 38.2307254,
-  "lng": -122.6314627
+  "lng": -122.6314627,
+  "links": [
+   {
+    "url": "https://www.charleyswinecountrydeli.com/about",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/15-favorite-lunch-spots-in-petaluma/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Rain Dog Records",

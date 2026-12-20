@@ -715,6 +715,19 @@
      "https://www.sonomamag.com/crooked-goat-brewing-comes-home-to-petaluma/"
     ]
    }
+  },
+  {
+   "target": "Charley's Wine Country Deli",
+   "target_address": "601 Petaluma Blvd South",
+   "fields": {
+    "note": "Opened in 1975 as a discount liquor store and added a deli in the early 1980s. The founding family bought it back in 2015 and reopened it as a wine country deli and taproom.",
+    "start": 1975,
+    "approx": false,
+    "links": [
+     "https://www.charleyswinecountrydeli.com/about",
+     "https://www.sonomamag.com/15-favorite-lunch-spots-in-petaluma/"
+    ]
+   }
   }
  ]
 }
