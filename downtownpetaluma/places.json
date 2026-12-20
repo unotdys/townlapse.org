@@ -2345,6 +2345,32 @@
   "start_unknown": true
  },
  {
+  "name": "Lace House Linen Supply",
+  "address": "128 Liberty Street",
+  "start": 1915,
+  "end": 2004,
+  "category": "services",
+  "approx": true,
+  "note": "Family laundry and linen-supply business founded at 128 Liberty Street in 1915, which rebuilt here after a fire in the late 1940s. It later moved to a larger facility elsewhere in Petaluma, apparently around 2004.",
+  "lat": 38.2337347,
+  "lng": -122.6431629,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://lacehouselinen.com/history/",
+    "kind": "History"
+   },
+   {
+    "url": "https://lacehouselinen.com/about-us/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://oliversmarket.com/?p=2660",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

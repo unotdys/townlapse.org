@@ -1226,6 +1226,20 @@
     "https://petalumadocs.cityofpetaluma.net/WebLink/CookieCheck.aspx?redirect=%2FWebLink%2FDocView.aspx%3Fid%3D9700%26dbid%3D0%26repo%3DPetaluma",
     "https://www.1degree.org/opp/get-adult-day-care-services-for-petaluma-people-services-center?s=related"
    ]
+  },
+  {
+   "name": "Lace House Linen Supply",
+   "address": "128 Liberty Street",
+   "note": "Family laundry and linen-supply business founded at 128 Liberty Street in 1915, which rebuilt here after a fire in the late 1940s. It later moved to a larger facility elsewhere in Petaluma, apparently around 2004.",
+   "start": 1915,
+   "end": 2004,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://lacehouselinen.com/about-us/",
+    "https://lacehouselinen.com/history/",
+    "https://oliversmarket.com/?p=2660"
+   ]
   }
  ],
  "corrections": [
