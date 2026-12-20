@@ -127,6 +127,19 @@
     "https://www.petaluma360.com/news/8520166-181/new-hotel-opens-in-petalumas?ref=TSM",
     "https://www.pressdemocrat.com/news/8334692-181/hampton-inn-petaluma-set-to?ref=TSM"
    ]
+  },
+  {
+   "name": "Petaluma Police Department",
+   "address": "969 Petaluma Blvd North",
+   "note": "Petaluma's police station on Petaluma Boulevard North, still in use today. The city plans to replace it with a new public safety facility, and the year police moved in isn't confirmed yet.",
+   "start": null,
+   "end": null,
+   "category": "civic",
+   "approx": true,
+   "links": [
+    "https://ceqanet.lci.ca.gov/2025101394",
+    "https://cityofpetaluma.primegov.com/meeting/document/806.pdf"
+   ]
   }
  ],
  "corrections": [

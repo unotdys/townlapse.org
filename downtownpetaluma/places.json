@@ -243,6 +243,29 @@
   ]
  },
  {
+  "name": "Petaluma Police Department",
+  "address": "969 Petaluma Blvd North",
+  "start": 2026,
+  "end": null,
+  "category": "civic",
+  "approx": true,
+  "note": "Petaluma's police station on Petaluma Boulevard North, still in use today. The city plans to replace it with a new public safety facility, and the year police moved in isn't confirmed yet.",
+  "lat": 38.2462637,
+  "lng": -122.6456747,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://cityofpetaluma.primegov.com/meeting/document/806.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://ceqanet.lci.ca.gov/2025101394",
+    "kind": "History"
+   }
+  ],
+  "start_unknown": true
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
@@ -2558,19 +2581,6 @@
   "note": "Open today (car parts). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.2321272,
   "lng": -122.6392749
- },
- {
-  "name": "Petaluma Police Department",
-  "address": "969 Petaluma Blvd North",
-  "start": 2026,
-  "end": null,
-  "category": "civic",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (police). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.2462497,
-  "lng": -122.6456708
  },
  {
   "name": "Mi Pueblo",
