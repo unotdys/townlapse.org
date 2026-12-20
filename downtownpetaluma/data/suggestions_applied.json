@@ -752,6 +752,20 @@
     "https://www.sonomamag.com/best-sonoma-county-restaurant-openings-2012/",
     "https://www.sonomamag.com/social-club-petaluma/"
    ]
+  },
+  {
+   "name": "Chicken Pharm",
+   "address": "132 Keller Street",
+   "note": "Chicken restaurant that opened in 2017 in the former Tuttle Drug store, which inspired its name. Its closing date is unknown; Kapu later took over the space.",
+   "start": 2017,
+   "end": 2017,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.fsrmagazine.com/industry-news/chicken-pharm-open-petaluma-saturday/",
+    "https://www.petaluma360.com/news/7697463-181/petalumas-new-chicken-pharm-worth?ref=TSM",
+    "https://www.sonomamag.com/chicken-pharm-restaurant-comes-to-roost-in-petaluma/"
+   ]
   }
  ],
  "corrections": [

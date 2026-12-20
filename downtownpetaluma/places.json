@@ -1455,6 +1455,32 @@
   ]
  },
  {
+  "name": "Chicken Pharm",
+  "address": "132 Keller Street",
+  "start": 2017,
+  "end": 2017,
+  "category": "food",
+  "approx": true,
+  "note": "Chicken restaurant that opened in 2017 in the former Tuttle Drug store, which inspired its name. Its closing date is unknown; Kapu later took over the space.",
+  "lat": 38.234626,
+  "lng": -122.6424031,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.fsrmagazine.com/industry-news/chicken-pharm-open-petaluma-saturday/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.petaluma360.com/news/7697463-181/petalumas-new-chicken-pharm-worth?ref=TSM",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/chicken-pharm-restaurant-comes-to-roost-in-petaluma/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
