@@ -1880,6 +1880,24 @@
   ]
  },
  {
+  "name": "Lapidary Central",
+  "address": "316 B Street",
+  "start": 1981,
+  "end": 2001,
+  "category": "retail",
+  "approx": false,
+  "note": "Lapidary shop in the 1950 Neilsen Building from 1981 to 2001. Tuscan Gardens later took over the space.",
+  "lat": 38.2332157,
+  "lng": -122.6393975,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://kjrinehart.com/2023/10/01/mid-century-modern-commercial-architecture-represented-in-petalumas-neilsen-building/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

@@ -978,6 +978,18 @@
     "https://www.sonomamag.com/page/49/?search=Marin",
     "https://www.sonomamag.com/portworks-wine-lounge-in-petaluma-expands-offerings-under-new-ownership/"
    ]
+  },
+  {
+   "name": "Lapidary Central",
+   "address": "316 B Street",
+   "note": "Lapidary shop in the 1950 Neilsen Building from 1981 to 2001. Tuscan Gardens later took over the space.",
+   "start": 1981,
+   "end": 2001,
+   "category": "retail",
+   "approx": false,
+   "links": [
+    "https://kjrinehart.com/2023/10/01/mid-century-modern-commercial-architecture-represented-in-petalumas-neilsen-building/"
+   ]
   }
  ],
  "corrections": [
