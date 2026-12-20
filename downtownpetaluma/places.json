@@ -78,6 +78,32 @@
   ]
  },
  {
+  "name": "Exchange Bank",
+  "address": "2 East Washington St",
+  "start": 1973,
+  "end": 2025,
+  "category": "services",
+  "approx": false,
+  "note": "Exchange Bank's first Petaluma branch opened in 1973, and this office later became its Petaluma Main branch. It closed in December 2025 when the branch moved to 200 Kentucky Street and was renamed Petaluma West.",
+  "lat": 38.235933,
+  "lng": -122.640059,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://banks.usadb.org/branch-218552-exchange-bank-petaluma-main-branch",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.exchangebank.com/news-room/exchange-bank-announces-grand-opening-of-marin-and-petaluma-branches",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.exchangebank.com/petalumamoves",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
