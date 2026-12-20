@@ -1523,6 +1523,32 @@
   ]
  },
  {
+  "name": "Taco Cabana",
+  "address": "825 South 6th Street",
+  "start": 2009,
+  "end": 2020,
+  "category": "food",
+  "approx": true,
+  "note": "Taco Cabana drive-through restaurant across I-35 from Baylor, open by at least the late 2000s. It closed in January 2020 when its parent company shut 19 Texas locations; Hawaiian Bros later opened at the address.",
+  "lat": 31.5501972,
+  "lng": -97.126025,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.baylor.edu/content/services/document.php/101745.pdf#page=7",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kwtx.com/content/news/Local-Taco-Cabana-among-19-targeted-for-closure-in-Texas-566950161.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kxxv.com/hometown/mclennan-county/waco-college-station-taco-cabana-closed-effective-immediately",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,

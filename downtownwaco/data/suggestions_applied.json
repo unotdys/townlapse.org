@@ -823,6 +823,20 @@
     "https://glasstire.com/events/2021/10/01/kermit-oliver-new-narratives-new-beginnings/",
     "https://www.tdlr.texas.gov/TABS/Projects/TABS2020020137"
    ]
+  },
+  {
+   "name": "Taco Cabana",
+   "address": "825 South 6th Street",
+   "note": "Taco Cabana drive-through restaurant across I-35 from Baylor, open by at least the late 2000s. It closed in January 2020 when its parent company shut 19 Texas locations; Hawaiian Bros later opened at the address.",
+   "start": 2009,
+   "end": 2020,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.baylor.edu/content/services/document.php/101745.pdf#page=7",
+    "https://www.kwtx.com/content/news/Local-Taco-Cabana-among-19-targeted-for-closure-in-Texas-566950161.html",
+    "https://www.kxxv.com/hometown/mclennan-county/waco-college-station-taco-cabana-closed-effective-immediately"
+   ]
   }
  ],
  "corrections": [
