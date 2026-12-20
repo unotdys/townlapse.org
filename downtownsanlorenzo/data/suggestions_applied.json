@@ -145,6 +145,21 @@
     "https://www.mapquest.com/us/california/classic-burger-11889351",
     "https://www.ubereats.com/store/classic-burger/RnY2QpGaVX2dPyy2HEzuog"
    ]
+  },
+  {
+   "name": "San Lorenzo Village Homes Association Community Hall",
+   "address": "377 Paseo Grande",
+   "note": "Village Hall of the San Lorenzo Village Homes Association, used for the association's monthly board meetings, community events and hall rentals. It has also hosted public meetings, such as an Alameda County committee meeting in 2015.",
+   "start": null,
+   "end": null,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "https://slvha.com/",
+    "https://www.acgov.org/board/com_calendar/documents/Unincorporated_Services_minutes_September_23_2015I.pdf",
+    "https://www.acgov.org/board/com_calendar/documents/Unincorporated_Services_minutes_September_23_2015I.pdf#page=1",
+    "https://www.slvha.com/pdf/village-briefs/2026-02 Mar-Apr - Village Briefs.pdf"
+   ]
   }
  ],
  "corrections": [

@@ -285,6 +285,37 @@
   "start_unknown": true
  },
  {
+  "name": "San Lorenzo Village Homes Association Community Hall",
+  "address": "377 Paseo Grande",
+  "start": 2026,
+  "end": null,
+  "category": "community",
+  "approx": true,
+  "note": "Village Hall of the San Lorenzo Village Homes Association, used for the association's monthly board meetings, community events and hall rentals. It has also hosted public meetings, such as an Alameda County committee meeting in 2015.",
+  "lat": 37.6809197,
+  "lng": -122.126179,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.acgov.org/board/com_calendar/documents/Unincorporated_Services_minutes_September_23_2015I.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.slvha.com/pdf/village-briefs/2026-02 Mar-Apr - Village Briefs.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://slvha.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.acgov.org/board/com_calendar/documents/Unincorporated_Services_minutes_September_23_2015I.pdf#page=1",
+    "kind": "Article"
+   }
+  ],
+  "start_unknown": true
+ },
+ {
   "name": "San Lorenzo Post Office",
   "address": "address not listed",
   "start": 2026,
