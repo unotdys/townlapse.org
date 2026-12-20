@@ -1005,6 +1005,18 @@
     "https://npgallery.nps.gov/GetAsset/f9e7adc3-8e17-4bd1-bde3-cf50a8687057",
     "https://www.hmdb.org/m.asp?m=17580"
    ]
+  },
+  {
+   "name": "Quick Clean Center",
+   "address": "214 Western Avenue",
+   "note": "Dry cleaners that opened on Western Avenue in 1962 and changed owners in the early 1980s. It had closed for good by 2019, and its old sign was taken down in July 2025.",
+   "start": 1962,
+   "end": 2019,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://kjrinehart.com/2025/07/11/the-quick-clean-sign-a-small-loss-in-petalumas-commercial-history/"
+   ]
   }
  ],
  "corrections": [

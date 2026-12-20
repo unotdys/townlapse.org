@@ -1914,6 +1914,24 @@
   ]
  },
  {
+  "name": "Quick Clean Center",
+  "address": "214 Western Avenue",
+  "start": 1962,
+  "end": 2019,
+  "category": "services",
+  "approx": true,
+  "note": "Dry cleaners that opened on Western Avenue in 1962 and changed owners in the early 1980s. It had closed for good by 2019, and its old sign was taken down in July 2025.",
+  "lat": 38.2333719,
+  "lng": -122.6426083,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://kjrinehart.com/2025/07/11/the-quick-clean-sign-a-small-loss-in-petalumas-commercial-history/",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
