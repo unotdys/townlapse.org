@@ -1499,6 +1499,19 @@
     "https://centralanimalhosp.com/",
     "https://www.petzooie.com/vets/petaluma/california/central-animal-hospital/203-d-st"
    ]
+  },
+  {
+   "name": "Van Bebber Bros.",
+   "address": "729 Petaluma Boulevard South",
+   "note": "Van Bebber Bros., a steel supply business founded by two blacksmith brothers in 1901, moved in 1956 to this four-acre site on what was then Third Street. It is described as Petaluma's oldest family-owned business.",
+   "start": 1956,
+   "end": null,
+   "category": "retail",
+   "approx": false,
+   "links": [
+    "https://www.petaluma360.com/entertainment/9121744-181/toolin-around-town-the-long",
+    "https://www.vanbebbersteel.com/argus-courier-write-up"
+   ]
   }
  ],
  "corrections": [

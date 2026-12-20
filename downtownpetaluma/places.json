@@ -2875,6 +2875,28 @@
   ]
  },
  {
+  "name": "Van Bebber Bros.",
+  "address": "729 Petaluma Boulevard South",
+  "start": 1956,
+  "end": null,
+  "category": "retail",
+  "approx": false,
+  "note": "Van Bebber Bros., a steel supply business founded by two blacksmith brothers in 1901, moved in 1956 to this four-acre site on what was then Third Street. It is described as Petaluma's oldest family-owned business.",
+  "lat": 38.2301242,
+  "lng": -122.6292613,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.petaluma360.com/entertainment/9121744-181/toolin-around-town-the-long",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.vanbebbersteel.com/argus-courier-write-up",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
