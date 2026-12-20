@@ -2343,17 +2343,39 @@
   ]
  },
  {
-  "name": "Senior Center",
-  "address": "address not listed",
-  "start": 2026,
+  "name": "Petaluma Senior Center",
+  "address": "211 Novak Drive",
+  "start": null,
   "end": null,
   "category": "community",
-  "approx": false,
+  "approx": true,
   "start_unknown": true,
   "source": "osm",
-  "note": "Open today (community centre). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.2322707,
-  "lng": -122.643477
+  "note": "The city's senior center at 211 Novak Drive, inside Lucchesi Park next to the Petaluma Community Center. It is still open, but the year it opened hasn't been confirmed.",
+  "lat": 38.2525836,
+  "lng": -122.6272546,
+  "links": [
+   {
+    "url": "https://www.plazasparksandplaygrounds.com/lucchesi-park-deep-history",
+    "kind": "History"
+   },
+   {
+    "url": "https://cityofpetaluma.org/petaluma-senior-center",
+    "kind": "Article"
+   },
+   {
+    "url": "https://cityofpetaluma.org/topics/senior-programs",
+    "kind": "Article"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Lucchesi_Park",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.northbaybiz.com/2012/05/24/a-gathering-place/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "McDonald's",

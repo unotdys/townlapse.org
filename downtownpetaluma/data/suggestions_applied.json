@@ -1027,6 +1027,24 @@
      "https://www.petalumavoice.org/alphabet-soup-expanding/"
     ]
    }
+  },
+  {
+   "target": "Senior Center",
+   "target_address": "address not listed",
+   "fields": {
+    "name": "Petaluma Senior Center",
+    "address": "211 Novak Drive",
+    "note": "The city's senior center at 211 Novak Drive, inside Lucchesi Park next to the Petaluma Community Center. It is still open, but the year it opened hasn't been confirmed.",
+    "start": null,
+    "approx": true,
+    "links": [
+     "https://cityofpetaluma.org/petaluma-senior-center",
+     "https://cityofpetaluma.org/topics/senior-programs",
+     "https://en.wikipedia.org/wiki/Lucchesi_Park",
+     "https://www.northbaybiz.com/2012/05/24/a-gathering-place/",
+     "https://www.plazasparksandplaygrounds.com/lucchesi-park-deep-history"
+    ]
+   }
   }
  ]
 }
