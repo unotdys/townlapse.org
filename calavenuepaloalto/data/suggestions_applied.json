@@ -708,6 +708,21 @@
    "links": [
     "https://www.paloaltoonline.com/business/2025/11/19/mini-cat-town-celebrates-its-new-home-on-cal-ave/"
    ]
+  },
+  {
+   "name": "Moods Wine Bar",
+   "address": "320 South California Ave",
+   "note": "Wine bar that opened in 2017 inside Printers Cafe, with a list focused on California wines. It left in spring 2024 when the cafe's lease ended and later reopened in Sunnyvale.",
+   "start": 2017,
+   "end": 2024,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://www.almanacnews.com/food/feature-food/2025/07/09/the-peninsulas-wine-scene-gets-a-cozy-refresh-with-two-spots-focused-on-connection-curation-and-comfort/",
+    "https://www.paloaltoonline.com/blogs/p/2017/09/01/palo-altos-printers-cafe-opens-wine-bar",
+    "https://www.paloaltoonline.com/business/2024/04/09/as-printers-cafe-shutters-patrons-lament-end-of-an-era/",
+    "https://www.paloaltoonline.com/news/2024/03/14/printers-cafe-set-to-shutter-make-way-for-new-gym/"
+   ]
   }
  ],
  "corrections": [
