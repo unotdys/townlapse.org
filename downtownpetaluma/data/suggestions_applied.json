@@ -140,6 +140,20 @@
     "https://ceqanet.lci.ca.gov/2025101394",
     "https://cityofpetaluma.primegov.com/meeting/document/806.pdf"
    ]
+  },
+  {
+   "name": "First Presbyterian Church of Petaluma",
+   "address": "939 B St",
+   "note": "Presbyterian congregation organized in Petaluma in 1883 that first worshiped on Fourth Street. It moved to a new church on B Street that was completed in 1963, and it still meets there.",
+   "start": 1963,
+   "end": null,
+   "category": "worship",
+   "approx": true,
+   "links": [
+    "https://visitingchurches.blogspot.com/2011/04/first-presbyterian-church-local-history.html",
+    "https://www.petalumafirst.com/edits-page.html",
+    "https://www.slideserve.com/francesca/petaluma-1877"
+   ]
   }
  ],
  "corrections": [

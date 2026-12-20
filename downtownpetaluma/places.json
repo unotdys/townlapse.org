@@ -266,6 +266,32 @@
   "start_unknown": true
  },
  {
+  "name": "First Presbyterian Church of Petaluma",
+  "address": "939 B St",
+  "start": 1963,
+  "end": null,
+  "category": "worship",
+  "approx": true,
+  "note": "Presbyterian congregation organized in Petaluma in 1883 that first worshiped on Fourth Street. It moved to a new church on B Street that was completed in 1963, and it still meets there.",
+  "lat": 38.2251819,
+  "lng": -122.6441226,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://visitingchurches.blogspot.com/2011/04/first-presbyterian-church-local-history.html",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.petalumafirst.com/edits-page.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.slideserve.com/francesca/petaluma-1877",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
@@ -2737,19 +2763,6 @@
   "note": "Open today (place of worship). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.2332312,
   "lng": -122.6541783
- },
- {
-  "name": "First Presbyterian Church of Petaluma",
-  "address": "929 B St",
-  "start": 2026,
-  "end": null,
-  "category": "worship",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (place of worship). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.2250209,
-  "lng": -122.6435301
  },
  {
   "name": "FairWest Grocery",
