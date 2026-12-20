@@ -1368,15 +1368,24 @@
  {
   "name": "Jersey Mike's Subs",
   "address": "201 South McDowell Blvd",
-  "start": 2026,
+  "start": 2023,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (fast food). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Sandwich shop of the Jersey Mike's chain. Online listings and reviews show it open by mid-2023, and it is still open.",
   "lat": 38.2493276,
-  "lng": -122.625193
+  "lng": -122.625193,
+  "links": [
+   {
+    "url": "https://Ubereats.com/store/jersey-mikes-201-s-mcdowell-avenue-suite-b/j9x0fN0YSR-MOjF7G0yrPA",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.foodbevg.com/US/Carlsbad/115089114953748/Jersey-Mike%27s-Subs",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Old Chicago Pizza",

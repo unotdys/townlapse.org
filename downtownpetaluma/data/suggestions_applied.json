@@ -647,6 +647,19 @@
      "https://restaurants.fiveguys.com/401-kenilworth-drive"
     ]
    }
+  },
+  {
+   "target": "Jersey Mike's Subs",
+   "target_address": "201 South McDowell Blvd",
+   "fields": {
+    "note": "Sandwich shop of the Jersey Mike's chain. Online listings and reviews show it open by mid-2023, and it is still open.",
+    "start": 2023,
+    "approx": true,
+    "links": [
+     "https://Ubereats.com/store/jersey-mikes-201-s-mcdowell-avenue-suite-b/j9x0fN0YSR-MOjF7G0yrPA",
+     "https://www.foodbevg.com/US/Carlsbad/115089114953748/Jersey-Mike%27s-Subs"
+    ]
+   }
   }
  ]
 }
