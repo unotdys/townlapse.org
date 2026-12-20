@@ -2586,17 +2586,34 @@
   "lng": -122.6439321
  },
  {
-  "name": "Parent Sorenson Funeral Home",
+  "name": "Parent-Sorensen Mortuary",
   "address": "850 Keokuk St",
-  "start": 2026,
+  "start": 1982,
   "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "category": "services",
+  "approx": true,
   "source": "osm",
-  "note": "Open today (funeral directors). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Funeral home formed in the early 1980s when the owners of Parent Funeral Chapel, on Keokuk Street since the 1940s, bought Sorensen Funeral Home and merged the two here. It traces its roots to a Petaluma undertaker founded in 1856.",
   "lat": 38.2445702,
-  "lng": -122.6494945
+  "lng": -122.6494945,
+  "links": [
+   {
+    "url": "https://Parentsorensen.com/petaluma",
+    "kind": "Article"
+   },
+   {
+    "url": "https://checkbook.org/ca/petaluma/funeral-homes/parent-sorensen-mortuary-and-crematory/210mg",
+    "kind": "Article"
+   },
+   {
+    "url": "https://parentsorensen.com/petaluma",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.funeralus.com/directory/funeral-home/parent-sorensen-mortuary-sebastopol-sebastopol-ca-7575",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Metro Hotel",
