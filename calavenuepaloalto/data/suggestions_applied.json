@@ -2146,6 +2146,18 @@
      "https://www.paloaltoonline.com/mountain-view/2023/12/07/five-new-palo-alto-eateries-serving-everything-from-jar-cakes-to-nepalese-food/"
     ]
    }
+  },
+  {
+   "target": "Izzy's Brooklyn Bagels",
+   "target_address": "477 South California Ave",
+   "fields": {
+    "note": "Kosher bagel shop that opened in autumn 1996 at 477 S. California Avenue, according to the business's own history page. It is still open at the same address.",
+    "start": 1996,
+    "approx": false,
+    "links": [
+     "https://www.izzysbrooklynbagels.com/aboutus"
+    ]
+   }
   }
  ]
 }

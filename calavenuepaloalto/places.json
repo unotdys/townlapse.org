@@ -1859,9 +1859,9 @@
   "start": 1996,
   "end": null,
   "category": "food",
-  "approx": true,
+  "approx": false,
   "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Kosher bagel shop that opened in autumn 1996 at 477 S. California Avenue, according to the business's own history page. It is still open at the same address.",
   "lat": 37.4254169,
   "lng": -122.1453891,
   "links": [
@@ -1871,6 +1871,10 @@
    },
    {
     "url": "https://www.paloaltoonline.com/palo-alto/2023/09/14/schmear-campaign-peninsula-bagel-shops-with-east-coast-roots-prepare-for-rosh-hashanah-and-yom-kippur-feasts/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.izzysbrooklynbagels.com/aboutus",
     "kind": "Article"
    }
   ]
