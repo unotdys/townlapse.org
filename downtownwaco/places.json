@@ -1777,6 +1777,36 @@
   ]
  },
  {
+  "name": "The Phoenix Ballroom",
+  "address": "401 South 3rd Street",
+  "start": 2009,
+  "end": 2019,
+  "category": "entertainment",
+  "approx": true,
+  "note": "Event venue for weddings, receptions and banquets in the restored 1907 Hamilton-Turner Grocery building, which opened around 2009 after an 18-month renovation. It ran until about 2019, and the building was later redeveloped for restaurants and lofts.",
+  "lat": 31.5555593,
+  "lng": -97.1271487,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.cromwellcommercialgroup.com/news/historic-downtown-waco-building-is-on-the-market",
+    "kind": "History"
+   },
+   {
+    "url": "https://baylorline.com/baylor-alumni-association-hall-of-fame-awards-presentation/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://downtownwacotx.com/phoenix-building-waco/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.weddingwire.com/reviews/the-phoenix-ballroom-waco/76a84717e8c90a1f.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Helen Marie Taylor Museum",
   "address": "701 Jefferson Ave",
   "start": 1993,
