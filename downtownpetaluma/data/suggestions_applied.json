@@ -538,6 +538,23 @@
      "https://www.sonomamag.com/new-or-soon-to-open-sonoma-restaurants-wineries-breweries-hotels/"
     ]
    }
+  },
+  {
+   "target": "Petaluma Speedway",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "100 Fairgrounds Drive",
+    "note": "Three-eighths-mile clay oval at the Sonoma-Marin Fairgrounds with weekly Saturday night races, which has run continuously since 1961. Car racing at the fairgrounds goes back to the 1930s on the old one-mile horse track.",
+    "start": 1961,
+    "category": "entertainment",
+    "approx": false,
+    "links": [
+     "https://sonomacounty.com/profiles/petaluma-speedway",
+     "https://www.petaluma-speedway.com/media/news/",
+     "https://www.petaluma360.com/article/entertainment/toolin-around-town-a-quick-fast-paced-history-of-the-petaluma-speedway/",
+     "https://www.petalumavoice.org/speedway-and-city-agree-to-lease/"
+    ]
+   }
   }
  ]
 }

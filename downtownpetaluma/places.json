@@ -1371,16 +1371,33 @@
  },
  {
   "name": "Petaluma Speedway",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "100 Fairgrounds Drive",
+  "start": 1961,
   "end": null,
-  "category": "fitness",
+  "category": "entertainment",
   "approx": false,
-  "start_unknown": true,
   "source": "osm",
-  "note": "Open today (sports centre). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.2417214,
-  "lng": -122.6268116
+  "note": "Three-eighths-mile clay oval at the Sonoma-Marin Fairgrounds with weekly Saturday night races, which has run continuously since 1961. Car racing at the fairgrounds goes back to the 1930s on the old one-mile horse track.",
+  "lat": 38.2410967,
+  "lng": -122.6224694,
+  "links": [
+   {
+    "url": "https://www.petaluma360.com/article/entertainment/toolin-around-town-a-quick-fast-paced-history-of-the-petaluma-speedway/",
+    "kind": "History"
+   },
+   {
+    "url": "https://sonomacounty.com/profiles/petaluma-speedway",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.petaluma-speedway.com/media/news/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.petalumavoice.org/speedway-and-city-agree-to-lease/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Sugo Trattoria",
