@@ -1846,6 +1846,19 @@
      "https://www.wacowise.com/ethnic"
     ]
    }
+  },
+  {
+   "target": "Taco Bell",
+   "target_address": "500 Cleveland Ave",
+   "fields": {
+    "note": "Fast-food restaurant near Baylor that opened in 1984 at 824 S. 6th Street. It is now addressed 500 Cleveland Avenue and is still open.",
+    "start": 1984,
+    "approx": false,
+    "links": [
+     "https://www.carbon-izer.com/aerostar/waco/baylorfast.html",
+     "https://www.restaurantji.com/tx/waco/taco-bell-/"
+    ]
+   }
   }
  ]
 }
