@@ -2678,6 +2678,24 @@
   ]
  },
  {
+  "name": "Hilton Inn",
+  "address": "411 Austin Avenue",
+  "start": 1970,
+  "end": 1971,
+  "category": "hotel",
+  "approx": false,
+  "note": "City directories list the inn and conference center in the 1966 ALICO Center addition as the Hilton Inn in 1970-1971. It followed the ALICO Inn and later became the Waco Plaza Motel.",
+  "lat": 31.557476,
+  "lng": -97.1311667,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://blogs.baylor.edu/texascollection/category/urban-renewal/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
