@@ -1400,6 +1400,28 @@
   ]
  },
  {
+  "name": "Gallery House",
+  "address": "826 Santa Cruz Ave",
+  "start": 2024,
+  "end": null,
+  "category": "retail",
+  "approx": false,
+  "note": "Cooperative art gallery founded in Palo Alto in 1958 that moved to this Santa Cruz Avenue space and opened on May 22, 2024. It was still showing work by its member artists in late 2026.",
+  "lat": 37.4508907,
+  "lng": -122.1855637,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/ae/2024/05/23/longtime-peninsula-gallery-opens-new-chapter-in-menlo-park/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/ae/news-events/2026/11/19/artistic-gifts-local-galleries-hold-holiday-shows/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
