@@ -1919,23 +1919,39 @@
   ]
  },
  {
-  "name": "Helen Marie Taylor Museum",
-  "address": "701 Jefferson Ave",
+  "name": "Helen Marie Taylor Museum of Waco History",
+  "address": "701 Jefferson Avenue",
   "start": 1993,
   "end": null,
   "category": "community",
   "approx": false,
-  "source": "osm",
-  "note": "Museum of Waco history that opened in October 1993 in the former Barron Springs Elementary School building. It stopped regular public hours in the late 1990s and is currently closed for renovation.",
+  "note": "Museum of Waco and McLennan County history, set up by Waco native Helen Marie Taylor in the restored former Barron Springs Elementary School, which officially opened in 1993. It went through gaps in regular hours and began a multimillion-dollar renovation in the mid-2020s.",
   "lat": 31.558032,
   "lng": -97.13706,
+  "source": "suggestion",
   "links": [
    {
-    "url": "https://www.kwtx.com/content/news/Waco--Museum-founder-Helen-Marie-Taylor-injured-in-fall-511208241.html",
+    "url": "https://gray-kltv-prod.cdn.arcpublishing.com/2023/11/29/history-museum-waco-undergoing-multimillion-dollar-renovations/",
     "kind": "History"
    },
    {
-    "url": "https://www.taylormuseum.org/visit",
+    "url": "https://museumsatlas.com/en/united-states/museum/taylor-museum-of-waco-and-mclennan-county-history/",
+    "kind": "History"
+   },
+   {
+    "url": "https://wacohistory.org/items/show/33",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.kxxv.com/news/traveling-texas-with-ann-harder/traveling-texas-wacos-hidden-gem-the-helen-marie-taylor-museum",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.museumsusa.org/museums/info/15644",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.tdlr.texas.gov/TABS/Projects/TABS2026007516",
     "kind": "History"
    }
   ]
