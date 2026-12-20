@@ -342,6 +342,21 @@
     "https://www.sonomacounty.com/profiles/hoocha-hard-kombucha",
     "https://www.visitpetaluma.com/wp-content/uploads/beer-cider-kombucha.pdf"
    ]
+  },
+  {
+   "name": "Stellina Alimentari",
+   "address": "160 Petaluma Blvd N",
+   "note": "Italian-style deli, market and bottle shop opened in 2023 by the owners of Stellina Pronto. It was still operating at this address in 2026.",
+   "start": 2023,
+   "end": null,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://myemail.constantcontact.com/PDA-Newsletter---November-2023.html?soid=1102619974733&aid=0RguwVM3GSc",
+    "https://www.sonomamag.com/best-sonoma-county-restaurant-openings-2023/",
+    "https://www.sonomamag.com/mothers-day-brunches-in-sonoma-county-2026/",
+    "https://www.sonomamag.com/stellina-alimentari-petaluma-sandwich/"
+   ]
   }
  ],
  "corrections": [

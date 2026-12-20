@@ -654,6 +654,36 @@
   ]
  },
  {
+  "name": "Stellina Alimentari",
+  "address": "160 Petaluma Blvd N",
+  "start": 2023,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Italian-style deli, market and bottle shop opened in 2023 by the owners of Stellina Pronto. It was still operating at this address in 2026.",
+  "lat": 38.2351471,
+  "lng": -122.6407139,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://myemail.constantcontact.com/PDA-Newsletter---November-2023.html?soid=1102619974733&aid=0RguwVM3GSc",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/best-sonoma-county-restaurant-openings-2023/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/mothers-day-brunches-in-sonoma-county-2026/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/stellina-alimentari-petaluma-sandwich/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
