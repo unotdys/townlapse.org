@@ -1133,6 +1133,19 @@
     "https://digital.sonomalibrary.org/documents/detail/55881",
     "https://www.roadsidepeek.com/roadusa/southwest/california/nocal/nocalmotel/nocalmiscmotel/index2.htm"
    ]
+  },
+  {
+   "name": "Preferred Sonoma Caterers",
+   "address": "416 East D Street",
+   "note": "Catering company that moved in 2009 into a remodeled circa 1911 building on East D Street, which once housed a chicken incubator factory. The remodel won a Heritage Homes award, and the company still operates here with a showroom and a kitchen open to public view.",
+   "start": 2009,
+   "end": null,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://sonomacaterers.com/Marketing.htm",
+    "https://sonomacaterers.com/about.htm"
+   ]
   }
  ],
  "corrections": [
