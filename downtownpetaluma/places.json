@@ -1320,15 +1320,28 @@
  {
   "name": "Chipotle",
   "address": "401 Kenilworth Dr",
-  "start": 2026,
+  "start": 2013,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (fast food). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Fast-casual Mexican restaurant in the East Washington Place shopping center. It was announced in February 2013 and likely opened around mid-2013 with the center. It is still open.",
   "lat": 38.2436377,
-  "lng": -122.6264019
+  "lng": -122.6264019,
+  "links": [
+   {
+    "url": "https://locations.chipotle.com/ca/petaluma/401-kenilworth-dr/order-delivery",
+    "kind": "Article"
+   },
+   {
+    "url": "https://patch.com/california/petaluma/chipotle-to-open-in-petaluma",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.tripadvisor.in/Restaurant_Review-g32874-d19574998-Reviews-Chipotle_Mexican_Grill-Petaluma_Sonoma_County_California.html",
+    "kind": "Listing"
+   }
+  ]
  },
  {
   "name": "Five Guys",

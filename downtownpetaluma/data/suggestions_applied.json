@@ -620,6 +620,20 @@
      "https://www.sonomamag.com/page/64/?search=Gallery%20Route%20One"
     ]
    }
+  },
+  {
+   "target": "Chipotle",
+   "target_address": "401 Kenilworth Dr",
+   "fields": {
+    "note": "Fast-casual Mexican restaurant in the East Washington Place shopping center. It was announced in February 2013 and likely opened around mid-2013 with the center. It is still open.",
+    "start": 2013,
+    "approx": true,
+    "links": [
+     "https://locations.chipotle.com/ca/petaluma/401-kenilworth-dr/order-delivery",
+     "https://patch.com/california/petaluma/chipotle-to-open-in-petaluma",
+     "https://www.tripadvisor.in/Restaurant_Review-g32874-d19574998-Reviews-Chipotle_Mexican_Grill-Petaluma_Sonoma_County_California.html"
+    ]
+   }
   }
  ]
 }
