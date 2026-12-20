@@ -2637,6 +2637,21 @@
      "https://locations.traderjoes.com/ca/menlo-park/69/"
     ]
    }
+  },
+  {
+   "target": "Son & Garden",
+   "target_address": "1195 Merrill St",
+   "fields": {
+    "note": "Brunch restaurant with floral decor on Merrill Street near the Caltrain station, opened during the COVID era as a temporary location of a San Francisco restaurant. It was open by late 2021 and served its last brunch in January 2024.",
+    "end": 2024,
+    "links": [
+     "https://secretsanfrancisco.com/unique-menu-items-sf/",
+     "https://www.opentable.com/r/son-and-garden-menlo-park",
+     "https://www.paloaltoonline.com/food/roundup-food/2024/01/23/recent-food-and-drink-closures-along-the-peninsula-from-a-35-year-old-deli-to-a-bar-under-a-year-old/",
+     "https://www.paloaltoonline.com/food/roundup-food/2025/02/04/here-are-the-best-spots-to-dine-at-on-valentines-day-according-to-peninsula-restaurateurs-and-chefs/",
+     "https://www.toasttab.com/local/order/son-garden-menlopark"
+    ]
+   }
   }
  ]
 }

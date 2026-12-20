@@ -4078,11 +4078,11 @@
   "name": "Son & Garden",
   "address": "1195 Merrill St",
   "start": 2021,
-  "end": null,
+  "end": 2024,
   "category": "food",
   "approx": true,
   "source": "osm",
-  "note": "Brunch restaurant with floral decor on Merrill Street near Oak Grove Ave, close to the Caltrain station. It was open by late 2021 and is still listed at this address.",
+  "note": "Brunch restaurant with floral decor on Merrill Street near the Caltrain station, opened during the COVID era as a temporary location of a San Francisco restaurant. It was open by late 2021 and served its last brunch in January 2024.",
   "lat": 37.4551235,
   "lng": -122.1835141,
   "links": [
@@ -4096,6 +4096,22 @@
    },
    {
     "url": "https://www.paloaltoonline.com/blogs/2021/12/01/winter-holiday-feasts-21-peninsula-eateries-where-you-can-celebrate-the-season/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://secretsanfrancisco.com/unique-menu-items-sf/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/food/roundup-food/2024/01/23/recent-food-and-drink-closures-along-the-peninsula-from-a-35-year-old-deli-to-a-bar-under-a-year-old/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/food/roundup-food/2025/02/04/here-are-the-best-spots-to-dine-at-on-valentines-day-according-to-peninsula-restaurateurs-and-chefs/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.toasttab.com/local/order/son-garden-menlopark",
     "kind": "Article"
    }
   ]
