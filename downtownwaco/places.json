@@ -2061,6 +2061,28 @@
   ]
  },
  {
+  "name": "Clarion Hotel Waco",
+  "address": "801 South 4th Street",
+  "start": 1997,
+  "end": 2015,
+  "category": "hotel",
+  "approx": true,
+  "note": "This hotel, built in 1972 as a Sheraton Inn, took the Clarion name around 1997 and had 148 rooms by 2004. The building was demolished in early 2015.",
+  "lat": 31.5511513,
+  "lng": -97.1240207,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.carbon-izer.com/aerostar/waco/clarion.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hotel-online.com/news/purchased-by-curzon-group-the-clarion-hotel-waco-now-managed-by-richfield-hospitality-inc-steve-fisher-named-general-manager-may-2004",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,

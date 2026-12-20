@@ -1096,6 +1096,19 @@
     "http://cabcwaco.org/im-new",
     "https://texashistoricalmarkers.weebly.com/columbus-avenue-baptist-church.html"
    ]
+  },
+  {
+   "name": "Clarion Hotel Waco",
+   "address": "801 South 4th Street",
+   "note": "This hotel, built in 1972 as a Sheraton Inn, took the Clarion name around 1997 and had 148 rooms by 2004. The building was demolished in early 2015.",
+   "start": 1997,
+   "end": 2015,
+   "category": "hotel",
+   "approx": true,
+   "links": [
+    "https://www.carbon-izer.com/aerostar/waco/clarion.html",
+    "https://www.hotel-online.com/news/purchased-by-curzon-group-the-clarion-hotel-waco-now-managed-by-richfield-hospitality-inc-steve-fisher-named-general-manager-may-2004"
+   ]
   }
  ],
  "corrections": [
