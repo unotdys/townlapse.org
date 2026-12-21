@@ -1651,6 +1651,18 @@
     "http://www.sonic.net/~tdn/kens/kens.html",
     "https://archive.org/stream/729268825/729268825_djvu.txt"
    ]
+  },
+  {
+   "name": "L. J. & Elsie Snow",
+   "address": "100 Prospect Street",
+   "note": "Chiropractic practice of L. J. and Elsie Snow, listed under Chiropractors in the 1954-55 Petaluma city directory. The dates reflect that directory edition only.",
+   "start": 1954,
+   "end": 1955,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://archive.org/stream/729268825/729268825_djvu.txt"
+   ]
   }
  ],
  "corrections": [

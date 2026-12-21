@@ -3101,6 +3101,24 @@
   ]
  },
  {
+  "name": "L. J. & Elsie Snow",
+  "address": "100 Prospect Street",
+  "start": 1954,
+  "end": 1955,
+  "category": "services",
+  "approx": true,
+  "note": "Chiropractic practice of L. J. and Elsie Snow, listed under Chiropractors in the 1954-55 Petaluma city directory. The dates reflect that directory edition only.",
+  "lat": 38.23709,
+  "lng": -122.643337,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://archive.org/stream/729268825/729268825_djvu.txt",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
