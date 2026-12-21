@@ -1573,6 +1573,32 @@
   ]
  },
  {
+  "name": "Kirk's Steakburgers",
+  "address": "361 California Avenue",
+  "start": 1968,
+  "end": 2002,
+  "category": "food",
+  "approx": true,
+  "note": "Burger restaurant founded in 1948 near El Camino Real that moved to California Avenue about 20 years later. It was listed here as Kirk's Restaurant in 1995 and moved to Town & Country Village in 2002 after its lease ended.",
+  "lat": 37.4268485,
+  "lng": -122.1440778,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/best-of/1995/11/01/best-of-1995/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/peninsula-foodist/2015/02/24/kirks-steakburgers-sold-to-new-owner/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/uncategorized/2010/10/08/the-real-deal/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Rara",
   "address": "201 South California Ave",
   "start": 2023,
