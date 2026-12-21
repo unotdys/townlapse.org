@@ -2566,12 +2566,12 @@
  {
   "name": "California Paint Company",
   "address": "360 South California Ave",
-  "start": 1986,
+  "start": 1946,
   "end": null,
   "category": "retail",
   "approx": true,
   "source": "osm",
-  "note": "Paint store, formerly known as California Paint and Wallpaper, open at this address by the mid-1980s, when it spread into two storefronts. It went back to a single storefront in 2007 and is still open.",
+  "note": "Family-run paint store on California Avenue, first called California Paint and Wallpaper, reported to have opened in 1946 and bought by the Davidson family in 1962. It spread into two storefronts at this address by the mid-1980s, went back to one in 2007, and is still open.",
   "lat": 37.4269583,
   "lng": -122.144542,
   "links": [
@@ -2580,7 +2580,15 @@
     "kind": "Ad / newspaper"
    },
    {
+    "url": "https://www.paloaltoonline.com/morgue/cover/1997_Sep_10.COVER10.html",
+    "kind": "Ad / newspaper"
+   },
+   {
     "url": "https://www.paloaltoonline.com/news/2007/05/09/shop-talk-19/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://paloalto.org/shopping/hardware-stores/",
     "kind": "Article"
    }
   ]

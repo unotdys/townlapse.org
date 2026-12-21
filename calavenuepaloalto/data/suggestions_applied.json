@@ -2361,6 +2361,19 @@
      "https://www.paloaltoonline.com/city-government/2026/04/21/palo-alto-orders-demolition-of-former-stanford-terrace-inn/"
     ]
    }
+  },
+  {
+   "target": "California Paint Company",
+   "target_address": "360 South California Ave",
+   "fields": {
+    "note": "Family-run paint store on California Avenue, first called California Paint and Wallpaper, reported to have opened in 1946 and bought by the Davidson family in 1962. It spread into two storefronts at this address by the mid-1980s, went back to one in 2007, and is still open.",
+    "start": 1946,
+    "approx": true,
+    "links": [
+     "https://paloalto.org/shopping/hardware-stores/",
+     "https://www.paloaltoonline.com/morgue/cover/1997_Sep_10.COVER10.html"
+    ]
+   }
   }
  ]
 }
