@@ -1109,6 +1109,22 @@
     "https://sites.google.com/site/mphistorical/home/businesses-in-mp-50-yrs/wells-fargo-bank",
     "https://www.mphistory.org/exhibits/historic-menlo-park-businesses/"
    ]
+  },
+  {
+   "name": "The Oasis",
+   "address": "241 El Camino Real",
+   "note": "Beer garden known for burgers and pizza, opened after Prohibition ended in the former Camp Fremont YMCA building, which was moved here around 1920. Run by the Tougas family from 1958 until it closed on March 7, 2018.",
+   "start": 1933,
+   "end": 2018,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://ktvu.com/news/last-call-for-menlo-parks-oasis-beer-garden",
+    "https://padailypost.com/2018/02/23/building-housing-soon-close-oasis-dates-back-100-years/",
+    "https://pcad.lib.washington.edu/building/1213",
+    "https://www.mphistory.org/exhibits/historic-menlo-park-businesses/",
+    "https://www.paloaltoonline.com/ae/2018/02/22/menlo-park-the-oasis-to-shutter-march-7/"
+   ]
   }
  ],
  "corrections": [

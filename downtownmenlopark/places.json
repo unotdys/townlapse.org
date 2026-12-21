@@ -2052,6 +2052,40 @@
   ]
  },
  {
+  "name": "The Oasis",
+  "address": "241 El Camino Real",
+  "start": 1933,
+  "end": 2018,
+  "category": "food",
+  "approx": true,
+  "note": "Beer garden known for burgers and pizza, opened after Prohibition ended in the former Camp Fremont YMCA building, which was moved here around 1920. Run by the Tougas family from 1958 until it closed on March 7, 2018.",
+  "lat": 37.4481204,
+  "lng": -122.1734935,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://pcad.lib.washington.edu/building/1213",
+    "kind": "Photo"
+   },
+   {
+    "url": "https://www.mphistory.org/exhibits/historic-menlo-park-businesses/",
+    "kind": "History"
+   },
+   {
+    "url": "https://ktvu.com/news/last-call-for-menlo-parks-oasis-beer-garden",
+    "kind": "Article"
+   },
+   {
+    "url": "https://padailypost.com/2018/02/23/building-housing-soon-close-oasis-dates-back-100-years/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/ae/2018/02/22/menlo-park-the-oasis-to-shutter-march-7/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
