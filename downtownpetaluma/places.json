@@ -3159,6 +3159,24 @@
   ]
  },
  {
+  "name": "Trudy's Beauty Studio",
+  "address": "312 B Street",
+  "start": 1950,
+  "end": 1950,
+  "category": "services",
+  "approx": true,
+  "note": "Beauty studio that was among the first tenants of the Neilsen Building at Fourth and B Streets, opening soon after the building was finished in February 1950. It is not known how long it stayed.",
+  "lat": 38.2332335,
+  "lng": -122.6393869,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://kjrinehart.com/2023/10/01/mid-century-modern-commercial-architecture-represented-in-petalumas-neilsen-building/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
