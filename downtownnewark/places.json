@@ -48,6 +48,28 @@
   ]
  },
  {
+  "name": "European Auto Wrecking",
+  "address": "7324 Wells Avenue",
+  "start": 2008,
+  "end": null,
+  "category": "services",
+  "approx": true,
+  "note": "Auto dismantling and repair facility at 7324 Wells Avenue in Newark. A state water board complaint in 2010 said it failed to submit its 2008/2009 annual report and confirmed it was still in business at that address in August 2009; a current towing directory still lists it there.",
+  "lat": 37.5264338,
+  "lng": -122.0364427,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.waterboards.ca.gov/rwqcb2/board_info/agendas/2010/May/Stormwater/European%20Auto%20Wrecking%20ACLC.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.towmile.com/tow-near/california/newark",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Church of Christ",
   "address": "address not listed",
   "start": 2026,
