@@ -3709,6 +3709,24 @@
   ]
  },
  {
+  "name": "Parent Funeral Chapel",
+  "address": "216 Washington Street",
+  "start": 1954,
+  "end": 1955,
+  "category": "services",
+  "approx": true,
+  "note": "Funeral chapel run by Arthur W. Parent, listed at 216 Washington St in the 1954-1955 Petaluma city directory. Its owners later merged it with Sorensen Funeral Home to form Parent-Sorensen Mortuary.",
+  "lat": 38.235153,
+  "lng": -122.6432565,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://archive.org/stream/729268825/729268825_djvu.txt",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
