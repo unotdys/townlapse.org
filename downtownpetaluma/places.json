@@ -3455,6 +3455,24 @@
   ]
  },
  {
+  "name": "Polly Ann Bakery",
+  "address": "121 Kentucky Street",
+  "start": 1954,
+  "end": 1955,
+  "category": "food",
+  "approx": true,
+  "note": "Bakery listed at 121 Kentucky Street in the 1954-1955 Petaluma A to Z Directory. Its actual opening and closing years are unknown.",
+  "lat": 38.2341321,
+  "lng": -122.6414775,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://archive.org/stream/729268825/729268825_djvu.txt",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
