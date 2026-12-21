@@ -3509,6 +3509,28 @@
   ]
  },
  {
+  "name": "Petaluma Bowl",
+  "address": "27 Kentucky Street",
+  "start": 1954,
+  "end": 1955,
+  "category": "entertainment",
+  "approx": true,
+  "note": "Small seven-lane bowling alley on Kentucky Street run by the Croci family, listed at 27 Kentucky in the 1954-55 city directory. The family later opened the larger Boulevard Bowl on Petaluma Boulevard South in 1959.",
+  "lat": 38.2330951,
+  "lng": -122.6408782,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://archive.org/stream/729268825/729268825_djvu.txt",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.petaluma360.com/article/entertainment/bowling-alley-was-the-perfect-spot/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
