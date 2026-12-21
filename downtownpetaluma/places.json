@@ -3393,6 +3393,24 @@
   ]
  },
  {
+  "name": "Figone Grocery",
+  "address": "428 East D Street",
+  "start": 1954,
+  "end": 1955,
+  "category": "retail",
+  "approx": true,
+  "note": "Neighborhood grocery listed at this address in the 1954-1955 Petaluma city directory. Mario & John's tavern was listed at the same address with a separate phone number.",
+  "lat": 38.2376797,
+  "lng": -122.6330809,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://archive.org/stream/729268825/729268825_djvu.txt",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
