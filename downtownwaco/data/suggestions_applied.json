@@ -1570,6 +1570,20 @@
     "https://www.tdlr.texas.gov/TABS/Projects/EABPRJB2813956",
     "https://www.wacohistory.org/items/show/84"
    ]
+  },
+  {
+   "name": "The Jockey Club Barbershop",
+   "address": "S 2nd St & Franklin Ave",
+   "note": "A Black-owned barbershop on the ground floor of the Conner & Willis building, run by Benny Frank Smith from 1944. Urban renewal cleared the block in 1970 and the shop moved to Elm Street.",
+   "start": 1920,
+   "end": 1970,
+   "category": "services",
+   "approx": false,
+   "links": [
+    "https://storymaps.arcgis.com/stories/6fcabd9ef1d94292ad842d454c3d6758",
+    "https://wacohistory.org/items/show/145",
+    "https://www.kxxv.com/news/local-news/in-your-neighborhood/wacos-first-black-owned-barbershop-unveils-mural-dedicated-to-former-barbers-beauticians"
+   ]
   }
  ],
  "corrections": [
