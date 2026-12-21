@@ -910,6 +910,19 @@
     "https://www.paloaltoonline.com/morgue/restaurants/1996_Oct_18.mini_reviews.html",
     "https://www.paloaltoonline.com/morgue/restaurants/1998_May_22.mini_reviews.html"
    ]
+  },
+  {
+   "name": "Peking Duck",
+   "address": "2310 El Camino Real",
+   "note": "Small Chinese restaurant known for its duck dishes, reviewed by the Palo Alto Weekly in 1992. It was still listed at this address in 1998.",
+   "start": 1992,
+   "end": 1998,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.paloaltoonline.com/morgue/restaurants/1996_Oct_18.mini_reviews.html",
+    "https://www.paloaltoonline.com/morgue/restaurants/1998_May_22.mini_reviews.html"
+   ]
   }
  ],
  "corrections": [

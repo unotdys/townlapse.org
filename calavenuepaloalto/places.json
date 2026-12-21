@@ -1643,6 +1643,28 @@
   ]
  },
  {
+  "name": "Peking Duck",
+  "address": "2310 El Camino Real",
+  "start": 1992,
+  "end": 1998,
+  "category": "food",
+  "approx": true,
+  "note": "Small Chinese restaurant known for its duck dishes, reviewed by the Palo Alto Weekly in 1992. It was still listed at this address in 1998.",
+  "lat": 37.4252811,
+  "lng": -122.1468374,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/morgue/restaurants/1996_Oct_18.mini_reviews.html",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/morgue/restaurants/1998_May_22.mini_reviews.html",
+    "kind": "Ad / newspaper"
+   }
+  ]
+ },
+ {
   "name": "Rara",
   "address": "201 South California Ave",
   "start": 2023,
