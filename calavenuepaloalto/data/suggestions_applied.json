@@ -842,6 +842,20 @@
     "https://www.paloaltoonline.com/morgue/2002/2002_06_26.cac26.html",
     "https://www.paloaltoonline.com/morgue/monthly/1996_Jul_24.CAREER.html"
    ]
+  },
+  {
+   "name": "Printers Inc. Bookstore",
+   "address": "310 South California Ave",
+   "note": "Independent bookstore founded in 1978 by former Kepler's employees, which became a California Avenue institution. It closed in 2001, and the Printers Cafe next door grew out of it.",
+   "start": 1978,
+   "end": 2001,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://padailypost.com/2018/02/02/storm-high-tide-combined-to-create-a-disaster-20-years-ago-part-1/",
+    "https://www.paloaltoonline.com/morgue/news/1998_Apr_15.SHOP15.html",
+    "https://www.paloaltoonline.com/uncategorized/2006/09/22/battle-of-the-bookstores/"
+   ]
   }
  ],
  "corrections": [

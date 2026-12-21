@@ -1521,6 +1521,32 @@
   ]
  },
  {
+  "name": "Printers Inc. Bookstore",
+  "address": "310 South California Ave",
+  "start": 1978,
+  "end": 2001,
+  "category": "retail",
+  "approx": true,
+  "note": "Independent bookstore founded in 1978 by former Kepler's employees, which became a California Avenue institution. It closed in 2001, and the Printers Cafe next door grew out of it.",
+  "lat": 37.4273851,
+  "lng": -122.1442131,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/morgue/news/1998_Apr_15.SHOP15.html",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://padailypost.com/2018/02/02/storm-high-tide-combined-to-create-a-disaster-20-years-ago-part-1/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/uncategorized/2006/09/22/battle-of-the-bookstores/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Rara",
   "address": "201 South California Ave",
   "start": 2023,
