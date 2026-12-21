@@ -3357,6 +3357,24 @@
   ]
  },
  {
+  "name": "Camp Fire Girls Hut",
+  "address": "510 English Street",
+  "start": 1954,
+  "end": 1955,
+  "category": "community",
+  "approx": true,
+  "note": "Meeting hut of the Camp Fire Girls' Redwood Empire Area Council, listed among Petaluma's buildings and halls in the 1954-1955 city directory. The listing only shows the hut in use in those years, so its actual opening and closing dates are unknown.",
+  "lat": 38.2288078,
+  "lng": -122.6493463,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://archive.org/stream/729268825/729268825_djvu.txt",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
