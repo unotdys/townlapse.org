@@ -1547,6 +1547,32 @@
   ]
  },
  {
+  "name": "Bistro Elan",
+  "address": "448 South California Ave",
+  "start": 1995,
+  "end": 2011,
+  "category": "food",
+  "approx": false,
+  "note": "French-California bistro that bakes its own bread and pastries, reviewed by the Palo Alto Weekly in July 1995. It closed this California Avenue space in July 2011 after 16 years, because of rising rent, and reopened in a smaller space on nearby Birch Street.",
+  "lat": 37.4259864,
+  "lng": -122.1454894,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/morgue/restaurants/1998_Oct_9.mini_reviews.html",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.chefdb.com/prov/7/450",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/uncategorized/2011/07/08/one-door-closes-another-opens/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Rara",
   "address": "201 South California Ave",
   "start": 2023,
