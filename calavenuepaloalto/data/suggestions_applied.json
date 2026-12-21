@@ -1021,6 +1021,18 @@
     "https://recordsportal.paloalto.gov/WebLink/DocView.aspx?id=80474&dbid=0&repo=PaloAlto",
     "https://www.paloaltoonline.com/news/2012/06/22/around-town-317/"
    ]
+  },
+  {
+   "name": "Sophie's",
+   "address": "260 California Avenue",
+   "note": "Dance club with live bands that opened in 1975 and by late 1976 was booking original rock acts. It was taken over in January 1977 and reopened as the Keystone Palo Alto.",
+   "start": 1975,
+   "end": 1977,
+   "category": "entertainment",
+   "approx": false,
+   "links": [
+    "https://rockprosopography101.blogspot.com/2023/04/the-keystone-palo-alto-260-south.html"
+   ]
   }
  ],
  "corrections": [
