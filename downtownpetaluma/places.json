@@ -3785,6 +3785,24 @@
   ]
  },
  {
+  "name": "Adams Box & Lumber Co",
+  "address": "600 Jefferson Street",
+  "start": 1954,
+  "end": 1955,
+  "category": "retail",
+  "approx": true,
+  "note": "A lumber and building materials dealer, also listed under hardware, at 600 Jefferson St in the 1954-1955 Petaluma city directory. The years shown are the directory years, not confirmed opening or closing dates.",
+  "lat": 38.2376677,
+  "lng": -122.6296911,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://archive.org/stream/729268825/729268825_djvu.txt",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
