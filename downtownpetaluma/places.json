@@ -3727,6 +3727,28 @@
   ]
  },
  {
+  "name": "Yosemite Hotel",
+  "address": "301 East Washington Street",
+  "start": 1954,
+  "end": 1955,
+  "category": "hotel",
+  "approx": true,
+  "note": "Hotel on East Washington Street, listed under Hotels in the 1954-1955 Petaluma city directory. A local library photo of it is dated about 1954.",
+  "lat": 38.237109,
+  "lng": -122.637098,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://digital.sonomalibrary.org/documents/detail/55861",
+    "kind": "History"
+   },
+   {
+    "url": "https://archive.org/stream/729268825/729268825_djvu.txt",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
