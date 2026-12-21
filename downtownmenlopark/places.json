@@ -750,11 +750,11 @@
  {
   "name": "Little House",
   "address": "800 Middle Ave",
-  "start": 1949,
+  "start": 1954,
   "end": null,
   "category": "community",
-  "approx": true,
-  "note": "Activity center for older adults run by Peninsula Volunteers. It opened in 1949 in a small cottage near its present Middle Avenue site and is described as the nation's first suburban senior center. It still offers classes and activities today.",
+  "approx": false,
+  "note": "Activity center for older adults run by Peninsula Volunteers, described as the nation's first suburban senior center. It was founded in 1949 in a rented cottage on Menlo Avenue, moved to its own building in Nealon Park in 1954, and still offers classes and activities today.",
   "lat": 37.4487504,
   "lng": -122.1806147,
   "source": "suggestion",
@@ -769,6 +769,14 @@
    },
    {
     "url": "https://www.paloaltoonline.com/news/2022/09/02/peninsula-volunteers-marks-75-years-of-programs-activities-for-seniors/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://1pvi.org/about/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://1pvi.org/littlehouse/",
     "kind": "Article"
    }
   ]

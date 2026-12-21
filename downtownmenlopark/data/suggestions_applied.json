@@ -3161,6 +3161,20 @@
      "https://www.menlopark.gov/Public-notices/CEQA-notices/Notice-of-Availability-the-Draft-Environmental-Impact-Report-for-Parkline-Project"
     ]
    }
+  },
+  {
+   "target": "Little House",
+   "target_address": "800 Middle Ave",
+   "fields": {
+    "note": "Activity center for older adults run by Peninsula Volunteers, described as the nation's first suburban senior center. It was founded in 1949 in a rented cottage on Menlo Avenue, moved to its own building in Nealon Park in 1954, and still offers classes and activities today.",
+    "start": 1954,
+    "approx": false,
+    "links": [
+     "https://1pvi.org/about/",
+     "https://1pvi.org/littlehouse/",
+     "https://inmenlo.com/2012/08/14/longtime-menlo-park-resident-once-called-the-original-little-house-her-home/"
+    ]
+   }
   }
  ]
 }
