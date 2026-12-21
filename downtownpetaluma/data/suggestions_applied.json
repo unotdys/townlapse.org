@@ -2183,6 +2183,18 @@
     "https://archive.org/stream/729268825/729268825_djvu.txt",
     "https://digital.sonomalibrary.org/documents/detail/55861"
    ]
+  },
+  {
+   "name": "Eastside Garage",
+   "address": "420 East Washington Street",
+   "note": "Auto garage listed at 420 E. Washington under Garages in the 1954-1955 Petaluma city directory. Its actual opening and closing years are unknown.",
+   "start": 1954,
+   "end": 1955,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://archive.org/stream/729268825/729268825_djvu.txt"
+   ]
   }
  ],
  "corrections": [
