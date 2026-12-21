@@ -3437,6 +3437,24 @@
   ]
  },
  {
+  "name": "Bauer's Stationery",
+  "address": "21 Kentucky St",
+  "start": 1954,
+  "end": 1955,
+  "category": "retail",
+  "approx": true,
+  "note": "Stationery shop listed at 21 Kentucky in the 1954-1955 Petaluma city directory, where it also advertised greeting cards and adding machines. The years shown are only from that directory; how long it actually operated is unknown.",
+  "lat": 38.2330789,
+  "lng": -122.6408297,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://archive.org/stream/729268825/729268825_djvu.txt",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
