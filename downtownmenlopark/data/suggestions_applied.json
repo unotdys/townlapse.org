@@ -1178,6 +1178,19 @@
     "https://sites.google.com/site/mphistorical/home/local-govt/u-s-postal-service",
     "https://www.mphistory.org/exhibits/historic-menlo-park-businesses/"
    ]
+  },
+  {
+   "name": "Menlo Park Library",
+   "address": "631 Menlo Ave",
+   "note": "Menlo Park's public library moved into its own rented building on Menlo Avenue in 1948, where it got its first professional librarian. It stayed until 1957, when the new library opened at the civic center on Alma Street.",
+   "start": 1948,
+   "end": 1957,
+   "category": "civic",
+   "approx": false,
+   "links": [
+    "https://www.mphistory.org/exhibits/library/",
+    "https://www.mphistory.org/exhibits/public-library/"
+   ]
   }
  ],
  "corrections": [

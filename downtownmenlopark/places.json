@@ -2178,6 +2178,28 @@
   ]
  },
  {
+  "name": "Menlo Park Library",
+  "address": "631 Menlo Ave",
+  "start": 1948,
+  "end": 1957,
+  "category": "civic",
+  "approx": false,
+  "note": "Menlo Park's public library moved into its own rented building on Menlo Avenue in 1948, where it got its first professional librarian. It stayed until 1957, when the new library opened at the civic center on Alma Street.",
+  "lat": 37.4519771,
+  "lng": -122.1822878,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.mphistory.org/exhibits/library/",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.mphistory.org/exhibits/public-library/",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
