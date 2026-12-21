@@ -1056,6 +1056,19 @@
     "https://sites.google.com/site/mphistorical/home/buildings-100-yrs",
     "https://uploads-ssl.webflow.com/616f8c032268449bd21c16fd/66c3710404b4f01b7c7374a2_Victorian%20Walk%20V9%202024.pdf"
    ]
+  },
+  {
+   "name": "Bank of America",
+   "address": "639 Santa Cruz Ave",
+   "note": "Menlo Park's Bank of America branch moved here from El Camino Real in 1950, near today's Left Bank Brasserie. In 1968 it moved across Doyle Street to a new building at 633 Santa Cruz Avenue.",
+   "start": 1950,
+   "end": 1968,
+   "category": "services",
+   "approx": false,
+   "links": [
+    "https://sites.google.com/site/mphistorical/home/businesses-in-mp-50-yrs/bofa",
+    "https://www.mphistory.org/exhibits/historic-menlo-park-businesses/"
+   ]
   }
  ],
  "corrections": [
