@@ -2319,6 +2319,19 @@
    "links": [
     "https://petalumahistorian.com/category/farrell-blacksmith-wagonmaker/"
    ]
+  },
+  {
+   "name": "Caulfield's Grocery",
+   "address": "307 Bodega Ave",
+   "note": "Neighborhood grocery in a small 1918 Bodega Avenue store building that became Caulfield's Grocery in 1925. The 1954-55 Petaluma directory still listed it at 307 Bodega, as a branch of Caulfield's main market on East Washington Street.",
+   "start": 1925,
+   "end": 1955,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://archive.org/stream/729268825/729268825_djvu.txt",
+    "https://www.sonomamag.com/mixed-use-space-home-of-petalumas-french-salvage-antiques-has-hit-the-market/"
+   ]
   }
  ],
  "corrections": [
