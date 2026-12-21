@@ -2859,7 +2859,7 @@
   "end": null,
   "category": "services",
   "approx": true,
-  "note": "Veterinary hospital at Second and D Streets, in a building designed in 1949 that has cared for pets since about 1950. It is still open today.",
+  "note": "Veterinary hospital at Second and D Streets, in a building designed in 1949 that has cared for pets since about 1950. The 1954-55 city directory lists it as Brandner Laboratory, run by Dr. W. E. Brandner, and it is still open today.",
   "lat": 38.2328721,
   "lng": -122.6363801,
   "source": "suggestion",
@@ -2870,6 +2870,14 @@
    },
    {
     "url": "https://www.petzooie.com/vets/petaluma/california/central-animal-hospital/203-d-st",
+    "kind": "Article"
+   },
+   {
+    "url": "https://archive.org/stream/729268825/729268825_djvu.txt",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.petinsurancereview.com/find-a-vet/ca/petaluma/central-animal-hospital",
     "kind": "Article"
    }
   ]

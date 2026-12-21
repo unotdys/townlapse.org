@@ -3260,6 +3260,17 @@
      "https://www.thephoenixtheater.com/about"
     ]
    }
+  },
+  {
+   "target": "Central Animal Hospital",
+   "target_address": "203 D Street",
+   "fields": {
+    "note": "Veterinary hospital at Second and D Streets, in a building designed in 1949 that has cared for pets since about 1950. The 1954-55 city directory lists it as Brandner Laboratory, run by Dr. W. E. Brandner, and it is still open today.",
+    "links": [
+     "https://archive.org/stream/729268825/729268825_djvu.txt",
+     "https://www.petinsurancereview.com/find-a-vet/ca/petaluma/central-animal-hospital"
+    ]
+   }
   }
  ]
 }
