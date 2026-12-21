@@ -884,6 +884,19 @@
     "https://www.paloaltoonline.com/peninsula-foodist/2015/02/24/kirks-steakburgers-sold-to-new-owner/",
     "https://www.paloaltoonline.com/uncategorized/2010/10/08/the-real-deal/"
    ]
+  },
+  {
+   "name": "Jose's Caribbean Restaurant and Night Club",
+   "address": "2275 El Camino Real",
+   "note": "Caribbean and South American restaurant and nightclub with a dance floor and live reggae and R&B. It moved here around 1975 and closed at the end of 1999 after a large rent increase.",
+   "start": 1975,
+   "end": 1999,
+   "category": "entertainment",
+   "approx": true,
+   "links": [
+    "https://www.metroactive.com/papers/metro/12.09.99/aural-9949.html",
+    "https://www.paloaltoonline.com/morgue/restaurants/1996_Apr_5.EATOUT05.html"
+   ]
   }
  ],
  "corrections": [
