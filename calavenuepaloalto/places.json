@@ -1765,6 +1765,40 @@
   ]
  },
  {
+  "name": "St. Aloysius Church",
+  "address": "2171 El Camino Real",
+  "start": 1940,
+  "end": 1994,
+  "category": "worship",
+  "approx": true,
+  "note": "Mission-style Catholic church built in 1940 at El Camino Real and College Avenue, after storms destroyed the parish's earlier wooden church. Falling membership led to its closure in 1994, and the building was sold to Ananda.",
+  "lat": 37.4267543,
+  "lng": -122.147653,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/morgue/news/1994_May_6.CHURCH.html",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/morgue/news/1997_Dec_5.WALTERS.html",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://2312.sites.ecatholic.com/about",
+    "kind": "Article"
+   },
+   {
+    "url": "https://wikipedia.com/wiki/St._Thomas_Aquinas_Church_(Palo_Alto,_California",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltocatholic.net/about",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Rara",
   "address": "201 South California Ave",
   "start": 2023,

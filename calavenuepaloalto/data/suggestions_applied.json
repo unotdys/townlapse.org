@@ -978,6 +978,22 @@
     "https://www.paloaltoonline.com/news/2007/06/20/shop-talk-know-knew-books-tries-a-survival-tactic-2/",
     "https://www.paloaltoonline.com/news/2013/08/16/around-town-376/"
    ]
+  },
+  {
+   "name": "St. Aloysius Church",
+   "address": "2171 El Camino Real",
+   "note": "Mission-style Catholic church built in 1940 at El Camino Real and College Avenue, after storms destroyed the parish's earlier wooden church. Falling membership led to its closure in 1994, and the building was sold to Ananda.",
+   "start": 1940,
+   "end": 1994,
+   "category": "worship",
+   "approx": true,
+   "links": [
+    "https://2312.sites.ecatholic.com/about",
+    "https://wikipedia.com/wiki/St._Thomas_Aquinas_Church_(Palo_Alto,_California)",
+    "https://www.paloaltocatholic.net/about",
+    "https://www.paloaltoonline.com/morgue/news/1994_May_6.CHURCH.html",
+    "https://www.paloaltoonline.com/morgue/news/1997_Dec_5.WALTERS.html"
+   ]
   }
  ],
  "corrections": [
