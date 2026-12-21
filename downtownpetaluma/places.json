@@ -3611,6 +3611,24 @@
   ]
  },
  {
+  "name": "Cooke's Refrigeration Service",
+  "address": "4 Washington Street",
+  "start": 1954,
+  "end": 1955,
+  "category": "services",
+  "approx": true,
+  "note": "Refrigeration and air conditioning service at 4 Washington Street, listed for dairy and commercial refrigeration in the 1954-1955 Petaluma directory. Years reflect that one directory edition only.",
+  "lat": 38.2354753,
+  "lng": -122.6417088,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://archive.org/stream/729268825/729268825_djvu.txt",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
