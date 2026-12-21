@@ -3767,6 +3767,24 @@
   ]
  },
  {
+  "name": "Horn Pharmacy",
+  "address": "430 East Washington Street",
+  "start": 1954,
+  "end": 1955,
+  "category": "retail",
+  "approx": true,
+  "note": "A drug store listed at 430 E. Washington in the 1954-1955 Petaluma city directory. Its exact opening and closing years are unknown.",
+  "lat": 38.2383305,
+  "lng": -122.6356401,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://archive.org/stream/729268825/729268825_djvu.txt",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
