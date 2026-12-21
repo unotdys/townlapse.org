@@ -2332,6 +2332,21 @@
      "https://www.paloaltoonline.com/morgue/cover/1997_Sep_10.COVER10.html"
     ]
    }
+  },
+  {
+   "target": "Stanford Terrace Inn",
+   "target_address": "531 Stanford Ave",
+   "fields": {
+    "note": "College Terrace motor inn near El Camino Real, said to have taken over the 1955 Tiki Inn motel around 1982, as remembered by members of local history groups. It became long-term housing in 2020 without permits, was closed by the city in 2024, and was ordered demolished in 2026.",
+    "start": 1982,
+    "approx": true,
+    "links": [
+     "http://www.minsocam.org/msa/lattice/Lattice_v02n2_May1986.pdf",
+     "https://facebook.com/groups/ourtownofpaloalto/permalink/26439190022376694/",
+     "https://www-sldnt.slac.stanford.edu/lp99/bulletin1.html",
+     "https://www.paloaltoonline.com/city-government/2026/04/21/palo-alto-orders-demolition-of-former-stanford-terrace-inn/"
+    ]
+   }
   }
  ]
 }
