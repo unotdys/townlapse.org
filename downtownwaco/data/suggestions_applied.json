@@ -1555,6 +1555,21 @@
     "https://atlas.thc.texas.gov/Details?fn=print&atlasnumber=5000022706",
     "https://wacohistory.org/items/show/234"
    ]
+  },
+  {
+   "name": "Caritas of Waco",
+   "address": "300 S 15th St",
+   "note": "Nonprofit founded in 1967 that provides food, clothing and emergency help to families in need. Its building on South 15th Street was renovated in 2012\u20132013, and it still operates there.",
+   "start": null,
+   "end": null,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "https://news.web.baylor.edu/news/story/2013/caritas-renovation-provides-office-space-platform-collaboration-baylors-texas",
+    "https://www.caritas-waco.org/about/",
+    "https://www.tdlr.texas.gov/TABS/Projects/EABPRJB2813956",
+    "https://www.wacohistory.org/items/show/84"
+   ]
   }
  ],
  "corrections": [
