@@ -1901,6 +1901,18 @@
     "https://calisphere.org/item/87ef498be1d358f814a6b92847fc6fb4",
     "https://www.sonomamag.com/history-petaluma-eggs/"
    ]
+  },
+  {
+   "name": "Evangelical Free Church",
+   "address": "21 Sixth St",
+   "note": "Evangelical Free Church congregation at 21 Sixth Street, listed in the 1954-1955 Petaluma A to Z city directory. The years are approximate because they come from that one directory.",
+   "start": 1954,
+   "end": 1955,
+   "category": "worship",
+   "approx": true,
+   "links": [
+    "https://archive.org/stream/729268825/729268825_djvu.txt"
+   ]
   }
  ],
  "corrections": [
