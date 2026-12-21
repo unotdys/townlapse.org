@@ -1191,6 +1191,21 @@
     "https://www.mphistory.org/exhibits/library/",
     "https://www.mphistory.org/exhibits/public-library/"
    ]
+  },
+  {
+   "name": "Menlo Park Fire House",
+   "address": "1077 Merrill St",
+   "note": "Brick firehouse with room for two fire engines, built on Merrill Street in 1918 next to the town's original wooden firehouse. It served until the fire district moved to new stations in 1955. The building later held an auto repair shop and was torn down for Menlo Center.",
+   "start": 1918,
+   "end": 1955,
+   "category": "civic",
+   "approx": false,
+   "links": [
+    "https://cdn.sanity.io/files/tyzdgphq/production/349fa2fbac3482d9cbacc32159936daf35b00ccf.pdf",
+    "https://inmenlo.com/2010/09/30/touring-menlo-parks-historic-fire-house-treasures/",
+    "https://menlofire.gov/district-history",
+    "https://www.mphistory.org/exhibits/local-government-of-menlo-park/"
+   ]
   }
  ],
  "corrections": [
