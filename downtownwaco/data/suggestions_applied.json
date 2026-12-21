@@ -1584,6 +1584,20 @@
     "https://wacohistory.org/items/show/145",
     "https://www.kxxv.com/news/local-news/in-your-neighborhood/wacos-first-black-owned-barbershop-unveils-mural-dedicated-to-former-barbers-beauticians"
    ]
+  },
+  {
+   "name": "Waco Fire Station 2",
+   "address": "1016 Columbus Avenue",
+   "note": "Two-story fire station that opened in February 1933 and served downtown and parts of North Waco for more than 60 years. A new Station 2 on Park Lake Drive replaced it in 2000, and the fire chief's office stayed in this building until about 2022.",
+   "start": 1933,
+   "end": 2000,
+   "category": "civic",
+   "approx": true,
+   "links": [
+    "https://www.waco-texas.com/Departments/Fire-Department/Fire-Stations/Admin",
+    "https://www.waco-texas.com/Departments/Fire-Department/Fire-Stations/Fire-Station-2",
+    "https://www.waco-texas.com/Departments/Fire-Department/Fire-Stations/Fire-Station-2?lang_update=639162805689316920"
+   ]
   }
  ],
  "corrections": [

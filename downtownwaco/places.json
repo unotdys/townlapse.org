@@ -2879,6 +2879,32 @@
   "start_unknown": true
  },
  {
+  "name": "Waco Fire Station 2",
+  "address": "1016 Columbus Avenue",
+  "start": 1933,
+  "end": 2000,
+  "category": "civic",
+  "approx": true,
+  "note": "Two-story fire station that opened in February 1933 and served downtown and parts of North Waco for more than 60 years. A new Station 2 on Park Lake Drive replaced it in 2000, and the fire chief's office stayed in this building until about 2022.",
+  "lat": 31.5537889,
+  "lng": -97.1386776,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.waco-texas.com/Departments/Fire-Department/Fire-Stations/Admin",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.waco-texas.com/Departments/Fire-Department/Fire-Stations/Fire-Station-2",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.waco-texas.com/Departments/Fire-Department/Fire-Stations/Fire-Station-2?lang_update=639162805689316920",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
