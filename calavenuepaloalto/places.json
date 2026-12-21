@@ -3927,16 +3927,16 @@
   ]
  },
  {
-  "name": "Country Sun",
-  "address": "440 South California Ave",
+  "name": "Country Sun Natural Foods",
+  "address": "440 California Ave",
   "start": 1980,
   "end": null,
-  "category": "retail",
-  "approx": true,
+  "category": "food",
+  "approx": false,
   "source": "osm",
-  "note": "Open today (supermarket). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 37.4261704,
-  "lng": -122.1453755,
+  "note": "Natural and organic foods market that began in Menlo Park in the 1970s and moved here in 1980 from a smaller shop at 364 California Ave. It nearly closed in late 2023 but was saved when customers and staff bought it, and it is still open.",
+  "lat": 37.4261728,
+  "lng": -122.1453804,
   "links": [
    {
     "url": "https://countrysun.com/",
@@ -3948,6 +3948,14 @@
    },
    {
     "url": "https://www.paloaltoonline.com/news/2024/01/02/customers-buy-country-sun-avert-closure/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://n2v.paloaltoonline.com/news/2023/12/11/back-in-business-country-sun-to-remain-open",
+    "kind": "Article"
+   },
+   {
+    "url": "https://paloalto.org/directory/groceries/country-sun/",
     "kind": "Article"
    }
   ]
