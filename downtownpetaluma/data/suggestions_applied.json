@@ -1675,6 +1675,19 @@
    "links": [
     "https://kjrinehart.com/2023/12/04/100-petaluma-blvd-north-then-now/"
    ]
+  },
+  {
+   "name": "Petaluma Electric Incubator Co.",
+   "address": "416 East D Street",
+   "note": "Maker of electric chicken incubators and brooders in a circa-1911 building on East D Street from about 1938 to 1955, during Petaluma's egg-farming boom. The 1954-55 city directory lists it at this address.",
+   "start": 1938,
+   "end": 1955,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://archive.org/stream/729268825/729268825_djvu.txt",
+    "https://sonomacaterers.com/about.htm"
+   ]
   }
  ],
  "corrections": [

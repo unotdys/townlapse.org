@@ -3137,6 +3137,28 @@
   ]
  },
  {
+  "name": "Petaluma Electric Incubator Co.",
+  "address": "416 East D Street",
+  "start": 1938,
+  "end": 1955,
+  "category": "services",
+  "approx": true,
+  "note": "Maker of electric chicken incubators and brooders in a circa-1911 building on East D Street from about 1938 to 1955, during Petaluma's egg-farming boom. The 1954-55 city directory lists it at this address.",
+  "lat": 38.2373759,
+  "lng": -122.6332773,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://archive.org/stream/729268825/729268825_djvu.txt",
+    "kind": "Article"
+   },
+   {
+    "url": "https://sonomacaterers.com/about.htm",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
