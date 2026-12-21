@@ -2282,6 +2282,18 @@
    "links": [
     "https://petalumahistorian.com/tag/hildburgh-brothers/"
    ]
+  },
+  {
+   "name": "Auto Parts Supply Company",
+   "address": "218 Petaluma Boulevard North",
+   "note": "Auto parts store that bought the former Peters grocery building in 1949, ending its days as a grocery. The company sold the building in 1960 and moved to a new store at 32 4th Street.",
+   "start": 1949,
+   "end": 1960,
+   "category": "retail",
+   "approx": false,
+   "links": [
+    "https://petalumahistorian.com/tag/hildburgh-brothers/"
+   ]
   }
  ],
  "corrections": [
