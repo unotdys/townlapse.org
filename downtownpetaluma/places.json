@@ -3651,6 +3651,28 @@
   ]
  },
  {
+  "name": "Dewey's Place",
+  "address": "23 Washington Street",
+  "start": 1954,
+  "end": 1955,
+  "category": "retail",
+  "approx": true,
+  "note": "Liquor store listed at 23 Washington in the 1954-1955 Petaluma city directory. Its opening and closing years are not known.",
+  "lat": 38.2354644,
+  "lng": -122.6417392,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://archive.org/details/729268825",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://archive.org/stream/729268825/729268825_djvu.txt",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
