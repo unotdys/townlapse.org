@@ -2156,6 +2156,28 @@
   ]
  },
  {
+  "name": "U.S. Post Office - Menlo Park",
+  "address": "560 Oak Grove Ave",
+  "start": 1948,
+  "end": 1961,
+  "category": "civic",
+  "approx": false,
+  "note": "Menlo Park's post office, which opened in a new building on Oak Grove Avenue in December 1948 and moved to 655 Oak Grove Ave in 1961. The building later became a laundry and was torn down for the Greenheart redevelopment.",
+  "lat": 37.4552019,
+  "lng": -122.1837906,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://sites.google.com/site/mphistorical/home/local-govt/u-s-postal-service",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.mphistory.org/exhibits/historic-menlo-park-businesses/",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
