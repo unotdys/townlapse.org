@@ -70,6 +70,28 @@
   ]
  },
  {
+  "name": "Mexico Tortilla Factory",
+  "address": "7015 Thornton Avenue",
+  "start": 1972,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Family-owned Mexican restaurant, grocery and tortilla factory at 7015 Thornton Avenue in Newark. Its own site says it has served Newark since 1972 at that address, and it is still operating; a local newspaper profile also describes the long-running family business in downtown Newark.",
+  "lat": 37.5305773,
+  "lng": -122.0374111,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.visionhispanausa.com/historias-locales/all-natural-business",
+    "kind": "History"
+   },
+   {
+    "url": "http://mexicotortillafactory.com/about.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Church of Christ",
   "address": "address not listed",
   "start": 2026,
