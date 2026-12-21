@@ -3691,6 +3691,24 @@
   ]
  },
  {
+  "name": "Weller-Hopkins Furniture Co.",
+  "address": "200 Washington Street",
+  "start": 1954,
+  "end": 1955,
+  "category": "retail",
+  "approx": true,
+  "note": "Furniture, floor-covering and appliance store at the corner of Washington and Keller streets. It is listed in the 1954-55 Petaluma city directory, and its full span of years isn't known.",
+  "lat": 38.2353291,
+  "lng": -122.6434491,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://archive.org/stream/729268825/729268825_djvu.txt",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
