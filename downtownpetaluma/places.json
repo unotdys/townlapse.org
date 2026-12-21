@@ -3825,6 +3825,32 @@
   ]
  },
  {
+  "name": "The Leader",
+  "address": "119 Petaluma Boulevard North",
+  "start": 1924,
+  "end": 1941,
+  "category": "retail",
+  "approx": true,
+  "note": "Dry goods store run by Mose Goldman in the Fritsch-Zartman Building, which it took over entirely in 1929. In 1941 it moved to a new building at Western Avenue and Kentucky Street.",
+  "lat": 38.2343386,
+  "lng": -122.6405213,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://legacy.sonomalibrary.org/node/9158",
+    "kind": "History"
+   },
+   {
+    "url": "https://petalumahistorian.com/?p=3404",
+    "kind": "History"
+   },
+   {
+    "url": "https://petalumahistorian.com/tag/the-leader/",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

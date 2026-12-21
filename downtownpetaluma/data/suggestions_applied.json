@@ -2232,6 +2232,20 @@
     "https://petalumahistorian.com/category/main-street-history-snapshots/page/2/",
     "https://petalumahistorian.com/the-american-trust-building/"
    ]
+  },
+  {
+   "name": "The Leader",
+   "address": "119 Petaluma Boulevard North",
+   "note": "Dry goods store run by Mose Goldman in the Fritsch-Zartman Building, which it took over entirely in 1929. In 1941 it moved to a new building at Western Avenue and Kentucky Street.",
+   "start": 1924,
+   "end": 1941,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://legacy.sonomalibrary.org/node/9158",
+    "https://petalumahistorian.com/?p=3404",
+    "https://petalumahistorian.com/tag/the-leader/"
+   ]
   }
  ],
  "corrections": [
