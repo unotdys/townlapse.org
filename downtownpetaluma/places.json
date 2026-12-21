@@ -3285,6 +3285,24 @@
   ]
  },
  {
+  "name": "Sonoma Glass & Paint Co",
+  "address": "125 Keller St",
+  "start": 1954,
+  "end": 1955,
+  "category": "retail",
+  "approx": true,
+  "note": "Glass and paint shop on Keller Street, listed under glass and glazing in the 1954-1955 Petaluma city directory. When it opened and closed is not known.",
+  "lat": 38.2338894,
+  "lng": -122.6424322,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://archive.org/stream/729268825/729268825_djvu.txt",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
