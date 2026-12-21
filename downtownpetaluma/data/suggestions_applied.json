@@ -1700,6 +1700,23 @@
    "links": [
     "https://kjrinehart.com/2023/10/01/mid-century-modern-commercial-architecture-represented-in-petalumas-neilsen-building/"
    ]
+  },
+  {
+   "name": "Free Public Library of Petaluma",
+   "address": "20 Fourth Street",
+   "note": "Petaluma's Carnegie library, designed by local architect Brainerd Jones, opened in 1906 and was the city library until a new one was built in 1976. After restoration it reopened in 1978 as the Petaluma Historical Library and Museum.",
+   "start": 1906,
+   "end": 1976,
+   "category": "civic",
+   "approx": false,
+   "links": [
+    "https://archive.org/stream/729268825/729268825_djvu.txt",
+    "https://en.wikipedia.org/wiki/Free_Public_Library_of_Petaluma",
+    "https://nationalhistoricalregister.com/california/sonoma-county/free-public-library-of-petaluma-88000925/",
+    "https://noehill.com/sonoma/nat1988000925.asp",
+    "https://www.funoftravel.com/petaluma/",
+    "https://www.hmdb.org/m.asp?m=17580"
+   ]
   }
  ],
  "corrections": [
