@@ -2258,6 +2258,18 @@
    "links": [
     "https://petalumahistorian.com/tag/the-leader/"
    ]
+  },
+  {
+   "name": "F.W. Woolworth",
+   "address": "143 Petaluma Blvd N",
+   "note": "Woolworth's five-and-dime opened in 1929 in the rebuilt Phoenix Building at 143-145 Petaluma Blvd N and took over the whole building in 1933. It closed in 1971 as shoppers moved to new malls on the east side of town.",
+   "start": 1929,
+   "end": 1971,
+   "category": "retail",
+   "approx": false,
+   "links": [
+    "https://petalumahistorian.com/tag/f-w-woolworths/"
+   ]
   }
  ],
  "corrections": [

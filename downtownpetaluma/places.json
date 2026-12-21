@@ -3869,6 +3869,24 @@
   ]
  },
  {
+  "name": "F.W. Woolworth",
+  "address": "143 Petaluma Blvd N",
+  "start": 1929,
+  "end": 1971,
+  "category": "retail",
+  "approx": false,
+  "note": "Woolworth's five-and-dime opened in 1929 in the rebuilt Phoenix Building at 143-145 Petaluma Blvd N and took over the whole building in 1933. It closed in 1971 as shoppers moved to new malls on the east side of town.",
+  "lat": 38.2349794,
+  "lng": -122.6408516,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://petalumahistorian.com/tag/f-w-woolworths/",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
