@@ -2072,6 +2072,18 @@
     "https://comstockhousehistory.blogspot.com/2018/07/cracking-vigilante-bell-story.html",
     "https://digital.sonomalibrary.org/Documents/Detail/first-baptist-church-at-705-north-webster-street-petaluma-california-about-1965/73302"
    ]
+  },
+  {
+   "name": "Marion's Tap Room",
+   "address": "128 Kentucky Street",
+   "note": "Cocktail lounge listed at 128 Kentucky Street in the 1954-1955 Petaluma city directory. Its actual opening and closing dates are not known.",
+   "start": 1954,
+   "end": 1955,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://archive.org/stream/729268825/729268825_djvu.txt"
+   ]
   }
  ],
  "corrections": [

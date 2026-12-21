@@ -3575,6 +3575,24 @@
   ]
  },
  {
+  "name": "Marion's Tap Room",
+  "address": "128 Kentucky Street",
+  "start": 1954,
+  "end": 1955,
+  "category": "food",
+  "approx": true,
+  "note": "Cocktail lounge listed at 128 Kentucky Street in the 1954-1955 Petaluma city directory. Its actual opening and closing dates are not known.",
+  "lat": 38.2343167,
+  "lng": -122.6413471,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://archive.org/stream/729268825/729268825_djvu.txt",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
