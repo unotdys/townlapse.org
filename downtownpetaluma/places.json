@@ -3491,6 +3491,24 @@
   ]
  },
  {
+  "name": "Edward's Beauty Salon",
+  "address": "139 Kentucky Street",
+  "start": 1954,
+  "end": 1955,
+  "category": "services",
+  "approx": true,
+  "note": "Beauty salon listed at 139 Kentucky Street in the 1954-1955 Petaluma city directory. Its actual opening and closing years are not known.",
+  "lat": 38.2344018,
+  "lng": -122.6416175,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://archive.org/stream/729268825/729268825_djvu.txt",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

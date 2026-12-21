@@ -2021,6 +2021,18 @@
    "links": [
     "https://archive.org/stream/729268825/729268825_djvu.txt"
    ]
+  },
+  {
+   "name": "Edward's Beauty Salon",
+   "address": "139 Kentucky Street",
+   "note": "Beauty salon listed at 139 Kentucky Street in the 1954-1955 Petaluma city directory. Its actual opening and closing years are not known.",
+   "start": 1954,
+   "end": 1955,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://archive.org/stream/729268825/729268825_djvu.txt"
+   ]
   }
  ],
  "corrections": [
