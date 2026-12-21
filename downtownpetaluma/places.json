@@ -3531,6 +3531,24 @@
   ]
  },
  {
+  "name": "Tomasini Hardware Co.",
+  "address": "120 Kentucky St",
+  "start": 1954,
+  "end": 1955,
+  "category": "retail",
+  "approx": true,
+  "note": "Hardware store at 120 Kentucky St that also sold farm hardware, freezers, crockery and gifts, as listed in the 1954-55 Petaluma city directory. Its full years of operation are unknown.",
+  "lat": 38.2341971,
+  "lng": -122.641285,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://archive.org/stream/729268825/729268825_djvu.txt",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

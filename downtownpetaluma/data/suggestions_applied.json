@@ -2046,6 +2046,18 @@
     "https://archive.org/stream/729268825/729268825_djvu.txt",
     "https://www.petaluma360.com/article/entertainment/bowling-alley-was-the-perfect-spot/"
    ]
+  },
+  {
+   "name": "Tomasini Hardware Co.",
+   "address": "120 Kentucky St",
+   "note": "Hardware store at 120 Kentucky St that also sold farm hardware, freezers, crockery and gifts, as listed in the 1954-55 Petaluma city directory. Its full years of operation are unknown.",
+   "start": 1954,
+   "end": 1955,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://archive.org/stream/729268825/729268825_djvu.txt"
+   ]
   }
  ],
  "corrections": [
