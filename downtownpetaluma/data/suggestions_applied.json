@@ -2332,6 +2332,21 @@
     "https://archive.org/stream/729268825/729268825_djvu.txt",
     "https://www.sonomamag.com/mixed-use-space-home-of-petalumas-french-salvage-antiques-has-hit-the-market/"
    ]
+  },
+  {
+   "name": "Petaluma Woman's Club",
+   "address": "518 B Street",
+   "note": "Women's club founded in 1895 that has met since about 1913 in a Craftsman clubhouse on B Street designed by Petaluma architect Brainerd Jones. The building was listed on the National Register of Historic Places in 2024, and the club still uses it and rents it out as an event venue.",
+   "start": 1913,
+   "end": null,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "https://archive.org/stream/729268825/729268825_djvu.txt",
+    "https://ohp.parks.ca.gov/pages/1067/files/CA_Sonoma%20County_Petaluma%20Womans%20Club_DRAFT.pdf",
+    "https://petalumawomansclub.com/wp-content/uploads/PRESS-RELEASE-pwc.pdf",
+    "https://www.sonomacounty.com/meetings-groups/meeting-venues/petaluma-womans-club/"
+   ]
   }
  ],
  "corrections": [

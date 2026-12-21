@@ -3985,6 +3985,36 @@
   ]
  },
  {
+  "name": "Petaluma Woman's Club",
+  "address": "518 B Street",
+  "start": 1913,
+  "end": null,
+  "category": "community",
+  "approx": true,
+  "note": "Women's club founded in 1895 that has met since about 1913 in a Craftsman clubhouse on B Street designed by Petaluma architect Brainerd Jones. The building was listed on the National Register of Historic Places in 2024, and the club still uses it and rents it out as an event venue.",
+  "lat": 38.2313923,
+  "lng": -122.6407802,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://ohp.parks.ca.gov/pages/1067/files/CA_Sonoma%20County_Petaluma%20Womans%20Club_DRAFT.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://petalumawomansclub.com/wp-content/uploads/PRESS-RELEASE-pwc.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://archive.org/stream/729268825/729268825_djvu.txt",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomacounty.com/meetings-groups/meeting-venues/petaluma-womans-club/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
