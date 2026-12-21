@@ -965,6 +965,19 @@
     "https://www.paloaltoonline.com/morgue/2006/2006_01_20.sonica.shtml",
     "https://www.paloaltoonline.com/morgue/monthly/1997_Aug_27.MUSIC.html"
    ]
+  },
+  {
+   "name": "Know Knew Books",
+   "address": "415 California Ave",
+   "note": "Used bookstore that opened on California Avenue in 1988 and was known for its tightly packed shelves and poetry readings. It left Palo Alto in August 2013 and moved to Los Altos.",
+   "start": 1988,
+   "end": 2013,
+   "category": "retail",
+   "approx": false,
+   "links": [
+    "https://www.paloaltoonline.com/news/2007/06/20/shop-talk-know-knew-books-tries-a-survival-tactic-2/",
+    "https://www.paloaltoonline.com/news/2013/08/16/around-town-376/"
+   ]
   }
  ],
  "corrections": [
