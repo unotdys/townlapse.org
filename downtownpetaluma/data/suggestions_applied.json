@@ -1638,6 +1638,19 @@
    "links": [
     "https://www.petalumamuseum.com/wp-content/uploads/2021/06/Spring-Summer-2021-Newsletter-for-the-web.pdf"
    ]
+  },
+  {
+   "name": "Ken's Market",
+   "address": "400 Eighth Street",
+   "note": "Neighborhood grocery at the corner of Eighth and F Streets, listed at 400 Eighth in the 1954-55 Petaluma directory. It reportedly opened in the mid-1940s and closed after a fire in the 1970s.",
+   "start": 1945,
+   "end": 1974,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "http://www.sonic.net/~tdn/kens/kens.html",
+    "https://archive.org/stream/729268825/729268825_djvu.txt"
+   ]
   }
  ],
  "corrections": [
