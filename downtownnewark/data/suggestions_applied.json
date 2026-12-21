@@ -12,6 +12,20 @@
     "https://franciscanglass.com/about-us",
     "https://www.bullseyeglass.com/dealer-list/"
    ]
+  },
+  {
+   "name": "Viola Blythe Community Service Center",
+   "address": "37365 Ash Street",
+   "note": "A nonprofit community service center providing emergency food, clothing and other basic-needs help. It began in 1989 when the City of Newark offered a building at Ash Street Park, and city sources still place it at 37365 Ash Street in 2020 and 2026.",
+   "start": 1989,
+   "end": null,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "https://content.govdelivery.com/accounts/CAALAME/bulletins/fa018a?reqfrom=share",
+    "https://nixle.us/alert/7878806/",
+    "https://www.newarkca.gov/Home/Components/News/News/164/324"
+   ]
   }
  ],
  "corrections": [

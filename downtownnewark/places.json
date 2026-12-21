@@ -22,6 +22,32 @@
   ]
  },
  {
+  "name": "Viola Blythe Community Service Center",
+  "address": "37365 Ash Street",
+  "start": 1989,
+  "end": null,
+  "category": "community",
+  "approx": true,
+  "note": "A nonprofit community service center providing emergency food, clothing and other basic-needs help. It began in 1989 when the City of Newark offered a building at Ash Street Park, and city sources still place it at 37365 Ash Street in 2020 and 2026.",
+  "lat": 37.5249675,
+  "lng": -122.0390613,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.newarkca.gov/Home/Components/News/News/164/324",
+    "kind": "History"
+   },
+   {
+    "url": "https://content.govdelivery.com/accounts/CAALAME/bulletins/fa018a?reqfrom=share",
+    "kind": "Article"
+   },
+   {
+    "url": "https://nixle.us/alert/7878806/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Church of Christ",
   "address": "address not listed",
   "start": 2026,
