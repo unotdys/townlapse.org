@@ -92,6 +92,24 @@
   ]
  },
  {
+  "name": "Lion Food Center",
+  "address": "39055 Cedar Blvd",
+  "start": 1982,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "Asian supermarket anchoring the Lion Newark Shopping Center at 39055 Cedar Blvd. The center says it was established in 1982 as the first full-service Asian supermarket in the Greater San Francisco Bay Area and is still operating, so it operated through the 1990s.",
+  "lat": 37.5231534,
+  "lng": -122.0080105,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.lionsupermarket.us/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Church of Christ",
   "address": "address not listed",
   "start": 2026,

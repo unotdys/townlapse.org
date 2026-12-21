@@ -52,6 +52,18 @@
     "http://mexicotortillafactory.com/about.html",
     "https://www.visionhispanausa.com/historias-locales/all-natural-business"
    ]
+  },
+  {
+   "name": "Lion Food Center",
+   "address": "39055 Cedar Blvd",
+   "note": "Asian supermarket anchoring the Lion Newark Shopping Center at 39055 Cedar Blvd. The center says it was established in 1982 as the first full-service Asian supermarket in the Greater San Francisco Bay Area and is still operating, so it operated through the 1990s.",
+   "start": 1982,
+   "end": null,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://www.lionsupermarket.us/"
+   ]
   }
  ],
  "corrections": [
