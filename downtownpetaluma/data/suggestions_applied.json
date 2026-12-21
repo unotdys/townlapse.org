@@ -2058,6 +2058,20 @@
    "links": [
     "https://archive.org/stream/729268825/729268825_djvu.txt"
    ]
+  },
+  {
+   "name": "First Baptist Church",
+   "address": "245 Kentucky St",
+   "note": "Baptist church on Kentucky Street across from Hill Plaza, rebuilt in 1911 to a design by Brainerd Jones and listed here in the 1954-1955 city directory. By about 1965 the congregation had moved to a new church on North Webster Street.",
+   "start": 1911,
+   "end": 1965,
+   "category": "worship",
+   "approx": true,
+   "links": [
+    "https://archive.org/stream/729268825/729268825_djvu.txt",
+    "https://comstockhousehistory.blogspot.com/2018/07/cracking-vigilante-bell-story.html",
+    "https://digital.sonomalibrary.org/Documents/Detail/first-baptist-church-at-705-north-webster-street-petaluma-california-about-1965/73302"
+   ]
   }
  ],
  "corrections": [
