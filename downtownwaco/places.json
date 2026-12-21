@@ -2905,6 +2905,32 @@
   ]
  },
  {
+  "name": "Zion United Church of Christ",
+  "address": "629 South 8th Street",
+  "start": 1882,
+  "end": 1994,
+  "category": "worship",
+  "approx": true,
+  "note": "This German Evangelical congregation built a frame church on South Eighth Street in 1882 and replaced it in 1914. It became Zion Evangelical and Reformed in 1934 and Zion United Church of Christ in 1957, and it moved to a new site on I-35 in 1994.",
+  "lat": 31.5500441,
+  "lng": -97.129311,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://atlas.thc.texas.gov/Details/5309005961",
+    "kind": "History"
+   },
+   {
+    "url": "https://mclennanhistory.org/wp-content/uploads/2025/11/Handbook-of-Waco-and-McLennan-County.pdf#page=809",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.waymarking.com/waymarks/wm14K1T_Zion_United_Church_First_Evangelical_Church_Waco_TX",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
