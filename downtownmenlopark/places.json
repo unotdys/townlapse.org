@@ -1892,6 +1892,36 @@
   ]
  },
  {
+  "name": "Marie Antoinette Inn",
+  "address": "1040 Noel Drive",
+  "start": 1947,
+  "end": 1964,
+  "category": "hotel",
+  "approx": true,
+  "note": "An inn and restaurant in the 21-room Italianate house at 1040 Noel Drive, which had earlier been the Laurel Grove Hotel. In the early 1960s the house became the Bright Eagle antique shop.",
+  "lat": 37.4555509,
+  "lng": -122.1808195,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://cdn.sanity.io/files/tyzdgphq/production/d7c28166fc6d6a95dd84e6b8fdf23e95b8c238af.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.mphistory.org/exhibits/buildings-over-100-years-old/",
+    "kind": "History"
+   },
+   {
+    "url": "https://almanacnews.com/news/print/2014/01/07/those-were-the-days",
+    "kind": "Article"
+   },
+   {
+    "url": "https://inmenlo.com/2010/01/25/the-bright-eagle-menlos-2nd-oldest-structure/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
