@@ -3629,6 +3629,28 @@
   ]
  },
  {
+  "name": "Pacific Market",
+  "address": "33 Washington Street",
+  "start": 1954,
+  "end": 1955,
+  "category": "retail",
+  "approx": true,
+  "note": "Market listed at 33 Washington Street in the 1954-1955 Petaluma A to Z Directory, which also lists a Pacific Market at 156 Kentucky Street for meat and fish. Its actual opening and closing years are not known.",
+  "lat": 38.2354587,
+  "lng": -122.6417553,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://archive.org/details/729268825",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://archive.org/stream/729268825/729268825_djvu.txt",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

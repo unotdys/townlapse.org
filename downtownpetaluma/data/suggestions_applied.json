@@ -2108,6 +2108,19 @@
    "links": [
     "https://archive.org/stream/729268825/729268825_djvu.txt"
    ]
+  },
+  {
+   "name": "Pacific Market",
+   "address": "33 Washington Street",
+   "note": "Market listed at 33 Washington Street in the 1954-1955 Petaluma A to Z Directory, which also lists a Pacific Market at 156 Kentucky Street for meat and fish. Its actual opening and closing years are not known.",
+   "start": 1954,
+   "end": 1955,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://archive.org/details/729268825",
+    "https://archive.org/stream/729268825/729268825_djvu.txt"
+   ]
   }
  ],
  "corrections": [
