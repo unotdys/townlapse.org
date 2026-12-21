@@ -2246,6 +2246,18 @@
     "https://petalumahistorian.com/?p=3404",
     "https://petalumahistorian.com/tag/the-leader/"
    ]
+  },
+  {
+   "name": "J.C. Penney",
+   "address": "119 Petaluma Boulevard North",
+   "note": "Department store that moved into the Fritsch-Zartman Building around 1941 from the Wickersham Building up the street, and covered the building's Italianate front with a white facade in 1952. It left in 1976 for the Petaluma Plaza shopping center.",
+   "start": 1941,
+   "end": 1976,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://petalumahistorian.com/tag/the-leader/"
+   ]
   }
  ],
  "corrections": [
