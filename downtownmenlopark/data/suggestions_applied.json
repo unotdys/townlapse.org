@@ -1095,6 +1095,20 @@
     "https://sites.google.com/site/mphistorical/home/businesses-in-mp-50-yrs/union-bank",
     "https://www.mphistory.org/exhibits/historic-menlo-park-businesses/"
    ]
+  },
+  {
+   "name": "Wells Fargo Bank",
+   "address": "718 Santa Cruz Ave",
+   "note": "Wells Fargo Bank branch at the northwest corner of Santa Cruz Avenue and Chestnut Street, taking over the space from First National Bank of San Mateo County. After Wells Fargo merged with American Trust, the branch moved across the street to the American Trust building around 1960.",
+   "start": 1955,
+   "end": 1960,
+   "category": "services",
+   "approx": false,
+   "links": [
+    "https://pcad.lib.washington.edu/building/25776",
+    "https://sites.google.com/site/mphistorical/home/businesses-in-mp-50-yrs/wells-fargo-bank",
+    "https://www.mphistory.org/exhibits/historic-menlo-park-businesses/"
+   ]
   }
  ],
  "corrections": [
