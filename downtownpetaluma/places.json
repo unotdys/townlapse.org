@@ -3119,6 +3119,24 @@
   ]
  },
  {
+  "name": "Montgomery Ward",
+  "address": "100 Petaluma Blvd North",
+  "start": 1929,
+  "end": 1959,
+  "category": "retail",
+  "approx": false,
+  "note": "Montgomery Ward department store that opened on April 20, 1929 in a large brick building at the foot of Western Avenue. It closed in 1959 because of falling business, and the empty building was torn down in 1968.",
+  "lat": 38.2343196,
+  "lng": -122.6399359,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://kjrinehart.com/2023/12/04/100-petaluma-blvd-north-then-now/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

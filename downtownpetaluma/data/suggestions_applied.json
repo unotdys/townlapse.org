@@ -1663,6 +1663,18 @@
    "links": [
     "https://archive.org/stream/729268825/729268825_djvu.txt"
    ]
+  },
+  {
+   "name": "Montgomery Ward",
+   "address": "100 Petaluma Blvd North",
+   "note": "Montgomery Ward department store that opened on April 20, 1929 in a large brick building at the foot of Western Avenue. It closed in 1959 because of falling business, and the empty building was torn down in 1968.",
+   "start": 1929,
+   "end": 1959,
+   "category": "retail",
+   "approx": false,
+   "links": [
+    "https://kjrinehart.com/2023/12/04/100-petaluma-blvd-north-then-now/"
+   ]
   }
  ],
  "corrections": [
