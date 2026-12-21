@@ -3803,6 +3803,28 @@
   ]
  },
  {
+  "name": "American Trust Company",
+  "address": "101 Petaluma Boulevard North",
+  "start": 1928,
+  "end": 1960,
+  "category": "services",
+  "approx": true,
+  "note": "Bank formed in a 1928 merger, which replaced the Whitney Building at Western Avenue and Main Street with a Neo-Classical Revival terra cotta bank building. It became Wells Fargo Bank after a 1960 merger, and Wells Fargo stayed in the building until 1987.",
+  "lat": 38.234126,
+  "lng": -122.640415,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://petalumahistorian.com/category/main-street-history-snapshots/page/2/",
+    "kind": "History"
+   },
+   {
+    "url": "https://petalumahistorian.com/the-american-trust-building/",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
