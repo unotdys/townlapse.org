@@ -2270,6 +2270,18 @@
    "links": [
     "https://petalumahistorian.com/tag/f-w-woolworths/"
    ]
+  },
+  {
+   "name": "Peters & Peters Grocery",
+   "address": "218 Petaluma Boulevard North",
+   "note": "Herman Peters bought this grocery at what was then 218 Main Street in 1910. He ran it with his brother Henry as Peters & Peters, and alone from 1922 until he retired in 1947.",
+   "start": 1910,
+   "end": 1947,
+   "category": "retail",
+   "approx": false,
+   "links": [
+    "https://petalumahistorian.com/tag/hildburgh-brothers/"
+   ]
   }
  ],
  "corrections": [

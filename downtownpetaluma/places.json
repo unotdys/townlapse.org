@@ -3887,6 +3887,24 @@
   ]
  },
  {
+  "name": "Peters & Peters Grocery",
+  "address": "218 Petaluma Boulevard North",
+  "start": 1910,
+  "end": 1947,
+  "category": "retail",
+  "approx": false,
+  "note": "Herman Peters bought this grocery at what was then 218 Main Street in 1910. He ran it with his brother Henry as Peters & Peters, and alone from 1922 until he retired in 1947.",
+  "lat": 38.2371464,
+  "lng": -122.6419785,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://petalumahistorian.com/tag/hildburgh-brothers/",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
