@@ -3593,6 +3593,24 @@
   ]
  },
  {
+  "name": "Spudnut Shop",
+  "address": "110 Kentucky St",
+  "start": 1954,
+  "end": 1955,
+  "category": "food",
+  "approx": true,
+  "note": "Doughnut shop listed at 110 Kentucky Street in the 1954-1955 Petaluma A to Z Directory. Its actual opening and closing years are unknown.",
+  "lat": 38.2340477,
+  "lng": -122.6412073,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://archive.org/stream/729268825/729268825_djvu.txt",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

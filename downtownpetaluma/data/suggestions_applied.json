@@ -2084,6 +2084,18 @@
    "links": [
     "https://archive.org/stream/729268825/729268825_djvu.txt"
    ]
+  },
+  {
+   "name": "Spudnut Shop",
+   "address": "110 Kentucky St",
+   "note": "Doughnut shop listed at 110 Kentucky Street in the 1954-1955 Petaluma A to Z Directory. Its actual opening and closing years are unknown.",
+   "start": 1954,
+   "end": 1955,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://archive.org/stream/729268825/729268825_djvu.txt"
+   ]
   }
  ],
  "corrections": [
