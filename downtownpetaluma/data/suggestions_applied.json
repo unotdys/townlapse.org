@@ -1949,6 +1949,18 @@
    "links": [
     "https://archive.org/stream/729268825/729268825_djvu.txt"
    ]
+  },
+  {
+   "name": "Porky's Cafe",
+   "address": "330 East D Street",
+   "note": "Cafe on East D Street, listed under Restaurants in the 1954-1955 Petaluma city directory. Its actual opening and closing years are not known.",
+   "start": 1954,
+   "end": 1955,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://archive.org/stream/729268825/729268825_djvu.txt"
+   ]
   }
  ],
  "corrections": [

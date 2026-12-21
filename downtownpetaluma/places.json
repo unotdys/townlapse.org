@@ -3375,6 +3375,24 @@
   ]
  },
  {
+  "name": "Porky's Cafe",
+  "address": "330 East D Street",
+  "start": 1954,
+  "end": 1955,
+  "category": "food",
+  "approx": true,
+  "note": "Cafe on East D Street, listed under Restaurants in the 1954-1955 Petaluma city directory. Its actual opening and closing years are not known.",
+  "lat": 38.2359297,
+  "lng": -122.6347714,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://archive.org/stream/729268825/729268825_djvu.txt",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
