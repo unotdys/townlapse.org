@@ -1621,6 +1621,28 @@
   ]
  },
  {
+  "name": "Fresh Taste Mandarin Kitchen",
+  "address": "2111 El Camino Real",
+  "start": 1994,
+  "end": 1998,
+  "category": "food",
+  "approx": true,
+  "note": "Chinese restaurant serving lower-fat versions of familiar Mandarin dishes made with fresh local produce. Palo Alto Weekly reviewed it in February 1994, and its restaurant listings still included it in 1998.",
+  "lat": 37.427026,
+  "lng": -122.1480818,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/morgue/restaurants/1996_Oct_18.mini_reviews.html",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/morgue/restaurants/1998_May_22.mini_reviews.html",
+    "kind": "Ad / newspaper"
+   }
+  ]
+ },
+ {
   "name": "Rara",
   "address": "201 South California Ave",
   "start": 2023,
