@@ -1815,6 +1815,18 @@
    "links": [
     "https://archive.org/stream/729268825/729268825_djvu.txt"
    ]
+  },
+  {
+   "name": "Starlight French Laundry",
+   "address": "29 Keller St",
+   "note": "Laundry listed at 29 Keller Street in the 1954-1955 Petaluma A to Z Directory. When it opened and closed is unknown.",
+   "start": 1954,
+   "end": 1955,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://archive.org/stream/729268825/729268825_djvu.txt"
+   ]
   }
  ],
  "corrections": [

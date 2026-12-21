@@ -3249,6 +3249,24 @@
   ]
  },
  {
+  "name": "Starlight French Laundry",
+  "address": "29 Keller St",
+  "start": 1954,
+  "end": 1955,
+  "category": "services",
+  "approx": true,
+  "note": "Laundry listed at 29 Keller Street in the 1954-1955 Petaluma A to Z Directory. When it opened and closed is unknown.",
+  "lat": 38.2325114,
+  "lng": -122.6416903,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://archive.org/stream/729268825/729268825_djvu.txt",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
