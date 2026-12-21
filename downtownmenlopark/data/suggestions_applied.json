@@ -1139,6 +1139,19 @@
     "https://www.paloaltoonline.com/news/2016/05/09/beltramos-wines-spirits-is-closing-its-doors-in-menlo-park/",
     "https://www.smdailyjournal.com/news/local/long-legacy-coming-to-an-end-beltramo-s-wines-and-spirits-to-close-after-more/article_1384e49e-9672-51e9-a2d6-0474961c5b38.html"
    ]
+  },
+  {
+   "name": "Park Theatre",
+   "address": "1275 El Camino Real",
+   "note": "Single-screen movie theater on El Camino Real, built in 1947 and run by Landmark Theatres from 1989 until the building owner evicted it in 2002. The building then sat empty and was torn down in 2014.",
+   "start": 1947,
+   "end": 2002,
+   "category": "entertainment",
+   "approx": false,
+   "links": [
+    "https://cinematreasures.org/theaters/1684",
+    "https://www.paloaltoonline.com/uncategorized/2011/09/02/before-the-cineplex/"
+   ]
   }
  ],
  "corrections": [

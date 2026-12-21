@@ -2112,6 +2112,28 @@
   ]
  },
  {
+  "name": "Park Theatre",
+  "address": "1275 El Camino Real",
+  "start": 1947,
+  "end": 2002,
+  "category": "entertainment",
+  "approx": false,
+  "note": "Single-screen movie theater on El Camino Real, built in 1947 and run by Landmark Theatres from 1989 until the building owner evicted it in 2002. The building then sat empty and was torn down in 2014.",
+  "lat": 37.4546084,
+  "lng": -122.1859306,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://cinematreasures.org/theaters/1684",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/uncategorized/2011/09/02/before-the-cineplex/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
