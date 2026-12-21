@@ -2134,6 +2134,28 @@
   ]
  },
  {
+  "name": "Kepler's Books",
+  "address": "825 El Camino Real",
+  "start": 1959,
+  "end": 1981,
+  "category": "retail",
+  "approx": true,
+  "note": "Roy Kepler's independent bookstore moved here in 1959 from its first spot near the Guild Theatre. Around 1980–81 it moved to the Victoria Lane center on El Camino, and in 1989 to Menlo Center.",
+  "lat": 37.4526466,
+  "lng": -122.1812175,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://sites.google.com/site/mphistorical/home/businesses-in-mp-50-yrs/kepler-s",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/ae/features/2025/09/18/a-miracle-on-el-camino-keplers-books-celebrates-70-years/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
