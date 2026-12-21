@@ -1687,6 +1687,36 @@
   ]
  },
  {
+  "name": "Sarah Wallis Park",
+  "address": "202 Ash Street",
+  "start": 1980,
+  "end": null,
+  "category": "civic",
+  "approx": true,
+  "note": "City mini-park at Ash Street and Grant Avenue, on the site of the cottage where suffrage leader Sarah Wallis and her husband lived in their later years. It is listed among Palo Alto's dedicated parks and is still a city park.",
+  "lat": 37.4240212,
+  "lng": -122.1398348,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://www.pahistory.org/talltree/TT-2020-07.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://recordsportal.paloalto.gov/WebLink/DocView.aspx?id=58070&dbid=0&repo=PaloAlto",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.paloalto.gov/Departments/Community-Services/Open-Space-Parks/Neighborhood-Parks/Sarah-Wallis-Park",
+    "kind": "History"
+   },
+   {
+    "url": "https://theclio.com/entry/24615",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Rara",
   "address": "201 South California Ave",
   "start": 2023,
