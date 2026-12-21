@@ -3419,6 +3419,24 @@
   ]
  },
  {
+  "name": "Petaluma Radio & Appliance",
+  "address": "135 Kentucky Street",
+  "start": 1954,
+  "end": 1955,
+  "category": "retail",
+  "approx": true,
+  "note": "Radio and appliance store on Kentucky Street, also listed as Dickerson's Petaluma Radio & Appliances, selling General Electric, Zenith, Arvin and other brands. It is advertised in the 1954-1955 Petaluma city directory, and how long it was open isn't known.",
+  "lat": 38.2343419,
+  "lng": -122.6415864,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://archive.org/stream/729268825/729268825_djvu.txt",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
