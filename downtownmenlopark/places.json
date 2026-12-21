@@ -2086,6 +2086,32 @@
   ]
  },
  {
+  "name": "Beltramo's Wines & Spirits",
+  "address": "1540 El Camino Real",
+  "start": 1935,
+  "end": 2016,
+  "category": "retail",
+  "approx": false,
+  "note": "Family wine and spirits business founded in 1882 that moved to this El Camino Real store in 1935, after Prohibition. It closed in July 2016, and the building was later demolished.",
+  "lat": 37.4511812,
+  "lng": -122.1784979,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.mphistory.org/exhibits/historic-menlo-park-businesses/",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/news/2016/05/09/beltramos-wines-spirits-is-closing-its-doors-in-menlo-park/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.smdailyjournal.com/news/local/long-legacy-coming-to-an-end-beltramo-s-wines-and-spirits-to-close-after-more/article_1384e49e-9672-51e9-a2d6-0474961c5b38.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
