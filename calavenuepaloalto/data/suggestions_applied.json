@@ -923,6 +923,19 @@
     "https://www.paloaltoonline.com/morgue/restaurants/1996_Oct_18.mini_reviews.html",
     "https://www.paloaltoonline.com/morgue/restaurants/1998_May_22.mini_reviews.html"
    ]
+  },
+  {
+   "name": "The Keystone Palo Alto",
+   "address": "260 California Avenue",
+   "note": "Rock nightclub that opened in January 1977 in the former Sophie's club space and booked original rock acts on the Peninsula. It closed in the mid-1980s, and the room later became The Edge.",
+   "start": 1977,
+   "end": 1986,
+   "category": "entertainment",
+   "approx": true,
+   "links": [
+    "https://rockprosopography101.blogspot.com/2023/04/the-keystone-palo-alto-260-south.html",
+    "https://wikipedia.com/wiki/The_Stone_(San_Francisco)"
+   ]
   }
  ],
  "corrections": [
