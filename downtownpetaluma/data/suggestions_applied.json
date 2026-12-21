@@ -1717,6 +1717,20 @@
     "https://www.funoftravel.com/petaluma/",
     "https://www.hmdb.org/m.asp?m=17580"
    ]
+  },
+  {
+   "name": "American Legion Post No. 28",
+   "address": "33 Fourth Street",
+   "note": "Meeting hall of American Legion Post No. 28, listed at 33 Fourth Street in the 1954-55 city directory. The building had earlier been the Unique Theatre and Turner Hall, and it was torn down in 1966; the site is now a bank parking lot.",
+   "start": 1953,
+   "end": 1966,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "https://archive.org/stream/729268825/729268825_djvu.txt",
+    "https://kjrinehart.com/2024/02/05/what-was-there-before/",
+    "https://www.positivelypetaluma.com/2015/06/the-american-legions-historic-flagpole/"
+   ]
   }
  ],
  "corrections": [
