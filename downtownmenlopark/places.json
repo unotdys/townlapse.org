@@ -2230,6 +2230,28 @@
   ]
  },
  {
+  "name": "Nativity School",
+  "address": "1250 Laurel St",
+  "start": 1956,
+  "end": null,
+  "category": "community",
+  "approx": false,
+  "note": "Catholic preschool-through-eighth-grade school founded in 1956 by the Sisters of the Presentation beside the Church of the Nativity. It is still open at 1250 Laurel Street.",
+  "lat": 37.4575766,
+  "lng": -122.1831912,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.nativityschool.com/history",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.nativityschool.com/about",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,

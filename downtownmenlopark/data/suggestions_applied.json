@@ -1206,6 +1206,19 @@
     "https://menlofire.gov/district-history",
     "https://www.mphistory.org/exhibits/local-government-of-menlo-park/"
    ]
+  },
+  {
+   "name": "Nativity School",
+   "address": "1250 Laurel St",
+   "note": "Catholic preschool-through-eighth-grade school founded in 1956 by the Sisters of the Presentation beside the Church of the Nativity. It is still open at 1250 Laurel Street.",
+   "start": 1956,
+   "end": null,
+   "category": "community",
+   "approx": false,
+   "links": [
+    "https://www.nativityschool.com/about",
+    "https://www.nativityschool.com/history"
+   ]
   }
  ],
  "corrections": [
