@@ -1069,6 +1069,19 @@
     "https://sites.google.com/site/mphistorical/home/businesses-in-mp-50-yrs/bofa",
     "https://www.mphistory.org/exhibits/historic-menlo-park-businesses/"
    ]
+  },
+  {
+   "name": "Safeway",
+   "address": "611 Santa Cruz Ave",
+   "note": "Safeway grocery store at the corner of Doyle Street, listed in city directories for 1950, 1953 and 1954. By 1955 it had moved to El Camino Real.",
+   "start": 1950,
+   "end": 1954,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://sites.google.com/site/mphistorical/home/businesses-in-mp-50-yrs/safeway",
+    "https://www.mphistory.org/exhibits/historic-menlo-park-businesses/"
+   ]
   }
  ],
  "corrections": [
