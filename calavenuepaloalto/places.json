@@ -1865,6 +1865,32 @@
   ]
  },
  {
+  "name": "Fine Arts Theatre",
+  "address": "429 California Ave",
+  "start": 1960,
+  "end": 1987,
+  "category": "entertainment",
+  "approx": false,
+  "note": "Single-screen art-house cinema that reopened as the Fine Arts in May 1960 in the 1926 California Avenue Theatre building, which had also been the Mayfield and the Cardinal. It closed on October 27, 1987, after a final run under the Renaissance Rialto chain.",
+  "lat": 37.4260315,
+  "lng": -122.144839,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/morgue/cover/1997_Mar_26.COVER26.html",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://paloalto.org/history/downtown-theaters/",
+    "kind": "History"
+   },
+   {
+    "url": "http://cinematreasures.org/theaters/2821",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Rara",
   "address": "201 South California Ave",
   "start": 2023,
