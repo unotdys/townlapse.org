@@ -1799,6 +1799,32 @@
   ]
  },
  {
+  "name": "Common Ground Organic Garden Supply and Education Center",
+  "address": "2225 El Camino Real",
+  "start": 1972,
+  "end": 2001,
+  "category": "retail",
+  "approx": false,
+  "note": "An organic garden supply store and education center that Ecology Action opened in 1972 in a remodeled former Chinese restaurant. After 29 years here, it moved to 559 College Ave in September 2001.",
+  "lat": 37.4260895,
+  "lng": -122.1469053,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/morgue/2001/2001_08_10.tidbits10.html",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://losaltostowncrier.net/new-location-for-organic-gardening-store/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.growbiointensive.org/Enewsletter/Winter2014/PaloAlto.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Rara",
   "address": "201 South California Ave",
   "start": 2023,
