@@ -3321,6 +3321,24 @@
   ]
  },
  {
+  "name": "Ternes Drive-In Office Equipment",
+  "address": "110 Liberty Street",
+  "start": 1954,
+  "end": 1955,
+  "category": "retail",
+  "approx": true,
+  "note": "Office equipment dealer selling adding machines, cash registers, duplicators and filing equipment. It is listed at 110 Liberty in the 1954-1955 Petaluma A to Z Directory.",
+  "lat": 38.2334662,
+  "lng": -122.6430183,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://archive.org/stream/729268825/729268825_djvu.txt",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
