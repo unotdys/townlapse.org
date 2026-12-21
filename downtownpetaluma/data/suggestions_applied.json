@@ -2009,6 +2009,18 @@
    "links": [
     "https://archive.org/stream/729268825/729268825_djvu.txt"
    ]
+  },
+  {
+   "name": "Alex Barber Shop",
+   "address": "152 Kentucky St",
+   "note": "Barber shop listed at 152 Kentucky Street in the 1954-1955 Petaluma A to Z Directory. Its actual opening and closing years are unknown.",
+   "start": 1954,
+   "end": 1955,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://archive.org/stream/729268825/729268825_djvu.txt"
+   ]
   }
  ],
  "corrections": [

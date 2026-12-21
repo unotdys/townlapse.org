@@ -3473,6 +3473,24 @@
   ]
  },
  {
+  "name": "Alex Barber Shop",
+  "address": "152 Kentucky St",
+  "start": 1954,
+  "end": 1955,
+  "category": "services",
+  "approx": true,
+  "note": "Barber shop listed at 152 Kentucky Street in the 1954-1955 Petaluma A to Z Directory. Its actual opening and closing years are unknown.",
+  "lat": 38.2346755,
+  "lng": -122.6415334,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://archive.org/stream/729268825/729268825_djvu.txt",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
