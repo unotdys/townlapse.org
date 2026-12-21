@@ -2307,6 +2307,18 @@
     "https://petalumahistorian.com/?p=3442",
     "https://petalumahistorian.com/tag/guy-manwaring/"
    ]
+  },
+  {
+   "name": "Inwood Auto Parts",
+   "address": "271 Petaluma Boulevard North",
+   "note": "William Inwood's tire and auto repair business opened here in 1933 and is labeled Inwood Auto Parts in a 1944 photo. Inwood died in 1948, and longtime employee Jack Dunaway ran the shop until he bought it from Inwood's widow in 1952.",
+   "start": 1933,
+   "end": 1952,
+   "category": "services",
+   "approx": false,
+   "links": [
+    "https://petalumahistorian.com/category/farrell-blacksmith-wagonmaker/"
+   ]
   }
  ],
  "corrections": [

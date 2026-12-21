@@ -3945,6 +3945,24 @@
   ]
  },
  {
+  "name": "Inwood Auto Parts",
+  "address": "271 Petaluma Boulevard North",
+  "start": 1933,
+  "end": 1952,
+  "category": "services",
+  "approx": false,
+  "note": "William Inwood's tire and auto repair business opened here in 1933 and is labeled Inwood Auto Parts in a 1944 photo. Inwood died in 1948, and longtime employee Jack Dunaway ran the shop until he bought it from Inwood's widow in 1952.",
+  "lat": 38.2371553,
+  "lng": -122.6422197,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://petalumahistorian.com/category/farrell-blacksmith-wagonmaker/",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
