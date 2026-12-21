@@ -1922,6 +1922,44 @@
   ]
  },
  {
+  "name": "Bright Eagle Antique Store",
+  "address": "1040 Noel Drive",
+  "start": 1964,
+  "end": 1973,
+  "category": "retail",
+  "approx": true,
+  "note": "Antique parlor and tearoom in the 21-room Italianate house at 1040 Noel Drive, opened in the early 1960s after the Marie Antoinette Inn. The house was turned into offices in the 1970s.",
+  "lat": 37.4555509,
+  "lng": -122.1808195,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://cdn.prod.website-files.com/616f8c032268449bd21c16fd/65a886368e43474778630153_Religious%20Row%20Walk%202023.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/tyzdgphq/production/d7c28166fc6d6a95dd84e6b8fdf23e95b8c238af.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://uploads-ssl.webflow.com/616f8c032268449bd21c16fd/66c3710404b4f01b7c7374a2_Victorian%20Walk%20V9%202024.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://sites.google.com/site/mphistorical/home/buildings-100-yrs",
+    "kind": "History"
+   },
+   {
+    "url": "https://almanacnews.com/news/print/2014/01/07/those-were-the-days",
+    "kind": "Article"
+   },
+   {
+    "url": "https://inmenlo.com/2010/01/25/the-bright-eagle-menlos-2nd-oldest-structure/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
