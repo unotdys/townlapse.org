@@ -3923,6 +3923,28 @@
   ]
  },
  {
+  "name": "Safeway Grocery",
+  "address": "23 Petaluma Boulevard North",
+  "start": 1930,
+  "end": 1942,
+  "category": "retail",
+  "approx": false,
+  "note": "Safeway grocery store on the ground floor of the 1886 McNear Building from 1930, when a Skaggs store here became a Safeway, until 1942. It closed when Safeway moved its business to its Western Avenue store, and Tibbett's Appliance later leased the space.",
+  "lat": 38.2334339,
+  "lng": -122.6396143,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://petalumahistorian.com/?p=3442",
+    "kind": "History"
+   },
+   {
+    "url": "https://petalumahistorian.com/tag/guy-manwaring/",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
