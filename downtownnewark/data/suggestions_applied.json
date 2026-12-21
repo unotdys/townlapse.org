@@ -1,5 +1,19 @@
 {
- "additions": [],
+ "additions": [
+  {
+   "name": "Franciscan Glass Company",
+   "address": "35255 Fircrest Street",
+   "note": "Family-owned glass shop founded in 1960; its Newark store was built in 1966 and still stands today. The Fircrest Street shop sells stained and art glass and supplies and was operating through the 2000s.",
+   "start": 1966,
+   "end": null,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://franciscanglass.com/about-us",
+    "https://www.bullseyeglass.com/dealer-list/"
+   ]
+  }
+ ],
  "corrections": [
   {
    "target": "Jade Palace Restaurant",

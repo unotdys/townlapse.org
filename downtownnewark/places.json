@@ -1,5 +1,27 @@
 [
  {
+  "name": "Franciscan Glass Company",
+  "address": "35255 Fircrest Street",
+  "start": 1966,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "Family-owned glass shop founded in 1960; its Newark store was built in 1966 and still stands today. The Fircrest Street shop sells stained and art glass and supplies and was operating through the 2000s.",
+  "lat": 37.5447782,
+  "lng": -122.0570058,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://franciscanglass.com/about-us",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.bullseyeglass.com/dealer-list/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Church of Christ",
   "address": "address not listed",
   "start": 2026,
