@@ -3177,6 +3177,24 @@
   ]
  },
  {
+  "name": "Petaluma Cleaners Agcy",
+  "address": "7 Keller Street",
+  "start": 1954,
+  "end": 1955,
+  "category": "services",
+  "approx": true,
+  "note": "Dry cleaners' agency on Keller Street, listed under cleaners in the 1954-1955 Petaluma A to Z city directory. That directory is its only known listing, so the actual years it operated are uncertain.",
+  "lat": 38.232269,
+  "lng": -122.6415505,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://archive.org/stream/729268825/729268825_djvu.txt",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

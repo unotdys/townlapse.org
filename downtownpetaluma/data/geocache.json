@@ -508,5 +508,9 @@
  "33 Fourth Street": null,
  "23 Fourth Street": null,
  "1 Fourth Street": null,
- "32 Fourth Street": null
+ "32 Fourth Street": null,
+ "7 Keller Street": [
+  38.232269,
+  -122.6415505
+ ]
 }
