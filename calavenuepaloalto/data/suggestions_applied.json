@@ -2209,6 +2209,20 @@
      "https://www.paloaltoonline.com/news/2018/08/31/new-market-to-open-in-college-terrace/"
     ]
    }
+  },
+  {
+   "target": "La Bodeguita Del Medio",
+   "target_address": "463 South California Ave",
+   "fields": {
+    "note": "Cuban-inspired restaurant and rum bar that took over the former Talbott's space in August 1997. It is still open today.",
+    "start": 1997,
+    "approx": false,
+    "links": [
+     "https://paloalto.org/directory/restaurants/la-bodeguita-del-medio/",
+     "https://www.labodeguita.com/",
+     "https://www.paloaltoonline.com/morgue/cover/1997_Sep_10.COVER10.html"
+    ]
+   }
   }
  ]
 }
