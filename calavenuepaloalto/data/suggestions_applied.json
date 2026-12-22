@@ -1074,6 +1074,19 @@
     "https://www.paloalto.gov/Departments/Community-Services/Parks-Open-Space-Golf-Division/Neighborhood-Parks/Bowden-Park",
     "https://www.tclf.org/landscapes/bowden-park"
    ]
+  },
+  {
+   "name": "Palo Alto Co-op Market",
+   "address": "164 South California Ave",
+   "note": "The Palo Alto Co-op's first larger store, rebuilt in the late 1940s as one of the West Coast's first modern supermarkets, with Palo Alto's first self-serve meat counter. The Co-op sold this former flagship in 1988 to raise cash and kept one store on Middlefield Road.",
+   "start": 1941,
+   "end": 1988,
+   "category": "retail",
+   "approx": false,
+   "links": [
+    "https://www.paloaltoonline.com/morgue/cover/2001_Mar_14.MARKET2.html",
+    "https://www.paloaltoonline.com/morgue/cover/2001_Mar_14.MARKET3.html"
+   ]
   }
  ],
  "corrections": [

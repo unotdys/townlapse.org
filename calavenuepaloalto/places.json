@@ -1939,6 +1939,28 @@
   ]
  },
  {
+  "name": "Palo Alto Co-op Market",
+  "address": "164 South California Ave",
+  "start": 1941,
+  "end": 1988,
+  "category": "retail",
+  "approx": false,
+  "note": "The Palo Alto Co-op's first larger store, rebuilt in the late 1940s as one of the West Coast's first modern supermarkets, with Palo Alto's first self-serve meat counter. The Co-op sold this former flagship in 1988 to raise cash and kept one store on Middlefield Road.",
+  "lat": 37.429014,
+  "lng": -122.1433153,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/morgue/cover/2001_Mar_14.MARKET2.html",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/morgue/cover/2001_Mar_14.MARKET3.html",
+    "kind": "Ad / newspaper"
+   }
+  ]
+ },
+ {
   "name": "Rara",
   "address": "201 South California Ave",
   "start": 2023,
