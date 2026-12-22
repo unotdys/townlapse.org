@@ -4233,6 +4233,48 @@
   ]
  },
  {
+  "name": "Petaluma Railroad Depot (Northwestern Pacific)",
+  "address": "210 Lakeville Street",
+  "start": 1914,
+  "end": 1958,
+  "category": "landmark",
+  "approx": true,
+  "note": "Mission Revival railroad depot built in 1914 for the Northwestern Pacific Railroad on Lakeville Street, where passenger service ended around 1958. The building now houses the Petaluma Visitors Center, next to the SMART station.",
+  "lat": 38.2378124,
+  "lng": -122.6357818,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://corvidsketcher.com/tag/southern-pacific-railroad/page/4/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Petaluma_Downtown_station",
+    "kind": "Article"
+   },
+   {
+    "url": "https://noehill.com/sonoma/poi_petaluma_depot.asp",
+    "kind": "Article"
+   },
+   {
+    "url": "https://petalumadocs.cityofpetaluma.net/WebLink/DocView.aspx?id=42633&dbid=0&repo=Petaluma",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.petaluma360.com/article/news/depot-celebrates-100th-anniversary-with-party-saturday/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomacounty.com/trip-planning/visitor-centers/petaluma-visitors-center/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.visitpetaluma.com/?p=3396",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

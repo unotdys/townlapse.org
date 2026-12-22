@@ -2469,6 +2469,24 @@
     "https://petalumahistorian.com/derby-building/",
     "https://www.halloftheabove.com/news/a-brief-history-of-a-beloved-building-ssy99"
    ]
+  },
+  {
+   "name": "Petaluma Railroad Depot (Northwestern Pacific)",
+   "address": "210 Lakeville Street",
+   "note": "Mission Revival railroad depot built in 1914 for the Northwestern Pacific Railroad on Lakeville Street, where passenger service ended around 1958. The building now houses the Petaluma Visitors Center, next to the SMART station.",
+   "start": 1914,
+   "end": 1958,
+   "category": "landmark",
+   "approx": true,
+   "links": [
+    "https://corvidsketcher.com/tag/southern-pacific-railroad/page/4/",
+    "https://en.wikipedia.org/wiki/Petaluma_Downtown_station",
+    "https://noehill.com/sonoma/poi_petaluma_depot.asp",
+    "https://petalumadocs.cityofpetaluma.net/WebLink/DocView.aspx?id=42633&dbid=0&repo=Petaluma",
+    "https://www.petaluma360.com/article/news/depot-celebrates-100th-anniversary-with-party-saturday/",
+    "https://www.sonomacounty.com/trip-planning/visitor-centers/petaluma-visitors-center/",
+    "https://www.visitpetaluma.com/?p=3396"
+   ]
   }
  ],
  "corrections": [
