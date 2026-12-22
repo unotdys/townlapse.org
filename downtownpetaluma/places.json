@@ -4211,6 +4211,28 @@
   ]
  },
  {
+  "name": "Bank of America",
+  "address": "199 Petaluma Blvd North",
+  "start": 1928,
+  "end": 1968,
+  "category": "services",
+  "approx": false,
+  "note": "Bank of America bought this building in 1928 for its regional branch and also ran a second branch across the street. In 1968 it combined the two in a new building nearby.",
+  "lat": 38.2355315,
+  "lng": -122.6413193,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://petalumahistorian.com/derby-building/",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.halloftheabove.com/news/a-brief-history-of-a-beloved-building-ssy99",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
