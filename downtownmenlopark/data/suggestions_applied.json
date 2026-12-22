@@ -1232,6 +1232,19 @@
     "https://www.csbayarea.com/Churches/christiansciencemenlopark/ChurchHistory.html",
     "https://www.csmenlopark.org/reading-room-and-spiritual-resources/"
    ]
+  },
+  {
+   "name": "Bank of America",
+   "address": "1165 El Camino Real",
+   "note": "Menlo Park's first Bank of America branch opened here in February 1937. In 1950 it moved to larger quarters at 639 Santa Cruz Avenue.",
+   "start": 1937,
+   "end": 1950,
+   "category": "services",
+   "approx": false,
+   "links": [
+    "https://sites.google.com/site/mphistorical/home/businesses-in-mp-50-yrs/bofa",
+    "https://www.mphistory.org/exhibits/historic-menlo-park-businesses/"
+   ]
   }
  ],
  "corrections": [
