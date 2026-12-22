@@ -506,6 +506,36 @@
   ]
  },
  {
+  "name": "San Lorenzo Village Fire Department Station (now Alameda County Fire Station 22)",
+  "address": "427 Paseo Grande",
+  "start": 1940,
+  "end": null,
+  "category": "civic",
+  "approx": true,
+  "note": "The original firehouse of the San Lorenzo Village Fire Department, built around 1940 with a 1963 addition. It became part of the Eden Consolidated Fire Protection District in 1976 and still operates as Alameda County Fire Station 22, with a replacement station planned nearby on Paseo Grande.",
+  "lat": 37.6809197,
+  "lng": -122.126179,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://alamedacountyfire.gov/stations-and-facilities/",
+    "kind": "History"
+   },
+   {
+    "url": "https://ceqanet.lci.ca.gov/2025070729",
+    "kind": "History"
+   },
+   {
+    "url": "https://files.ceqanet.lci.ca.gov/320213-2/attachment/syfLghNvLZ827FlcQfMmI61tHYbWJ4OUTDj7qydTiCowbYyAjqdotQIHXnJt4lrz3uAlGmQhVIujNzXb0",
+    "kind": "History"
+   },
+   {
+    "url": "https://aspawebq.acgov.org/fire/about/station22.htm",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "San Lorenzo Post Office",
   "address": "address not listed",
   "start": 2026,
@@ -517,19 +547,6 @@
   "note": "Open today (post office). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 37.682668,
   "lng": -122.1275664
- },
- {
-  "name": "Alameda County Fire Department Station 1",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
-  "category": "civic",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (fire station). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 37.68,
-  "lng": -122.1261111
  },
  {
   "name": "San Lorenzo Branch Alameda County Library",
