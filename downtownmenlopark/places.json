@@ -2448,6 +2448,28 @@
   ]
  },
  {
+  "name": "Bank of Palo Alto",
+  "address": "555 Santa Cruz Ave",
+  "start": 1926,
+  "end": 1935,
+  "category": "services",
+  "approx": true,
+  "note": "Menlo Park branch of the Bank of Palo Alto, opened in January 1926 in a 1925 Birge Clark building at El Camino Real and Santa Cruz Avenue that now houses the British Bankers Club. American Trust Company later acquired the bank, and the building held both bank and city hall offices into the mid-1930s.",
+  "lat": 37.4538174,
+  "lng": -122.1826698,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://cdn.sanity.io/files/tyzdgphq/production/d4544085af44aaeaf503aff0258c547796ac753a.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.mphistory.org/exhibits/buildings-over-100-years-old/",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
