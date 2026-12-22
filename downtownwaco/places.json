@@ -3217,6 +3217,24 @@
   ]
  },
  {
+  "name": "Texas Seed Company",
+  "address": "417 Franklin Avenue",
+  "start": 1947,
+  "end": 1947,
+  "category": "retail",
+  "approx": true,
+  "note": "Seed company at 417-19 Franklin Avenue, in the 400 block of Franklin, shown in a 1947 street photograph. Palace Grill was a few doors down at 421 Franklin.",
+  "lat": 31.556619,
+  "lng": -97.130238,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://wacotexashistoryinpictures.com/category/uncategorized/page/2/",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
