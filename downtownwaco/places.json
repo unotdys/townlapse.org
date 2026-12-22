@@ -3019,6 +3019,32 @@
   ]
  },
  {
+  "name": "Wilkirson-Hatch Funeral Home",
+  "address": "1124 Washington Avenue",
+  "start": 1925,
+  "end": 2000,
+  "category": "services",
+  "approx": false,
+  "note": "Funeral home founded in 1925 in a Spanish Colonial Revival building at Washington Avenue and 12th Street, with additions through 1951. It moved to Bosque Boulevard in 2000, and the downtown building later became Brazos Funeral Home.",
+  "lat": 31.5525262,
+  "lng": -97.1384321,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://wacohistory.org/items/show/182",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.waymarking.com/waymarks/wmXQKK_Brazos_Funeral_Home_Waco_Downtown_Historic_District_Waco_TX",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.waymarking.com/waymarks/wmXQKQ_Historic_Brazos_Funeral_Home_in_downtown_Waco_sells_to_Mighty_Wind_church_next_door_Waco_TX",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
