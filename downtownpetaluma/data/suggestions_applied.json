@@ -2400,6 +2400,20 @@
    "links": [
     "https://kjrinehart.com/2022/08/13/the-leader-a-sleek-modern-petaluma-department-store/"
    ]
+  },
+  {
+   "name": "Bodega Avenue French Laundry",
+   "address": "570 Bodega Avenue",
+   "note": "French laundry and cleaners in a 1914 building on Bodega Avenue, still a laundry in the mid-1950s; its closing year is approximate. The city named the building a local landmark in 1990 and later moved to remove that status because the building had badly deteriorated.",
+   "start": 1914,
+   "end": 1964,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://myp48.wordpress.com/2021/04/30/modeling-the-bodega-avenue-french-laundry/",
+    "https://petalumadocs.cityofpetaluma.net/WebLink/DocView.aspx?id=149010&dbid=0&repo=Petaluma",
+    "https://petalumadocs.cityofpetaluma.net/WebLink/DocView.aspx?id=150920&dbid=0&repo=Petaluma"
+   ]
   }
  ],
  "corrections": [

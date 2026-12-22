@@ -4107,6 +4107,32 @@
   ]
  },
  {
+  "name": "Bodega Avenue French Laundry",
+  "address": "570 Bodega Avenue",
+  "start": 1914,
+  "end": 1964,
+  "category": "services",
+  "approx": true,
+  "note": "French laundry and cleaners in a 1914 building on Bodega Avenue, still a laundry in the mid-1950s; its closing year is approximate. The city named the building a local landmark in 1990 and later moved to remove that status because the building had badly deteriorated.",
+  "lat": 38.2345734,
+  "lng": -122.6555088,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://myp48.wordpress.com/2021/04/30/modeling-the-bodega-avenue-french-laundry/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://petalumadocs.cityofpetaluma.net/WebLink/DocView.aspx?id=149010&dbid=0&repo=Petaluma",
+    "kind": "Article"
+   },
+   {
+    "url": "https://petalumadocs.cityofpetaluma.net/WebLink/DocView.aspx?id=150920&dbid=0&repo=Petaluma",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
