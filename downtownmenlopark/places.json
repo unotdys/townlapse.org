@@ -2260,6 +2260,28 @@
   ]
  },
  {
+  "name": "Christian Science Reading Room",
+  "address": "1129 Chestnut St",
+  "start": 1954,
+  "end": 1998,
+  "category": "worship",
+  "approx": false,
+  "note": "Public reading room of Menlo Park's First Church of Christ, Scientist, opened here in February 1954 after starting on Merrill Avenue in 1951. It moved next door to 1127 Chestnut Street in 1998.",
+  "lat": 37.4519392,
+  "lng": -122.1852172,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.csbayarea.com/Churches/christiansciencemenlopark/ChurchHistory.html",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.csmenlopark.org/reading-room-and-spiritual-resources/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,

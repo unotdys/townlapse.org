@@ -1219,6 +1219,19 @@
     "https://www.nativityschool.com/about",
     "https://www.nativityschool.com/history"
    ]
+  },
+  {
+   "name": "Christian Science Reading Room",
+   "address": "1129 Chestnut St",
+   "note": "Public reading room of Menlo Park's First Church of Christ, Scientist, opened here in February 1954 after starting on Merrill Avenue in 1951. It moved next door to 1127 Chestnut Street in 1998.",
+   "start": 1954,
+   "end": 1998,
+   "category": "worship",
+   "approx": false,
+   "links": [
+    "https://www.csbayarea.com/Churches/christiansciencemenlopark/ChurchHistory.html",
+    "https://www.csmenlopark.org/reading-room-and-spiritual-resources/"
+   ]
   }
  ],
  "corrections": [
