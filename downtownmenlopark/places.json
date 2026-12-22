@@ -2338,6 +2338,32 @@
   ]
  },
  {
+  "name": "Pacific Coast Military Academy",
+  "address": "1040 Noel Drive",
+  "start": 1926,
+  "end": 1941,
+  "category": "civic",
+  "approx": true,
+  "note": "Boys' military academy that leased the 1869 Italianate mansion at 1040 Noel Drive in 1926. It was renamed Park Military Academy in 1933 and had closed by about 1941.",
+  "lat": 37.4555509,
+  "lng": -122.1808195,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://cdn.prod.website-files.com/616f8c0322684497201c170a/63324890c8b7a3e09fe797f6_XLIV.2.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/tyzdgphq/production/d7c28166fc6d6a95dd84e6b8fdf23e95b8c238af.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.mphistory.org/exhibits/victorian-architecture-walking-tour-in-downtown-menlo-park/",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
