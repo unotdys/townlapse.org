@@ -2430,6 +2430,20 @@
     "https://www.thecommunityvoice.com/community/petaluma-fall-antique-faire-brings-treasure-hunting-back-to-historic-downtown/article_4da4d1e7-233c-4ebd-967f-353565b32b96.html",
     "https://www.waymarking.com/waymarks/WM3NX9_Petalumas_Town_Clock"
    ]
+  },
+  {
+   "name": "Ascherman's Grocery",
+   "address": "10 Kentucky Street",
+   "note": "Grocery in the 1928 Kentucky Street building behind the Gross Building, now part of the Lan-Mart complex, from 1934 until it was advertised for sale in 1967. In the 1930s the market expanded through to the Gross Building on Main Street.",
+   "start": 1934,
+   "end": 1967,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://bohemian.com/where-was-it-filmed-1/",
+    "https://petalumahistorian.com/the-lan-mart-building/",
+    "https://petalumahistorian.com/the-lan-mart-building/?utm_source=rss&utm_medium=rss&utm_campaign=the-lan-mart-building"
+   ]
   }
  ],
  "corrections": [
