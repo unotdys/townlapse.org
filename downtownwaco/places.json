@@ -2967,6 +2967,36 @@
   ]
  },
  {
+  "name": "St. Francis on the Brazos Catholic Church",
+  "address": "315 Jefferson Avenue",
+  "start": 1931,
+  "end": null,
+  "category": "worship",
+  "approx": false,
+  "note": "Franciscan friars founded this parish in 1924 to serve Waco's Mexican American community, and its mission-style church at Third Street and Jefferson Avenue was dedicated in November 1931. Architect Roy E. Lane modeled it on Mission San José in San Antonio, and it is still an active parish.",
+  "lat": 31.5609909,
+  "lng": -97.1340618,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://wacohistory.org/items/show/16",
+    "kind": "History"
+   },
+   {
+    "url": "https://blogs.baylor.edu/texascollection/2019/11/15/st-francis-on-the-brazos/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://sah-archipedia.org/node/48814",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.austindiocese.org/year-of-saint-francis",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
