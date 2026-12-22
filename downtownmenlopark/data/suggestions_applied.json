@@ -1313,6 +1313,19 @@
     "https://cdn.sanity.io/files/tyzdgphq/production/d4544085af44aaeaf503aff0258c547796ac753a.pdf",
     "https://www.mphistory.org/exhibits/historic-menlo-park-businesses/"
    ]
+  },
+  {
+   "name": "Pacific Greyhound Lines",
+   "address": "1181 El Camino Real",
+   "note": "Bus line office that was the first occupant of this storefront in a 1937 building on El Camino Real. By 1940 Simpson's Barber Shop had the space, and the Greyhound bus station was on Santa Cruz Avenue.",
+   "start": 1937,
+   "end": 1940,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://cdn.sanity.io/files/tyzdgphq/production/d4544085af44aaeaf503aff0258c547796ac753a.pdf",
+    "https://www.mphistory.org/exhibits/historic-menlo-park-businesses/"
+   ]
   }
  ],
  "corrections": [
