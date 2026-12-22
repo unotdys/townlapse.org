@@ -4089,6 +4089,24 @@
   ]
  },
  {
+  "name": "Carithers Department Store",
+  "address": "109 Kentucky St",
+  "start": 1946,
+  "end": 1985,
+  "category": "retail",
+  "approx": false,
+  "note": "W.R. Carithers and Sons, which also owned stores in Santa Rosa, Napa and Vallejo, bought The Leader department store in this Streamline Moderne building in 1946. It ran here as Carithers until the store closed in 1985.",
+  "lat": 38.2339522,
+  "lng": -122.6413843,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://kjrinehart.com/2022/08/13/the-leader-a-sleek-modern-petaluma-department-store/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
