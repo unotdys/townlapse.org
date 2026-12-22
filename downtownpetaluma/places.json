@@ -4193,6 +4193,24 @@
   ]
  },
  {
+  "name": "California Theater",
+  "address": "201 Washington Street",
+  "start": 1925,
+  "end": 1968,
+  "category": "entertainment",
+  "approx": false,
+  "note": "The Naify theater chain bought the 1904 Hill Opera House in 1924 and rebuilt it as a movie house of about 1,078 seats, which formally opened in January 1925. The Naifys sold it in 1968 and the new owner renamed it the Showcase; the building is now the Phoenix Theater.",
+  "lat": 38.2348603,
+  "lng": -122.6430795,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://petalumahistorian.com/category/theaters/",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
