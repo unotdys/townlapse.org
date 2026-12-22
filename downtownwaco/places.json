@@ -3071,6 +3071,24 @@
   ]
  },
  {
+  "name": "Fox Theatre",
+  "address": "103 S 3rd St",
+  "start": 1924,
+  "end": 1966,
+  "category": "entertainment",
+  "approx": true,
+  "note": "Low-priced movie house that opened around 1924 at 105 South Third and expanded into 103 in 1926, later showing Spanish-language films and briefly called the Mexico Theatre. It first closed in 1959, reopened in the 1960s and closed for good in 1966; the building was later torn down.",
+  "lat": 31.5582546,
+  "lng": -97.1299331,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://cinematreasures.org/theaters/6763",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
