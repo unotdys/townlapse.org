@@ -1061,6 +1061,19 @@
     "https://www.jerusalemchurch.org/about",
     "https://www.paloaltoonline.com/news/2008/11/10/marchers-call-for-police-chiefs-resignation/"
    ]
+  },
+  {
+   "name": "Bowden Park",
+   "address": "2380 High Street",
+   "note": "City park beside the California Avenue train station, first laid out in 1952 as a lawn and playground. It was redesigned around 1960-61 by landscape architect Robert Royston after commuters pushed for a parking lot, was later named for city councilman Jerry Bowden, and is still open.",
+   "start": 1952,
+   "end": null,
+   "category": "civic",
+   "approx": false,
+   "links": [
+    "https://www.paloalto.gov/Departments/Community-Services/Parks-Open-Space-Golf-Division/Neighborhood-Parks/Bowden-Park",
+    "https://www.tclf.org/landscapes/bowden-park"
+   ]
   }
  ],
  "corrections": [
