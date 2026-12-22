@@ -3199,6 +3199,24 @@
   ]
  },
  {
+  "name": "Jones Drugs",
+  "address": "404 Franklin Avenue",
+  "start": 1947,
+  "end": 1947,
+  "category": "retail",
+  "approx": true,
+  "note": "A drug store at 404 Franklin Avenue, recorded in a 1947 photograph of the 400 block of Franklin. Its opening and closing years are not known.",
+  "lat": 31.5565835,
+  "lng": -97.1300092,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://wacotexashistoryinpictures.com/category/uncategorized/page/2/",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
