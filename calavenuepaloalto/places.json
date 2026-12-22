@@ -1891,6 +1891,32 @@
   ]
  },
  {
+  "name": "Jerusalem Baptist Church",
+  "address": "398 Sheridan Ave",
+  "start": 1950,
+  "end": null,
+  "category": "worship",
+  "approx": false,
+  "note": "Organized in 1945, the congregation bought this corner of Sheridan Avenue and Ash Street in 1947 and moved into its church here in 1950. It is still an active place of worship.",
+  "lat": 37.4254152,
+  "lng": -122.1419948,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://naicslist.com/company-profile/jerusalem-baptist-church-palo-alto-ca-94306",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.jerusalemchurch.org/about",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/news/2008/11/10/marchers-call-for-police-chiefs-resignation/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Rara",
   "address": "201 South California Ave",
   "start": 2023,

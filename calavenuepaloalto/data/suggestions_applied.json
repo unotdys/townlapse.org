@@ -1047,6 +1047,20 @@
     "https://paloalto.org/history/downtown-theaters/",
     "https://www.paloaltoonline.com/morgue/cover/1997_Mar_26.COVER26.html"
    ]
+  },
+  {
+   "name": "Jerusalem Baptist Church",
+   "address": "398 Sheridan Ave",
+   "note": "Baptist congregation organized in 1945 that bought the Sheridan Avenue property in 1947 and moved into its building there in March 1950. It still worships at this location.",
+   "start": 1950,
+   "end": null,
+   "category": "worship",
+   "approx": false,
+   "links": [
+    "https://naicslist.com/company-profile/jerusalem-baptist-church-palo-alto-ca-94306",
+    "https://www.jerusalemchurch.org/about",
+    "https://www.paloaltoonline.com/news/2008/11/10/marchers-call-for-police-chiefs-resignation/"
+   ]
   }
  ],
  "corrections": [
