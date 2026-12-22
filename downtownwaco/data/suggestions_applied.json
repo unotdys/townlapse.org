@@ -1720,6 +1720,19 @@
     "https://www.texashistory.unt.edu/ark:/67531/metapth1495788/",
     "https://www.waymarking.com/waymarks/WM16DP4_St_Marys_Church_of_the_Assumption_Waco_Downtown_Historic_District_Waco_TX"
    ]
+  },
+  {
+   "name": "Roosevelt Hotel",
+   "address": "400 Austin Avenue",
+   "note": "Local investors bought the 1927 Hilton Hotel at Fourth Street and Austin Avenue and renamed it the Roosevelt Hotel in 1934. It ran until 1961, and the building later became a retirement home and then the Roosevelt Tower offices.",
+   "start": 1934,
+   "end": 1961,
+   "category": "hotel",
+   "approx": false,
+   "links": [
+    "https://blogs.baylor.edu/texascollection/2018/03/06/texas-over-time-the-roosevelt-tower-waco-tx/",
+    "https://wacohistory.org/items/show/41?tour=10&index=1"
+   ]
   }
  ],
  "corrections": [
