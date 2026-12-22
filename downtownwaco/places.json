@@ -2949,6 +2949,24 @@
   ]
  },
  {
+  "name": "Orpheum Theater",
+  "address": "116 North 6th Street",
+  "start": 1915,
+  "end": 1979,
+  "category": "entertainment",
+  "approx": false,
+  "note": "A movie house of about 600 seats that opened in August 1915, taking over from the Cozy Theatre. It was among the last movie theaters operating in downtown Waco and closed on June 3, 1979.",
+  "lat": 31.5560968,
+  "lng": -97.133037,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://cinematreasures.org/theaters/1293",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,

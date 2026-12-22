@@ -1624,6 +1624,18 @@
    "links": [
     "https://blogs.baylor.edu/texascollection/2015/07/08/texas-over-time-franklin-avenue-waco/"
    ]
+  },
+  {
+   "name": "Orpheum Theater",
+   "address": "116 North 6th Street",
+   "note": "A movie house of about 600 seats that opened in August 1915, taking over from the Cozy Theatre. It was among the last movie theaters operating in downtown Waco and closed on June 3, 1979.",
+   "start": 1915,
+   "end": 1979,
+   "category": "entertainment",
+   "approx": false,
+   "links": [
+    "https://cinematreasures.org/theaters/1293"
+   ]
   }
  ],
  "corrections": [
