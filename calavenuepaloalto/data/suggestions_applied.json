@@ -1087,6 +1087,18 @@
     "https://www.paloaltoonline.com/morgue/cover/2001_Mar_14.MARKET2.html",
     "https://www.paloaltoonline.com/morgue/cover/2001_Mar_14.MARKET3.html"
    ]
+  },
+  {
+   "name": "The Annex",
+   "address": "321 California Ave",
+   "note": "A restaurant that moved into the former 1938 Safeway building in 1969 and added a concrete-block rear addition used as a cardroom. Antonio's Nut House replaced it in 1971.",
+   "start": 1969,
+   "end": 1971,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://www.paloaltoonline.com/news/2022/01/05/new-plan-would-refurbish-partially-demolish-nut-house-building/"
+   ]
   }
  ],
  "corrections": [

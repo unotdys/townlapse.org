@@ -1961,6 +1961,24 @@
   ]
  },
  {
+  "name": "The Annex",
+  "address": "321 California Ave",
+  "start": 1969,
+  "end": 1971,
+  "category": "food",
+  "approx": false,
+  "note": "A restaurant that moved into the former 1938 Safeway building in 1969 and added a concrete-block rear addition used as a cardroom. Antonio's Nut House replaced it in 1971.",
+  "lat": 37.4270351,
+  "lng": -122.1438432,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/news/2022/01/05/new-plan-would-refurbish-partially-demolish-nut-house-building/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Rara",
   "address": "201 South California Ave",
   "start": 2023,
