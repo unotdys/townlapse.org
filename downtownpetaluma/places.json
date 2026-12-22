@@ -4063,6 +4063,32 @@
   ]
  },
  {
+  "name": "The Leader Department Store",
+  "address": "109 Kentucky St",
+  "start": 1941,
+  "end": 1946,
+  "category": "retail",
+  "approx": false,
+  "note": "Mose Goldman's department store opened in this new Streamline Moderne building at Kentucky Street and Western Avenue in August 1941. W.R. Carithers and Sons bought it in 1946, and it became Carithers Department Store.",
+  "lat": 38.2339522,
+  "lng": -122.6413843,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://storage.googleapis.com/proudcity/petalumaca/uploads/2022/05/Amys-Kitchen-Proposed-Project-Impact-Analysis.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://cityofpetaluma.org/amys-kitchen",
+    "kind": "Article"
+   },
+   {
+    "url": "https://kjrinehart.com/2022/08/13/the-leader-a-sleek-modern-petaluma-department-store/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
