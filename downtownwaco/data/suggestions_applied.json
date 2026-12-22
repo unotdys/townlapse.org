@@ -1704,6 +1704,22 @@
    "links": [
     "https://cinematreasures.org/theaters/6763"
    ]
+  },
+  {
+   "name": "St. Mary Church of the Assumption",
+   "address": "205 North 14th Street",
+   "note": "Waco's oldest Catholic parish, founded in 1870 as Assumption Parish, dedicated this Gothic Texas-limestone church at 14th Street and Washington Avenue on September 13, 1942. It was the parish's fourth church, and it is still an active parish.",
+   "start": 1942,
+   "end": null,
+   "category": "worship",
+   "approx": false,
+   "links": [
+    "https://atlas.thc.texas.gov/Details/5309004470",
+    "https://www.catholicconnect.io/parish/st-mary-church-of-the-assumption-waco-tx",
+    "https://www.stmarys-waco.org/history-of-our-parish",
+    "https://www.texashistory.unt.edu/ark:/67531/metapth1495788/",
+    "https://www.waymarking.com/waymarks/WM16DP4_St_Marys_Church_of_the_Assumption_Waco_Downtown_Historic_District_Waco_TX"
+   ]
   }
  ],
  "corrections": [
