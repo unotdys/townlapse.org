@@ -1245,6 +1245,22 @@
     "https://sites.google.com/site/mphistorical/home/businesses-in-mp-50-yrs/bofa",
     "https://www.mphistory.org/exhibits/historic-menlo-park-businesses/"
    ]
+  },
+  {
+   "name": "Menlo Park Presbyterian Church",
+   "address": "700 Santa Cruz Ave",
+   "note": "Menlo Park's first Protestant church, founded in 1873, built its first small white church at Santa Cruz Avenue and Chestnut Street in 1875. The old church was torn down in 1950 when the congregation, now Menlo Church, moved to a new building at 950 Santa Cruz Avenue.",
+   "start": 1875,
+   "end": 1950,
+   "category": "worship",
+   "approx": false,
+   "links": [
+    "https://cdn.sanity.io/files/tyzdgphq/production/d4544085af44aaeaf503aff0258c547796ac753a.pdf",
+    "https://en.wikipedia.org/wiki/Menlo_Church",
+    "https://inmenlo.com/2010/05/09/menlo-park-presbyterian-church-menlos-first-church-started-life-as-little-white-building-on-santa-cruz-avenue/",
+    "https://www.almanacnews.com/morgue/1998/1998_11_18.sidebar.html",
+    "https://www.menlo.church/about"
+   ]
   }
  ],
  "corrections": [

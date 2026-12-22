@@ -2304,6 +2304,40 @@
   ]
  },
  {
+  "name": "Menlo Park Presbyterian Church",
+  "address": "700 Santa Cruz Ave",
+  "start": 1875,
+  "end": 1950,
+  "category": "worship",
+  "approx": false,
+  "note": "Menlo Park's first Protestant church, founded in 1873, built its first small white church at Santa Cruz Avenue and Chestnut Street in 1875. The old church was torn down in 1950 when the congregation, now Menlo Church, moved to a new building at 950 Santa Cruz Avenue.",
+  "lat": 37.4523482,
+  "lng": -122.1844737,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://cdn.sanity.io/files/tyzdgphq/production/d4544085af44aaeaf503aff0258c547796ac753a.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.almanacnews.com/morgue/1998/1998_11_18.sidebar.html",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Menlo_Church",
+    "kind": "Article"
+   },
+   {
+    "url": "https://inmenlo.com/2010/05/09/menlo-park-presbyterian-church-menlos-first-church-started-life-as-little-white-building-on-santa-cruz-avenue/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.menlo.church/about",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
