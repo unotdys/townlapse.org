@@ -2735,6 +2735,19 @@
      "https://www.cinematreasures.org/theaters/6763/comments"
     ]
    }
+  },
+  {
+   "target": "St. James United Methodist Church",
+   "target_address": "600 South 2nd Street",
+   "fields": {
+    "note": "This historically Black congregation, organized in 1874, finished its Gothic Revival church at Second Street and Clay Avenue in 1924, when it was known as St. James Methodist Episcopal Church. The building became a Recorded Texas Historic Landmark in 1986 and was listed on the National Register in 2019, after the shrinking congregation sold it and moved out around 2016.",
+    "links": [
+     "https://atlas.thc.texas.gov/Details/5309004444",
+     "https://npgallery.nps.gov/AssetDetail/NRIS/100004374",
+     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/100004374_text",
+     "https://wacohistory.org/items/show/226"
+    ]
+   }
   }
  ]
 }

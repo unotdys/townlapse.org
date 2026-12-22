@@ -2329,7 +2329,7 @@
   "end": 2016,
   "category": "worship",
   "approx": true,
-  "note": "This historically Black congregation, organized in 1874, finished its Gothic Revival church at Second Street and Clay Avenue in 1924, and the building became a Recorded Texas Historic Landmark in 1986. The shrinking congregation put the building up for sale around 2015 and moved out about 2016, and the new owners renamed it 2nd and Clay.",
+  "note": "This historically Black congregation, organized in 1874, finished its Gothic Revival church at Second Street and Clay Avenue in 1924, when it was known as St. James Methodist Episcopal Church. The building became a Recorded Texas Historic Landmark in 1986 and was listed on the National Register in 2019, after the shrinking congregation sold it and moved out around 2016.",
   "lat": 31.5551988,
   "lng": -97.1237549,
   "source": "suggestion",
@@ -2348,6 +2348,18 @@
    },
    {
     "url": "https://wacohistory.org/items/show/226",
+    "kind": "History"
+   },
+   {
+    "url": "https://atlas.thc.texas.gov/Details/5309004444",
+    "kind": "History"
+   },
+   {
+    "url": "https://npgallery.nps.gov/AssetDetail/NRIS/100004374",
+    "kind": "History"
+   },
+   {
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/100004374_text",
     "kind": "History"
    },
    {
