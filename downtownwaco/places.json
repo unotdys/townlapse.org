@@ -3285,6 +3285,24 @@
   ]
  },
  {
+  "name": "Rebecca Sparks Inn",
+  "address": "1118 Franklin Avenue",
+  "start": 1900,
+  "end": 1936,
+  "category": "community",
+  "approx": false,
+  "note": "Opened in 1900 as the Rebecca Sparks Co-operative Home, a residence for working women, and renamed the Rebecca Sparks Inn after its founder died in 1920. It closed in 1936.",
+  "lat": 31.5509486,
+  "lng": -97.1364336,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://wacohistory.org/items/show/154",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
