@@ -1820,6 +1820,21 @@
    "links": [
     "https://wacohistory.org/items/show/154"
    ]
+  },
+  {
+   "name": "Katy Park",
+   "address": "South 8th Street and Webster Avenue",
+   "note": "Baseball park near the MKT rail line that opened in March 1905 and was home to Waco's minor-league teams for decades. It hosted Texas's first night game in May 1930. It was rebuilt after the 1953 tornado, held its last games in June 1965 and was later torn down; the site is now part of the Silos complex.",
+   "start": 1905,
+   "end": 1965,
+   "category": "entertainment",
+   "approx": false,
+   "links": [
+    "https://atlas.thc.texas.gov/Details/5000023591",
+    "https://en.wikipedia.org/wiki/Katy_Park",
+    "https://gray-kwtx-prod.cdn.arcpublishing.com/2023/05/09/monster-sky-field-dreams-helped-city-sdurvive-tragic-tornado/",
+    "https://www.hmdb.org/m.asp?m=248148"
+   ]
   }
  ],
  "corrections": [
