@@ -1112,6 +1112,20 @@
     "http://cinematreasures.org/theaters/2821",
     "https://paloalto.org/history/downtown-theaters/"
    ]
+  },
+  {
+   "name": "Say Ray",
+   "address": "3251 Ash Street",
+   "note": "Family-run auto repair shop, also known as Say Ray Foreign Auto Service. It was founded in 1959 in the Ventura neighborhood and first worked on Volkswagens and Porsches, then on Volvos, and today also services Toyota and Lexus.",
+   "start": 1959,
+   "end": null,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://paloalto.org/directory/services/say-ray/",
+    "https://www.checkbook.org/ca/palo-alto/auto-repair-shops/say-ray/fchk7",
+    "https://www.paloaltoonline.com/cover-story/2019/10/11/survival-of-the-nimblest-2/"
+   ]
   }
  ],
  "corrections": [
