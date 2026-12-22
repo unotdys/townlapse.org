@@ -2414,6 +2414,22 @@
     "https://petalumadocs.cityofpetaluma.net/WebLink/DocView.aspx?id=149010&dbid=0&repo=Petaluma",
     "https://petalumadocs.cityofpetaluma.net/WebLink/DocView.aspx?id=150920&dbid=0&repo=Petaluma"
    ]
+  },
+  {
+   "name": "Masonic Building (Petaluma-Hamilton Lodge No. 180)",
+   "address": "9 Western Ave",
+   "note": "Victorian-era Masonic hall at Western Avenue and Petaluma Boulevard, built in the early 1880s, with the city's 1882 town clock in its tower. The Masonic lodge still meets and holds events here.",
+   "start": 1882,
+   "end": null,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "http://masons180.org/",
+    "https://digital.sonomalibrary.org/Documents/Detail/masonic-building-corner-of-main-street-and-western-avenue-petaluma-california-1947/71778",
+    "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/95000354_text",
+    "https://www.thecommunityvoice.com/community/petaluma-fall-antique-faire-brings-treasure-hunting-back-to-historic-downtown/article_4da4d1e7-233c-4ebd-967f-353565b32b96.html",
+    "https://www.waymarking.com/waymarks/WM3NX9_Petalumas_Town_Clock"
+   ]
   }
  ],
  "corrections": [
