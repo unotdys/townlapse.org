@@ -2487,6 +2487,18 @@
     "https://www.sonomacounty.com/trip-planning/visitor-centers/petaluma-visitors-center/",
     "https://www.visitpetaluma.com/?p=3396"
    ]
+  },
+  {
+   "name": "Redwood Inn",
+   "address": "508 Petaluma Blvd South",
+   "note": "In 1924 the east wing of the 1860s Wickersham mansion was moved here and turned into the Redwood Inn apartments, later known as the Hotel Redwood. The Hotel Rose Cort replaced it in 1939.",
+   "start": 1924,
+   "end": 1939,
+   "category": "hotel",
+   "approx": true,
+   "links": [
+    "https://kjrinehart.com/2025/07/22/chicken-in-the-bowl-neon-sign/"
+   ]
   }
  ],
  "corrections": [

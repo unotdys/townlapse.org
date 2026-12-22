@@ -4275,6 +4275,24 @@
   ]
  },
  {
+  "name": "Redwood Inn",
+  "address": "508 Petaluma Blvd South",
+  "start": 1924,
+  "end": 1939,
+  "category": "hotel",
+  "approx": true,
+  "note": "In 1924 the east wing of the 1860s Wickersham mansion was moved here and turned into the Redwood Inn apartments, later known as the Hotel Redwood. The Hotel Rose Cort replaced it in 1939.",
+  "lat": 38.2306117,
+  "lng": -122.6327332,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://kjrinehart.com/2025/07/22/chicken-in-the-bowl-neon-sign/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
