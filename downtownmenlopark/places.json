@@ -2364,6 +2364,28 @@
   ]
  },
  {
+  "name": "Menlo Park Library",
+  "address": "1036 Doyle Street",
+  "start": 1930,
+  "end": 1939,
+  "category": "civic",
+  "approx": true,
+  "note": "Menlo Park's public library shared space with City Hall on Doyle Street during the 1930s, from 1930 by one local history account (a city timeline gives 1935). In 1939 it moved with City Hall to the bank building on El Camino Real, and the site is now a bank parking lot.",
+  "lat": 37.4525828,
+  "lng": -122.1827211,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.mphistory.org/exhibits/library/",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.mphistory.org/exhibits/timeline-of-menlo-park/",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,

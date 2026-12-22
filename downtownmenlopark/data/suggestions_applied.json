@@ -1275,6 +1275,19 @@
     "https://cdn.sanity.io/files/tyzdgphq/production/d7c28166fc6d6a95dd84e6b8fdf23e95b8c238af.pdf",
     "https://www.mphistory.org/exhibits/victorian-architecture-walking-tour-in-downtown-menlo-park/"
    ]
+  },
+  {
+   "name": "Menlo Park Library",
+   "address": "1036 Doyle Street",
+   "note": "Menlo Park's public library shared space with City Hall on Doyle Street during the 1930s, from 1930 by one local history account (a city timeline gives 1935). In 1939 it moved with City Hall to the bank building on El Camino Real, and the site is now a bank parking lot.",
+   "start": 1930,
+   "end": 1939,
+   "category": "civic",
+   "approx": true,
+   "links": [
+    "https://www.mphistory.org/exhibits/library/",
+    "https://www.mphistory.org/exhibits/timeline-of-menlo-park/"
+   ]
   }
  ],
  "corrections": [
