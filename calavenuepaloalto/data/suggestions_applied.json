@@ -1099,6 +1099,19 @@
    "links": [
     "https://www.paloaltoonline.com/news/2022/01/05/new-plan-would-refurbish-partially-demolish-nut-house-building/"
    ]
+  },
+  {
+   "name": "Cardinal Theatre",
+   "address": "429 California Ave",
+   "note": "Movie theater in the 1926 California Avenue Theatre building, earlier the Mayfield, which reopened as the Cardinal in May 1951 after closing in 1950. It became the Fine Arts art house in May 1960.",
+   "start": 1951,
+   "end": 1960,
+   "category": "entertainment",
+   "approx": false,
+   "links": [
+    "http://cinematreasures.org/theaters/2821",
+    "https://paloalto.org/history/downtown-theaters/"
+   ]
   }
  ],
  "corrections": [

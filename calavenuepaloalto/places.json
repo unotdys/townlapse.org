@@ -1979,6 +1979,28 @@
   ]
  },
  {
+  "name": "Cardinal Theatre",
+  "address": "429 California Ave",
+  "start": 1951,
+  "end": 1960,
+  "category": "entertainment",
+  "approx": false,
+  "note": "Movie theater in the 1926 California Avenue Theatre building, earlier the Mayfield, which reopened as the Cardinal in May 1951 after closing in 1950. It became the Fine Arts art house in May 1960.",
+  "lat": 37.4260315,
+  "lng": -122.144839,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://paloalto.org/history/downtown-theaters/",
+    "kind": "History"
+   },
+   {
+    "url": "http://cinematreasures.org/theaters/2821",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Rara",
   "address": "201 South California Ave",
   "start": 2023,
