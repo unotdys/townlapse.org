@@ -268,6 +268,21 @@
     "https://roadarch.com/modarch/cachurch11.html",
     "https://www.homesinalamedacounty.com/HistoryOfSanLorenzo.html"
    ]
+  },
+  {
+   "name": "San Lorenzo Pioneer Memorial Park",
+   "address": "Hesperian Boulevard at College Street",
+   "note": "Pioneer cemetery with burials going back to the early 1850s, which Alameda County dedicated as San Lorenzo Pioneer Memorial Park on March 24, 1964. It is owned by the county and run with the Hayward Area Historical Society.",
+   "start": 1964,
+   "end": null,
+   "category": "landmark",
+   "approx": false,
+   "links": [
+    "https://www.acgov.org/board/bos_calendar/documents/CDAMeetings_05_09_24/4.pdf#page=18",
+    "https://www.acgov.org/board/bos_calendar/documents/DocsAgendaReg_04_26_11/GENERAL%20ADMINISTRATION/Consent%20Calendar/GSA_Pioneer_Cemetery.pdf#page=1",
+    "https://www.haywardareahistory.org/san-lorenzo-pioneer-cemetery",
+    "https://www.haywardareahistory.org/slz-pioneer-cemetery-history"
+   ]
   }
  ],
  "corrections": [
