@@ -2470,6 +2470,28 @@
   ]
  },
  {
+  "name": "Montgomery House",
+  "address": "330 Ravenswood Ave",
+  "start": 1914,
+  "end": null,
+  "category": "landmark",
+  "approx": false,
+  "note": "Building from 1914 designed by the San Francisco firm Bliss & Faville and named for Rev. Hugh E. Montgomery, the parish's pastor from 1913 to 1922. It now holds offices for Holy Trinity Episcopal Church.",
+  "lat": 37.456263,
+  "lng": -122.1789629,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.mphistory.org/exhibits/buildings-over-100-years-old/",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.trinitymenlopark.org/page/about-us-1",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,

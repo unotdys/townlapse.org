@@ -1339,6 +1339,19 @@
     "https://cdn.sanity.io/files/tyzdgphq/production/d4544085af44aaeaf503aff0258c547796ac753a.pdf",
     "https://www.mphistory.org/exhibits/buildings-over-100-years-old/"
    ]
+  },
+  {
+   "name": "Montgomery House",
+   "address": "330 Ravenswood Ave",
+   "note": "Building from 1914 designed by the San Francisco firm Bliss & Faville and named for Rev. Hugh E. Montgomery, the parish's pastor from 1913 to 1922. It now holds offices for Holy Trinity Episcopal Church.",
+   "start": 1914,
+   "end": null,
+   "category": "landmark",
+   "approx": false,
+   "links": [
+    "https://www.mphistory.org/exhibits/buildings-over-100-years-old/",
+    "https://www.trinitymenlopark.org/page/about-us-1"
+   ]
   }
  ],
  "corrections": [
