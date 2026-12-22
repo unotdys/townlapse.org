@@ -3145,6 +3145,24 @@
   ]
  },
  {
+  "name": "Palace Grill",
+  "address": "421 Franklin Avenue",
+  "start": 1947,
+  "end": 1947,
+  "category": "food",
+  "approx": true,
+  "note": "A grill on the 400 block of Franklin Avenue, recorded at 421 Franklin in a 1947 downtown street photograph. Its opening and closing dates are unknown.",
+  "lat": 31.5565926,
+  "lng": -97.1302682,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://wacotexashistoryinpictures.com/category/uncategorized/page/2/",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
