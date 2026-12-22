@@ -2362,6 +2362,18 @@
     "https://www.hmdb.org/m.asp?m=17580",
     "https://www.visitpetaluma.com/wp-content/uploads/2019/04/2019_Petaluma_Historical_Sites2pgs.pdf"
    ]
+  },
+  {
+   "name": "Rose Room",
+   "address": "508 Petaluma Blvd South",
+   "note": "Cocktail lounge that opened in 1949 at the Hotel Rose Cort. It probably closed around 1966, when the hotel and its nightclub were remodeled and renamed the Cort Room.",
+   "start": 1949,
+   "end": 1966,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://kjrinehart.com/2025/07/22/chicken-in-the-bowl-neon-sign/"
+   ]
   }
  ],
  "corrections": [
