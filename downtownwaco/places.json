@@ -2997,6 +2997,28 @@
   ]
  },
  {
+  "name": "First Lutheran Church",
+  "address": "1008 Jefferson Avenue",
+  "start": 1917,
+  "end": 2017,
+  "category": "worship",
+  "approx": true,
+  "note": "Founded in 1884 by Norwegian immigrants, this congregation replaced its frame church with a Gothic Revival building in 1917 and more than doubled it in 1958. With attendance falling, members voted in 2017 to sell the building to Christ Church Waco, an Anglican congregation.",
+  "lat": 31.5552086,
+  "lng": -97.1397642,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://texashistoricalmarkers.weebly.com/first-lutheran-church1.html",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.getreligion.org/getreligion/2017/7/24/wait-just-a-minute-lutherans-elca-in-waco-sold-their-lovely-building-to-anglicans",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,

@@ -1651,6 +1651,19 @@
     "https://wacohistory.org/items/show/16",
     "https://www.austindiocese.org/year-of-saint-francis"
    ]
+  },
+  {
+   "name": "First Lutheran Church",
+   "address": "1008 Jefferson Avenue",
+   "note": "Founded in 1884 by Norwegian immigrants, this congregation replaced its frame church with a Gothic Revival building in 1917 and more than doubled it in 1958. With attendance falling, members voted in 2017 to sell the building to Christ Church Waco, an Anglican congregation.",
+   "start": 1917,
+   "end": 2017,
+   "category": "worship",
+   "approx": true,
+   "links": [
+    "https://texashistoricalmarkers.weebly.com/first-lutheran-church1.html",
+    "https://www.getreligion.org/getreligion/2017/7/24/wait-just-a-minute-lutherans-elca-in-waco-sold-their-lovely-building-to-anglicans"
+   ]
   }
  ],
  "corrections": [
