@@ -1678,6 +1678,20 @@
     "https://www.waymarking.com/waymarks/wmXQKK_Brazos_Funeral_Home_Waco_Downtown_Historic_District_Waco_TX",
     "https://www.waymarking.com/waymarks/wmXQKQ_Historic_Brazos_Funeral_Home_in_downtown_Waco_sells_to_Mighty_Wind_church_next_door_Waco_TX"
    ]
+  },
+  {
+   "name": "Central Christian Church",
+   "address": "1100 Washington Avenue",
+   "note": "This Disciples of Christ congregation, chartered in 1870, built its church at 11th Street and Washington Avenue in 1886. It worshipped there until 1980, when it moved to Lake Shore Drive.",
+   "start": 1886,
+   "end": 1980,
+   "category": "worship",
+   "approx": true,
+   "links": [
+    "https://atlas.thc.texas.gov/Details/5309000794",
+    "https://cccwaco.org/about-us/history",
+    "https://www.thc.texas.gov/public/upload/preserve/survey/highway/Waco%20Downtown%20Historic%20District%20Waco.pdf#page=30"
+   ]
   }
  ],
  "corrections": [

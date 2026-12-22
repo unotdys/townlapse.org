@@ -3045,6 +3045,32 @@
   ]
  },
  {
+  "name": "Central Christian Church",
+  "address": "1100 Washington Avenue",
+  "start": 1886,
+  "end": 1980,
+  "category": "worship",
+  "approx": true,
+  "note": "This Disciples of Christ congregation, chartered in 1870, built its church at 11th Street and Washington Avenue in 1886. It worshipped there until 1980, when it moved to Lake Shore Drive.",
+  "lat": 31.5523916,
+  "lng": -97.1382228,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://atlas.thc.texas.gov/Details/5309000794",
+    "kind": "History"
+   },
+   {
+    "url": "https://cccwaco.org/about-us/history",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.thc.texas.gov/public/upload/preserve/survey/highway/Waco%20Downtown%20Historic%20District%20Waco.pdf#page=30",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
