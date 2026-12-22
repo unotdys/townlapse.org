@@ -3163,6 +3163,24 @@
   ]
  },
  {
+  "name": "Cox's Cafe",
+  "address": "413 Franklin Avenue",
+  "start": 1947,
+  "end": 1947,
+  "category": "food",
+  "approx": true,
+  "note": "Cafe on the 400 block of Franklin Avenue, recorded at number 413 in a 1947 street photograph of the block. Its exact opening and closing years are unknown.",
+  "lat": 31.5566455,
+  "lng": -97.1302077,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://wacotexashistoryinpictures.com/category/uncategorized/page/2/",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
