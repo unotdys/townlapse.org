@@ -1288,6 +1288,18 @@
     "https://www.mphistory.org/exhibits/library/",
     "https://www.mphistory.org/exhibits/timeline-of-menlo-park/"
    ]
+  },
+  {
+   "name": "Menlo Park Post Office",
+   "address": "1159 El Camino Real",
+   "note": "Menlo Park's post office moved in 1934 to the newly built Maloney Building on El Camino Real, between Santa Cruz and Oak Grove avenues. It stayed until December 1948, when a new post office opened at 560 Oak Grove Ave.",
+   "start": 1934,
+   "end": 1948,
+   "category": "civic",
+   "approx": false,
+   "links": [
+    "https://www.mphistory.org/exhibits/local-government-of-menlo-park/"
+   ]
   }
  ],
  "corrections": [
