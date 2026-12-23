@@ -4541,6 +4541,24 @@
   ]
  },
  {
+  "name": "Hillside Hospital",
+  "address": "223 Kentucky Street",
+  "start": 1917,
+  "end": 1922,
+  "category": "services",
+  "approx": true,
+  "note": "Small private hospital opened in 1917 by a local doctor in a house built in 1880, with surgeries done in converted rooms. A trained nurse was running it in 1922, and the building later became the Hillside Apartments.",
+  "lat": 38.2360217,
+  "lng": -122.6427331,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://edition.pagesuite.com/tribune/article_popover.aspx?guid=2f9d2dc7-fd02-4629-90de-8454405a682c",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

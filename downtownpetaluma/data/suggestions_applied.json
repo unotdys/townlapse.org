@@ -2661,6 +2661,18 @@
     "https://petalumahistorian.com/?p=5010",
     "https://www.hmdb.org/m.asp?m=230634"
    ]
+  },
+  {
+   "name": "Hillside Hospital",
+   "address": "223 Kentucky Street",
+   "note": "Small private hospital opened in 1917 by a local doctor in a house built in 1880, with surgeries done in converted rooms. A trained nurse was running it in 1922, and the building later became the Hillside Apartments.",
+   "start": 1917,
+   "end": 1922,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://edition.pagesuite.com/tribune/article_popover.aspx?guid=2f9d2dc7-fd02-4629-90de-8454405a682c"
+   ]
   }
  ],
  "corrections": [
