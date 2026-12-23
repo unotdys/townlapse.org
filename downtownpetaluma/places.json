@@ -4455,6 +4455,28 @@
   ]
  },
  {
+  "name": "Van Bebber Bros.",
+  "address": "215 East Washington Street",
+  "start": 1901,
+  "end": 1918,
+  "category": "services",
+  "approx": true,
+  "note": "First location of Van Bebber Bros., the blacksmith business two brothers founded in 1901. The firm later moved to 246 Main Street, now Petaluma Boulevard North, by 1918, and to Petaluma Boulevard South in 1956.",
+  "lat": 38.2367953,
+  "lng": -122.6379726,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://freepages.rootsweb.com/~blogan/genealogy/v503.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.vanbebbersteel.com/argus-courier-write-up",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

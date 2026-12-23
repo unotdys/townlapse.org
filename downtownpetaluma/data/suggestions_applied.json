@@ -2617,6 +2617,19 @@
     "https://petalumahistorian.com/tag/healey-mansion/",
     "https://www.parentsorensen.com/petaluma"
    ]
+  },
+  {
+   "name": "Van Bebber Bros.",
+   "address": "215 East Washington Street",
+   "note": "First location of Van Bebber Bros., the blacksmith business two brothers founded in 1901. The firm later moved to 246 Main Street, now Petaluma Boulevard North, by 1918, and to Petaluma Boulevard South in 1956.",
+   "start": 1901,
+   "end": 1918,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://freepages.rootsweb.com/~blogan/genealogy/v503.html",
+    "https://www.vanbebbersteel.com/argus-courier-write-up"
+   ]
   }
  ],
  "corrections": [
