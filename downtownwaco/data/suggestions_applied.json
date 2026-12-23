@@ -1990,6 +1990,19 @@
     "https://atlas.thc.texas.gov/Details/5309000241",
     "https://wacohistory.org/items/show/91"
    ]
+  },
+  {
+   "name": "Hilton Hotel",
+   "address": "400 Austin Avenue",
+   "note": "Conrad Hilton's third Texas hotel opened in 1927 at Fourth Street and Austin Avenue, on the former site of the McClelland House Hotel. Hilton sold it during the Great Depression, and local owners renamed it the Roosevelt Hotel in 1934.",
+   "start": 1927,
+   "end": 1934,
+   "category": "hotel",
+   "approx": false,
+   "links": [
+    "https://blogs.baylor.edu/texascollection/2018/03/06/texas-over-time-the-roosevelt-tower-waco-tx/",
+    "https://wacohistory.org/items/show/41?tour=10&index=1"
+   ]
   }
  ],
  "corrections": [
