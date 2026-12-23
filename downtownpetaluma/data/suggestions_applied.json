@@ -2602,6 +2602,21 @@
     "https://pcad.lib.washington.edu/building/25702/",
     "https://petalumahistorian.com/derby-building/"
    ]
+  },
+  {
+   "name": "Sorensen Funeral Home",
+   "address": "400 Washington Street",
+   "note": "Funeral home founded in 1925 by William Sorensen in the 1903 Healey Mansion at Washington and Keokuk streets. In 1969 it moved to a new mortuary on Petaluma Boulevard North, and the mansion was torn down that April.",
+   "start": 1925,
+   "end": 1969,
+   "category": "services",
+   "approx": false,
+   "links": [
+    "https://digital.sonomalibrary.org/local-history-culture/not-just-chickens/people-saving-places",
+    "https://en.wikisource.org/wiki/Portal:Agnes_Gertrude_Norton",
+    "https://petalumahistorian.com/tag/healey-mansion/",
+    "https://www.parentsorensen.com/petaluma"
+   ]
   }
  ],
  "corrections": [

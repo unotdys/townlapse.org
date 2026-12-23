@@ -4425,6 +4425,36 @@
   ]
  },
  {
+  "name": "Sorensen Funeral Home",
+  "address": "400 Washington Street",
+  "start": 1925,
+  "end": 1969,
+  "category": "services",
+  "approx": false,
+  "note": "Funeral home founded in 1925 by William Sorensen in the 1903 Healey Mansion at Washington and Keokuk streets. In 1969 it moved to a new mortuary on Petaluma Boulevard North, and the mansion was torn down that April.",
+  "lat": 38.234581,
+  "lng": -122.644979,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://digital.sonomalibrary.org/local-history-culture/not-just-chickens/people-saving-places",
+    "kind": "History"
+   },
+   {
+    "url": "https://petalumahistorian.com/tag/healey-mansion/",
+    "kind": "History"
+   },
+   {
+    "url": "https://en.wikisource.org/wiki/Portal:Agnes_Gertrude_Norton",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.parentsorensen.com/petaluma",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
