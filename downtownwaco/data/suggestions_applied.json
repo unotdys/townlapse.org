@@ -1906,6 +1906,19 @@
     "https://www.kwbu.org/texas-news/2014-10-10/local-historians-correct-marker-mistaking-important-tribal-history",
     "https://www.kwtx.com/content/news/Waco--Museum-founder-Helen-Marie-Taylor-injured-in-fall-511208241.html"
    ]
+  },
+  {
+   "name": "10th Street Church of Christ",
+   "address": "324 North 10th Street",
+   "note": "In 1910 a Church of Christ congregation bought a house at 324 10th Street, remodeled it as a meeting house and took the 10th Street name. It started the East Waco Church of Christ in 1924 and moved in 1926 to 16th Street and Columbus Avenue, where it became the Columbus Avenue Church of Christ.",
+   "start": 1910,
+   "end": 1926,
+   "category": "worship",
+   "approx": false,
+   "links": [
+    "https://LDSGenealogy.com/TX/McLennan-County-Church-Records.htm",
+    "https://churchofchristlakeshore.com/history/"
+   ]
   }
  ],
  "corrections": [

@@ -3437,6 +3437,28 @@
   ]
  },
  {
+  "name": "10th Street Church of Christ",
+  "address": "324 North 10th Street",
+  "start": 1910,
+  "end": 1926,
+  "category": "worship",
+  "approx": false,
+  "note": "In 1910 a Church of Christ congregation bought a house at 324 10th Street, remodeled it as a meeting house and took the 10th Street name. It started the East Waco Church of Christ in 1924 and moved in 1926 to 16th Street and Columbus Avenue, where it became the Columbus Avenue Church of Christ.",
+  "lat": 31.5546663,
+  "lng": -97.1385465,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://churchofchristlakeshore.com/history/",
+    "kind": "History"
+   },
+   {
+    "url": "https://LDSGenealogy.com/TX/McLennan-County-Church-Records.htm",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
