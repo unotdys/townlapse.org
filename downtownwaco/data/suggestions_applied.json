@@ -1919,6 +1919,21 @@
     "https://LDSGenealogy.com/TX/McLennan-County-Church-Records.htm",
     "https://churchofchristlakeshore.com/history/"
    ]
+  },
+  {
+   "name": "Waco Drug Company",
+   "address": "225 South 5th Street",
+   "note": "Wholesale drug company at the corner of Fifth and Mary. Its four-story Classical Revival warehouse was designed by Waco architects Scott & Pearson and built in 1925, reportedly expanding a 1911 building, and it was listed on the National Register in 2008.",
+   "start": 1911,
+   "end": 1929,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://atlas.thc.texas.gov/Details/2008000241",
+    "https://atlas.thc.texas.gov/NR/pdfs/08000241/08000241.pdf",
+    "https://npgallery.nps.gov/AssetDetail/NRIS/08000241",
+    "https://waymarking.com/waymarks/wmW3TX_Waco_Drug_Company_Waco_TX"
+   ]
   }
  ],
  "corrections": [

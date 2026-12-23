@@ -3459,6 +3459,36 @@
   ]
  },
  {
+  "name": "Waco Drug Company",
+  "address": "225 South 5th Street",
+  "start": 1911,
+  "end": 1929,
+  "category": "services",
+  "approx": true,
+  "note": "Wholesale drug company at the corner of Fifth and Mary. Its four-story Classical Revival warehouse was designed by Waco architects Scott & Pearson and built in 1925, reportedly expanding a 1911 building, and it was listed on the National Register in 2008.",
+  "lat": 31.5556337,
+  "lng": -97.130674,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://atlas.thc.texas.gov/NR/pdfs/08000241/08000241.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://atlas.thc.texas.gov/Details/2008000241",
+    "kind": "History"
+   },
+   {
+    "url": "https://npgallery.nps.gov/AssetDetail/NRIS/08000241",
+    "kind": "History"
+   },
+   {
+    "url": "https://waymarking.com/waymarks/wmW3TX_Waco_Drug_Company_Waco_TX",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
