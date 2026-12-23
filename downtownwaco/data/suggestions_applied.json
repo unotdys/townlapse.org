@@ -2917,6 +2917,18 @@
      "https://wacohistory.org/items/show/226"
     ]
    }
+  },
+  {
+   "target": "Waco Hippodrome Theatre",
+   "target_address": "724 Austin Ave",
+   "fields": {
+    "note": "Vaudeville house that opened on February 7, 1914; after a 1928 fire in the projection booth gutted the front of the building, it reopened in 1929 as the Waco Theatre and showed films until 1974. It reopened as the Hippodrome for live shows in 1987, closed in 2010, and reopened in late 2014 after renovation as a movie theater and live venue with dining.",
+    "links": [
+     "https://atlas.thc.texas.gov/Details/5309005694",
+     "https://cinematreasures.org/theaters/1664",
+     "https://wacohistory.org/items/show/54"
+    ]
+   }
   }
  ]
 }

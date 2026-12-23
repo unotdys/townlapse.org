@@ -2011,13 +2011,21 @@
   "end": null,
   "category": "entertainment",
   "approx": false,
-  "note": "Vaudeville house that opened on February 7, 1914, and was known as the Waco Theatre from 1929 until it stopped showing films in 1974. It reopened as the Hippodrome for live shows in 1987, closed in 2010, and reopened in late 2014 after renovation as a movie theater and live venue with dining.",
+  "note": "Vaudeville house that opened on February 7, 1914; after a 1928 fire in the projection booth gutted the front of the building, it reopened in 1929 as the Waco Theatre and showed films until 1974. It reopened as the Hippodrome for live shows in 1987, closed in 2010, and reopened in late 2014 after renovation as a movie theater and live venue with dining.",
   "lat": 31.5544765,
   "lng": -97.1339288,
   "source": "suggestion",
   "links": [
    {
     "url": "https://thc.texas.gov/blog/reopening-waco-landmark",
+    "kind": "History"
+   },
+   {
+    "url": "https://atlas.thc.texas.gov/Details/5309005694",
+    "kind": "History"
+   },
+   {
+    "url": "https://wacohistory.org/items/show/54",
     "kind": "History"
    },
    {
