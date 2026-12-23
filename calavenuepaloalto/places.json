@@ -2075,6 +2075,40 @@
   ]
  },
  {
+  "name": "Sutter Packing Company",
+  "address": "340 Portage Ave",
+  "start": 1928,
+  "end": 1949,
+  "category": "landmark",
+  "approx": true,
+  "note": "Fruit and vegetable cannery in the former Bayside Canning plant, built in 1918. Sutter Packing took it over around 1928 to 1933 and enlarged it. It was once Palo Alto's largest employer and closed in 1949.",
+  "lat": 37.4234462,
+  "lng": -122.136707,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.cityofpaloalto.org/files/assets/public/v/1/agendas-minutes-reports/agendas-minutes/planning-and-transportation-commission/2022/ptc-10.12.2022-sobrato.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.paloalto.gov/files/assets/public/v/1/planning-amp-development-services/north-ventura-cap/appendix-c-hre.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/news/2019/08/02/history-of-frys-site-could-hinder-redevelopment/",
+    "kind": "History"
+   },
+   {
+    "url": "https://purl.stanford.edu/nk066tx5708",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vasonabranch.com/packing_houses/index.php/Sutter_Packing",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Rara",
   "address": "201 South California Ave",
   "start": 2023,
