@@ -4293,6 +4293,28 @@
   ]
  },
  {
+  "name": "IXL Hatchery",
+  "address": "604 Baker Street",
+  "start": 1919,
+  "end": 1934,
+  "category": "services",
+  "approx": true,
+  "note": "Poultry hatchery opened around 1919 by J. B. Lounibos after he closed his Main Street liquor store. It stood on Baker Street at the back of the family's lot behind 519 Upham Street and appears on the 1923 Sanborn fire insurance map.",
+  "lat": 38.2333189,
+  "lng": -122.6499016,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.petalumamuseum.com/wp-content/uploads/2021/06/Spring-Summer-2021-Newsletter-for-the-web.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://springsmuseum.org/2024/08/",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
