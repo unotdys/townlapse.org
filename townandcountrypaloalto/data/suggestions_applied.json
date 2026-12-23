@@ -1305,6 +1305,19 @@
     "https://www.framebridge.com/pages/palo-alto",
     "https://www.prnewswire.com/news-releases/framebridge-expands-to-california-with-six-new-retail-locations-opening-first-two-stores-august-2nd-302519757.html"
    ]
+  },
+  {
+   "name": "Wilby Optical by Alexander Daas",
+   "address": "855 El Camino Real",
+   "note": "Luxury eyewear shop at Town & Country Village, Suite 103, that opened in January 2025 after Alexander Daas bought and rebranded Wilby Optical, a Palo Alto optician founded in 1957. The brand's location page still lists the store with daily hours.",
+   "start": 2025,
+   "end": null,
+   "category": "retail",
+   "approx": false,
+   "links": [
+    "https://alexanderdaas.com/pages/locations-palo-alto-opticians",
+    "https://www.paloaltoonline.com/business/2025/03/12/luxury-eyewear-brand-to-open-in-town-country/"
+   ]
   }
  ],
  "corrections": [
