@@ -4559,6 +4559,36 @@
   ]
  },
  {
+  "name": "Petaluma Christian Church",
+  "address": "417 Western Ave",
+  "start": 1910,
+  "end": 1971,
+  "category": "worship",
+  "approx": true,
+  "note": "Church building on Western Avenue designed by architect F.W. Reid and built around 1910-11 for the Petaluma Christian Church. The city bought it in 1971 when the congregation planned a new church on Schuman Lane, and it later became a community center and theater.",
+  "lat": 38.2323976,
+  "lng": -122.6448531,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://pcad.lib.washington.edu/building/25728/",
+    "kind": "Photo"
+   },
+   {
+    "url": "https://kjrinehart.com/2020/09/20/former-petaluma-church-to-be-rehabilitated-for-use-as-community-arts-center/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.petaluma360.com/article/news/polly-hannah-klaas-performing-arts-center-left-in-limbo/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.petaluma360.com/news/9092880-181/petaluma-transferring-polly-klaas-center",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
