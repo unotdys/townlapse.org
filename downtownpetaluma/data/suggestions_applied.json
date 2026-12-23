@@ -2562,6 +2562,19 @@
     "https://legacy.sonomalibrary.org/node/9161",
     "https://ocia.org/2015/02/12/ocia-family-spotlight-hunt-behrens/"
    ]
+  },
+  {
+   "name": "Petaluma and Santa Rosa Railway depot and car barns",
+   "address": "215 Weller Street",
+   "note": "Petaluma terminus of the electric interurban railway, with a wood-frame depot and ticket office at Copeland and East Washington streets and car barns toward East D Street, opened to passengers in December 1904. Passenger service ended in 1932, and the depot was later moved to 226 Weller Street, where it houses a cafe.",
+   "start": 1904,
+   "end": 1932,
+   "category": "civic",
+   "approx": false,
+   "links": [
+    "https://calisphere.org/item/598a188fa61db44e2b40fc1c7b742666",
+    "https://kjrinehart.com/2021/03/21/grand-central-cafe-occupies-former-petaluma-santa-rosa-railway-depot/"
+   ]
   }
  ],
  "corrections": [
