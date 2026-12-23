@@ -4589,6 +4589,32 @@
   ]
  },
  {
+  "name": "Baldwin's Bakery and Restaurant",
+  "address": "10 Western Ave",
+  "start": 1910,
+  "end": 1928,
+  "category": "food",
+  "approx": true,
+  "note": "Bakery and restaurant in the Linch Building, which was designed by Brainerd Jones and completed in 1910 as the first steel-framed building north of San Francisco. The business was on Western Avenue from the 1890s and closed around 1928.",
+  "lat": 38.2339143,
+  "lng": -122.6409337,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.visitpetaluma.com/wp-content/uploads/2019/04/2019_Petaluma_Historical_Sites2pgs.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.funoftravel.com/petaluma/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.petaluma360.com/news/9221806-181/baldwins-bakery-and-restaurant-one",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

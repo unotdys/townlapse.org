@@ -2688,6 +2688,20 @@
     "https://www.petaluma360.com/article/news/polly-hannah-klaas-performing-arts-center-left-in-limbo/",
     "https://www.petaluma360.com/news/9092880-181/petaluma-transferring-polly-klaas-center"
    ]
+  },
+  {
+   "name": "Baldwin's Bakery and Restaurant",
+   "address": "10 Western Ave",
+   "note": "Bakery and restaurant in the Linch Building, which was designed by Brainerd Jones and completed in 1910 as the first steel-framed building north of San Francisco. The business was on Western Avenue from the 1890s and closed around 1928.",
+   "start": 1910,
+   "end": 1928,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.funoftravel.com/petaluma/",
+    "https://www.petaluma360.com/news/9221806-181/baldwins-bakery-and-restaurant-one",
+    "https://www.visitpetaluma.com/wp-content/uploads/2019/04/2019_Petaluma_Historical_Sites2pgs.pdf"
+   ]
   }
  ],
  "corrections": [
