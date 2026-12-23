@@ -2201,6 +2201,28 @@
   ]
  },
  {
+  "name": "Baker's Pharmacy",
+  "address": "2360 El Camino Real",
+  "start": 1929,
+  "end": 1929,
+  "category": "retail",
+  "approx": true,
+  "note": "Drug store at 2360 El Camino Real in Mayfield, advertised in the Menlo Park Recorder in January 1929. Its opening and closing years are unknown.",
+  "lat": 37.4255437,
+  "lng": -122.1464035,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://archive.org/details/cmen_000222",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://archive.org/download/cmen_000222/cmen_000222_access.pdf",
+    "kind": "Ad / newspaper"
+   }
+  ]
+ },
+ {
   "name": "Rara",
   "address": "201 South California Ave",
   "start": 2023,

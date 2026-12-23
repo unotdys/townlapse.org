@@ -1222,6 +1222,19 @@
     "https://cinematreasures.org/theaters/2821",
     "https://paloalto.org/history/downtown-theaters/"
    ]
+  },
+  {
+   "name": "Baker's Pharmacy",
+   "address": "2360 El Camino Real",
+   "note": "Drug store at 2360 El Camino Real in Mayfield, advertised in the Menlo Park Recorder in January 1929. Its opening and closing years are unknown.",
+   "start": 1929,
+   "end": 1929,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://archive.org/details/cmen_000222",
+    "https://archive.org/download/cmen_000222/cmen_000222_access.pdf"
+   ]
   }
  ],
  "corrections": [
