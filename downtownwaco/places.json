@@ -3303,6 +3303,28 @@
   ]
  },
  {
+  "name": "Monnig's Department Store",
+  "address": "604 Austin Avenue",
+  "start": 1936,
+  "end": 1988,
+  "category": "retail",
+  "approx": true,
+  "note": "Department store from a Fort Worth firm that moved here in August 1936 from its first Waco location at Fifth and Washington, opening in the remodeled Horne Building. It closed after the company's 1988 bankruptcy.",
+  "lat": 31.5557938,
+  "lng": -97.1327958,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://wacohistory.org/items/show/222",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.wacomasonic.org/?p=3701",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
