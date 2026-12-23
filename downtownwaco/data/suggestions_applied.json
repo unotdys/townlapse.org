@@ -1875,6 +1875,21 @@
     "https://www.tshaonline.org/handbook/entries/central-texas-college",
     "https://www.wacoan.com/untold-tales-remarkable-people-3/"
    ]
+  },
+  {
+   "name": "Congregation Agudath Jacob",
+   "address": "624 Columbus Avenue",
+   "note": "Waco's first Orthodox congregation built a frame synagogue here in 1894 and replaced it with a brick synagogue on the same site in 1914, adding a Hebrew Institute in 1923. It moved to a new synagogue at 15th and Jefferson Streets in 1950.",
+   "start": 1894,
+   "end": 1950,
+   "category": "worship",
+   "approx": false,
+   "links": [
+    "https://agudathjacob.org/about/",
+    "https://atlas.thc.texas.gov/Details/5309012117",
+    "https://txjhs.org/wp-content/uploads/2019/09/Ima-Joys-Waco.pdf",
+    "https://www.hmdb.org/m.asp?m=203586"
+   ]
   }
  ],
  "corrections": [
