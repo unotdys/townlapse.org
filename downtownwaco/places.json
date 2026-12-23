@@ -3351,6 +3351,28 @@
   ]
  },
  {
+  "name": "Central Texas College",
+  "address": "712 North 6th Street",
+  "start": 1902,
+  "end": 1931,
+  "category": "community",
+  "approx": false,
+  "note": "Black Baptist school founded in 1902 by the General Baptist Convention, which grew to more than 500 students and offered trades along with academic study. It closed in 1931 during the Depression, and U.S. Highway 84 later covered the campus site.",
+  "lat": 31.5601136,
+  "lng": -97.137841,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.tshaonline.org/handbook/entries/central-texas-college",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.wacoan.com/untold-tales-remarkable-people-3/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,

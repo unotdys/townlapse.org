@@ -1862,6 +1862,19 @@
     "https://wacohistory.org/items/show/126",
     "https://www.wacohistory.org/files/show/1431"
    ]
+  },
+  {
+   "name": "Central Texas College",
+   "address": "712 North 6th Street",
+   "note": "Black Baptist school founded in 1902 by the General Baptist Convention, which grew to more than 500 students and offered trades along with academic study. It closed in 1931 during the Depression, and U.S. Highway 84 later covered the campus site.",
+   "start": 1902,
+   "end": 1931,
+   "category": "community",
+   "approx": false,
+   "links": [
+    "https://www.tshaonline.org/handbook/entries/central-texas-college",
+    "https://www.wacoan.com/untold-tales-remarkable-people-3/"
+   ]
   }
  ],
  "corrections": [
