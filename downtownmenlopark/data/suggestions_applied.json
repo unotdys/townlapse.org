@@ -1352,6 +1352,22 @@
     "https://www.mphistory.org/exhibits/buildings-over-100-years-old/",
     "https://www.trinitymenlopark.org/page/about-us-1"
    ]
+  },
+  {
+   "name": "Menlo Park Railroad Station",
+   "address": "1100 Merrill St",
+   "note": "Built in 1867 by the San Francisco and San Jose Railroad, this is considered California's oldest railroad passenger station. It was remodeled in the 1890s, enlarged during World War I for traffic to nearby Camp Fremont, and is a state historical landmark next to the station where trains still stop.",
+   "start": 1867,
+   "end": null,
+   "category": "landmark",
+   "approx": false,
+   "links": [
+    "https://assets-global.website-files.com/616f8c032268449bd21c16fd/65a8863bb60abd235dab77a8_Victorian%20Walk%202023.pdf",
+    "https://npgallery.nps.gov/AssetDetail/NRIS/74000556",
+    "https://ohp.parks.ca.gov/ListedResources/Detail/955",
+    "https://paloalto.org/getting-around/menlo-park-station/",
+    "https://www.caltrain.com/node/4126"
+   ]
   }
  ],
  "corrections": [

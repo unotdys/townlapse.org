@@ -2492,6 +2492,40 @@
   ]
  },
  {
+  "name": "Menlo Park Railroad Station",
+  "address": "1100 Merrill St",
+  "start": 1867,
+  "end": null,
+  "category": "landmark",
+  "approx": false,
+  "note": "Built in 1867 by the San Francisco and San Jose Railroad, this is considered California's oldest railroad passenger station. It was remodeled in the 1890s, enlarged during World War I for traffic to nearby Camp Fremont, and is a state historical landmark next to the station where trains still stop.",
+  "lat": 37.4547866,
+  "lng": -122.1825744,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://assets-global.website-files.com/616f8c032268449bd21c16fd/65a8863bb60abd235dab77a8_Victorian%20Walk%202023.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://npgallery.nps.gov/AssetDetail/NRIS/74000556",
+    "kind": "History"
+   },
+   {
+    "url": "https://ohp.parks.ca.gov/ListedResources/Detail/955",
+    "kind": "History"
+   },
+   {
+    "url": "https://paloalto.org/getting-around/menlo-park-station/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.caltrain.com/node/4126",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
