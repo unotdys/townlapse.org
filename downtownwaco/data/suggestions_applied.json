@@ -1964,6 +1964,19 @@
     "https://sites.baylor.edu/texas-collection/author/eric_ames/",
     "https://www.wacohistory.org/items/show/203"
    ]
+  },
+  {
+   "name": "First Presbyterian Church of Waco",
+   "address": "1100 Austin Avenue",
+   "note": "English Gothic church at Austin Avenue and Eleventh Street, designed by F. M. Mann, which held its first service on April 14, 1912. The congregation dates to 1855 and still worships here.",
+   "start": 1912,
+   "end": null,
+   "category": "worship",
+   "approx": false,
+   "links": [
+    "https://wacohistory.org/items/show/84",
+    "https://www.firstpreswaco.org/our-history"
+   ]
   }
  ],
  "corrections": [
