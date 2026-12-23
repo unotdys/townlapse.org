@@ -2589,6 +2589,19 @@
     "https://kjrinehart.com/2020/09/19/history-of-the-sonoma-marin-fair/",
     "https://www.planpetaluma.org/s/48-Hazards-and-Hazardous-Materials.pdf"
    ]
+  },
+  {
+   "name": "Sonoma County National Bank",
+   "address": "199 Petaluma Blvd North",
+   "note": "Sonoma County National Bank, chartered in 1911, opened in this new terra-cotta Italian Renaissance building in April 1926. It replaced the Derby Building, and Bank of America bought the building in 1928.",
+   "start": 1926,
+   "end": 1928,
+   "category": "services",
+   "approx": false,
+   "links": [
+    "https://pcad.lib.washington.edu/building/25702/",
+    "https://petalumahistorian.com/derby-building/"
+   ]
   }
  ],
  "corrections": [
