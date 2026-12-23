@@ -2179,6 +2179,28 @@
   ]
  },
  {
+  "name": "California Avenue Theatre",
+  "address": "429 California Ave",
+  "start": 1926,
+  "end": 1936,
+  "category": "entertainment",
+  "approx": false,
+  "note": "About 500-seat movie theater that opened on August 19, 1926, a year after Mayfield joined Palo Alto. It was renamed the Mayfield Theatre in 1936 and later became the Cardinal and then the Fine Arts.",
+  "lat": 37.4260315,
+  "lng": -122.144839,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://paloalto.org/history/downtown-theaters/",
+    "kind": "History"
+   },
+   {
+    "url": "https://cinematreasures.org/theaters/2821",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Rara",
   "address": "201 South California Ave",
   "start": 2023,
