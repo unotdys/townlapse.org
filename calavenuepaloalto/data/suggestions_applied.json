@@ -1139,6 +1139,20 @@
     "https://www.paloaltoonline.com/news/2022/01/05/new-plan-would-refurbish-partially-demolish-nut-house-building/",
     "https://www.paloaltoonline.com/news/2022/05/31/historic-board-backs-plan-to-rehabilitate-former-nut-house-building/"
    ]
+  },
+  {
+   "name": "Mayfield School",
+   "address": "2650 El Camino Real",
+   "note": "Grammar school built in 1923 at Page Mill Road and El Camino Real, designed by Henry C. Smith. After the elementary school closed it housed the Mayfield Continuation School, and it was demolished in 1982; the site is now the community playing fields.",
+   "start": 1923,
+   "end": 1966,
+   "category": "civic",
+   "approx": true,
+   "links": [
+    "https://www.hmdb.org/m.asp?m=90884",
+    "https://www.pastheritage.org/HousePixLists/PixListE.html",
+    "https://www.wikipedia.org/wiki/Hoover_School"
+   ]
   }
  ],
  "corrections": [

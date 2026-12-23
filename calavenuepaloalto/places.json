@@ -2049,6 +2049,32 @@
   ]
  },
  {
+  "name": "Mayfield School",
+  "address": "2650 El Camino Real",
+  "start": 1923,
+  "end": 1966,
+  "category": "civic",
+  "approx": true,
+  "note": "Grammar school built in 1923 at Page Mill Road and El Camino Real, designed by Henry C. Smith. After the elementary school closed it housed the Mayfield Continuation School, and it was demolished in 1982; the site is now the community playing fields.",
+  "lat": 37.4236219,
+  "lng": -122.143464,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.pastheritage.org/HousePixLists/PixListE.html",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.hmdb.org/m.asp?m=90884",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.wikipedia.org/wiki/Hoover_School",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Rara",
   "address": "201 South California Ave",
   "start": 2023,
