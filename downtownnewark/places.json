@@ -132,6 +132,24 @@
   ]
  },
  {
+  "name": "Jacques Bar",
+  "address": "6991 Thornton Avenue",
+  "start": 1978,
+  "end": 2015,
+  "category": "food",
+  "approx": true,
+  "note": "Neighborhood bar on Thornton Avenue in Old Newark, formerly The Marmist; it became Jacques in 1978 and closed in the mid-2010s. A directory listing gives Cafe Jacques at 6991 Thornton Ave.",
+  "lat": 37.5307012,
+  "lng": -122.0367582,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.roadsidepeek.com/roadusa/southwest/california/nocal/nocaleats/nocalneoneats/index11.htm",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Church of Christ",
   "address": "address not listed",
   "start": 2026,

@@ -77,6 +77,19 @@
     "https://archive.org/stream/ERIC_ED063663/ERIC_ED063663_djvu.txt",
     "https://www.cde.ca.gov/sdprofile/details.aspx?cds=01612340000000"
    ]
+  },
+  {
+   "name": "Jacques Bar",
+   "address": "6991 Thornton Avenue",
+   "note": "Neighborhood bar on Thornton Avenue in Old Newark, formerly The Marmist; it became Jacques in 1978 and closed in the mid-2010s. A directory listing gives Cafe Jacques at 6991 Thornton Ave.",
+   "start": 1978,
+   "end": 2015,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.linkedin.com/company/cafe-jacques%27",
+    "https://www.roadsidepeek.com/roadusa/southwest/california/nocal/nocaleats/nocalneoneats/index11.htm"
+   ]
   }
  ],
  "corrections": [
