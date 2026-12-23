@@ -3597,6 +3597,24 @@
   ]
  },
  {
+  "name": "Kendrick Tire Company",
+  "address": "501 Franklin Ave",
+  "start": 1929,
+  "end": 2007,
+  "category": "services",
+  "approx": true,
+  "note": "Tire shop in the space next to the 1929 Professional Building, later the Waco ISD administration building, at Fifth and Franklin. It operated there from about 1929 to 2007, the building's longest-running neighbor.",
+  "lat": 31.555899,
+  "lng": -97.13106,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://blogs.baylor.edu/texascollection/2021/06/10/texas-over-time-the-professional-building-waco-isd-administration-building-501-franklin-avenue-waco-tx/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
