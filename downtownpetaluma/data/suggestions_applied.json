@@ -2575,6 +2575,20 @@
     "https://calisphere.org/item/598a188fa61db44e2b40fc1c7b742666",
     "https://kjrinehart.com/2021/03/21/grand-central-cafe-occupies-former-petaluma-santa-rosa-railway-depot/"
    ]
+  },
+  {
+   "name": "Kenilworth Park",
+   "address": "100 Gnoss Concourse",
+   "note": "City-owned public park with a one-mile track, grandstand and pavilion, bought by the City of Petaluma from Harry Stover's estate in 1911 and used for events such as a 1923 stock parade. In 1936 the fair board leased it from the city, and it became today's Sonoma-Marin Fairgrounds.",
+   "start": 1911,
+   "end": 1936,
+   "category": "landmark",
+   "approx": false,
+   "links": [
+    "https://healthydemocracy.org/wp-content/uploads/Stakeholder-Statements-Master-English-1.pdf",
+    "https://kjrinehart.com/2020/09/19/history-of-the-sonoma-marin-fair/",
+    "https://www.planpetaluma.org/s/48-Hazards-and-Hazardous-Materials.pdf"
+   ]
   }
  ],
  "corrections": [
