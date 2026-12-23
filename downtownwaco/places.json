@@ -3403,6 +3403,40 @@
   ]
  },
  {
+  "name": "Site of Waco Indian Village Historical Marker",
+  "address": "701 Jefferson Avenue",
+  "start": 1936,
+  "end": null,
+  "category": "landmark",
+  "approx": false,
+  "note": "This Texas Centennial granite marker from 1936 marks the site of the Waco (Wichita) village that gave the city its name. It stands under an oak behind the Helen Marie Taylor Museum of Waco History, facing Orman Street, and a 2014 addition corrected its account of the tribe's history.",
+  "lat": 31.558032,
+  "lng": -97.13706,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://atlas.thc.texas.gov/Details/5309005692",
+    "kind": "History"
+   },
+   {
+    "url": "https://wacohistory.org/items/show/46",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.kwbu.org/texas-news/2014-10-10/local-historians-correct-marker-mistaking-important-tribal-history",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.kwtx.com/content/news/Waco--Museum-founder-Helen-Marie-Taylor-injured-in-fall-511208241.html",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.hmdb.org/m.asp?m=203386",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
