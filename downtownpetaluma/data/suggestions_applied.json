@@ -2702,6 +2702,22 @@
     "https://www.petaluma360.com/news/9221806-181/baldwins-bakery-and-restaurant-one",
     "https://www.visitpetaluma.com/wp-content/uploads/2019/04/2019_Petaluma_Historical_Sites2pgs.pdf"
    ]
+  },
+  {
+   "name": "Hill Opera House",
+   "address": "201 Washington Street",
+   "note": "Opera house and vaudeville theater that opened on December 5, 1904 with a production of Twelfth Night. It was sold to the Naify theater chain in 1924 and reopened in January 1925 as the California Theater, and the building is now the Phoenix Theater.",
+   "start": 1904,
+   "end": 1924,
+   "category": "entertainment",
+   "approx": false,
+   "links": [
+    "http://cinematreasures.org/theaters/4638",
+    "https://cinematreasures.org/theaters/4638",
+    "https://digital.sonomalibrary.org/local-history-culture/not-just-chickens/people-saving-places",
+    "https://petalumahistorian.com/?p=4747",
+    "https://www.thephoenixtheater.com/about"
+   ]
   }
  ],
  "corrections": [

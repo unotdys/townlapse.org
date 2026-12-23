@@ -4615,6 +4615,40 @@
   ]
  },
  {
+  "name": "Hill Opera House",
+  "address": "201 Washington Street",
+  "start": 1904,
+  "end": 1924,
+  "category": "entertainment",
+  "approx": false,
+  "note": "Opera house and vaudeville theater that opened on December 5, 1904 with a production of Twelfth Night. It was sold to the Naify theater chain in 1924 and reopened in January 1925 as the California Theater, and the building is now the Phoenix Theater.",
+  "lat": 38.2348603,
+  "lng": -122.6430795,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://digital.sonomalibrary.org/local-history-culture/not-just-chickens/people-saving-places",
+    "kind": "History"
+   },
+   {
+    "url": "https://petalumahistorian.com/?p=4747",
+    "kind": "History"
+   },
+   {
+    "url": "http://cinematreasures.org/theaters/4638",
+    "kind": "Article"
+   },
+   {
+    "url": "https://cinematreasures.org/theaters/4638",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.thephoenixtheater.com/about",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
