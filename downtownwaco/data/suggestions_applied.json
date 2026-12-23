@@ -1977,6 +1977,19 @@
     "https://wacohistory.org/items/show/84",
     "https://www.firstpreswaco.org/our-history"
    ]
+  },
+  {
+   "name": "Austin Avenue Methodist Church",
+   "address": "1300 Austin Avenue",
+   "note": "Founded in 1900, the congregation completed its Gothic-style brick church at Thirteenth Street and Austin Avenue in 1925, rebuilt it after a 1954 fire and reopened it in 1956. It became Austin Avenue United Methodist Church in 1968 and is a Recorded Texas Historic Landmark.",
+   "start": 1925,
+   "end": 1968,
+   "category": "worship",
+   "approx": false,
+   "links": [
+    "https://atlas.thc.texas.gov/Details/5309000241",
+    "https://wacohistory.org/items/show/91"
+   ]
   }
  ],
  "corrections": [

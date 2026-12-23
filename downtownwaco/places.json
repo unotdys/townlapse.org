@@ -3553,6 +3553,28 @@
   ]
  },
  {
+  "name": "Austin Avenue Methodist Church",
+  "address": "1300 Austin Avenue",
+  "start": 1925,
+  "end": 1968,
+  "category": "worship",
+  "approx": false,
+  "note": "Founded in 1900, the congregation completed its Gothic-style brick church at Thirteenth Street and Austin Avenue in 1925, rebuilt it after a 1954 fire and reopened it in 1956. It became Austin Avenue United Methodist Church in 1968 and is a Recorded Texas Historic Landmark.",
+  "lat": 31.5497886,
+  "lng": -97.1387991,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://atlas.thc.texas.gov/Details/5309000241",
+    "kind": "History"
+   },
+   {
+    "url": "https://wacohistory.org/items/show/91",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
