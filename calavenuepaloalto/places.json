@@ -2027,6 +2027,28 @@
   ]
  },
  {
+  "name": "Safeway",
+  "address": "321 California Ave",
+  "start": 1938,
+  "end": 1950,
+  "category": "retail",
+  "approx": true,
+  "note": "A drive-in Safeway grocery built in 1938 as an early prototype supermarket, larger than earlier food stores. Safeway left in 1950, and the building later housed restaurants and bars, including Antonio's Nut House.",
+  "lat": 37.4270351,
+  "lng": -122.1438432,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/news/2022/05/31/historic-board-backs-plan-to-rehabilitate-former-nut-house-building/",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/news/2022/01/05/new-plan-would-refurbish-partially-demolish-nut-house-building/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Rara",
   "address": "201 South California Ave",
   "start": 2023,
