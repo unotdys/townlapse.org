@@ -2549,6 +2549,19 @@
     "https://archive.org/stream/cstr_000369/cstr_000369_access_djvu.txt",
     "https://archive.org/stream/cstr_000370/cstr_000370_access_djvu.txt"
    ]
+  },
+  {
+   "name": "Hunt & Behrens Feed Mill (original C Street mill)",
+   "address": "Foot of C Street",
+   "note": "Hunt & Behrens' first feed mill, founded in 1921 in a riverside warehouse at the foot of C Street, made feed for local poultry and livestock farmers. The company moved to a new plant on Bridge (now Lakeville) Street, which was finished in 1947.",
+   "start": 1921,
+   "end": 1947,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://legacy.sonomalibrary.org/node/9161",
+    "https://ocia.org/2015/02/12/ocia-family-spotlight-hunt-behrens/"
+   ]
   }
  ],
  "corrections": [
