@@ -2063,6 +2063,28 @@
   ]
  },
  {
+  "name": "Framebridge",
+  "address": "855 El Camino Real",
+  "start": 2025,
+  "end": null,
+  "category": "retail",
+  "approx": false,
+  "note": "Custom-framing store at Town & Country Village, announced as one of the chain's first two California locations and opened on August 2, 2025. The company's Palo Alto store page still lists current hours.",
+  "lat": 37.4384554,
+  "lng": -122.1576876,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.framebridge.com/pages/palo-alto",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.prnewswire.com/news-releases/framebridge-expands-to-california-with-six-new-retail-locations-opening-first-two-stores-august-2nd-302519757.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "18 | 8 Fine Men’s Salons",
   "address": "Town and Country Village",
   "start": 2026,
