@@ -2524,6 +2524,18 @@
     "https://springsmuseum.org/2024/08/",
     "https://www.petalumamuseum.com/wp-content/uploads/2021/06/Spring-Summer-2021-Newsletter-for-the-web.pdf"
    ]
+  },
+  {
+   "name": "Lewis Vicary Grocery",
+   "address": "700 Keokuk Street",
+   "note": "Neighborhood grocery run by Lewis Vicary, listed at 700 Keokuk Street in the May 1929 Sonoma, Lake and Mendocino Counties telephone directory. It is the only year found, so it may have been open longer.",
+   "start": 1929,
+   "end": 1929,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://archive.org/stream/cstr_000369/cstr_000369_access_djvu.txt"
+   ]
   }
  ],
  "corrections": [

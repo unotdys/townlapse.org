@@ -4315,6 +4315,24 @@
   ]
  },
  {
+  "name": "Lewis Vicary Grocery",
+  "address": "700 Keokuk Street",
+  "start": 1929,
+  "end": 1929,
+  "category": "food",
+  "approx": true,
+  "note": "Neighborhood grocery run by Lewis Vicary, listed at 700 Keokuk Street in the May 1929 Sonoma, Lake and Mendocino Counties telephone directory. It is the only year found, so it may have been open longer.",
+  "lat": 38.2408105,
+  "lng": -122.6480302,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://archive.org/stream/cstr_000369/cstr_000369_access_djvu.txt",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
