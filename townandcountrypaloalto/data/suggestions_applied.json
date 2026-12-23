@@ -96,9 +96,9 @@
    "lng": -122.1598878
   },
   {
-   "name": "Oren’s Hummus Express",
+   "name": "Oren\u2019s Hummus Express",
    "address": "855 El Camino Real",
-   "note": "Quick-service Israeli restaurant in Town & Country Village. Palo Alto Online reported the prototype Oren’s Hummus Express would open May 8, 2019 at Town & Country Village Suite 162; a current Palo Alto directory still lists the Express at 855 El Camino Real Suite 162 as a separate location.",
+   "note": "Quick-service Israeli restaurant in Town & Country Village. Palo Alto Online reported the prototype Oren\u2019s Hummus Express would open May 8, 2019 at Town & Country Village Suite 162; a current Palo Alto directory still lists the Express at 855 El Camino Real Suite 162 as a separate location.",
    "start": 2019,
    "end": null,
    "category": "food",
@@ -113,7 +113,7 @@
   {
    "name": "Poke House",
    "address": "855 El Camino Real",
-   "note": "Poke restaurant in Town & Country Village that replaced pokéLOVE. Palo Alto Online reported it soft-opened in January 2019 and held a grand opening on January 27, 2019.",
+   "note": "Poke restaurant in Town & Country Village that replaced pok\u00e9LOVE. Palo Alto Online reported it soft-opened in January 2019 and held a grand opening on January 27, 2019.",
    "start": 2019,
    "end": null,
    "category": "food",
@@ -253,7 +253,7 @@
   {
    "name": "Palmetto Superfoods",
    "address": "855 El Camino Real",
-   "note": "Açaí bowl and smoothie shop at Town & Country Village that opened in April 2023. The center's directory still lists it in Building 5, Suite 160.",
+   "note": "A\u00e7a\u00ed bowl and smoothie shop at Town & Country Village that opened in April 2023. The center's directory still lists it in Building 5, Suite 160.",
    "start": 2023,
    "end": null,
    "category": "food",
@@ -284,7 +284,7 @@
   {
    "name": "El Merkat",
    "address": "855 El Camino Real",
-   "note": "Spanish market attached to Telefèric Barcelona at Town & Country Village, selling imported Spanish foods such as cheeses, cured meats and olive oils. It opened with the restaurant in October 2019 at Suite 130, and a current Spanish-foods directory still lists it there.",
+   "note": "Spanish market attached to Telef\u00e8ric Barcelona at Town & Country Village, selling imported Spanish foods such as cheeses, cured meats and olive oils. It opened with the restaurant in October 2019 at Suite 130, and a current Spanish-foods directory still lists it there.",
    "start": 2019,
    "end": null,
    "category": "retail",
@@ -490,7 +490,7 @@
    "lng": -122.1592693
   },
   {
-   "name": "Telefèric Barcelona",
+   "name": "Telef\u00e8ric Barcelona",
    "address": "855 El Camino Real",
    "note": "Spanish tapas restaurant from Barcelona that opened for dinner at Town & Country Village on October 8, 2019, in Suite 130, the former Calafia Cafe space. The restaurant's website still lists hours for its Palo Alto location.",
    "start": 2019,
@@ -567,7 +567,7 @@
    "lng": -122.159925
   },
   {
-   "name": "18 | 8 Fine Men’s Salons",
+   "name": "18 | 8 Fine Men\u2019s Salons",
    "address": "855 El Camino Real",
    "note": "Men's salon that opened at Town & Country Village on February 10, 2018; its Palo Alto page still lists 855 El Camino Real.",
    "start": 2018,
@@ -1102,7 +1102,7 @@
   {
    "name": "Stickney's Hick'ry House",
    "address": "855 El Camino Real",
-   "note": "Long-running family restaurant at the north corner of Town & Country Village, also known as Stickney's Family Restaurant. A 1994 review said it had served locals for more than 40 years, and local recollections say it closed around 1999–2000.",
+   "note": "Long-running family restaurant at the north corner of Town & Country Village, also known as Stickney's Family Restaurant. A 1994 review said it had served locals for more than 40 years, and local recollections say it closed around 1999\u20132000.",
    "start": 1953,
    "end": 1999,
    "category": "food",
@@ -1276,6 +1276,22 @@
     "https://www.pastheritage.org/inv/invC/Channing532.html",
     "https://www.pastheritage.org/inventoryC.html"
    ]
+  },
+  {
+   "name": "Horsefeather",
+   "address": "855 El Camino Real",
+   "note": "Restaurant and cocktail bar from San Francisco's Nopa neighborhood that opened its second location at Town & Country Village in June 2025, in Suite 151. Palo Alto Online reported a new menu there in September 2026.",
+   "start": 2025,
+   "end": null,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://palyvoice.com/183507/features/review-horsefeather-brings-fusion-flavors-to-tc/",
+    "https://www.foodgal.com/2025/07/get-ready-for-a-good-time-at-horsefeather/",
+    "https://www.metrosiliconvalley.com/?p=20184744",
+    "https://www.paloaltoonline.com/food/2025/12/16/everything-you-need-and-nothing-you-dont-heres-why-many-new-peninsula-restaurants-are-going-minimalist/",
+    "https://www.paloaltoonline.com/palo-alto/2026/09/23/top-chef-alumni-introduce-new-menus-to-2-palo-alto-restaurants/"
+   ]
   }
  ],
  "corrections": [
@@ -1363,7 +1379,7 @@
    }
   },
   {
-   "target": "Saint Michael’s Alley",
+   "target": "Saint Michael\u2019s Alley",
    "target_address": "140 Homer Ave",
    "fields": {
     "note": "Californian restaurant with a bar that opened here in 2009, when the business moved around the corner from Emerson St. It traces its roots to a coffeehouse that opened on University Ave in 1959.",

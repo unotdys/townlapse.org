@@ -2029,6 +2029,40 @@
   ]
  },
  {
+  "name": "Horsefeather",
+  "address": "855 El Camino Real",
+  "start": 2025,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Restaurant and cocktail bar from San Francisco's Nopa neighborhood that opened its second location at Town & Country Village in June 2025, in Suite 151. Palo Alto Online reported a new menu there in September 2026.",
+  "lat": 37.4384554,
+  "lng": -122.1576876,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://palyvoice.com/183507/features/review-horsefeather-brings-fusion-flavors-to-tc/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.foodgal.com/2025/07/get-ready-for-a-good-time-at-horsefeather/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.metrosiliconvalley.com/?p=20184744",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/food/2025/12/16/everything-you-need-and-nothing-you-dont-heres-why-many-new-peninsula-restaurants-are-going-minimalist/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/palo-alto/2026/09/23/top-chef-alumni-introduce-new-menus-to-2-palo-alto-restaurants/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "18 | 8 Fine Men’s Salons",
   "address": "Town and Country Village",
   "start": 2026,
