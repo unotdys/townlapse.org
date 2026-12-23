@@ -4511,6 +4511,36 @@
   ]
  },
  {
+  "name": "Burdell Building",
+  "address": "405 East D Street",
+  "start": 1897,
+  "end": null,
+  "category": "landmark",
+  "approx": false,
+  "note": "Brick industrial complex built in 1897 by the Burdell family at East D and Lakeville Streets. It housed the Burdell Creamery, an ice and cold storage plant, and later Western Refrigerating Co. and Western Dairy Products, all central to Petaluma's dairy and poultry trade.",
+  "lat": 38.237527,
+  "lng": -122.6335868,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://digital.sonomalibrary.org/documents/detail/62419",
+    "kind": "History"
+   },
+   {
+    "url": "https://petalumahistorian.com/?p=5010",
+    "kind": "History"
+   },
+   {
+    "url": "https://petalumadocs.cityofpetaluma.net/WebLink/DocView.aspx?id=16771&dbid=0&repo=Petaluma",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hmdb.org/m.asp?m=230634",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
