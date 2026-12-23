@@ -3325,6 +3325,32 @@
   ]
  },
  {
+  "name": "Aztec Cafe",
+  "address": "818 Austin Avenue",
+  "start": 1926,
+  "end": 1952,
+  "category": "food",
+  "approx": true,
+  "note": "Mexican restaurant opened by Antonio P. Castillo around 1926 to replace his Texas Café, with a dance hall at the back called The Patio that was popular with Baylor students. It closed in 1952.",
+  "lat": 31.5541926,
+  "lng": -97.1346098,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://wacohistoryproject.org/Places/Castillo.htm",
+    "kind": "History"
+   },
+   {
+    "url": "https://wacohistory.org/items/show/126",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.wacohistory.org/files/show/1431",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
