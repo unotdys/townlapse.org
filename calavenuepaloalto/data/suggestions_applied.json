@@ -1182,6 +1182,19 @@
     "https://media.discovernikkei.org/album/items/8036/aldersgate-united-methodist-church-palo-alto-pages-1-25.pdf",
     "https://www.aumcpa.org/our-history"
    ]
+  },
+  {
+   "name": "California Avenue Pharmacy",
+   "address": "393 South California Ave",
+   "note": "Independent pharmacy, described as a Palo Alto institution since 1934, at 393 California Ave. by its later years. The Pay Less drugstore chain bought it in September 1997 when its longtime owner retired.",
+   "start": 1934,
+   "end": 1997,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://law.justia.com/cases/california/supreme-court/2d/1/784.html",
+    "https://www.paloaltoonline.com/morgue/cover/1997_Dec_31.YEAR13.html"
+   ]
   }
  ],
  "corrections": [

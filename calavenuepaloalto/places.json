@@ -2131,6 +2131,28 @@
   ]
  },
  {
+  "name": "California Avenue Pharmacy",
+  "address": "393 South California Ave",
+  "start": 1934,
+  "end": 1997,
+  "category": "retail",
+  "approx": true,
+  "note": "Independent pharmacy, described as a Palo Alto institution since 1934, at 393 California Ave. by its later years. The Pay Less drugstore chain bought it in September 1997 when its longtime owner retired.",
+  "lat": 37.4266224,
+  "lng": -122.1443531,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/morgue/cover/1997_Dec_31.YEAR13.html",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://law.justia.com/cases/california/supreme-court/2d/1/784.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Rara",
   "address": "201 South California Ave",
   "start": 2023,
