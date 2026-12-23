@@ -110,6 +110,28 @@
   ]
  },
  {
+  "name": "Newark Unified School District",
+  "address": "5715 Musick Ave",
+  "start": 1971,
+  "end": null,
+  "category": "civic",
+  "approx": true,
+  "note": "Public school district administration office on Musick Avenue, listed at this address in a 1971-72 schools directory. California Department of Education still lists the district at 5715 Musick Ave for 2025-26.",
+  "lat": 37.5423583,
+  "lng": -122.0316635,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.cde.ca.gov/sdprofile/details.aspx?cds=01612340000000",
+    "kind": "History"
+   },
+   {
+    "url": "https://archive.org/stream/ERIC_ED063663/ERIC_ED063663_djvu.txt",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Church of Christ",
   "address": "address not listed",
   "start": 2026,
