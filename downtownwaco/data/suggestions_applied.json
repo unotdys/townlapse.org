@@ -1950,6 +1950,20 @@
     "https://wacotrib.com/news/local/local-landmark-honors-draw-attention-to-waco-history/article_572eee20-8bf7-5f29-afef-2e42fb461762.html",
     "https://www.centexbeat.com/2019/11/24/eighth-street-development-changing-face-of-downtown-waco/"
    ]
+  },
+  {
+   "name": "R. T. Dennis and Co.",
+   "address": "Austin Avenue at Fifth Street",
+   "note": "Furniture store at the corner of Fifth Street and Austin Avenue from 1892. The May 11, 1953 tornado destroyed the building and killed many employees, and the company did not reopen.",
+   "start": 1892,
+   "end": 1953,
+   "category": "retail",
+   "approx": false,
+   "links": [
+    "https://WacoHistory.org/items/show/203?tour=10&index=6",
+    "https://sites.baylor.edu/texas-collection/author/eric_ames/",
+    "https://www.wacohistory.org/items/show/203"
+   ]
   }
  ],
  "corrections": [
