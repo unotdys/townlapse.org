@@ -1368,6 +1368,21 @@
     "https://paloalto.org/getting-around/menlo-park-station/",
     "https://www.caltrain.com/node/4126"
    ]
+  },
+  {
+   "name": "Trinity Church in Menlo Park",
+   "address": "330 Ravenswood Ave",
+   "note": "Episcopal parish organized in 1886 as Holy Trinity, which says it moved to its present Ravenswood Avenue site in 1903, though local history records date its first church there to the late 1940s or 1957. It added a new parish hall in 2005 and is still active.",
+   "start": 1903,
+   "end": null,
+   "category": "worship",
+   "approx": true,
+   "links": [
+    "https://inmenlo.com/2023/02/06/st-bedes-episcopal-church-celebrates-60-years-in-menlo-park/",
+    "https://sites.google.com/site/mphistorical/home/churches",
+    "https://www.almanacnews.com/morgue/2005/2005_04_20.trinity.shtml",
+    "https://www.trinitymenlopark.org/page/about-us-1"
+   ]
   }
  ],
  "corrections": [

@@ -2526,6 +2526,36 @@
   ]
  },
  {
+  "name": "Trinity Church in Menlo Park",
+  "address": "330 Ravenswood Ave",
+  "start": 1903,
+  "end": null,
+  "category": "worship",
+  "approx": true,
+  "note": "Episcopal parish organized in 1886 as Holy Trinity, which says it moved to its present Ravenswood Avenue site in 1903, though local history records date its first church there to the late 1940s or 1957. It added a new parish hall in 2005 and is still active.",
+  "lat": 37.456263,
+  "lng": -122.1789629,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.almanacnews.com/morgue/2005/2005_04_20.trinity.shtml",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://sites.google.com/site/mphistorical/home/churches",
+    "kind": "History"
+   },
+   {
+    "url": "https://inmenlo.com/2023/02/06/st-bedes-episcopal-church-celebrates-60-years-in-menlo-park/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.trinitymenlopark.org/page/about-us-1",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
@@ -6354,32 +6384,6 @@
    },
    {
     "url": "https://www.7-eleven.com/locations/ca/menlo%20park/525-oak-grove-ave-14331",
-    "kind": "Article"
-   }
-  ]
- },
- {
-  "name": "Holy Trinity Episcopal Church",
-  "address": "330 Ravenswood Ave",
-  "start": 1947,
-  "end": null,
-  "category": "worship",
-  "approx": true,
-  "source": "osm",
-  "note": "The parish's 1886 chapel was moved to Pine Street near Ravenswood Avenue in 1947, and a new church was built on Ravenswood at Laurel Street in 1957. The church is still active here and now calls itself Trinity Church in Menlo Park.",
-  "lat": 37.4560062,
-  "lng": -122.1793338,
-  "links": [
-   {
-    "url": "https://cdn.prod.website-files.com/616f8c032268449bd21c16fd/65a886368e43474778630153_Religious%20Row%20Walk%202023.pdf",
-    "kind": "Ad / newspaper"
-   },
-   {
-    "url": "https://www.mphistory.org/exhibits/buildings-over-100-years-old/",
-    "kind": "History"
-   },
-   {
-    "url": "https://www.trinitymenlopark.org/page/about-us-1",
     "kind": "Article"
    }
   ]
