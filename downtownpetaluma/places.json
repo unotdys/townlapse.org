@@ -4333,6 +4333,28 @@
   ]
  },
  {
+  "name": "Harry Reif Poultry Station",
+  "address": "15 Cherry Street",
+  "start": 1929,
+  "end": 1929,
+  "category": "services",
+  "approx": true,
+  "note": "Poultry station run by H. Reif, listed at 15 Cherry Street in the May 1929 Petaluma telephone directory. How long it operated there is not known.",
+  "lat": 38.2427898,
+  "lng": -122.6444121,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://archive.org/stream/cstr_000369/cstr_000369_access_djvu.txt",
+    "kind": "Article"
+   },
+   {
+    "url": "https://archive.org/stream/cstr_000370/cstr_000370_access_djvu.txt",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

@@ -2536,6 +2536,19 @@
    "links": [
     "https://archive.org/stream/cstr_000369/cstr_000369_access_djvu.txt"
    ]
+  },
+  {
+   "name": "Harry Reif Poultry Station",
+   "address": "15 Cherry Street",
+   "note": "Poultry station run by H. Reif, listed at 15 Cherry Street in the May 1929 Petaluma telephone directory. How long it operated there is not known.",
+   "start": 1929,
+   "end": 1929,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://archive.org/stream/cstr_000369/cstr_000369_access_djvu.txt",
+    "https://archive.org/stream/cstr_000370/cstr_000370_access_djvu.txt"
+   ]
   }
  ],
  "corrections": [
