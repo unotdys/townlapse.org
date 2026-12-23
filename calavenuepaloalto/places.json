@@ -2109,6 +2109,28 @@
   ]
  },
  {
+  "name": "Japanese Methodist Episcopal Church",
+  "address": "472 Sheridan Ave",
+  "start": 1930,
+  "end": 1935,
+  "category": "worship",
+  "approx": true,
+  "note": "Palo Alto's Japanese Methodist Episcopal congregation, founded in 1909, met here in the Nichi Bei Kyokai (Japanese American Society) building from about 1930. In August 1935 it bought land on Page Mill Road in Mayfield for a permanent church; it later became Aldersgate United Methodist Church.",
+  "lat": 37.4240673,
+  "lng": -122.1426218,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://media.discovernikkei.org/album/items/8036/aldersgate-united-methodist-church-palo-alto-pages-1-25.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.aumcpa.org/our-history",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Rara",
   "address": "201 South California Ave",
   "start": 2023,
