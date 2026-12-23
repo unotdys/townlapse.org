@@ -2153,6 +2153,32 @@
   ]
  },
  {
+  "name": "Mayfield Theatre",
+  "address": "429 California Ave",
+  "start": 1936,
+  "end": 1950,
+  "category": "entertainment",
+  "approx": false,
+  "note": "Movie theater in the 1926 California Avenue Theatre building, renamed the Mayfield in 1936 after the nearby town of Mayfield. It closed in April 1950 after fire damage and reopened as the Cardinal in 1951.",
+  "lat": 37.4260315,
+  "lng": -122.144839,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://paloalto.org/history/downtown-theaters/",
+    "kind": "History"
+   },
+   {
+    "url": "https://cinematreasures.org/theaters/2821",
+    "kind": "Article"
+   },
+   {
+    "url": "https://cinematreasures.org/theaters/2821/comments",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Rara",
   "address": "201 South California Ave",
   "start": 2023,

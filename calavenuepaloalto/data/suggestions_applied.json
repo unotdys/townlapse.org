@@ -1195,6 +1195,20 @@
     "https://law.justia.com/cases/california/supreme-court/2d/1/784.html",
     "https://www.paloaltoonline.com/morgue/cover/1997_Dec_31.YEAR13.html"
    ]
+  },
+  {
+   "name": "Mayfield Theatre",
+   "address": "429 California Ave",
+   "note": "Movie theater in the 1926 California Avenue Theatre building, renamed the Mayfield in 1936 after the nearby town of Mayfield. It closed in April 1950 after fire damage and reopened as the Cardinal in 1951.",
+   "start": 1936,
+   "end": 1950,
+   "category": "entertainment",
+   "approx": false,
+   "links": [
+    "https://cinematreasures.org/theaters/2821",
+    "https://cinematreasures.org/theaters/2821/comments",
+    "https://paloalto.org/history/downtown-theaters/"
+   ]
   }
  ],
  "corrections": [
