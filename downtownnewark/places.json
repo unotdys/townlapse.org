@@ -176,6 +176,28 @@
   ]
  },
  {
+  "name": "Leslie Salt Company",
+  "address": "7200 Central Avenue",
+  "start": 1936,
+  "end": 1992,
+  "category": "landmark",
+  "approx": true,
+  "note": "Salt works on Central Avenue whose Plant Number 2 was built in 1926; the Leslie Salt Company was created by a 1936 merger and operated through the 1950s. State records list Leslie Salt at 7200 Central Avenue before its 1992 renaming to Cargill Salt Division.",
+  "lat": 37.5228327,
+  "lng": -122.030773,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.waterboards.ca.gov/coloradoriver/board_decisions/adopted_orders/orders/1992/92_015.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://history.newarkca.gov/people/august-schilling",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Church of Christ",
   "address": "address not listed",
   "start": 2026,

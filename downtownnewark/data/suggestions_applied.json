@@ -104,6 +104,19 @@
     "https://history.newarkca.gov/places/watkins-hall",
     "https://museumoflocalhistory.org/wp-content/uploads/2022/09/Newark-Walking-Tour.pdf"
    ]
+  },
+  {
+   "name": "Leslie Salt Company",
+   "address": "7200 Central Avenue",
+   "note": "Salt works on Central Avenue whose Plant Number 2 was built in 1926; the Leslie Salt Company was created by a 1936 merger and operated through the 1950s. State records list Leslie Salt at 7200 Central Avenue before its 1992 renaming to Cargill Salt Division.",
+   "start": 1936,
+   "end": 1992,
+   "category": "landmark",
+   "approx": true,
+   "links": [
+    "https://history.newarkca.gov/people/august-schilling",
+    "https://www.waterboards.ca.gov/coloradoriver/board_decisions/adopted_orders/orders/1992/92_015.pdf"
+   ]
   }
  ],
  "corrections": [
