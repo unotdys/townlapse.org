@@ -3729,6 +3729,28 @@
   ]
  },
  {
+  "name": "Fifth Street Methodist Church",
+  "address": "403 South 5th Street",
+  "start": 1879,
+  "end": 1963,
+  "category": "worship",
+  "approx": false,
+  "note": "This church at Fifth and Jackson streets, designed by W. C. Dodson, was begun in 1876 and held its first service in November 1879. It became First Methodist Church around 1920 and was badly damaged by the 1953 tornado. The building was torn down in September 1963, after the congregation moved to Cobbs Drive in northwest Waco.",
+  "lat": 31.5542163,
+  "lng": -97.1289961,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://atlas.thc.texas.gov/Details/5309004783",
+    "kind": "History"
+   },
+   {
+    "url": "https://wacohistory.org/items/show/150",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
