@@ -3833,6 +3833,28 @@
   ]
  },
  {
+  "name": "Brazos Valley Cotton Oil Company",
+  "address": "601 Webster Avenue",
+  "start": 1910,
+  "end": 1958,
+  "category": "services",
+  "approx": false,
+  "note": "Cottonseed oil mill founded in January 1910 on the block between Webster and Jackson avenues beside the railway, with its two 120-foot silos completed by 1950. After drought and the 1957 floods, stockholders sold the company in July 1958, and the silos later became part of Magnolia Market.",
+  "lat": 31.5523779,
+  "lng": -97.1296147,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://wacohistory.org/items/show/97",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.hmdb.org/m.asp?m=267142",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
