@@ -3803,6 +3803,36 @@
   ]
  },
  {
+  "name": "Sul Ross School",
+  "address": "901 South 7th Street",
+  "start": 1909,
+  "end": 2012,
+  "category": "civic",
+  "approx": true,
+  "note": "Waco public school listed in 1909-1910 as the South 8th Street (Sul Ross) school, with 12 classrooms. The school was later known as Sul Ross Elementary, on the block at Cleveland Avenue between South 7th and 8th streets, and Waco ISD sold the site in 2013.",
+  "lat": 31.5482245,
+  "lng": -97.1255898,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://actlocallywaco.org/wp-content/uploads/2024/10/Betters-walk-10.4.24-B.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://mixerrreviews.blogspot.com/2018/06/sul-ross-school-history-of-waco-texas.html",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.historic-structures.com/tx/waco/waco_high_school-amp/",
+    "kind": "History"
+   },
+   {
+    "url": "https://baylorlariat.com/2013/02/25/waco-isd-school-to-become-loft-apartments-near-downtown-baylor/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
