@@ -3977,6 +3977,28 @@
   ]
  },
  {
+  "name": "Court House Pharmacy",
+  "address": "126 North 6th Street",
+  "start": 1914,
+  "end": 1917,
+  "category": "retail",
+  "approx": true,
+  "note": "Drug store across from the McLennan County Courthouse, where Washington Street meets North 6th Street. A street photo from about 1917 shows its sign.",
+  "lat": 31.5561635,
+  "lng": -97.1331158,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://ldsgenealogy.com/TX/books/Texas-state-gazetteer-and-business-directory-1914-1915-Pt3-part-32.htm",
+    "kind": "Article"
+   },
+   {
+    "url": "https://sites.baylor.edu/digital-collections/working-waco-photos-curated-by-matthew-wiesehan/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
