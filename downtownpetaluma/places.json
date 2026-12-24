@@ -4649,6 +4649,32 @@
   ]
  },
  {
+  "name": "Murphy's Grocery",
+  "address": "697 Petaluma Boulevard North",
+  "start": 1916,
+  "end": 1919,
+  "category": "retail",
+  "approx": false,
+  "note": "Neighborhood grocery that Dennis Murphy built in 1916 at the corner of West Street, then 695 Main Street, with his family's living quarters upstairs. Murphy ran it until his death in 1919, after which his widow leased the store to other grocers.",
+  "lat": 38.2417231,
+  "lng": -122.6442495,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://petalumahistorian.com/category/who-built-this-house/",
+    "kind": "History"
+   },
+   {
+    "url": "https://petalumahistorian.com/who-built-this-house-the-murphy-building/",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.loopnet.com/Listing/697-Petaluma-Blvd-N-Petaluma-CA/43162836/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
