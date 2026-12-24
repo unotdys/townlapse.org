@@ -2163,6 +2163,19 @@
     "https://wacohistory.org/files/show/947",
     "https://wacohistory.org/items/show/86"
    ]
+  },
+  {
+   "name": "The Riggins",
+   "address": "801 Austin Avenue",
+   "note": "Downtown hotel that opened on August 1, 1914. It was named for J.W. Riggins, who conceived and funded it. After he went bankrupt, the Albert Pick Company bought it in January 1916 and renamed it the Hotel Raleigh.",
+   "start": 1914,
+   "end": 1916,
+   "category": "hotel",
+   "approx": false,
+   "links": [
+    "https://blogs.baylor.edu/texascollection/2018/05/22/texas-over-time-raleigh-building-waco-tx/",
+    "https://sites.baylor.edu/digital-collections/working-waco-photos-curated-by-caroline-cruseturner/"
+   ]
   }
  ],
  "corrections": [
