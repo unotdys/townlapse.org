@@ -3951,6 +3951,32 @@
   ]
  },
  {
+  "name": "Cozy Theatre",
+  "address": "116 N 6th St",
+  "start": 1913,
+  "end": 1915,
+  "category": "entertainment",
+  "approx": false,
+  "note": "Picture theater that moved into the former original Hippodrome space on North Sixth Street on March 31, 1913. The Orpheum Theater took over the site on August 2, 1915.",
+  "lat": 31.5560968,
+  "lng": -97.133037,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://cinematreasures.org/theaters/1293/comments",
+    "kind": "Article"
+   },
+   {
+    "url": "https://cinematreasures.org/theaters/1293/comments",
+    "kind": "Article"
+   },
+   {
+    "url": "https://ldsgenealogy.com/TX/books/Texas-state-gazetteer-and-business-directory-1914-1915-Pt3-part-33.htm",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
