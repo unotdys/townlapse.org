@@ -2151,6 +2151,32 @@
   ]
  },
  {
+  "name": "Cudos",
+  "address": "855 El Camino Real",
+  "start": 2021,
+  "end": 2023,
+  "category": "food",
+  "approx": false,
+  "note": "Family-run shop selling frozen custard and mini doughnuts at Town and Country Village, Suite 160. It opened in August 2021, closed briefly after equipment problems, reopened that October and closed for good on March 13, 2023.",
+  "lat": 37.4384554,
+  "lng": -122.1576876,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://palyvoice.com/163727/features/restaurant-review-cudoss-innovative-combo/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://verdemagazine.com/cudos-for-you-local-family-shop-brings-custard-and-donuts-to-town-country",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/blogs/2023/03/10/palo-alto-frozen-custard-and-doughnut-shop-cudos-to-close-monday/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "18 | 8 Fine Men’s Salons",
   "address": "Town and Country Village",
   "start": 2026,
