@@ -4675,6 +4675,28 @@
   ]
  },
  {
+  "name": "Petaluma National Bank",
+  "address": "101 Petaluma Boulevard North",
+  "start": 1903,
+  "end": 1923,
+  "category": "services",
+  "approx": false,
+  "note": "Bank that bought the 1868 iron-front Whitney Building at the northwest corner of Western Avenue and Main Street in 1903. In January 1923 it merged with the California Savings Bank next door and became part of Mercantile Trust.",
+  "lat": 38.234126,
+  "lng": -122.640415,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://petalumahistorian.com/category/main-street-history-snapshots/page/2/",
+    "kind": "History"
+   },
+   {
+    "url": "https://fraser.stlouisfed.org/files/text/publications/books/financinganempire_cross1927v3.txt",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

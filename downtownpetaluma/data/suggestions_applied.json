@@ -2732,6 +2732,19 @@
     "https://petalumahistorian.com/who-built-this-house-the-murphy-building/",
     "https://www.loopnet.com/Listing/697-Petaluma-Blvd-N-Petaluma-CA/43162836/"
    ]
+  },
+  {
+   "name": "Petaluma National Bank",
+   "address": "101 Petaluma Boulevard North",
+   "note": "Bank that bought the 1868 iron-front Whitney Building at the northwest corner of Western Avenue and Main Street in 1903. In January 1923 it merged with the California Savings Bank next door and became part of Mercantile Trust.",
+   "start": 1903,
+   "end": 1923,
+   "category": "services",
+   "approx": false,
+   "links": [
+    "https://fraser.stlouisfed.org/files/text/publications/books/financinganempire_cross1927v3.txt",
+    "https://petalumahistorian.com/category/main-street-history-snapshots/page/2/"
+   ]
   }
  ],
  "corrections": [
