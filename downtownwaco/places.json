@@ -3751,6 +3751,32 @@
   ]
  },
  {
+  "name": "Crystal Palace Pool",
+  "address": "501 Franklin Ave",
+  "start": 1910,
+  "end": 1929,
+  "category": "fitness",
+  "approx": true,
+  "note": "Swimming pool filled with warm artesian well water at Fifth and Franklin, photographed around the 1910s. It stood on the site before the Professional Building was finished there in 1929, as the downtown artesian wells were running dry.",
+  "lat": 31.555899,
+  "lng": -97.13106,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://blogs.baylor.edu/texascollection/2021/06/10/texas-over-time-the-professional-building-waco-isd-administration-building-501-franklin-avenue-waco-tx/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://blogs.baylor.edu/texascollection/category/waco/franklin-avenue/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://blogs.baylor.edu/texascollection/category/waco/j-d-bell",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
