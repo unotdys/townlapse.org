@@ -2053,6 +2053,19 @@
     "https://ldsgenealogy.com/TX/books/Texas-state-gazetteer-and-business-directory-1914-1915-Pt3-part-34.htm",
     "https://sites.baylor.edu/texas-collection/author/eric_ames/"
    ]
+  },
+  {
+   "name": "Waverly Hotel",
+   "address": "215 South 3rd Street",
+   "note": "Downtown hotel at 215 South Third Street, named in a 1909 McLennan County indictment and listed in the 1914\u201315 Texas state business directory.",
+   "start": 1909,
+   "end": 1915,
+   "category": "hotel",
+   "approx": true,
+   "links": [
+    "https://case-law.vlex.com/vid/parshall-v-state-886590695",
+    "https://ldsgenealogy.com/TX/books/Texas-state-gazetteer-and-business-directory-1914-1915-Pt3-part-35.htm"
+   ]
   }
  ],
  "corrections": [

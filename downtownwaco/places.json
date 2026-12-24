@@ -3677,6 +3677,28 @@
   ]
  },
  {
+  "name": "Waverly Hotel",
+  "address": "215 South 3rd Street",
+  "start": 1909,
+  "end": 1915,
+  "category": "hotel",
+  "approx": true,
+  "note": "Downtown hotel at 215 South Third Street, named in a 1909 McLennan County indictment and listed in the 1914–15 Texas state business directory.",
+  "lat": 31.5573509,
+  "lng": -97.1288561,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://case-law.vlex.com/vid/parshall-v-state-886590695",
+    "kind": "Article"
+   },
+   {
+    "url": "https://ldsgenealogy.com/TX/books/Texas-state-gazetteer-and-business-directory-1914-1915-Pt3-part-35.htm",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
