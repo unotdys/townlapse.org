@@ -3699,6 +3699,36 @@
   ]
  },
  {
+  "name": "Hill Printing & Stationery Co.",
+  "address": "113 South 6th Street",
+  "start": 1910,
+  "end": 1914,
+  "category": "services",
+  "approx": true,
+  "note": "A printer, stationer and blank-book maker organized in 1910, which stood beside the Praetorian Building near Sixth and Franklin in the 1910s. The company later moved to other downtown addresses.",
+  "lat": 31.5557374,
+  "lng": -97.1326136,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.newspapers.com/newspage/48015090/",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://texashistory.unt.edu/ark:/67531/metapth743292/",
+    "kind": "History"
+   },
+   {
+    "url": "https://wacohistory.org/items/show/106",
+    "kind": "History"
+   },
+   {
+    "url": "https://ldsgenealogy.com/TX/books/Texas-state-gazetteer-and-business-directory-1914-1915-Pt3-part-33.htm",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
