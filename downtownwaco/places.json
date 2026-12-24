@@ -3925,6 +3925,32 @@
   ]
  },
  {
+  "name": "Temple Rodef Sholom",
+  "address": "924 Washington Avenue",
+  "start": 1910,
+  "end": 1961,
+  "category": "worship",
+  "approx": false,
+  "note": "Temple Rodef Sholom's second synagogue, designed by Milton W. Scott, was finished in 1910 on the Washington Avenue site where the congregation had dedicated its first synagogue in 1881. It served the congregation until 1961, when a new temple was built on North New Road, and the 1910 building was later torn down.",
+  "lat": 31.5541915,
+  "lng": -97.1365489,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://wacohistory.org/items/show/17",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.trswaco.org/our-history",
+    "kind": "History"
+   },
+   {
+    "url": "https://synagoguesofthesouth.charleston.edu/synagogues/waco-tx-temple-rodef-sholom-1910/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,

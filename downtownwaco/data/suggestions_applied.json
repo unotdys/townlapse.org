@@ -2190,6 +2190,20 @@
     "https://wacohistory.org/items/show/33",
     "https://waconewsnow.com/helen-marie-taylor-museum/"
    ]
+  },
+  {
+   "name": "Temple Rodef Sholom",
+   "address": "924 Washington Avenue",
+   "note": "Temple Rodef Sholom's second synagogue, designed by Milton W. Scott, was finished in 1910 on the Washington Avenue site where the congregation had dedicated its first synagogue in 1881. It served the congregation until 1961, when a new temple was built on North New Road, and the 1910 building was later torn down.",
+   "start": 1910,
+   "end": 1961,
+   "category": "worship",
+   "approx": false,
+   "links": [
+    "https://synagoguesofthesouth.charleston.edu/synagogues/waco-tx-temple-rodef-sholom-1910/",
+    "https://wacohistory.org/items/show/17",
+    "https://www.trswaco.org/our-history"
+   ]
   }
  ],
  "corrections": [
