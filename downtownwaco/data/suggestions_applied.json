@@ -2150,6 +2150,19 @@
     "https://wacohistory.org/items/show/97",
     "https://www.hmdb.org/m.asp?m=267142"
    ]
+  },
+  {
+   "name": "Old Corner Drugstore",
+   "address": "423 Austin Avenue",
+   "note": "Wade Morrison moved this drugstore, the birthplace of Dr Pepper, here from 329 Austin Avenue in 1912, next to the Amicable Life building. It ran under several owners for about twenty years after his death in 1924; the building was later badly damaged in the 1953 tornado.",
+   "start": 1912,
+   "end": 1944,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://wacohistory.org/files/show/947",
+    "https://wacohistory.org/items/show/86"
+   ]
   }
  ],
  "corrections": [
