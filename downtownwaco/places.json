@@ -3655,6 +3655,28 @@
   ]
  },
  {
+  "name": "O. Oberlander",
+  "address": "123 South 3rd Street",
+  "start": 1914,
+  "end": 1953,
+  "category": "retail",
+  "approx": true,
+  "note": "Wholesale and retail wine and liquor dealer listed in the 1914–15 Texas business directory, just south of the Square. A business called Oberlander's was still at this address around 1953.",
+  "lat": 31.558121,
+  "lng": -97.1297741,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://ldsgenealogy.com/TX/books/Texas-state-gazetteer-and-business-directory-1914-1915-Pt3-part-34.htm",
+    "kind": "Article"
+   },
+   {
+    "url": "https://sites.baylor.edu/texas-collection/author/eric_ames/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
