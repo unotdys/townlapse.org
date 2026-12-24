@@ -90,6 +90,20 @@
     "https://www.linkedin.com/company/cafe-jacques%27",
     "https://www.roadsidepeek.com/roadusa/southwest/california/nocal/nocaleats/nocalneoneats/index11.htm"
    ]
+  },
+  {
+   "name": "Knotty Pine Tavern",
+   "address": "37013 Ash Street",
+   "note": "A tavern in Watkins Hall in Old Town Newark, growing out of a Prohibition-era ground-floor barbershop. It was still operating in the 1960s and continued under family ownership for decades after 1965; years are approximate.",
+   "start": 1920,
+   "end": 1985,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://adam-modzeleski.weichertrainbow.com/blog/Newark+CA%27s+Prohibition+Barbershop%3A+The+Knotty+Pine",
+    "https://history.newarkca.gov/places/watkins-hall",
+    "https://museumoflocalhistory.org/wp-content/uploads/2022/09/Newark-Walking-Tour.pdf"
+   ]
   }
  ],
  "corrections": [
