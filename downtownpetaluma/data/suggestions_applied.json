@@ -2745,6 +2745,20 @@
     "https://fraser.stlouisfed.org/files/text/publications/books/financinganempire_cross1927v3.txt",
     "https://petalumahistorian.com/category/main-street-history-snapshots/page/2/"
    ]
+  },
+  {
+   "name": "McKinney Livery Stable",
+   "address": "First St & D St",
+   "note": "Livery stable built and run by Jack Grimes, who sold the stock and barns in 1920. The building stood on this corner until 2004, when it was moved to Steamer Landing Park.",
+   "start": 1904,
+   "end": 1920,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://digital.sonomalibrary.org/Documents/Detail/moving-livery-stable-from-corner-of-first-and-d-streets-to-steamer-landing-park-across-the-d-street-bridge-petaluma-california-mar.-24-2004/61976",
+    "https://petalumahistorian.com/?p=1347",
+    "https://www.digsmart.com/available_downloads/Petaluma%20History%20Poster%203a.pdf"
+   ]
   }
  ],
  "corrections": [
