@@ -2176,6 +2176,20 @@
     "https://blogs.baylor.edu/texascollection/2018/05/22/texas-over-time-raleigh-building-waco-tx/",
     "https://sites.baylor.edu/digital-collections/working-waco-photos-curated-by-caroline-cruseturner/"
    ]
+  },
+  {
+   "name": "Barron Springs Elementary School",
+   "address": "701 Jefferson Avenue",
+   "note": "Waco public elementary school whose building dates to about 1910, and which closed by the early 1970s. Helen Marie Taylor later bought the building in the 1980s and restored it as the Helen Marie Taylor Museum of Waco History.",
+   "start": 1910,
+   "end": 1973,
+   "category": "civic",
+   "approx": true,
+   "links": [
+    "https://law.justia.com/cases/federal/district-courts/FSupp/373/1264/2097664/",
+    "https://wacohistory.org/items/show/33",
+    "https://waconewsnow.com/helen-marie-taylor-museum/"
+   ]
   }
  ],
  "corrections": [

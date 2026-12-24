@@ -3899,6 +3899,32 @@
   ]
  },
  {
+  "name": "Barron Springs Elementary School",
+  "address": "701 Jefferson Avenue",
+  "start": 1910,
+  "end": 1973,
+  "category": "civic",
+  "approx": true,
+  "note": "Waco public elementary school whose building dates to about 1910, and which closed by the early 1970s. Helen Marie Taylor later bought the building in the 1980s and restored it as the Helen Marie Taylor Museum of Waco History.",
+  "lat": 31.558032,
+  "lng": -97.13706,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://wacohistory.org/items/show/33",
+    "kind": "History"
+   },
+   {
+    "url": "https://waconewsnow.com/helen-marie-taylor-museum/",
+    "kind": "History"
+   },
+   {
+    "url": "https://law.justia.com/cases/federal/district-courts/FSupp/373/1264/2097664/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
