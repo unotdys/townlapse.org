@@ -2199,6 +2199,28 @@
   ]
  },
  {
+  "name": "Cacao 70",
+  "address": "855 El Camino Real",
+  "start": 2020,
+  "end": 2020,
+  "category": "food",
+  "approx": true,
+  "note": "Franchise of a Montreal chocolate shop and dessert cafe that took the former Biondivino wine shop space at Town & Country Village in 2020. It was offering curbside pickup by July 2020, and its closing date is not documented.",
+  "lat": 37.4384554,
+  "lng": -122.1576876,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/ae/2020/07/17/shop-talk-vacancies-mount-at-town-country-village/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/blogs/2020/02/03/canada-chocolate-shop-headed-to-palo-altos-town-country-village/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "18 | 8 Fine Men’s Salons",
   "address": "Town and Country Village",
   "start": 2026,
