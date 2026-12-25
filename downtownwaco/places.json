@@ -4051,6 +4051,36 @@
   ]
  },
  {
+  "name": "Sanger Bros.",
+  "address": "321 Austin Avenue",
+  "start": 1876,
+  "end": 1931,
+  "category": "retail",
+  "approx": true,
+  "note": "Department store founded in Waco in 1873 that moved to Austin Avenue between Fourth and Fifth Streets around 1876, with its main doors at Fourth Street. It was sold to a St. Louis firm in the 1920s and closed in March 1931.",
+  "lat": 31.5582463,
+  "lng": -97.1303044,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://atlas.thc.texas.gov/Details/5113006875",
+    "kind": "History"
+   },
+   {
+    "url": "https://texashistory.unt.edu/ark%3A/67531/metapth29753/m1/265/?q=EVANT",
+    "kind": "History"
+   },
+   {
+    "url": "https://wacohistory.org/items/show/85",
+    "kind": "History"
+   },
+   {
+    "url": "https://blogs.baylor.edu/texascollection/2020/12/14/texas-over-time-the-sanger-brothers-department-store-and-christmas-event-321-austin-avenue-waco-tx/embed",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
