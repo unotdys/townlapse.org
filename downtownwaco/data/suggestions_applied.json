@@ -2231,6 +2231,20 @@
     "https://ldsgenealogy.com/TX/books/Texas-state-gazetteer-and-business-directory-1914-1915-Pt3-part-32.htm",
     "https://sites.baylor.edu/digital-collections/working-waco-photos-curated-by-matthew-wiesehan/"
    ]
+  },
+  {
+   "name": "J.F. Hopkins Carriage Shop",
+   "address": "214 South 5th Street",
+   "note": "Carriage shop on South 5th Street between Franklin and Mary Avenues, photographed around 1911. It built, painted and repaired carriages, shod horses and offered some early automobile services.",
+   "start": 1911,
+   "end": 1912,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://ldsgenealogy.com/TX/books/Past-history-and-present-stage-of-development-of-Texas-Memorial-and-biographical-history-matter-of-the-Lone-Star-state-part-15.htm",
+    "https://sites.baylor.edu/digital-collections/working-waco-photos-curated-by-jackson-hager/",
+    "https://wacotexashistoryinpictures.com/historic-buildings/"
+   ]
   }
  ],
  "corrections": [
