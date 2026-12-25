@@ -2243,6 +2243,36 @@
   ]
  },
  {
+  "name": "Meaders Cleaner",
+  "address": "855 El Camino Real",
+  "start": 1958,
+  "end": 1965,
+  "category": "services",
+  "approx": true,
+  "note": "Dry cleaner at Town & Country Village that operated from about 1958 to 1965, according to a 2024 Bay Area Air Quality Management District evaluation. Its former location is now part of the center's parking lot.",
+  "lat": 37.4384554,
+  "lng": -122.1576876,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.BAAQMD.gov/~/media/files/engineering/public-notices/2024/687021/fid203304_nsr_687021_eval_030824-pdf.pdf?rev=f1cab1461d46488ba37ae969b55ec778&sc_lang=zh-tw",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.BAAQMD.gov/~/media/files/engineering/public-notices/2024/687021/fid203304_nsr_687021_pn_030824-pdf.pdf?rev=ed236a703d9a4810a1b413fc41caa424&sc_lang=en",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.baaqmd.gov/~/media/files/engineering/public-notices/2024/687021/fid203304_nsr_687021_eval_030824-pdf.pdf?rev=f1cab1461d46488ba37ae969b55ec778&sc_lang=fil-ph",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://ceqanet.lci.ca.gov/2019048323/2",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "18 | 8 Fine Men’s Salons",
   "address": "Town and Country Village",
   "start": 2026,
