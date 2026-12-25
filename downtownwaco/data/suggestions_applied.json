@@ -2288,6 +2288,21 @@
     "https://wacohistory.org/files/show/2888",
     "https://www.wacohistory.org/items/show/69"
    ]
+  },
+  {
+   "name": "Clay Street Christian Church",
+   "address": "601 South 7th Street",
+   "note": "A Christian church at South 7th Street and Clay Avenue, recorded as a tax-exempt congregation since at least 1951 and still listed at this address.",
+   "start": null,
+   "end": null,
+   "category": "worship",
+   "approx": true,
+   "links": [
+    "https://churcheslist.com/clay-street-christian-church",
+    "https://npgallery.nps.gov/AssetDetail/NRIS/100004374",
+    "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/100004374_text",
+    "https://www.7cups.com/local/us/tx/waco/faith/?p=3"
+   ]
   }
  ],
  "corrections": [

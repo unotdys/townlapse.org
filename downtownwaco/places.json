@@ -4107,6 +4107,37 @@
   ]
  },
  {
+  "name": "Clay Street Christian Church",
+  "address": "601 South 7th Street",
+  "start": 2026,
+  "end": null,
+  "category": "worship",
+  "approx": true,
+  "note": "A Christian church at South 7th Street and Clay Avenue, recorded as a tax-exempt congregation since at least 1951 and still listed at this address.",
+  "lat": 31.551037,
+  "lng": -97.12865,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://npgallery.nps.gov/AssetDetail/NRIS/100004374",
+    "kind": "History"
+   },
+   {
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/100004374_text",
+    "kind": "History"
+   },
+   {
+    "url": "https://churcheslist.com/clay-street-christian-church",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.7cups.com/local/us/tx/waco/faith/?p=3",
+    "kind": "Article"
+   }
+  ],
+  "start_unknown": true
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
