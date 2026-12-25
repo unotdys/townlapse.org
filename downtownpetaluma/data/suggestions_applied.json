@@ -2772,6 +2772,20 @@
     "https://archive.org/stream/casomvhs_001393/casomvhs_001393_access_djvu.txt",
     "https://petalumahistorian.com/the-making-of-kentucky-street/"
    ]
+  },
+  {
+   "name": "Continental Hotel",
+   "address": "101 Western Avenue",
+   "note": "Hotel at the southwest corner of Western Avenue and Kentucky Street. It was renamed from the City Hotel to the Continental Hotel in 1905 and destroyed by fire in May 1968.",
+   "start": 1905,
+   "end": 1968,
+   "category": "hotel",
+   "approx": false,
+   "links": [
+    "https://petalumahistorian.com/a-business-of-her-own/",
+    "https://petalumahistorian.com/the-mystery-of-mckinney-livery-stable/",
+    "https://storage.googleapis.com/proudcity/petalumaca/uploads/2019/12/NationalRegHistoricPlaces.pdf"
+   ]
   }
  ],
  "corrections": [

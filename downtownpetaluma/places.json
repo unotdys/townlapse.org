@@ -4697,6 +4697,32 @@
   ]
  },
  {
+  "name": "Continental Hotel",
+  "address": "101 Western Avenue",
+  "start": 1905,
+  "end": 1968,
+  "category": "hotel",
+  "approx": false,
+  "note": "Hotel at the southwest corner of Western Avenue and Kentucky Street. It was renamed from the City Hotel to the Continental Hotel in 1905 and destroyed by fire in May 1968.",
+  "lat": 38.2334478,
+  "lng": -122.6413458,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://storage.googleapis.com/proudcity/petalumaca/uploads/2019/12/NationalRegHistoricPlaces.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://petalumahistorian.com/a-business-of-her-own/",
+    "kind": "History"
+   },
+   {
+    "url": "https://petalumahistorian.com/the-mystery-of-mckinney-livery-stable/",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
