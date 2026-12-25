@@ -405,15 +405,24 @@
  {
   "name": "M&S Simply Food",
   "address": "13 High St",
-  "start": 2026,
+  "start": 2019,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (convenience). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 50.7350468,
-  "lng": -1.7784334
+  "lng": -1.7784334,
+  "links": [
+   {
+    "url": "https://newforestguide.com/christchurch-shops/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://ratings.food.gov.uk/business/1351990",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Yanni",

@@ -81,6 +81,18 @@
      "https://www.thegrocer.co.uk/news/poundland-chilled-lunchtime-food-returns-without-3-meal-deal/712902.article"
     ]
    }
+  },
+  {
+   "target": "M&S Simply Food",
+   "target_address": "13 High St",
+   "fields": {
+    "start": 2019,
+    "approx": true,
+    "links": [
+     "https://newforestguide.com/christchurch-shops/",
+     "https://ratings.food.gov.uk/business/1351990"
+    ]
+   }
   }
  ]
 }
