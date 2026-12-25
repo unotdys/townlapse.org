@@ -13,6 +13,18 @@
      "https://ratings.food.gov.uk/business/1352101"
     ]
    }
+  },
+  {
+   "target": "Christchurch Library",
+   "target_address": "29 High St",
+   "fields": {
+    "start": 1952,
+    "approx": true,
+    "links": [
+     "https://www.bcpcouncil.gov.uk/contact-us/visit-us-in-person/bcp-council-hub-and-library-christchurch",
+     "https://www.historychristchurch.org.uk/walks/2(iii)-christchurch-high-street"
+    ]
+   }
   }
  ]
 }

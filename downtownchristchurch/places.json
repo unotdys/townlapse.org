@@ -15,15 +15,24 @@
  {
   "name": "Christchurch Library",
   "address": "29 High St",
-  "start": 2026,
+  "start": 1952,
   "end": null,
   "category": "civic",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (library). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 50.7344842,
-  "lng": -1.7775291
+  "lng": -1.7775291,
+  "links": [
+   {
+    "url": "https://www.bcpcouncil.gov.uk/contact-us/visit-us-in-person/bcp-council-hub-and-library-christchurch",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.historychristchurch.org.uk/walks/2(iii)-christchurch-high-street",
+    "kind": "History"
+   }
+  ]
  },
  {
   "name": "Kelly's Kitchen Restaurant",
