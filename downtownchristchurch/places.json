@@ -141,15 +141,28 @@
  {
   "name": "Loch & Quay",
   "address": "24 Church St",
-  "start": 2026,
+  "start": 2013,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 50.7334328,
-  "lng": -1.7758649
+  "lng": -1.7758649,
+  "links": [
+   {
+    "url": "https://lochandquayrestaurant.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.tripadvisor.co.uk/ShowUserReviews-g190800-d4282112-r163272890-Loch_Quay-Christchurch_Dorset_England.html",
+    "kind": "Listing"
+   },
+   {
+    "url": "https://www.tripadvisor.in/ShowUserReviews-g190800-d4282112-r258249629-Loch_Quay-Christchurch_Dorset_England.html",
+    "kind": "Listing"
+   }
+  ]
  },
  {
   "name": "Dirty Gerties Gin Parlour",

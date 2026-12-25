@@ -54,6 +54,19 @@
      "https://www.julianwhite.uk/christchurch-dirty-gerties-the-old-court-house/"
     ]
    }
+  },
+  {
+   "target": "Loch & Quay",
+   "target_address": "24 Church St",
+   "fields": {
+    "start": 2013,
+    "approx": true,
+    "links": [
+     "https://lochandquayrestaurant.com/",
+     "https://www.tripadvisor.co.uk/ShowUserReviews-g190800-d4282112-r163272890-Loch_Quay-Christchurch_Dorset_England.html",
+     "https://www.tripadvisor.in/ShowUserReviews-g190800-d4282112-r258249629-Loch_Quay-Christchurch_Dorset_England.html"
+    ]
+   }
   }
  ]
 }
