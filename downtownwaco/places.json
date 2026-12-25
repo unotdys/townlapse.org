@@ -4138,6 +4138,36 @@
   "start_unknown": true
  },
  {
+  "name": "Wood Bros.",
+  "address": "422 Austin Avenue",
+  "start": 1890,
+  "end": 1935,
+  "category": "retail",
+  "approx": true,
+  "note": "Men's clothing and furnishings store founded around 1890 by the Wood brothers, which stayed at 422 Austin Avenue until about 1935 and then moved across the street to 417 Austin. The 1953 tornado later destroyed the original building.",
+  "lat": 31.5572815,
+  "lng": -97.1311186,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://texashistory.unt.edu/ark%3A/67531/metapth29753/m1/265/?q=EVANT",
+    "kind": "History"
+   },
+   {
+    "url": "https://texashistory.unt.edu/ark:/67531/metapth29753/m1/265/",
+    "kind": "History"
+   },
+   {
+    "url": "https://digitalcollections-baylor.quartexcollections.com/Documents/Detail/waco-semi-weekly-tribune-waco-texas-vol.-13-no.-9-saturday-june-29-1907/562255",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.thefedoralounge.com/threads/show-us-your-vintage-hat-store.95776/page-14",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
