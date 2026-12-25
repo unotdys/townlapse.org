@@ -2245,6 +2245,20 @@
     "https://sites.baylor.edu/digital-collections/working-waco-photos-curated-by-jackson-hager/",
     "https://wacotexashistoryinpictures.com/historic-buildings/"
    ]
+  },
+  {
+   "name": "Waco Public Library (Seley Cottage)",
+   "address": "114 North 8th Street",
+   "note": "Waco's first public library opened in the rented Seley Cottage, holding a book reception on December 15, 1899 and starting to lend books on January 22, 1900. It moved to the new Carnegie Library at 12th Street and Austin Avenue in late 1904.",
+   "start": 1900,
+   "end": 1904,
+   "category": "civic",
+   "approx": false,
+   "links": [
+    "https://mclennanhistory.org/wp-content/uploads/2025/11/Handbook-of-Waco-and-McLennan-County.pdf#page=837",
+    "https://wacohistory.org/items/show/29",
+    "https://www.waco-texas.com/About-Waco/175th/175-Library"
+   ]
   }
  ],
  "corrections": [
