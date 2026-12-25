@@ -25,6 +25,20 @@
      "https://www.historychristchurch.org.uk/walks/2(iii)-christchurch-high-street"
     ]
    }
+  },
+  {
+   "target": "Dirty Gerties Gin Parlour",
+   "target_address": "11 Castle St",
+   "fields": {
+    "start": 2018,
+    "approx": true,
+    "links": [
+     "https://ratings.food.gov.uk/business/1352127/dirty-gerties-gin-parlour-christchurch",
+     "https://www.dirtygertiesginparlour.co.uk/_files/ugd/540354_8c6be73ca9474c8980613628bb73e125.pdf",
+     "https://www.dirtygertiesginparlour.co.uk/about-us-history",
+     "https://www.julianwhite.uk/christchurch-dirty-gerties-the-old-court-house/"
+    ]
+   }
   }
  ]
 }

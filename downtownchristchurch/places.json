@@ -128,15 +128,32 @@
  {
   "name": "Dirty Gerties Gin Parlour",
   "address": "11 Castle St",
-  "start": 2026,
+  "start": 2018,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (bar). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 50.7337772,
-  "lng": -1.7749756
+  "lng": -1.7749756,
+  "links": [
+   {
+    "url": "https://www.dirtygertiesginparlour.co.uk/_files/ugd/540354_8c6be73ca9474c8980613628bb73e125.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.dirtygertiesginparlour.co.uk/about-us-history",
+    "kind": "History"
+   },
+   {
+    "url": "https://ratings.food.gov.uk/business/1352127/dirty-gerties-gin-parlour-christchurch",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.julianwhite.uk/christchurch-dirty-gerties-the-old-court-house/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Ye Olde George Inn",
