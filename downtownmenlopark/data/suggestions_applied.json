@@ -1414,6 +1414,19 @@
     "https://www.almanacnews.com/morgue/2005/2005_09_21.fire.shtml",
     "https://www.mphistory.org/exhibits/buildings-over-100-years-old/"
    ]
+  },
+  {
+   "name": "Holy Trinity Episcopal Church",
+   "address": "406 Oak Grove Ave",
+   "note": "The 1886 redwood Episcopal chapel, once the Stanford family's church on Encinal Avenue, was moved to this Oak Grove Avenue site between Alma and Laurel streets in 1897. In 1947 it was moved again, to Pine Street near Ravenswood Avenue, and it is now the Orthodox church on Crane Street.",
+   "start": 1897,
+   "end": 1947,
+   "category": "worship",
+   "approx": false,
+   "links": [
+    "https://cdn.prod.website-files.com/616f8c032268449bd21c16fd/65a886368e43474778630153_Religious%20Row%20Walk%202023.pdf",
+    "https://www.mphistory.org/exhibits/buildings-over-100-years-old/"
+   ]
   }
  ],
  "corrections": [

@@ -2620,6 +2620,28 @@
   ]
  },
  {
+  "name": "Holy Trinity Episcopal Church",
+  "address": "406 Oak Grove Ave",
+  "start": 1897,
+  "end": 1947,
+  "category": "worship",
+  "approx": false,
+  "note": "The 1886 redwood Episcopal chapel, once the Stanford family's church on Encinal Avenue, was moved to this Oak Grove Avenue site between Alma and Laurel streets in 1897. In 1947 it was moved again, to Pine Street near Ravenswood Avenue, and it is now the Orthodox church on Crane Street.",
+  "lat": 37.457041,
+  "lng": -122.182354,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://cdn.prod.website-files.com/616f8c032268449bd21c16fd/65a886368e43474778630153_Religious%20Row%20Walk%202023.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.mphistory.org/exhibits/buildings-over-100-years-old/",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
