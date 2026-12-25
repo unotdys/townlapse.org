@@ -2221,6 +2221,28 @@
   ]
  },
  {
+  "name": "Space NK",
+  "address": "855 El Camino Real",
+  "start": 2015,
+  "end": 2020,
+  "category": "retail",
+  "approx": true,
+  "note": "London-based luxury beauty shop in a 900-square-foot space at Town & Country Village, once Scott's Seafood, set to open in September 2015. It closed in mid-2020 when Space NK shut all eight of its US stores.",
+  "lat": 37.4384554,
+  "lng": -122.1576876,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/ae/2015/07/30/shop-talk-new-shops-to-open-at-tc/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/ae/2020/07/17/shop-talk-vacancies-mount-at-town-country-village/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "18 | 8 Fine Men’s Salons",
   "address": "Town and Country Village",
   "start": 2026,
