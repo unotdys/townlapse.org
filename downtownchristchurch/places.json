@@ -427,15 +427,24 @@
  {
   "name": "Yanni",
   "address": "9 High St",
-  "start": 2026,
+  "start": 2024,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (hairdresser). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 50.735232,
-  "lng": -1.7785986
+  "lng": -1.7785986,
+  "links": [
+   {
+    "url": "https://find-and-update.company-information.service.gov.uk/company/15534278/filing-history",
+    "kind": "History"
+   },
+   {
+    "url": "https://find-and-update.company-information.service.gov.uk/company/15534278/officers",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Costa",

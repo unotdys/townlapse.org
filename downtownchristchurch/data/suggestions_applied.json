@@ -93,6 +93,18 @@
      "https://ratings.food.gov.uk/business/1351990"
     ]
    }
+  },
+  {
+   "target": "Yanni",
+   "target_address": "9 High St",
+   "fields": {
+    "start": 2024,
+    "approx": true,
+    "links": [
+     "https://find-and-update.company-information.service.gov.uk/company/15534278/filing-history",
+     "https://find-and-update.company-information.service.gov.uk/company/15534278/officers"
+    ]
+   }
   }
  ]
 }
