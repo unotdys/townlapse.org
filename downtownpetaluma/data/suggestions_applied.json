@@ -2786,6 +2786,21 @@
     "https://petalumahistorian.com/the-mystery-of-mckinney-livery-stable/",
     "https://storage.googleapis.com/proudcity/petalumaca/uploads/2019/12/NationalRegHistoricPlaces.pdf"
    ]
+  },
+  {
+   "name": "A. W. Agnew",
+   "address": "19 Western Ave",
+   "note": "Shoe store that advertised men's, women's and children's shoes at 19 Western Avenue in 1908 and 1909 Sonoma Valley Expositor ads. The years are approximate because they come only from those ads.",
+   "start": 1908,
+   "end": 1909,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://archive.org/download/casomvhs_000331/casomvhs_000331_access.pdf",
+    "https://archive.org/download/casomvhs_000331/casomvhs_000331_access_djvu.txt",
+    "https://archive.org/download/casomvhs_000379/casomvhs_000379_access.pdf",
+    "https://archive.org/download/casomvhs_000379/casomvhs_000379_access_djvu.txt"
+   ]
   }
  ],
  "corrections": [

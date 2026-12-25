@@ -4723,6 +4723,36 @@
   ]
  },
  {
+  "name": "A. W. Agnew",
+  "address": "19 Western Ave",
+  "start": 1908,
+  "end": 1909,
+  "category": "retail",
+  "approx": true,
+  "note": "Shoe store that advertised men's, women's and children's shoes at 19 Western Avenue in 1908 and 1909 Sonoma Valley Expositor ads. The years are approximate because they come only from those ads.",
+  "lat": 38.2334735,
+  "lng": -122.6417283,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://archive.org/download/casomvhs_000331/casomvhs_000331_access.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://archive.org/download/casomvhs_000331/casomvhs_000331_access_djvu.txt",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://archive.org/download/casomvhs_000379/casomvhs_000379_access.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://archive.org/download/casomvhs_000379/casomvhs_000379_access_djvu.txt",
+    "kind": "Ad / newspaper"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
