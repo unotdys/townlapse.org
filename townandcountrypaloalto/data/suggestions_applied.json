@@ -1425,6 +1425,22 @@
     "https://www.paloaltoonline.com/uncategorized/2018/12/11/100-years-of-paly/",
     "https://www.pastheritage.org/inv/invE/Embarcadero50.html"
    ]
+  },
+  {
+   "name": "Town & Country Village",
+   "address": "855 El Camino Real",
+   "note": "Open-air shopping center at El Camino Real and Embarcadero Road, built in 1953 by Palo Alto developer Ronald Williams on land once used for traveling circuses. It is still operating and is home to dozens of shops and restaurants.",
+   "start": 1953,
+   "end": null,
+   "category": "retail",
+   "approx": false,
+   "links": [
+    "https://en.wikipedia.org/wiki/Town_%26_Country_Village_(Palo_Alto)",
+    "https://paloalto.org/history/oldest-businesses/",
+    "https://paloalto.org/shopping/town-and-country-village/",
+    "https://www.paloaltoonline.com/cover-story/2014/01/17/the-rebirth-of-town-country/",
+    "https://www.paloaltoonline.com/news/2023/03/23/five-new-shops-open-at-town-country-village/"
+   ]
   }
  ],
  "corrections": [
