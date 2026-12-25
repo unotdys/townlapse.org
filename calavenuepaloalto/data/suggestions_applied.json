@@ -1235,6 +1235,20 @@
     "https://archive.org/details/cmen_000222",
     "https://archive.org/download/cmen_000222/cmen_000222_access.pdf"
    ]
+  },
+  {
+   "name": "Mayfield Brewery",
+   "address": "299 California Ave",
+   "note": "Steam-beer brewery at the corner of today's California Avenue and Birch Street in the old town of Mayfield, founded in 1868 by Michel Kleinclaus and later run by Christopher Ducker. It operated until Prohibition closed it around 1920.",
+   "start": 1900,
+   "end": 1920,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://en.wikipedia.org/wiki/Mayfield_Brewery",
+    "https://www.paloaltoonline.com/blogs/2015/02/13/cal-ave-hair-salon-to-split-in-half-to-open-wine-bar/",
+    "https://www.paloaltoonline.com/uncategorized/2015/12/04/mixed-nuts-and-merlot-2/"
+   ]
   }
  ],
  "corrections": [
