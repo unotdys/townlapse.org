@@ -4081,6 +4081,32 @@
   ]
  },
  {
+  "name": "Goldstein-Migel",
+  "address": "521 Austin Avenue",
+  "start": 1902,
+  "end": 1984,
+  "category": "retail",
+  "approx": true,
+  "note": "Goldstein-Migel was founded in 1886 and stood at the corner of Sixth Street and Austin Avenue from the 1890s, growing into a large department store. Its downtown building was torn down in 1984 after the store moved to Lake Air Mall.",
+  "lat": 31.5565853,
+  "lng": -97.132172,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://texashistory.unt.edu/ark%3A/67531/metapth29753/m1/265/?q=EVANT",
+    "kind": "History"
+   },
+   {
+    "url": "https://wacohistory.org/files/show/2888",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.wacohistory.org/items/show/69",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
