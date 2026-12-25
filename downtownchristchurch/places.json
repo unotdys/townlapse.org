@@ -301,15 +301,28 @@
  {
   "name": "Poundland",
   "address": "47 High St",
-  "start": 2026,
-  "end": null,
+  "start": 2025,
+  "end": 2026,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (variety store). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 50.7342258,
-  "lng": -1.7770012
+  "lng": -1.7770012,
+  "links": [
+   {
+    "url": "https://newforestguide.com/christchurch-shops/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.digestwire.com/2025/12/05/poundland-reveals-more-store-closures-heres-the-full-list/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.thegrocer.co.uk/news/poundland-chilled-lunchtime-food-returns-without-3-meal-deal/712902.article",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Julia's House",
