@@ -1,5 +1,31 @@
 [
  {
+  "name": "Arcado Lounge",
+  "address": "71 High St",
+  "start": 2012,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Cafe bar at 71 High Street in Christchurch. Trade reports from September 2012 say Arcado Lounge opened in Christchurch on 5 September 2012, and the venue's own site still lists the High Street address.",
+  "lat": 50.7336964,
+  "lng": -1.7761761,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://finchannel.com/loungers-opens-its-fourth-cosy-club/33271/travel-biz-news/2012/09/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://thelounges.co.uk/arcado/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.morningadvertiser.co.uk/Article/2012/09/04/Loungers-confirms-locations-of-north-west-openings/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Bailey Bridge",
   "address": "Bailey Dr",
   "start": 2026,
@@ -206,19 +232,6 @@
   "note": "Open today (fast food). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 50.7340916,
   "lng": -1.7768242
- },
- {
-  "name": "Arcado Lounge",
-  "address": "71 High St",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 50.7336964,
-  "lng": -1.7761761
  },
  {
   "name": "Harbour Blend",
