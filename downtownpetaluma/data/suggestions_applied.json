@@ -2759,6 +2759,19 @@
     "https://petalumahistorian.com/?p=1347",
     "https://www.digsmart.com/available_downloads/Petaluma%20History%20Poster%203a.pdf"
    ]
+  },
+  {
+   "name": "Petaluma Furniture Store",
+   "address": "Kentucky St near Washington St",
+   "note": "Furniture store opened by Dennis Healey in a new building he put up in 1904 next to the Canepa Building, on Kentucky Street near Washington Street. A 1905 newspaper ad listed it at 805-809 Kentucky Street under the old street numbers; it is documented through at least 1905.",
+   "start": 1904,
+   "end": 1905,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://archive.org/stream/casomvhs_001393/casomvhs_001393_access_djvu.txt",
+    "https://petalumahistorian.com/the-making-of-kentucky-street/"
+   ]
   }
  ],
  "corrections": [
