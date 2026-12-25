@@ -1412,6 +1412,19 @@
     "https://www.BAAQMD.gov/~/media/files/engineering/public-notices/2024/687021/fid203304_nsr_687021_pn_030824-pdf.pdf?rev=ed236a703d9a4810a1b413fc41caa424&sc_lang=en",
     "https://www.baaqmd.gov/~/media/files/engineering/public-notices/2024/687021/fid203304_nsr_687021_eval_030824-pdf.pdf?rev=f1cab1461d46488ba37ae969b55ec778&sc_lang=fil-ph"
    ]
+  },
+  {
+   "name": "Palo Alto High School",
+   "address": "50 Embarcadero Road",
+   "note": "Public high school that moved to this campus across Embarcadero Road from Town & Country Village in December 1918, when students and teachers marched over from the old school on Channing Avenue and Webster Street. Most of the original buildings were replaced in 1968\u201372, and the school still operates here.",
+   "start": 1918,
+   "end": null,
+   "category": "civic",
+   "approx": false,
+   "links": [
+    "https://www.paloaltoonline.com/uncategorized/2018/12/11/100-years-of-paly/",
+    "https://www.pastheritage.org/inv/invE/Embarcadero50.html"
+   ]
   }
  ],
  "corrections": [

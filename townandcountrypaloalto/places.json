@@ -2273,6 +2273,28 @@
   ]
  },
  {
+  "name": "Palo Alto High School",
+  "address": "50 Embarcadero Road",
+  "start": 1918,
+  "end": null,
+  "category": "civic",
+  "approx": false,
+  "note": "Public high school that moved to this campus across Embarcadero Road from Town & Country Village in December 1918, when students and teachers marched over from the old school on Channing Avenue and Webster Street. Most of the original buildings were replaced in 1968–72, and the school still operates here.",
+  "lat": 37.4362513,
+  "lng": -122.1547428,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.pastheritage.org/inv/invE/Embarcadero50.html",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/uncategorized/2018/12/11/100-years-of-paly/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "18 | 8 Fine Men’s Salons",
   "address": "Town and Country Village",
   "start": 2026,
