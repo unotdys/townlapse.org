@@ -1358,6 +1358,19 @@
     "https://verdemagazine.com/cudos-for-you-local-family-shop-brings-custard-and-donuts-to-town-country",
     "https://www.paloaltoonline.com/blogs/2023/03/10/palo-alto-frozen-custard-and-doughnut-shop-cudos-to-close-monday/"
    ]
+  },
+  {
+   "name": "Sweaty Betty",
+   "address": "855 El Camino Real",
+   "note": "Women's activewear store from Britain that opened at Town & Country Village on April 21, 2017, in the former Y&I Clothing Boutique space. It closed in 2020 when the brand shut all 12 of its U.S. stores during the pandemic.",
+   "start": 2017,
+   "end": 2020,
+   "category": "retail",
+   "approx": false,
+   "links": [
+    "https://www.paloaltoonline.com/ae/2017/04/13/shop-talk-chantilly-closes-sweaty-betty-to-open-2/",
+    "https://www.paloaltoonline.com/ae/2020/07/17/shop-talk-vacancies-mount-at-town-country-village/"
+   ]
   }
  ],
  "corrections": [

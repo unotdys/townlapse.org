@@ -2177,6 +2177,28 @@
   ]
  },
  {
+  "name": "Sweaty Betty",
+  "address": "855 El Camino Real",
+  "start": 2017,
+  "end": 2020,
+  "category": "retail",
+  "approx": false,
+  "note": "Women's activewear store from Britain that opened at Town & Country Village on April 21, 2017, in the former Y&I Clothing Boutique space. It closed in 2020 when the brand shut all 12 of its U.S. stores during the pandemic.",
+  "lat": 37.4384554,
+  "lng": -122.1576876,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/ae/2017/04/13/shop-talk-chantilly-closes-sweaty-betty-to-open-2/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/ae/2020/07/17/shop-talk-vacancies-mount-at-town-country-village/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "18 | 8 Fine Men’s Salons",
   "address": "Town and Country Village",
   "start": 2026,
