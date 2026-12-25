@@ -2801,6 +2801,18 @@
     "https://archive.org/download/casomvhs_000379/casomvhs_000379_access.pdf",
     "https://archive.org/download/casomvhs_000379/casomvhs_000379_access_djvu.txt"
    ]
+  },
+  {
+   "name": "Farrell Carriages, Buggies & Wagons",
+   "address": "271 Petaluma Boulevard North",
+   "note": "W.F. Farrell sold carriages, buggies and wagons here from 1901, after buying out his partner Robinson, and put up the current building in 1905. His sons took over in 1916, became a Dodge dealer and moved next door in 1920.",
+   "start": 1901,
+   "end": 1920,
+   "category": "services",
+   "approx": false,
+   "links": [
+    "https://petalumahistorian.com/271-petaluma-boulevard-north/"
+   ]
   }
  ],
  "corrections": [
