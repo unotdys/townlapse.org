@@ -81,6 +81,20 @@
      "https://www.opentable.com/r/cafe-st-petersburg-newton-center"
     ]
    }
+  },
+  {
+   "target": "Pho Viet's II",
+   "target_address": "51 Langley Rd",
+   "fields": {
+    "start": 2019,
+    "approx": true,
+    "links": [
+     "https://bcheights.com/?p=156894",
+     "https://order.chownow.com/order/10210/locations",
+     "https://village14.com/newton/eating/",
+     "https://www.nbcboston.com/news/local/pho_viet_s_ii_plans_to_replace_no__1_noodle_house_in_newton_centre/116548/?amp=1"
+    ]
+   }
   }
  ]
 }

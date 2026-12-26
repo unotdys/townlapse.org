@@ -257,15 +257,32 @@
  {
   "name": "Pho Viet's II",
   "address": "51 Langley Rd",
-  "start": 2026,
+  "start": 2019,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 42.330208,
-  "lng": -71.1920119
+  "lng": -71.1920119,
+  "links": [
+   {
+    "url": "https://bcheights.com/?p=156894",
+    "kind": "Article"
+   },
+   {
+    "url": "https://order.chownow.com/order/10210/locations",
+    "kind": "Article"
+   },
+   {
+    "url": "https://village14.com/newton/eating/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.nbcboston.com/news/local/pho_viet_s_ii_plans_to_replace_no__1_noodle_house_in_newton_centre/116548/?amp=1",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Sweet Tomatoes Pizza",
