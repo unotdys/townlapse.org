@@ -197,15 +197,28 @@
  {
   "name": "Thistle & Leek",
   "address": "105 Union St",
-  "start": 2026,
+  "start": 2020,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 42.3297923,
-  "lng": -71.193607
+  "lng": -71.193607,
+  "links": [
+   {
+    "url": "https://guide.michelin.com/en/massachusetts/newton-centre_2915594/restaurant/thistle-leek",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.bu.edu/articles/2021/butternut-squash-potato-gratin-recipe-from-thistle-leek/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.figcitynews.com/2025/11/thistle-leek-earns-michelin-guide-recognition/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Café St. Petersburg",

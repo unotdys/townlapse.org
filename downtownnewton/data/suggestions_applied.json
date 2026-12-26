@@ -53,6 +53,19 @@
      "https://www.marketreportblog.com/2026/08/special-report-newton-asian-mart-newton.html"
     ]
    }
+  },
+  {
+   "target": "Thistle & Leek",
+   "target_address": "105 Union St",
+   "fields": {
+    "start": 2020,
+    "approx": true,
+    "links": [
+     "https://guide.michelin.com/en/massachusetts/newton-centre_2915594/restaurant/thistle-leek",
+     "https://www.bu.edu/articles/2021/butternut-squash-potato-gratin-recipe-from-thistle-leek/",
+     "https://www.figcitynews.com/2025/11/thistle-leek-earns-michelin-guide-recognition/"
+    ]
+   }
   }
  ]
 }
