@@ -3029,6 +3029,20 @@
     "http://shige-sushi.com/",
     "https://www.sonomamag.com/dining-5/"
    ]
+  },
+  {
+   "name": "Oliver's Market",
+   "address": "546 East Cotati Ave",
+   "note": "Independent grocery store in Cotati and the first Oliver's Market location. The company's history and a 2018 business profile date the Cotati store's opening to November 1988.",
+   "start": 1988,
+   "end": null,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://www.northbaybiz.com/2018/10/25/employee-owned/",
+    "https://www.oliversmarket.com/mission-esop/",
+    "https://www.oliversmarket.com/store/cotati/"
+   ]
   }
  ],
  "corrections": [
