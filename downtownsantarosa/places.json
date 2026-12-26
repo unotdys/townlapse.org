@@ -1463,15 +1463,24 @@
  {
   "name": "Golden Bun",
   "address": "490 Mendocino Ave",
-  "start": 2026,
+  "start": 2018,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4423753,
-  "lng": -122.7152541
+  "lng": -122.7152541,
+  "links": [
+   {
+    "url": "https://www.sonomamag.com/where-to-eat-for-10-or-less-in-santa-rosa/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.theoakleafnews.com/arts-entertainment/2018/09/13/keeping-it-golden-one-bun-at-a-time/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Auto Body",
