@@ -1702,15 +1702,20 @@
  {
   "name": "Belly Left Coast Kitchen & Taproom",
   "address": "523 4th St",
-  "start": 2026,
+  "start": 2013,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (pub). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4401896,
-  "lng": -122.7149243
+  "lng": -122.7149243,
+  "links": [
+   {
+    "url": "https://www.visitsantarosa.com/blog/chef-gray-rollin/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Stout Brothers Irish Pub",

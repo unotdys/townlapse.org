@@ -570,6 +570,17 @@
      "https://www.sonomamag.com/whats-butter-ramen-find-out-in-downtown-santa-rosa/"
     ]
    }
+  },
+  {
+   "target": "Belly Left Coast Kitchen & Taproom",
+   "target_address": "523 4th St",
+   "fields": {
+    "start": 2013,
+    "approx": true,
+    "links": [
+     "https://www.visitsantarosa.com/blog/chef-gray-rollin/"
+    ]
+   }
   }
  ]
 }
