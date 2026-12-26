@@ -716,15 +716,28 @@
  {
   "name": "Tatte Bakery & Cafe",
   "address": "1241 Centre St",
-  "start": 2026,
+  "start": 2021,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 42.3307631,
-  "lng": -71.1949222
+  "lng": -71.1949222,
+  "links": [
+   {
+    "url": "https://bmgator.org/28425/reviews/food-review-tatte-bakery-cafe-opens-in-newton/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://reviews.birdeye.com/tatte-bakery-cafe-173504839397774",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.itsinnewton.com/plaza-tuesdays",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Sandwich Works",

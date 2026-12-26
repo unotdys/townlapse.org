@@ -273,6 +273,19 @@
      "https://www.figcitynews.com/2026/08/cork-and-board-celebrates-four-years-in-newton-centre/"
     ]
    }
+  },
+  {
+   "target": "Tatte Bakery & Cafe",
+   "target_address": "1241 Centre St",
+   "fields": {
+    "start": 2021,
+    "approx": true,
+    "links": [
+     "https://bmgator.org/28425/reviews/food-review-tatte-bakery-cafe-opens-in-newton/",
+     "https://reviews.birdeye.com/tatte-bakery-cafe-173504839397774",
+     "https://www.itsinnewton.com/plaza-tuesdays"
+    ]
+   }
   }
  ]
 }
