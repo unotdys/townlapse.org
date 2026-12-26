@@ -14,6 +14,20 @@
      "https://www.newtonma.gov/home/showpublisheddocument/16477/637238246916700000"
     ]
    }
+  },
+  {
+   "target": "The Rae and Joseph Gann Library",
+   "target_address": "160 Herrick Rd",
+   "fields": {
+    "start": 2002,
+    "end": 2023,
+    "approx": true,
+    "links": [
+     "https://hebrewcollege.edu/blog/hebrew-colleges-new-home-a-shared-campus-in-newton/",
+     "https://hebrewcollege.edu/resources/gann-library/",
+     "https://hebrewcollege.edu/wp-content/uploads/2025/02/Hebrew-College-2024-2025-Combined-Academic-Catalog-and-Student-Handbook_25.02.11.pdf"
+    ]
+   }
   }
  ]
 }

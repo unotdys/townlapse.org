@@ -71,15 +71,28 @@
  {
   "name": "The Rae and Joseph Gann Library",
   "address": "160 Herrick Rd",
-  "start": 2026,
-  "end": null,
+  "start": 2002,
+  "end": 2023,
   "category": "civic",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (library). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 42.325304,
-  "lng": -71.1888012
+  "lng": -71.1888012,
+  "links": [
+   {
+    "url": "https://hebrewcollege.edu/wp-content/uploads/2025/02/Hebrew-College-2024-2025-Combined-Academic-Catalog-and-Student-Handbook_25.02.11.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://hebrewcollege.edu/resources/gann-library/",
+    "kind": "History"
+   },
+   {
+    "url": "https://hebrewcollege.edu/blog/hebrew-colleges-new-home-a-shared-campus-in-newton/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Subway",
