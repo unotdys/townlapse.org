@@ -132,6 +132,19 @@
      "https://www.sfgate.com/food/article/newark-chinese-restaurant-closure-jade-palace-18552564.php"
     ]
    }
+  },
+  {
+   "target": "First Baptist Church",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "572 Broad St",
+    "start": 1890,
+    "approx": true,
+    "links": [
+     "https://churches.psalmlog.com/new-jersey/newark/first-baptist-peddie-memorial-church-newark-XBrn1Chw",
+     "https://peddiechurch.org/about-us/history/"
+    ]
+   }
   }
  ]
 }

@@ -213,15 +213,24 @@
  {
   "name": "First Baptist Church",
   "address": "address not listed",
-  "start": 2026,
+  "start": 1890,
   "end": null,
   "category": "worship",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (place of worship). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 37.5358333,
-  "lng": -122.0347222
+  "lng": -122.0347222,
+  "links": [
+   {
+    "url": "https://peddiechurch.org/about-us/history/",
+    "kind": "History"
+   },
+   {
+    "url": "https://churches.psalmlog.com/new-jersey/newark/first-baptist-peddie-memorial-church-newark-XBrn1Chw",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Saint Edward's Catholic Church",
