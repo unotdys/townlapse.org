@@ -215,6 +215,19 @@
      "https://www.lashlamour.com/korean-lash-lift-newton-ma/"
     ]
    }
+  },
+  {
+   "target": "Johnny's Luncheonette",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "30 Langley Rd",
+    "start": 1993,
+    "approx": true,
+    "links": [
+     "https://bostonvoyager.com/interview/meet-karen-masterson-johnnys-luncheonette-newton-center/",
+     "https://www.allovernewton.com/newton-centre-plaza"
+    ]
+   }
   }
  ]
 }

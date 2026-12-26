@@ -594,16 +594,25 @@
  },
  {
   "name": "Johnny's Luncheonette",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "30 Langley Rd",
+  "start": 1993,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 42.3309285,
-  "lng": -71.1932373
+  "lat": 42.3302068,
+  "lng": -71.1919118,
+  "links": [
+   {
+    "url": "https://bostonvoyager.com/interview/meet-karen-masterson-johnnys-luncheonette-newton-center/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.allovernewton.com/newton-centre-plaza",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Ding's Kitchen",
