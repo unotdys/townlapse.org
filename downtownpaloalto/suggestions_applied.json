@@ -3016,6 +3016,19 @@
     "http://www.salspizzacotati.com/",
     "https://myemail.constantcontact.com/Cotati-Chamber-News-4-4-14.html?soid=1103123456048&aid=1WVK6tDtvwc"
    ]
+  },
+  {
+   "name": "Shige Sushi",
+   "address": "8235 Old Redwood Highway",
+   "note": "Small Japanese kitchen in downtown Cotati serving sushi and home-style dishes. It was reviewed at this address in March 2013 and remains open today.",
+   "start": 2013,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "http://shige-sushi.com/",
+    "https://www.sonomamag.com/dining-5/"
+   ]
   }
  ],
  "corrections": [
