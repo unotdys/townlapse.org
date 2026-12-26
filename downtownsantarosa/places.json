@@ -1784,16 +1784,25 @@
  },
  {
   "name": "Thai House",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "525 4th St",
+  "start": 1997,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4401664,
-  "lng": -122.714982
+  "lat": 38.4402857,
+  "lng": -122.7149656,
+  "links": [
+   {
+    "url": "https://bohemian.com/eats-1/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.metroactive.com/bohemian/02.18.09/eats-0907.html",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "The Sweet Spot",

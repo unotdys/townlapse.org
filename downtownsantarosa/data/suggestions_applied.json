@@ -581,6 +581,19 @@
      "https://www.visitsantarosa.com/blog/chef-gray-rollin/"
     ]
    }
+  },
+  {
+   "target": "Thai House",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "525 4th St",
+    "start": 1997,
+    "approx": true,
+    "links": [
+     "https://bohemian.com/eats-1/",
+     "https://www.metroactive.com/bohemian/02.18.09/eats-0907.html"
+    ]
+   }
   }
  ]
 }
