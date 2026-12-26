@@ -142,6 +142,18 @@
      "https://find-and-update.company-information.service.gov.uk/company/08627569/filing-history"
     ]
    }
+  },
+  {
+   "target": "Cuckoos",
+   "target_address": "3 Pound Lane",
+   "fields": {
+    "start": 2016,
+    "approx": true,
+    "links": [
+     "https://ratings.food.gov.uk/business/1351809/cuckoos-christchurch/online-ratings",
+     "https://www.tripadvisor.co.uk/Restaurant_Review-g190800-d7258201-Reviews-or300-Cuckoos_Coffee_Bar-Christchurch_Bournemouth_Christchurch_and_Poole_Dorset_E.html"
+    ]
+   }
   }
  ]
 }

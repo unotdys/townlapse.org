@@ -623,15 +623,24 @@
  {
   "name": "Cuckoos",
   "address": "3 Pound Lane",
-  "start": 2026,
+  "start": 2016,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 50.735525,
-  "lng": -1.7782538
+  "lng": -1.7782538,
+  "links": [
+   {
+    "url": "https://ratings.food.gov.uk/business/1351809/cuckoos-christchurch/online-ratings",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.tripadvisor.co.uk/Restaurant_Review-g190800-d7258201-Reviews-or300-Cuckoos_Coffee_Bar-Christchurch_Bournemouth_Christchurch_and_Poole_Dorset_E.html",
+    "kind": "Listing"
+   }
+  ]
  },
  {
   "name": "Standard Bengal",
