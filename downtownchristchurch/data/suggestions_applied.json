@@ -118,6 +118,18 @@
      "https://in.trip.com/hotels/christchurch-hotel-detail-4228180/waters-reach-guest-house/"
     ]
    }
+  },
+  {
+   "target": "Soho",
+   "target_address": "7-9 Church St",
+   "fields": {
+    "start": 2013,
+    "approx": true,
+    "links": [
+     "https://www.soholifestyle.co.uk/",
+     "https://www.tripadvisor.co.uk/Restaurant_Review-g190800-d1638915-Reviews-or495-Soho-Christchurch_Bournemouth_Christchurch_and_Poole_Dorset_England.html"
+    ]
+   }
   }
  ]
 }

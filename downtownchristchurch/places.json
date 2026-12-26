@@ -579,15 +579,24 @@
  {
   "name": "Soho",
   "address": "7-9 Church St",
-  "start": 2026,
+  "start": 2013,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (bar). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 50.7332925,
-  "lng": -1.7754563
+  "lng": -1.7754563,
+  "links": [
+   {
+    "url": "https://www.soholifestyle.co.uk/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.tripadvisor.co.uk/Restaurant_Review-g190800-d1638915-Reviews-or495-Soho-Christchurch_Bournemouth_Christchurch_and_Poole_Dorset_England.html",
+    "kind": "Listing"
+   }
+  ]
  },
  {
   "name": "Christchurch News",
