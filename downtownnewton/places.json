@@ -382,15 +382,24 @@
  {
   "name": "Sycamore",
   "address": "755 Beacon St",
-  "start": 2026,
+  "start": 2012,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 42.3306503,
-  "lng": -71.1917304
+  "lng": -71.1917304,
+  "links": [
+   {
+    "url": "https://www.sycamorenewton.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.tuftsdaily.com/article/2013/02/restaurant-review-sycamore-delights-patrons-with-thoughtful-preparation",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Little Big Diner",

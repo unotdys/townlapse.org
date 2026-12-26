@@ -135,6 +135,18 @@
      "https://unionrxs.com/about/"
     ]
    }
+  },
+  {
+   "target": "Sycamore",
+   "target_address": "755 Beacon St",
+   "fields": {
+    "start": 2012,
+    "approx": true,
+    "links": [
+     "https://www.sycamorenewton.com/",
+     "https://www.tuftsdaily.com/article/2013/02/restaurant-review-sycamore-delights-patrons-with-thoughtful-preparation"
+    ]
+   }
   }
  ]
 }
