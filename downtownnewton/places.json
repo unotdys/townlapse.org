@@ -917,15 +917,24 @@
  {
   "name": "Wilson Chapel",
   "address": "234 Herrick Rd",
-  "start": 2026,
+  "start": 2007,
   "end": null,
   "category": "worship",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (place of worship). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 42.3241082,
-  "lng": -71.1883351
+  "lng": -71.1883351,
+  "links": [
+   {
+    "url": "https://buildingsofnewengland.com/tag/newton-ma-church/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.bc.edu/bc-web/offices/missionministry/sites/campus-ministry/faith-prayer/multi-faith-programs/off-campus-worship.html",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Newton Squash and Tennis Club Tennis Courts",

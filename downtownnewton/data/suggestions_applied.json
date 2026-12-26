@@ -376,6 +376,18 @@
      "https://buildingsofnewengland.com/tag/first-church-newton/"
     ]
    }
+  },
+  {
+   "target": "Wilson Chapel",
+   "target_address": "234 Herrick Rd",
+   "fields": {
+    "start": 2007,
+    "approx": true,
+    "links": [
+     "https://buildingsofnewengland.com/tag/newton-ma-church/",
+     "https://www.bc.edu/bc-web/offices/missionministry/sites/campus-ministry/faith-prayer/multi-faith-programs/off-campus-worship.html"
+    ]
+   }
   }
  ]
 }
