@@ -257,6 +257,22 @@
      "https://www.saltpatisserie.com/"
     ]
    }
+  },
+  {
+   "target": "The Cork & Board",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "1207 Centre St",
+    "start": 2022,
+    "category": "retail",
+    "approx": true,
+    "links": [
+     "http://www.thecorkandboard.com/",
+     "https://figcitynews.com/2022/12/the-cork-and-board-offers-sustainable-luxury-drinks-foods-and-gifts/",
+     "https://www.figcitynews.com/2022/12/the-cork-and-board-offers-sustainable-luxury-drinks-foods-and-gifts/",
+     "https://www.figcitynews.com/2026/08/cork-and-board-celebrates-four-years-in-newton-centre/"
+    ]
+   }
   }
  ]
 }

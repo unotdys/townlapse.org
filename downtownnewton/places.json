@@ -685,16 +685,33 @@
  },
  {
   "name": "The Cork & Board",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "1207 Centre St",
+  "start": 2022,
   "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "category": "retail",
+  "approx": true,
   "source": "osm",
   "note": "Open today (deli). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 42.3314148,
-  "lng": -71.1947829
+  "lat": 42.3314768,
+  "lng": -71.1947166,
+  "links": [
+   {
+    "url": "http://www.thecorkandboard.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://figcitynews.com/2022/12/the-cork-and-board-offers-sustainable-luxury-drinks-foods-and-gifts/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.figcitynews.com/2022/12/the-cork-and-board-offers-sustainable-luxury-drinks-foods-and-gifts/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.figcitynews.com/2026/08/cork-and-board-celebrates-four-years-in-newton-centre/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Tatte Bakery & Cafe",
