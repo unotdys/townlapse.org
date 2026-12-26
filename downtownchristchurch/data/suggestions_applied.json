@@ -105,6 +105,19 @@
      "https://find-and-update.company-information.service.gov.uk/company/15534278/officers"
     ]
    }
+  },
+  {
+   "target": "Waters Reach Guest House",
+   "target_address": "address not listed",
+   "fields": {
+    "start": 2013,
+    "approx": true,
+    "links": [
+     "https://find-and-update.company-information.service.gov.uk/company/08610577",
+     "https://find-and-update.company-information.service.gov.uk/company/08610577/filing-history",
+     "https://in.trip.com/hotels/christchurch-hotel-detail-4228180/waters-reach-guest-house/"
+    ]
+   }
   }
  ]
 }

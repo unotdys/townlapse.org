@@ -527,15 +527,28 @@
  {
   "name": "Waters Reach Guest House",
   "address": "address not listed",
-  "start": 2026,
+  "start": 2013,
   "end": null,
   "category": "hotel",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (guest house). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 50.7352499,
-  "lng": -1.7859193
+  "lng": -1.7859193,
+  "links": [
+   {
+    "url": "https://find-and-update.company-information.service.gov.uk/company/08610577/filing-history",
+    "kind": "History"
+   },
+   {
+    "url": "https://find-and-update.company-information.service.gov.uk/company/08610577",
+    "kind": "Article"
+   },
+   {
+    "url": "https://in.trip.com/hotels/christchurch-hotel-detail-4228180/waters-reach-guest-house/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Superdrug",
