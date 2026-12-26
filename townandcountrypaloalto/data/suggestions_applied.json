@@ -1454,6 +1454,20 @@
     "https://paloalto.org/shopping/town-and-country-village/",
     "https://www.einpresswire.com/article/650143697/town-country-village-celebrates-70-years-as-palo-alto-s-hometown-retail-center"
    ]
+  },
+  {
+   "name": "Hinkley's Fine Men's Wear",
+   "address": "855 El Camino Real",
+   "note": "Men's clothing store named among the early tenants of Town & Country Village, which opened in the early 1950s. Its exact opening and closing years are not documented.",
+   "start": 1953,
+   "end": 1953,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://en.wikipedia.org/wiki/Town_%26_Country_Village_(Palo_Alto)",
+    "https://paloalto.org/shopping/town-and-country-village/",
+    "https://www.einpresswire.com/article/650143697/town-country-village-celebrates-70-years-as-palo-alto-s-hometown-retail-center"
+   ]
   }
  ],
  "corrections": [
