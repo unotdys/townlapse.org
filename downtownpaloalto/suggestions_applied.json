@@ -2964,6 +2964,19 @@
     "https://www.acmeburgerco.com/about/",
     "https://www.sonomamag.com/cotatis-acme-burger-the-pinnacle-of-patties/"
    ]
+  },
+  {
+   "name": "Rancho Cotati Coin Laundry",
+   "address": "568 East Cotati Ave",
+   "note": "Coin laundry in the Rancho Cotati Shopping Center. Its listing states it opened in 1994 and current hours show it remains open.",
+   "start": 1994,
+   "end": null,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://matyard.com/laundromat/rancho-cotati-coin-laundry-cotati-ca-38c67fa4",
+    "https://www.laundryrank.com/california/cotati/rancho-cotati-coin-laundry-568"
+   ]
   }
  ],
  "corrections": [
