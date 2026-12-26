@@ -1441,6 +1441,19 @@
     "https://www.paloaltoonline.com/cover-story/2014/01/17/the-rebirth-of-town-country/",
     "https://www.paloaltoonline.com/news/2023/03/23/five-new-shops-open-at-town-country-village/"
    ]
+  },
+  {
+   "name": "AE Cramer's Toy Box",
+   "address": "855 El Camino Real",
+   "note": "Toy shop named among Town & Country Village's early tenants after the center opened around 1953. When it closed is not known.",
+   "start": 1953,
+   "end": 1953,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://paloalto.org/shopping/town-and-country-village/",
+    "https://www.einpresswire.com/article/650143697/town-country-village-celebrates-70-years-as-palo-alto-s-hometown-retail-center"
+   ]
   }
  ],
  "corrections": [
