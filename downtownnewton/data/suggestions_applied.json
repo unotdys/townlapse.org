@@ -324,6 +324,19 @@
      "https://www.bostonmagazine.com/health/2013/01/10/boston-free-running-clubs/"
     ]
    }
+  },
+  {
+   "target": "Tous les Jours",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "747 Beacon St",
+    "start": 2022,
+    "approx": true,
+    "links": [
+     "https://tljus.com/locations/massachusetts",
+     "https://www.doordash.com/en-AU/store/tous-les-jours-newton-2859910/"
+    ]
+   }
   }
  ]
 }

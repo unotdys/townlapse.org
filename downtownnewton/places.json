@@ -473,16 +473,25 @@
  },
  {
   "name": "Tous les Jours",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "747 Beacon St",
+  "start": 2022,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (bakery). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 42.330718,
-  "lng": -71.1913347
+  "lat": 42.3306964,
+  "lng": -71.1911748,
+  "links": [
+   {
+    "url": "https://tljus.com/locations/massachusetts",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.doordash.com/en-AU/store/tous-les-jours-newton-2859910/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Newtonville Books",
