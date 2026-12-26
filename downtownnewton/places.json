@@ -2,15 +2,32 @@
  {
   "name": "Newton Fire Department - Station 3",
   "address": "31 Willow St",
-  "start": 2026,
+  "start": 2017,
   "end": null,
   "category": "civic",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (fire station). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 42.3323579,
-  "lng": -71.1929803
+  "lng": -71.1929803,
+  "links": [
+   {
+    "url": "https://mitchell-architects.com/wp-content/uploads/2019/10/Newtons-Fire-Station-3-is-officially-open-Wicked-Local-10-27-2017.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.newtonma.gov/government/health-human-services/newton-community-food-drive",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.newtonma.gov/home/showpublisheddocument/16477/637238246916700000",
+    "kind": "History"
+   },
+   {
+    "url": "https://patch.com/massachusetts/newton/newton-breaks-ground-new-fire-station",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Newton Fire Department",
