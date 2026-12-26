@@ -616,16 +616,33 @@
  },
  {
   "name": "Ding's Kitchen",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "10 Langley Rd",
+  "start": 2022,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 42.3311363,
-  "lng": -71.1936887
+  "lat": 42.3312601,
+  "lng": -71.1938314,
+  "links": [
+   {
+    "url": "https://bcheights.com/200004/metro/cantonese-cuisine-and-then-some-at-dings-kitchen/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://whatnow.com/boston/restaurants/chinatowns-jumbo-seafood-expanding-to-brookline/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.dingskitchennewton.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hungryonion.org/t/newton-center-restaurants-newton-ma/14399?page=5",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "jt Salon2",

@@ -228,6 +228,21 @@
      "https://www.allovernewton.com/newton-centre-plaza"
     ]
    }
+  },
+  {
+   "target": "Ding's Kitchen",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "10 Langley Rd",
+    "start": 2022,
+    "approx": true,
+    "links": [
+     "https://bcheights.com/200004/metro/cantonese-cuisine-and-then-some-at-dings-kitchen/",
+     "https://whatnow.com/boston/restaurants/chinatowns-jumbo-seafood-expanding-to-brookline/",
+     "https://www.dingskitchennewton.com/",
+     "https://www.hungryonion.org/t/newton-center-restaurants-newton-ma/14399?page=5"
+    ]
+   }
   }
  ]
 }
