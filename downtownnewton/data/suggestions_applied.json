@@ -107,6 +107,22 @@
      "https://www.hercampus.com/school/bc/breaking-bc-bubble-discovering-newton-centre-0/"
     ]
    }
+  },
+  {
+   "target": "Santander",
+   "target_address": "780 Beacon St",
+   "fields": {
+    "start": 2013,
+    "approx": true,
+    "links": [
+     "https://bankcodes.gfinco.com/en/us/banklist/1/722777/MA/Newton/17/240417",
+     "https://bostonfed.org/publications/fry-6-reports/-/media/documents/fry-reports/2022/santander_holdings_usa_3981856_20221231.pdf",
+     "https://www.OTS.Treas.gov/static/ots/press-releases/ots-pr-2000-26.pdf",
+     "https://www.justice.gov/archive/opa/pr/1999/September/394at.htm",
+     "https://www.occ.gov/static/ots/press-releases/ots-pr-2000-26.pdf",
+     "https://www.santander.com/en/press-room/press-releases/santander-launches-its-retail-banking-brand-in-the-us"
+    ]
+   }
   }
  ]
 }

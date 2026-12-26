@@ -123,15 +123,40 @@
  {
   "name": "Santander",
   "address": "780 Beacon St",
-  "start": 2026,
+  "start": 2013,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (bank). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 42.3300959,
-  "lng": -71.1928928
+  "lng": -71.1928928,
+  "links": [
+   {
+    "url": "https://bostonfed.org/publications/fry-6-reports/-/media/documents/fry-reports/2022/santander_holdings_usa_3981856_20221231.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.OTS.Treas.gov/static/ots/press-releases/ots-pr-2000-26.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.occ.gov/static/ots/press-releases/ots-pr-2000-26.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.justice.gov/archive/opa/pr/1999/September/394at.htm",
+    "kind": "History"
+   },
+   {
+    "url": "https://bankcodes.gfinco.com/en/us/banklist/1/722777/MA/Newton/17/240417",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.santander.com/en/press-room/press-releases/santander-launches-its-retail-banking-brand-in-the-us",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Chase",
