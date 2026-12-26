@@ -2909,6 +2909,19 @@
     "http://www.saseesalon.com/",
     "https://myemail.constantcontact.com/Cotati-Chamber-Update-1-24-13.html?soid=1103123456048&aid=SBlDyZmQm-4"
    ]
+  },
+  {
+   "name": "Tiny Thai",
+   "address": "8238 Old Redwood Highway",
+   "note": "Small Thai restaurant in downtown Cotati serving northern Thai dishes. It opened at this address in August 2009 and remains open today.",
+   "start": 2009,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://bohemian.com/nice-n-spicy-1/",
+    "https://www.tinythaiatcotati.com/"
+   ]
   }
  ],
  "corrections": [
