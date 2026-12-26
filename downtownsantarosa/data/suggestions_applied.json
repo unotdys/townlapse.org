@@ -558,6 +558,18 @@
      "https://www.theoakleafnews.com/arts-entertainment/2018/09/13/keeping-it-golden-one-bun-at-a-time/"
     ]
    }
+  },
+  {
+   "target": "Miso Good",
+   "target_address": "507 4th St",
+   "fields": {
+    "start": 2017,
+    "approx": true,
+    "links": [
+     "https://threebestrated.com/japanese-restaurants-in-santa-rosa-ca",
+     "https://www.sonomamag.com/whats-butter-ramen-find-out-in-downtown-santa-rosa/"
+    ]
+   }
   }
  ]
 }

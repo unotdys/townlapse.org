@@ -1667,15 +1667,24 @@
  {
   "name": "Miso Good",
   "address": "507 4th St",
-  "start": 2026,
+  "start": 2017,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4399665,
-  "lng": -122.7154316
+  "lng": -122.7154316,
+  "links": [
+   {
+    "url": "https://threebestrated.com/japanese-restaurants-in-santa-rosa-ca",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/whats-butter-ramen-find-out-in-downtown-santa-rosa/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Passions for Hair",
