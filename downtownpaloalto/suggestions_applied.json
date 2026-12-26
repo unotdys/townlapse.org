@@ -3003,6 +3003,19 @@
     "https://everestcotati.com/",
     "https://www.sonomamag.com/everest-restaurant-climbs-to-flavorful-heights-in-cotati/"
    ]
+  },
+  {
+   "name": "Sal's Pizzeria",
+   "address": "8270 Old Redwood Hwy",
+   "note": "Family-run pizzeria in downtown Cotati serving New York-style thin-crust pizza. It was operating at this address by April 2014 and remains open today.",
+   "start": 2014,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "http://www.salspizzacotati.com/",
+    "https://myemail.constantcontact.com/Cotati-Chamber-News-4-4-14.html?soid=1103123456048&aid=1WVK6tDtvwc"
+   ]
   }
  ],
  "corrections": [
