@@ -41,6 +41,18 @@
      "https://politicalemails.org/messages/9281"
     ]
    }
+  },
+  {
+   "target": "Newton Asian Mart",
+   "target_address": "22 Langley Rd",
+   "fields": {
+    "start": 2026,
+    "approx": true,
+    "links": [
+     "https://www.figcitynews.com/2026/04/opening-of-newton-centre-market-halted-by-stop-work-order/",
+     "https://www.marketreportblog.com/2026/08/special-report-newton-asian-mart-newton.html"
+    ]
+   }
   }
  ]
 }
