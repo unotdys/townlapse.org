@@ -532,17 +532,30 @@
   "lng": -71.1919595
  },
  {
-  "name": "Bar a Mor",
-  "address": "address not listed",
-  "start": 2026,
+  "name": "Baramor",
+  "address": "45 Union St",
+  "start": 2019,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 42.3300609,
-  "lng": -71.1918168
+  "lat": 42.3296819,
+  "lng": -71.1924732,
+  "links": [
+   {
+    "url": "https://www.allovernewton.com/newton-centre-plaza",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.figcitynews.com/2023/09/baramor-owner-offers-high-end-spirits-at-the-new-oak-nbarrel/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.oaknbarrelnewton.com/about",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Lymbr",

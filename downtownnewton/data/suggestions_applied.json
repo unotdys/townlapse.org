@@ -187,6 +187,21 @@
      "https://www.shelf-awareness.com/issue.html?issue=1647#m14755"
     ]
    }
+  },
+  {
+   "target": "Bar a Mor",
+   "target_address": "address not listed",
+   "fields": {
+    "name": "Baramor",
+    "address": "45 Union St",
+    "start": 2019,
+    "approx": true,
+    "links": [
+     "https://www.allovernewton.com/newton-centre-plaza",
+     "https://www.figcitynews.com/2023/09/baramor-owner-offers-high-end-spirits-at-the-new-oak-nbarrel/",
+     "https://www.oaknbarrelnewton.com/about"
+    ]
+   }
   }
  ]
 }
