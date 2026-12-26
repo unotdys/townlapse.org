@@ -882,15 +882,24 @@
  {
   "name": "Greek Evangelical Church",
   "address": "1115 Centre St",
-  "start": 2026,
+  "start": 1972,
   "end": null,
   "category": "worship",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (place of worship). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 42.3340975,
-  "lng": -71.1945457
+  "lng": -71.1945457,
+  "links": [
+   {
+    "url": "http://backsideofamerica.blogspot.com/2019/09/i-seek-newton-part-x-newton-centre.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://buildingsofnewengland.com/tag/first-church-newton/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Franklin Trask Library",

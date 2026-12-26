@@ -364,6 +364,18 @@
      "https://www.bostonmagazine.com/health/2020/02/27/stretching-studios-guide/"
     ]
    }
+  },
+  {
+   "target": "Greek Evangelical Church",
+   "target_address": "1115 Centre St",
+   "fields": {
+    "start": 1972,
+    "approx": true,
+    "links": [
+     "http://backsideofamerica.blogspot.com/2019/09/i-seek-newton-part-x-newton-centre.html",
+     "https://buildingsofnewengland.com/tag/first-church-newton/"
+    ]
+   }
   }
  ]
 }
