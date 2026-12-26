@@ -154,6 +154,18 @@
      "https://www.tripadvisor.co.uk/Restaurant_Review-g190800-d7258201-Reviews-or300-Cuckoos_Coffee_Bar-Christchurch_Bournemouth_Christchurch_and_Poole_Dorset_E.html"
     ]
    }
+  },
+  {
+   "target": "Coast Coffee",
+   "target_address": "74 High St",
+   "fields": {
+    "start": 2013,
+    "approx": true,
+    "links": [
+     "https://ratings.food.gov.uk/business/1351756/coast-coffee-74-christchurch",
+     "https://www.tripadvisor.ie/ShowUserReviews-g190800-d3388578-r176879664-Coast_Coffee-Christchurch_Bournemouth_Christchurch_and_Poole_Dorset_England.html"
+    ]
+   }
   }
  ]
 }

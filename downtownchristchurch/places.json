@@ -658,15 +658,24 @@
  {
   "name": "Coast Coffee",
   "address": "74 High St",
-  "start": 2026,
+  "start": 2013,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 50.7339561,
-  "lng": -1.7761406
+  "lng": -1.7761406,
+  "links": [
+   {
+    "url": "https://ratings.food.gov.uk/business/1351756/coast-coffee-74-christchurch",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.tripadvisor.ie/ShowUserReviews-g190800-d3388578-r176879664-Coast_Coffee-Christchurch_Bournemouth_Christchurch_and_Poole_Dorset_England.html",
+    "kind": "Listing"
+   }
+  ]
  },
  {
   "name": "Caffè Nero",
