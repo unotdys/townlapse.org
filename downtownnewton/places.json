@@ -525,16 +525,29 @@
  },
  {
   "name": "Four Spoons",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "796 Beacon St",
+  "start": 2017,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 42.3301709,
-  "lng": -71.1934998
+  "lat": 42.3301073,
+  "lng": -71.1933334,
+  "links": [
+   {
+    "url": "https://www.allovernewton.com/newton-centre-plaza",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hercampus.com/school/bc/bc-girl-s-guide-newton-centre/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.tripadvisor.ca/Restaurant_Review-g41707-d8397419-Reviews-Four_Spoons_Thai_Inspired_Cuisine_Bar-Newton_Massachusetts.html",
+    "kind": "Listing"
+   }
+  ]
  },
  {
   "name": "The Finer Consigner",

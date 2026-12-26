@@ -337,6 +337,20 @@
      "https://www.doordash.com/en-AU/store/tous-les-jours-newton-2859910/"
     ]
    }
+  },
+  {
+   "target": "Four Spoons",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "796 Beacon St",
+    "start": 2017,
+    "approx": true,
+    "links": [
+     "https://www.allovernewton.com/newton-centre-plaza",
+     "https://www.hercampus.com/school/bc/bc-girl-s-guide-newton-centre/",
+     "https://www.tripadvisor.ca/Restaurant_Review-g41707-d8397419-Reviews-Four_Spoons_Thai_Inspired_Cuisine_Bar-Newton_Massachusetts.html"
+    ]
+   }
   }
  ]
 }
