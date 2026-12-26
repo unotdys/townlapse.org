@@ -477,16 +477,33 @@
  },
  {
   "name": "Newtonville Books",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "10 Langley Rd",
+  "start": 2012,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (books). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 42.3311909,
-  "lng": -71.1939234
+  "lat": 42.3312601,
+  "lng": -71.1938314,
+  "links": [
+   {
+    "url": "https://newpages.com/bookstore/newtonville-books",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vol1brooklyn.com/2012/04/12/this-is-boston-not-brooklyn-an-indie-bookstore-opens-in-beantown",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.figcitynews.com/2023/03/newtonville-books-mary-cottons-happy-space/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.shelf-awareness.com/issue.html?issue=1647#m14755",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Four Spoons",

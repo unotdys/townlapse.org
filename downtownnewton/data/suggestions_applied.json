@@ -172,6 +172,21 @@
      "https://www.jewishboston.com/read/holes-in-one-five-of-bostons-best-bagels/"
     ]
    }
+  },
+  {
+   "target": "Newtonville Books",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "10 Langley Rd",
+    "start": 2012,
+    "approx": true,
+    "links": [
+     "https://newpages.com/bookstore/newtonville-books",
+     "https://vol1brooklyn.com/2012/04/12/this-is-boston-not-brooklyn-an-indie-bookstore-opens-in-beantown",
+     "https://www.figcitynews.com/2023/03/newtonville-books-mary-cottons-happy-space/",
+     "https://www.shelf-awareness.com/issue.html?issue=1647#m14755"
+    ]
+   }
   }
  ]
 }
