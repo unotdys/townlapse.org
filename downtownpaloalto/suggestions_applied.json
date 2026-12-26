@@ -2896,6 +2896,19 @@
     "https://www.opentable.com/r/mezzeluna-cotati?originId=e077436d-e873-4d82-9196-93759f502829&corrid=e077436d-e873-4d82-9196-93759f502829&avt=eyJ2IjoyLCJtIjoxLCJwIjowLCJzIjowLCJuIjowfQ",
     "https://www.sonomamag.com/go-for-the-moussaka-come-back-for-everything-else-at-cotatis-mezzeluna-restaurant/"
    ]
+  },
+  {
+   "name": "Sasee Salon & Boutique",
+   "address": "8109 La Plaza",
+   "note": "Hair and beauty salon with a boutique in downtown Cotati. It opened at this address in January 2013 and remains open today.",
+   "start": 2013,
+   "end": null,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "http://www.saseesalon.com/",
+    "https://myemail.constantcontact.com/Cotati-Chamber-Update-1-24-13.html?soid=1103123456048&aid=SBlDyZmQm-4"
+   ]
   }
  ],
  "corrections": [
