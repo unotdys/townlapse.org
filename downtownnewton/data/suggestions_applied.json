@@ -351,6 +351,19 @@
      "https://www.tripadvisor.ca/Restaurant_Review-g41707-d8397419-Reviews-Four_Spoons_Thai_Inspired_Cuisine_Bar-Newton_Massachusetts.html"
     ]
    }
+  },
+  {
+   "target": "Lymbr",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "792 Beacon St",
+    "start": 2020,
+    "approx": true,
+    "links": [
+     "https://members.charlesriverchamber.com/list/member/lymbr-251068",
+     "https://www.bostonmagazine.com/health/2020/02/27/stretching-studios-guide/"
+    ]
+   }
   }
  ]
 }

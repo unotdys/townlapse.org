@@ -590,16 +590,25 @@
  },
  {
   "name": "Lymbr",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "792 Beacon St",
+  "start": 2020,
   "end": null,
   "category": "fitness",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (fitness centre). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 42.3302101,
-  "lng": -71.1931364
+  "lat": 42.3301745,
+  "lng": -71.1931214,
+  "links": [
+   {
+    "url": "https://members.charlesriverchamber.com/list/member/lymbr-251068",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.bostonmagazine.com/health/2020/02/27/stretching-studios-guide/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Lash L'Amour: Lash Extension Specialist",
