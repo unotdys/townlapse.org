@@ -130,6 +130,18 @@
      "https://www.tripadvisor.co.uk/Restaurant_Review-g190800-d1638915-Reviews-or495-Soho-Christchurch_Bournemouth_Christchurch_and_Poole_Dorset_England.html"
     ]
    }
+  },
+  {
+   "target": "Christchurch News",
+   "target_address": "60 High St",
+   "fields": {
+    "start": 2014,
+    "approx": true,
+    "links": [
+     "https://find-and-update.company-information.service.gov.uk/company/08627569",
+     "https://find-and-update.company-information.service.gov.uk/company/08627569/filing-history"
+    ]
+   }
   }
  ]
 }

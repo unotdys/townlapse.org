@@ -601,15 +601,24 @@
  {
   "name": "Christchurch News",
   "address": "60 High St",
-  "start": 2026,
+  "start": 2014,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (convenience). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 50.7342024,
-  "lng": -1.7765066
+  "lng": -1.7765066,
+  "links": [
+   {
+    "url": "https://find-and-update.company-information.service.gov.uk/company/08627569/filing-history",
+    "kind": "History"
+   },
+   {
+    "url": "https://find-and-update.company-information.service.gov.uk/company/08627569",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Cuckoos",
