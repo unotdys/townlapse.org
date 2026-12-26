@@ -426,15 +426,24 @@
  {
   "name": "Heartbreak Hill Running Company",
   "address": "638 Commonwealth Ave",
-  "start": 2026,
+  "start": 2013,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (sports). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 42.3359109,
-  "lng": -71.1929479
+  "lng": -71.1929479,
+  "links": [
+   {
+    "url": "https://heartbreak.run/blogs/heartbeat/the-heartbreakers-7th-year-kick-off-message",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.bostonmagazine.com/health/2013/01/10/boston-free-running-clubs/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Rosenfeld's Bagels",

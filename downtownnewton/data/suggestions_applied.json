@@ -312,6 +312,18 @@
      "https://www.bc.edu/bc-web/offices/missionministry/sites/campus-ministry/faith-prayer/multi-faith-programs/off-campus-worship.html"
     ]
    }
+  },
+  {
+   "target": "Heartbreak Hill Running Company",
+   "target_address": "638 Commonwealth Ave",
+   "fields": {
+    "start": 2013,
+    "approx": true,
+    "links": [
+     "https://heartbreak.run/blogs/heartbeat/the-heartbreakers-7th-year-kick-off-message",
+     "https://www.bostonmagazine.com/health/2013/01/10/boston-free-running-clubs/"
+    ]
+   }
   }
  ]
 }
