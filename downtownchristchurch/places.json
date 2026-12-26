@@ -732,15 +732,32 @@
  {
   "name": "The Railway",
   "address": "2 Stour Rd",
-  "start": 2026,
+  "start": 1920,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (pub). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 50.7387757,
-  "lng": -1.782489
+  "lng": -1.782489,
+  "links": [
+   {
+    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/v1/clients/christchurch/A_Step_Back_In_Time_Christchurch_Trail_web_1__e534323a-dab8-450a-b9a5-73d7174d6d4f.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://camra.org.uk/index.php/pubs/railway-hotel-christchurch-149866",
+    "kind": "Article"
+   },
+   {
+    "url": "https://pubwiki.co.uk/Hampshire/Christchurch/RailwayInn.shtml",
+    "kind": "Article"
+   },
+   {
+    "url": "https://ratings.food.gov.uk/business/1351884",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Hot Bowl",

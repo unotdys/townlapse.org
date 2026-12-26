@@ -166,6 +166,20 @@
      "https://www.tripadvisor.ie/ShowUserReviews-g190800-d3388578-r176879664-Coast_Coffee-Christchurch_Bournemouth_Christchurch_and_Poole_Dorset_England.html"
     ]
    }
+  },
+  {
+   "target": "The Railway",
+   "target_address": "2 Stour Rd",
+   "fields": {
+    "start": 1920,
+    "approx": true,
+    "links": [
+     "https://assets.simpleviewinc.com/simpleview/image/upload/v1/clients/christchurch/A_Step_Back_In_Time_Christchurch_Trail_web_1__e534323a-dab8-450a-b9a5-73d7174d6d4f.pdf",
+     "https://camra.org.uk/index.php/pubs/railway-hotel-christchurch-149866",
+     "https://pubwiki.co.uk/Hampshire/Christchurch/RailwayInn.shtml",
+     "https://ratings.food.gov.uk/business/1351884"
+    ]
+   }
   }
  ]
 }
