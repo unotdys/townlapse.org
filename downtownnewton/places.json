@@ -287,15 +287,24 @@
  {
   "name": "Sweet Tomatoes Pizza",
   "address": "47 Langley Rd",
-  "start": 2026,
+  "start": 1998,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 42.3302396,
-  "lng": -71.1920874
+  "lng": -71.1920874,
+  "links": [
+   {
+    "url": "https://sweettomatoespizza.com/menu-",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hercampus.com/school/bc/breaking-bc-bubble-discovering-newton-centre-0/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "The Silver Woman",

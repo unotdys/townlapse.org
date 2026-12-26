@@ -95,6 +95,18 @@
      "https://www.nbcboston.com/news/local/pho_viet_s_ii_plans_to_replace_no__1_noodle_house_in_newton_centre/116548/?amp=1"
     ]
    }
+  },
+  {
+   "target": "Sweet Tomatoes Pizza",
+   "target_address": "47 Langley Rd",
+   "fields": {
+    "start": 1998,
+    "approx": true,
+    "links": [
+     "https://sweettomatoespizza.com/menu-",
+     "https://www.hercampus.com/school/bc/breaking-bc-bubble-discovering-newton-centre-0/"
+    ]
+   }
   }
  ]
 }
