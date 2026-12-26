@@ -2853,6 +2853,21 @@
     "https://web.seattle.gov/DPD/HistoricalSite/QueryResult.aspx?ID=749201741",
     "https://www.samis.com/corona-building"
    ]
+  },
+  {
+   "name": "Church of the Oaks",
+   "address": "160 West Sierra Avenue",
+   "note": "Church of the Oaks is a redwood church at West Sierra Avenue and Page Street in downtown Cotati. It was built in 1907 and remains in use for worship and community gatherings.",
+   "start": 1907,
+   "end": null,
+   "category": "worship",
+   "approx": true,
+   "links": [
+    "http://www.churchoftheoaks.org/",
+    "https://townsquarepublications.com/events-in-cotati-ca/",
+    "https://www.cotaticity.org/DocumentCenter/View/268/44-Cultural-Resources-PDF",
+    "https://www.thecommunityvoice.com/community/community-calendar/article_e43220e6-c8e8-11ed-a75f-0fac0afa5487.html"
+   ]
   }
  ],
  "corrections": [
