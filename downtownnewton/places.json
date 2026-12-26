@@ -136,15 +136,28 @@
  {
   "name": "Chase",
   "address": "776-2 Beacon St",
-  "start": 2026,
+  "start": 2019,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (bank). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 42.3302684,
-  "lng": -71.1924619
+  "lng": -71.1924619,
+  "links": [
+   {
+    "url": "https://bankerandtradesman.com/chase-gets-contract-for-atms-in-mbta-stations/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://jpmorganwealthmanagement.chase.com/advisor/ma/newton/776-beacon-st-6289",
+    "kind": "Article"
+   },
+   {
+    "url": "https://politicalemails.org/messages/9281",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Bank of America",
