@@ -504,15 +504,20 @@
  {
   "name": "Arteaga's Food Center",
   "address": "5524 Thornton Ave",
-  "start": 2026,
+  "start": 1993,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (supermarket). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 37.5414666,
-  "lng": -122.0257257
+  "lng": -122.0257257,
+  "links": [
+   {
+    "url": "https://arteagas.com/locations/newark/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Chavez Supermarket",

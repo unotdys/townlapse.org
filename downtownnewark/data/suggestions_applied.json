@@ -145,6 +145,17 @@
      "https://peddiechurch.org/about-us/history/"
     ]
    }
+  },
+  {
+   "target": "Arteaga's Food Center",
+   "target_address": "5524 Thornton Ave",
+   "fields": {
+    "start": 1993,
+    "approx": true,
+    "links": [
+     "https://arteagas.com/locations/newark/"
+    ]
+   }
   }
  ]
 }
