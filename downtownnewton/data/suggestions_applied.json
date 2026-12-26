@@ -243,6 +243,20 @@
      "https://www.hungryonion.org/t/newton-center-restaurants-newton-ma/14399?page=5"
     ]
    }
+  },
+  {
+   "target": "Salt Patisserie",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "792 Beacon St",
+    "start": 2022,
+    "approx": true,
+    "links": [
+     "https://theswellesleyreport.com/2022/07/wellesley-business-buzz-wellesley-tavern-closes-newton-pediatrics-grand-opening-salt-bakery-opens-in-newton/?print=print",
+     "https://www.bostonchefs.com/news/2022/07/13/salt-patisserie-now-open-in-newton/",
+     "https://www.saltpatisserie.com/"
+    ]
+   }
   }
  ]
 }

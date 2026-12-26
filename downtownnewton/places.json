@@ -659,16 +659,29 @@
  },
  {
   "name": "Salt Patisserie",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "792 Beacon St",
+  "start": 2022,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (bakery). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 42.330195,
-  "lng": -71.1933757
+  "lat": 42.3301745,
+  "lng": -71.1931214,
+  "links": [
+   {
+    "url": "https://theswellesleyreport.com/2022/07/wellesley-business-buzz-wellesley-tavern-closes-newton-pediatrics-grand-opening-salt-bakery-opens-in-newton/?print=print",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.bostonchefs.com/news/2022/07/13/salt-patisserie-now-open-in-newton/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.saltpatisserie.com/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "The Cork & Board",
