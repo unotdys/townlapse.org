@@ -147,6 +147,18 @@
      "https://www.tuftsdaily.com/article/2013/02/restaurant-review-sycamore-delights-patrons-with-thoughtful-preparation"
     ]
    }
+  },
+  {
+   "target": "Little Big Diner",
+   "target_address": "1247 Centre St",
+   "fields": {
+    "start": 2016,
+    "approx": true,
+    "links": [
+     "https://tinyurbankitchen.com/little-big-diner-newton-a-first-look/",
+     "https://www.bostonmagazine.com/best-ramen-in-boston/"
+    ]
+   }
   }
  ]
 }
