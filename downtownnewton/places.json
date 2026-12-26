@@ -819,16 +819,25 @@
  },
  {
   "name": "Trinity Episcopal Church",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "11 Homer St",
+  "start": 1916,
   "end": null,
   "category": "worship",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (place of worship). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 42.3347995,
-  "lng": -71.1939318
+  "lat": 42.334499,
+  "lng": -71.194127,
+  "links": [
+   {
+    "url": "https://buildingsofnewengland.com/2024/11/17/trinity-episcopal-church-newton-1915/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.bc.edu/bc-web/offices/missionministry/sites/campus-ministry/faith-prayer/multi-faith-programs/off-campus-worship.html",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Greek Evangelical Church",

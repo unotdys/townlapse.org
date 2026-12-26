@@ -299,6 +299,19 @@
      "https://www.thefoodlens.com/boston/guides/where-to-get-pizza-to-go-during-the-covid-19-shutdown/"
     ]
    }
+  },
+  {
+   "target": "Trinity Episcopal Church",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "11 Homer St",
+    "start": 1916,
+    "approx": true,
+    "links": [
+     "https://buildingsofnewengland.com/2024/11/17/trinity-episcopal-church-newton-1915/",
+     "https://www.bc.edu/bc-web/offices/missionministry/sites/campus-ministry/faith-prayer/multi-faith-programs/off-campus-worship.html"
+    ]
+   }
   }
  ]
 }
