@@ -360,15 +360,24 @@
  {
   "name": "Union Pharmacy",
   "address": "103 Union St",
-  "start": 2026,
+  "start": 2019,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (pharmacy). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 42.329752,
-  "lng": -71.1935342
+  "lng": -71.1935342,
+  "links": [
+   {
+    "url": "https://needhamobserver.com/independent-pharmacy-opening-soon-downtown/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://unionrxs.com/about/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Sycamore",

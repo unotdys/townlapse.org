@@ -123,6 +123,18 @@
      "https://www.santander.com/en/press-room/press-releases/santander-launches-its-retail-banking-brand-in-the-us"
     ]
    }
+  },
+  {
+   "target": "Union Pharmacy",
+   "target_address": "103 Union St",
+   "fields": {
+    "start": 2019,
+    "approx": true,
+    "links": [
+     "https://needhamobserver.com/independent-pharmacy-opening-soon-downtown/",
+     "https://unionrxs.com/about/"
+    ]
+   }
   }
  ]
 }
