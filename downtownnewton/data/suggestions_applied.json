@@ -202,6 +202,19 @@
      "https://www.oaknbarrelnewton.com/about"
     ]
    }
+  },
+  {
+   "target": "Lash L'Amour: Lash Extension Specialist",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "55 Langley Rd",
+    "start": 2010,
+    "approx": true,
+    "links": [
+     "https://hellorevelle.com/salons/lash-l-amour-ma/newton-center",
+     "https://www.lashlamour.com/korean-lash-lift-newton-ma/"
+    ]
+   }
   }
  ]
 }

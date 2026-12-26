@@ -572,16 +572,25 @@
  },
  {
   "name": "Lash L'Amour: Lash Extension Specialist",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "55 Langley Rd",
+  "start": 2010,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (beauty). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 42.3301693,
-  "lng": -71.1919087
+  "lat": 42.330117,
+  "lng": -71.191709,
+  "links": [
+   {
+    "url": "https://hellorevelle.com/salons/lash-l-amour-ma/newton-center",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.lashlamour.com/korean-lash-lift-newton-ma/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Johnny's Luncheonette",
