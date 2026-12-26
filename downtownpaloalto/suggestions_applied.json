@@ -2936,6 +2936,20 @@
     "https://kptamayo.com/blog/planning-a-night-out-in-downtown-cotati-from-dinner-to-last-call",
     "https://whatnow.com/san-francisco/restaurant/8-ball-tavern-reopens-under-new-ownership-in-cotati/"
    ]
+  },
+  {
+   "name": "Lynn's Thai Restaurant",
+   "address": "8492 Gravenstein Hwy",
+   "note": "Thai restaurant in Cotati's Apple Valley Plaza. A February 2009 profile says it opened the previous October, and a November 2008 post already described it as a new restaurant at this address.",
+   "start": 2008,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.ianandwendy.com/usa/page/10",
+    "https://www.metroactive.com/bohemian/02.18.09/eats-0907.html",
+    "https://www.sonomamag.com/best-cotati-restaurants/"
+   ]
   }
  ],
  "corrections": [
