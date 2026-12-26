@@ -286,6 +286,19 @@
      "https://www.itsinnewton.com/plaza-tuesdays"
     ]
    }
+  },
+  {
+   "target": "Jinny's Pizzeria",
+   "target_address": "1231 Centre St",
+   "fields": {
+    "start": 2021,
+    "approx": true,
+    "links": [
+     "https://www.itsinnewton.com/plaza-tuesdays",
+     "https://www.jinnyspizza.com/our-story",
+     "https://www.thefoodlens.com/boston/guides/where-to-get-pizza-to-go-during-the-covid-19-shutdown/"
+    ]
+   }
   }
  ]
 }

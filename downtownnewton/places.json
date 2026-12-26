@@ -768,15 +768,28 @@
  {
   "name": "Jinny's Pizzeria",
   "address": "1231 Centre St",
-  "start": 2026,
+  "start": 2021,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 42.3308542,
-  "lng": -71.1948998
+  "lng": -71.1948998,
+  "links": [
+   {
+    "url": "https://www.itsinnewton.com/plaza-tuesdays",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.jinnyspizza.com/our-story",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.thefoodlens.com/boston/guides/where-to-get-pizza-to-go-during-the-covid-19-shutdown/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Bakey",
