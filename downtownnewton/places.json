@@ -223,15 +223,36 @@
  {
   "name": "Café St. Petersburg",
   "address": "57 Union St",
-  "start": 2026,
+  "start": 2006,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 42.3299339,
-  "lng": -71.192361
+  "lng": -71.192361,
+  "links": [
+   {
+    "url": "https://cafestpetersburg.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://digboston.com/borscht-barley-herring-and-more-at-cafe-st-petersburg/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://elixio.net/event-items/category/fashion/64/browse",
+    "kind": "Article"
+   },
+   {
+    "url": "https://patch.com/massachusetts/newton/cafe-st-petersburg-brings-authentic-russian-food-to-nd55e4d87a0",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.opentable.com/r/cafe-st-petersburg-newton-center",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Pho Viet's II",

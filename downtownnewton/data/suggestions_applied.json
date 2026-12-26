@@ -66,6 +66,21 @@
      "https://www.figcitynews.com/2025/11/thistle-leek-earns-michelin-guide-recognition/"
     ]
    }
+  },
+  {
+   "target": "Caf\u00e9 St. Petersburg",
+   "target_address": "57 Union St",
+   "fields": {
+    "start": 2006,
+    "approx": true,
+    "links": [
+     "https://cafestpetersburg.com/",
+     "https://digboston.com/borscht-barley-herring-and-more-at-cafe-st-petersburg/",
+     "https://elixio.net/event-items/category/fashion/64/browse",
+     "https://patch.com/massachusetts/newton/cafe-st-petersburg-brings-authentic-russian-food-to-nd55e4d87a0",
+     "https://www.opentable.com/r/cafe-st-petersburg-newton-center"
+    ]
+   }
   }
  ]
 }
