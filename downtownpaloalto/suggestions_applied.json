@@ -2990,6 +2990,19 @@
     "https://sonomastatestar.com/39385/student-life/local-favorites-near-sonoma-state/",
     "https://www.sonomamag.com/best-cotati-restaurants/"
    ]
+  },
+  {
+   "name": "Everest Restaurant",
+   "address": "572 East Cotati Ave",
+   "note": "Nepalese and Indian restaurant in Cotati. Sonoma Magazine reported its Cotati grand opening in June 2024 and listed it at 572 E. Cotati Ave, and its own site shows current hours there.",
+   "start": 2024,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://everestcotati.com/",
+    "https://www.sonomamag.com/everest-restaurant-climbs-to-flavorful-heights-in-cotati/"
+   ]
   }
  ],
  "corrections": [
