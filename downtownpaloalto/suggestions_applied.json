@@ -2950,6 +2950,20 @@
     "https://www.metroactive.com/bohemian/02.18.09/eats-0907.html",
     "https://www.sonomamag.com/best-cotati-restaurants/"
    ]
+  },
+  {
+   "name": "Acme Burger",
+   "address": "550 East Cotati Ave",
+   "note": "Casual burger restaurant in the Oliver's Market shopping area in Cotati. The Cotati flagship opened in February 2019 and remains in operation.",
+   "start": 2019,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://sonomastatestar.com/39385/student-life/local-favorites-near-sonoma-state/",
+    "https://www.acmeburgerco.com/about/",
+    "https://www.sonomamag.com/cotatis-acme-burger-the-pinnacle-of-patties/"
+   ]
   }
  ],
  "corrections": [
