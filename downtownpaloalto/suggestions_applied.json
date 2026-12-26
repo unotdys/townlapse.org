@@ -2868,6 +2868,20 @@
     "https://www.cotaticity.org/DocumentCenter/View/268/44-Cultural-Resources-PDF",
     "https://www.thecommunityvoice.com/community/community-calendar/article_e43220e6-c8e8-11ed-a75f-0fac0afa5487.html"
    ]
+  },
+  {
+   "name": "Cotati Coffee Company",
+   "address": "8225 Old Redwood Highway",
+   "note": "Cotati Coffee Company is a small coffee shop in downtown Cotati next to Spancky's. A Sonoma State STAR profile dated October 2023 described it as having served the community for eight years, and Sonoma Magazine listed it at 8225 Old Redwood Highway in 2021 and in its current coffee guide.",
+   "start": 2015,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://northbaydigital.sonoma.edu/digital/api/collection/sndc/id/14041/download",
+    "https://www.sonomamag.com/best-sonoma-county-coffee-shops/",
+    "https://www.sonomamag.com/pumpkin-spice-latte-and-more-sonoma-holiday-drink-smackdown/"
+   ]
   }
  ],
  "corrections": [
