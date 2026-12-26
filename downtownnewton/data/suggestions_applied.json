@@ -159,6 +159,19 @@
      "https://www.bostonmagazine.com/best-ramen-in-boston/"
     ]
    }
+  },
+  {
+   "target": "Rosenfeld's Bagels",
+   "target_address": "1280 Centre St",
+   "fields": {
+    "start": 1973,
+    "approx": true,
+    "links": [
+     "https://rosenfeldsbagels.com/",
+     "https://www.americastestkitchen.com/articles/1637-learning-how-to-make-challah-at-rosenfeld-s-bagels",
+     "https://www.jewishboston.com/read/holes-in-one-five-of-bostons-best-bagels/"
+    ]
+   }
   }
  ]
 }

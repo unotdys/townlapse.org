@@ -439,15 +439,28 @@
  {
   "name": "Rosenfeld's Bagels",
   "address": "1280 Centre St",
-  "start": 2026,
+  "start": 1973,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 42.3296115,
-  "lng": -71.1945402
+  "lng": -71.1945402,
+  "links": [
+   {
+    "url": "https://rosenfeldsbagels.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.americastestkitchen.com/articles/1637-learning-how-to-make-challah-at-rosenfeld-s-bagels",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.jewishboston.com/read/holes-in-one-five-of-bostons-best-bagels/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Tous les Jours",
