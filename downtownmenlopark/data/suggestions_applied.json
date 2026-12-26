@@ -1427,6 +1427,21 @@
     "https://cdn.prod.website-files.com/616f8c032268449bd21c16fd/65a886368e43474778630153_Religious%20Row%20Walk%202023.pdf",
     "https://www.mphistory.org/exhibits/buildings-over-100-years-old/"
    ]
+  },
+  {
+   "name": "Menlo French Laundry",
+   "address": "1166 El Camino Real",
+   "note": "Hand laundry founded in 1893 that had its second home in the Weeden Brothers building at 1166 El Camino Real, built in 1898. It later moved to 1047 El Camino Real and eventually became part of Peninou French Laundry.",
+   "start": 1899,
+   "end": 1906,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://cdn.sanity.io/files/tyzdgphq/production/45357ebe25ef48febf7c6b714828460f9c427948.pdf",
+    "https://sites.google.com/site/mphistorical/home/businesses-in-mp-50-yrs/peninou-french-laundry",
+    "https://www.mphistory.org/exhibits/buildings-over-100-years-old/",
+    "https://www.mphistory.org/exhibits/historic-menlo-park-businesses/"
+   ]
   }
  ],
  "corrections": [

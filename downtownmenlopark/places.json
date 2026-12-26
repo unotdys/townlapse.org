@@ -2642,6 +2642,36 @@
   ]
  },
  {
+  "name": "Menlo French Laundry",
+  "address": "1166 El Camino Real",
+  "start": 1899,
+  "end": 1906,
+  "category": "services",
+  "approx": true,
+  "note": "Hand laundry founded in 1893 that had its second home in the Weeden Brothers building at 1166 El Camino Real, built in 1898. It later moved to 1047 El Camino Real and eventually became part of Peninou French Laundry.",
+  "lat": 37.4532561,
+  "lng": -122.1821812,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://cdn.sanity.io/files/tyzdgphq/production/45357ebe25ef48febf7c6b714828460f9c427948.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://sites.google.com/site/mphistorical/home/businesses-in-mp-50-yrs/peninou-french-laundry",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.mphistory.org/exhibits/buildings-over-100-years-old/",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.mphistory.org/exhibits/historic-menlo-park-businesses/",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
