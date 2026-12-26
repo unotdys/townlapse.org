@@ -2977,6 +2977,19 @@
     "https://matyard.com/laundromat/rancho-cotati-coin-laundry-cotati-ca-38c67fa4",
     "https://www.laundryrank.com/california/cotati/rancho-cotati-coin-laundry-568"
    ]
+  },
+  {
+   "name": "Saigon Cafe",
+   "address": "548 East Cotati Ave",
+   "note": "Vietnamese cafe next to Oliver's Market in Cotati. A Sonoma State Star profile states it opened in 2019, and Sonoma Magazine lists it at 548 E. Cotati Ave.",
+   "start": 2019,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://sonomastatestar.com/39385/student-life/local-favorites-near-sonoma-state/",
+    "https://www.sonomamag.com/best-cotati-restaurants/"
+   ]
   }
  ],
  "corrections": [
