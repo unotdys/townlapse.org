@@ -122,6 +122,32 @@
   ]
  },
  {
+  "name": "Bigelow Cleaners",
+  "address": "217 Sumner Street",
+  "start": 1945,
+  "end": 2023,
+  "category": "services",
+  "approx": true,
+  "note": "Dry cleaner at 217 Sumner Street, Newton Centre; the business was established in 1933 down Beacon Street and moved to this building in 1945, then closed August 31, 2023 after 90 years of operation.",
+  "lat": 42.331268,
+  "lng": -71.1923199,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://crrc.charlesriverchamber.com/needtoknows/Details/after-90-years-this-landmark-business-is-closing-181551",
+    "kind": "Article"
+   },
+   {
+    "url": "https://new.patch.com/massachusetts/newton/newton-centres-bigelow-cleaners-closing-after-78-years-location",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.figcitynews.com/2023/08/bigelow-cleaners-to-close-thursday-after-90-years-of-operation-in-newton-centre/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Newton Fire Department - Station 3",
   "address": "31 Willow St",
   "start": 2017,

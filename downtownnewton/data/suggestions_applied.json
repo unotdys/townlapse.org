@@ -67,6 +67,20 @@
     "https://dailyvoice.com/ma/cambridge/union-street-restaurant-in-newton-closing-after-decades-of-food-fun-music",
     "https://www.figcitynews.com/2026/06/lockheart-restaurant-headed-to-newton-centres-former-train-station/"
    ]
+  },
+  {
+   "name": "Bigelow Cleaners",
+   "address": "217 Sumner Street",
+   "note": "Dry cleaner at 217 Sumner Street, Newton Centre; the business was established in 1933 down Beacon Street and moved to this building in 1945, then closed August 31, 2023 after 90 years of operation.",
+   "start": 1945,
+   "end": 2023,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://crrc.charlesriverchamber.com/needtoknows/Details/after-90-years-this-landmark-business-is-closing-181551",
+    "https://new.patch.com/massachusetts/newton/newton-centres-bigelow-cleaners-closing-after-78-years-location",
+    "https://www.figcitynews.com/2023/08/bigelow-cleaners-to-close-thursday-after-90-years-of-operation-in-newton-centre/"
+   ]
   }
  ],
  "corrections": [
