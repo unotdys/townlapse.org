@@ -48,6 +48,36 @@
   ]
  },
  {
+  "name": "Bookends",
+  "address": "67 High St",
+  "start": 1976,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "Book and art shop at 67 High Street; a Christchurch shopping guide says Bookends has been part of the town since 1976.",
+  "lat": 50.7337792,
+  "lng": -1.7763228,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://christchurch-ws.newmindmedia.com/things-to-do/bookends-p2873423",
+    "kind": "Article"
+   },
+   {
+    "url": "https://newforestguide.com/christchurch-shops/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.bookendsonline.co.uk/pages/contact-us",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.christchurchlifestyle.co.uk/info/shopping-in-christchurch",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Bailey Bridge",
   "address": "Bailey Dr",
   "start": 2026,
@@ -1272,19 +1302,6 @@
   "note": "Open today (pet). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 50.7338424,
   "lng": -1.7764066
- },
- {
-  "name": "Bookends",
-  "address": "67 High St",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (department store). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 50.7337792,
-  "lng": -1.7763228
  },
  {
   "name": "The Nail Bar",

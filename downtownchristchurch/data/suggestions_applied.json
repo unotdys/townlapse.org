@@ -26,6 +26,21 @@
     "https://www.bournemouth.co.uk/listing/the-regent-centre",
     "https://www.visit-dorset.com/listing/christchurch-information-centre/65272301/"
    ]
+  },
+  {
+   "name": "Bookends",
+   "address": "67 High St",
+   "note": "Book and art shop at 67 High Street; a Christchurch shopping guide says Bookends has been part of the town since 1976.",
+   "start": 1976,
+   "end": null,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://christchurch-ws.newmindmedia.com/things-to-do/bookends-p2873423",
+    "https://newforestguide.com/christchurch-shops/",
+    "https://www.bookendsonline.co.uk/pages/contact-us",
+    "https://www.christchurchlifestyle.co.uk/info/shopping-in-christchurch"
+   ]
   }
  ],
  "corrections": [
