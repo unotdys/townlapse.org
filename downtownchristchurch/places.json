@@ -993,15 +993,24 @@
  {
   "name": "All Aboard",
   "address": "21c Saxon Square",
-  "start": 2026,
+  "start": 2025,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (charity). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 50.7355623,
-  "lng": -1.7775129
+  "lng": -1.7775129,
+  "links": [
+   {
+    "url": "https://mailchi.mp/allaboardshops/shana-tova25",
+    "kind": "Article"
+   },
+   {
+    "url": "https://mailchi.mp/allaboardshops/shana-tova25-10138088",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Travelodge Christchurch",
