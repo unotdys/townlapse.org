@@ -2722,15 +2722,24 @@
  {
   "name": "Olde Towne Jewelers",
   "address": "125 4th St",
-  "start": 2026,
+  "start": 1993,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (jewelry). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4379132,
-  "lng": -122.7199537
+  "lng": -122.7199537,
+  "links": [
+   {
+    "url": "https://edms.srcity.org/WebLink/DocView.aspx?id=3430609&dbid=0&repo=LaserficheInternal",
+    "kind": "Article"
+   },
+   {
+    "url": "https://oldetownejewelers.com/blogs/news/aquamarine-the-story-behind-marchs-birthstone-and-why-it-endures",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "4th Street cellars",

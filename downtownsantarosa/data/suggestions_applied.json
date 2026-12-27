@@ -976,6 +976,18 @@
      "https://www.santarosametrochamber.com/directory/oldtown-furniture-furniture-depot/"
     ]
    }
+  },
+  {
+   "target": "Olde Towne Jewelers",
+   "target_address": "125 4th St",
+   "fields": {
+    "start": 1993,
+    "approx": true,
+    "links": [
+     "https://edms.srcity.org/WebLink/DocView.aspx?id=3430609&dbid=0&repo=LaserficheInternal",
+     "https://oldetownejewelers.com/blogs/news/aquamarine-the-story-behind-marchs-birthstone-and-why-it-endures"
+    ]
+   }
   }
  ]
 }
