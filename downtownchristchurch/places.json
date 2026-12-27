@@ -1063,15 +1063,28 @@
  {
   "name": "The Saxon Bar",
   "address": "5 Fountain Way",
-  "start": 2026,
+  "start": 2016,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (pub). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 50.7360794,
-  "lng": -1.778563
+  "lng": -1.778563,
+  "links": [
+   {
+    "url": "https://find-and-update.company-information.service.gov.uk/company/11091090/officers",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.beer52.com/ferment/article/12/small-gods",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.ukmicropubs.co.uk/the-saxon-bear-ale-house-now-open-in-christchurch/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Greggs",
