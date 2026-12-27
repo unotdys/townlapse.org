@@ -1726,6 +1726,18 @@
      "https://bohemian.com/rosa-reborn-santa-rosa-renaissance/"
     ]
    }
+  },
+  {
+   "target": "The Goose & Fern",
+   "target_address": "116 5th St",
+   "fields": {
+    "start": 2023,
+    "approx": true,
+    "links": [
+     "https://www.sonomamag.com/favorite-restaurants-that-are-open-late-in-sonoma-county/",
+     "https://www.sonomamag.com/new-british-pub-the-goose-fern-opens-in-santa-rosa/"
+    ]
+   }
   }
  ]
 }
