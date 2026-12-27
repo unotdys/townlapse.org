@@ -1102,6 +1102,28 @@
   ]
  },
  {
+  "name": "Best of Burma",
+  "address": "528 7th Street",
+  "start": 2017,
+  "end": 2018,
+  "category": "food",
+  "approx": true,
+  "note": "Described as new in a Winter 2017 Sonoma County roundup at 528 Seventh St. Still listed at 528 7th Street in a November 16, 2018 Bay Area Burmese restaurant list (last shown).",
+  "lat": 38.4422808,
+  "lng": -122.7161338,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://travmedia.com/showPRPreview/100035882",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hungryonion.org/t/burmese-restaurant-monster-list-san-francisco-bay-area/15465",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
