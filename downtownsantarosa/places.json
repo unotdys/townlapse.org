@@ -2343,15 +2343,24 @@
  {
   "name": "Wild Birds Unlimited",
   "address": "71 Brookwood Ave",
-  "start": 2026,
+  "start": 1994,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (yes). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4432292,
-  "lng": -122.7073133
+  "lng": -122.7073133,
+  "links": [
+   {
+    "url": "https://franchise.wbu.com/nature-blog/new-owners-of-santa-rosa-ca/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://santarosa.wbu.com/content_section/show/264436",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Larry Conover Jewelers",
