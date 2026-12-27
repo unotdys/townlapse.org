@@ -2263,15 +2263,24 @@
  {
   "name": "Cast Away Yarn Shop",
   "address": "100 4th St",
-  "start": 2026,
+  "start": 2008,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (wool). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4372187,
-  "lng": -122.7204037
+  "lng": -122.7204037,
+  "links": [
+   {
+    "url": "https://www.sonomamag.com/keep-calm-and-knit-on-santa-rosas-cast-away-yarn-shop-celebrates-10-year-anniversary/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/tag/knitting-in-sonoma/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "The Batcave Comics and Toys",

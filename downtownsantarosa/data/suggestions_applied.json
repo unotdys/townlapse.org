@@ -952,6 +952,18 @@
      "https://www.sonomamag.com/local-restaurants-chains-in-sonoma-county/"
     ]
    }
+  },
+  {
+   "target": "Cast Away Yarn Shop",
+   "target_address": "100 4th St",
+   "fields": {
+    "start": 2008,
+    "approx": true,
+    "links": [
+     "https://www.sonomamag.com/keep-calm-and-knit-on-santa-rosas-cast-away-yarn-shop-celebrates-10-year-anniversary/",
+     "https://www.sonomamag.com/tag/knitting-in-sonoma/"
+    ]
+   }
   }
  ]
 }
