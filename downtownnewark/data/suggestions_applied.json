@@ -208,6 +208,17 @@
      "https://www.newarkca.gov/departments/city-of-newark/new-civic-center"
     ]
    }
+  },
+  {
+   "target": "Pan y Caf\u00e9 by Arteaga's",
+   "target_address": "5566 Thornton Ave",
+   "fields": {
+    "start": 2026,
+    "approx": true,
+    "links": [
+     "https://tricityvoice.com/pan-y-cafe-brings-the-sweetness/"
+    ]
+   }
   }
  ]
 }

@@ -721,11 +721,16 @@
   "start": 2026,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 37.5411858,
-  "lng": -122.0259846
+  "lng": -122.0259846,
+  "links": [
+   {
+    "url": "https://tricityvoice.com/pan-y-cafe-brings-the-sweetness/",
+    "kind": "Article"
+   }
+  ]
  }
 ]
