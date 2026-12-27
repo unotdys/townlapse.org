@@ -346,6 +346,24 @@
   ]
  },
  {
+  "name": "Loch and Quay",
+  "address": "24 Church Street",
+  "start": 2018,
+  "end": 2018,
+  "category": "food",
+  "approx": true,
+  "note": "Relaxed fish-and-chips restaurant listed at 24 Church Street in a 2018 Christchurch guide.",
+  "lat": 50.7334328,
+  "lng": -1.7758649,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.weekendr.co.uk/2018/08/21/beginners-guide-to-christchurch-dorset/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Bailey Bridge",
   "address": "Bailey Dr",
   "start": 2026,
