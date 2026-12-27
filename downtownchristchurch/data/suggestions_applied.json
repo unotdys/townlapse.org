@@ -210,6 +210,19 @@
    "links": [
     "https://www.weekendr.co.uk/2018/08/21/beginners-guide-to-christchurch-dorset/"
    ]
+  },
+  {
+   "name": "Willow Way Marina",
+   "address": "13 Willow Way",
+   "note": "Family-run marina on the River Stour at 13 Willow Way, with company accounts filed to November 2015 and still operating per its current website.",
+   "start": 2015,
+   "end": null,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "http://www.willowwaymarina.co.uk/",
+    "https://find-and-update.company-information.service.gov.uk/company/06758336/filing-history?category=accounts"
+   ]
   }
  ],
  "corrections": [

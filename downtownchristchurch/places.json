@@ -364,6 +364,28 @@
   ]
  },
  {
+  "name": "Willow Way Marina",
+  "address": "13 Willow Way",
+  "start": 2015,
+  "end": null,
+  "category": "services",
+  "approx": true,
+  "note": "Family-run marina on the River Stour at 13 Willow Way, with company accounts filed to November 2015 and still operating per its current website.",
+  "lat": 50.729948,
+  "lng": -1.7872492,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://find-and-update.company-information.service.gov.uk/company/06758336/filing-history?category=accounts",
+    "kind": "History"
+   },
+   {
+    "url": "http://www.willowwaymarina.co.uk/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Bailey Bridge",
   "address": "Bailey Dr",
   "start": 2026,
