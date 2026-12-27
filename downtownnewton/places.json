@@ -148,6 +148,44 @@
   ]
  },
  {
+  "name": "Jumbo Seafood",
+  "address": "10 Langley Road",
+  "start": 2002,
+  "end": 2022,
+  "category": "food",
+  "approx": true,
+  "note": "Cantonese seafood restaurant at 10 Langley Road, Newton Centre; ran about twenty years (start year approximate) before closing in 2022 to refocus on its Chinatown location, with Ding's Kitchen opening in its place.",
+  "lat": 42.3312601,
+  "lng": -71.1938314,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.newtonma.gov/home/showpublisheddocument/27059/637261465703930000#page=4",
+    "kind": "History"
+   },
+   {
+    "url": "https://bcheights.com/200004/metro/cantonese-cuisine-and-then-some-at-dings-kitchen/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://bostonrestaurants.blogspot.com/2022/08/jumbo-seafood-in-newton-centre-has.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://crrc.charlesriverchamber.com/needtoknows/Details/from-brown-banana-to-real-estate-renaissance-166457",
+    "kind": "Article"
+   },
+   {
+    "url": "https://keyswithkelly.com/blog/brooklines-restaurant-map-just-got-a-new-center-of-gravity-and-it-isnt-coolidge-corner",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.gayot.com/restaurants/menu/jumbo-seafood-newton-ma-02459_12bo060566-02.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Newton Fire Department - Station 3",
   "address": "31 Willow St",
   "start": 2017,
