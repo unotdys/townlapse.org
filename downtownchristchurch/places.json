@@ -184,6 +184,32 @@
   ]
  },
  {
+  "name": "PizzaExpress",
+  "address": "73 High St",
+  "start": 2012,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "A Tripadvisor review states PizzaExpress opened a branch in Christchurch in 2012. The official PizzaExpress page currently lists the restaurant at 73 High Street with opening hours, so it is still open.",
+  "lat": 51.3943922,
+  "lng": 0.1806801,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://locations.pizzaexpress.com/christchurch-high-street",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.commercialnewsmedia.com/archives/8103",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.tripadvisor.ca/Restaurant_Review-g190800-d3345241-Reviews-or270-PizzaExpress-Christchurch_Bournemouth_Christchurch_and_Poole_Dorset_England.html",
+    "kind": "Listing"
+   }
+  ]
+ },
+ {
   "name": "Bailey Bridge",
   "address": "Bailey Dr",
   "start": 2026,
@@ -968,19 +994,6 @@
   "note": "Open today (convenience). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 50.73857,
   "lng": -1.7818864
- },
- {
-  "name": "PizzaExpress",
-  "address": "73 High St",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 50.7336253,
-  "lng": -1.7761161
  },
  {
   "name": "Cameron's",

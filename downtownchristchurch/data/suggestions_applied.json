@@ -105,6 +105,20 @@
     "https://retailtimes.co.uk/majestic-doubles-down-in-dorset-as-it-opens-for-bank-holiday-business-in-christchurch/",
     "https://www.majestic.co.uk/stores/christchurch"
    ]
+  },
+  {
+   "name": "PizzaExpress",
+   "address": "73 High St",
+   "note": "A Tripadvisor review states PizzaExpress opened a branch in Christchurch in 2012. The official PizzaExpress page currently lists the restaurant at 73 High Street with opening hours, so it is still open.",
+   "start": 2012,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://locations.pizzaexpress.com/christchurch-high-street",
+    "https://www.commercialnewsmedia.com/archives/8103",
+    "https://www.tripadvisor.ca/Restaurant_Review-g190800-d3345241-Reviews-or270-PizzaExpress-Christchurch_Bournemouth_Christchurch_and_Poole_Dorset_England.html"
+   ]
   }
  ],
  "corrections": [
