@@ -92,6 +92,36 @@
   ]
  },
  {
+  "name": "Union Street Restaurant",
+  "address": "107 Union Street",
+  "start": 1989,
+  "end": 2023,
+  "category": "food",
+  "approx": true,
+  "note": "Restaurant/bar at 107 Union Street, Newton Centre, first opened in the late 1980s (start year approximate); closed and sold in July 2017 and reopened under new owners, then permanently closed at the end of May 2023.",
+  "lat": 42.3296819,
+  "lng": -71.1924732,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://bostonrestaurants.blogspot.com/2017/07/union-street-restaurant-in-newton.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://crrc.charlesriverchamber.com/needtoknows/Details/here-s-a-way-to-help-small-businesses-166527",
+    "kind": "Article"
+   },
+   {
+    "url": "https://dailyvoice.com/ma/cambridge/union-street-restaurant-in-newton-closing-after-decades-of-food-fun-music",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.figcitynews.com/2026/06/lockheart-restaurant-headed-to-newton-centres-former-train-station/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Newton Fire Department - Station 3",
   "address": "31 Willow St",
   "start": 2017,

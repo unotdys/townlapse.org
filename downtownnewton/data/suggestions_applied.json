@@ -52,6 +52,21 @@
     "https://www.figcitynews.com/2024/05/chocolate-lovers-sweet-dream-comes-true/",
     "https://www.figcitynews.com/2026/08/what-opened-what-closed-and-whats-next-among-newtons-places-to-eat/"
    ]
+  },
+  {
+   "name": "Union Street Restaurant",
+   "address": "107 Union Street",
+   "note": "Restaurant/bar at 107 Union Street, Newton Centre, first opened in the late 1980s (start year approximate); closed and sold in July 2017 and reopened under new owners, then permanently closed at the end of May 2023.",
+   "start": 1989,
+   "end": 2023,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://bostonrestaurants.blogspot.com/2017/07/union-street-restaurant-in-newton.html",
+    "https://crrc.charlesriverchamber.com/needtoknows/Details/here-s-a-way-to-help-small-businesses-166527",
+    "https://dailyvoice.com/ma/cambridge/union-street-restaurant-in-newton-closing-after-decades-of-food-fun-music",
+    "https://www.figcitynews.com/2026/06/lockheart-restaurant-headed-to-newton-centres-former-train-station/"
+   ]
   }
  ],
  "corrections": [
