@@ -631,15 +631,24 @@
  {
   "name": "Aloft Silicon Valley",
   "address": "8200 Gateway Blvd",
-  "start": 2026,
+  "start": 2013,
   "end": null,
   "category": "hotel",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (hotel). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 37.5362612,
-  "lng": -122.0627267
+  "lng": -122.0627267,
+  "links": [
+   {
+    "url": "https://eprnews.com/stockdale-capital-completes-refi-of-two-aloft-hotels-79203/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.marriott.com/en-us/hotels/sjcal-aloft-silicon-valley/overview/?EM=DNM_ALOFTSILICONVALLEY.COM",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Newark Police Department",
