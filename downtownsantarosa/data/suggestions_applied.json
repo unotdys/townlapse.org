@@ -1168,6 +1168,21 @@
      "https://www.uusantarosa.org/about/for-newcomers"
     ]
    }
+  },
+  {
+   "target": "Bliss Sandwiches & Boba Cafe",
+   "target_address": "622 4th St",
+   "fields": {
+    "start": 2024,
+    "approx": true,
+    "links": [
+     "https://blisssandwichesbobacafeca.com/",
+     "https://blisssandwichesbobacafeca.com/contact-us",
+     "https://restaurantjump.com/bliss-sandwiches-boba-cafe-95404/",
+     "https://www.doordash.com/en/store/bliss-sandwiches-%26-boba-cafe-santa-rosa-28090323/",
+     "https://www.doordash.com/sdl/store/Bliss-Sandwiches-Boba-Cafe-Santa-Rosa-28090323/"
+    ]
+   }
   }
  ]
 }
