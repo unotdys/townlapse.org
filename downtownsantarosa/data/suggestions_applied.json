@@ -716,6 +716,18 @@
      "https://www.sonomamag.com/santa-rosa-restaurant-to-be-featured-on-check-please/"
     ]
    }
+  },
+  {
+   "target": "Goguette Bread",
+   "target_address": "59 Montgomery Dr",
+   "fields": {
+    "start": 2017,
+    "approx": true,
+    "links": [
+     "https://calwinecountry.com/goguette-bread-kokomo/",
+     "https://threebestrated.com/bakeries-in-santa-rosa-ca"
+    ]
+   }
   }
  ]
 }

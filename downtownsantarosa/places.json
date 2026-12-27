@@ -2026,15 +2026,24 @@
  {
   "name": "Goguette Bread",
   "address": "59 Montgomery Dr",
-  "start": 2026,
+  "start": 2017,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4422695,
-  "lng": -122.7034696
+  "lng": -122.7034696,
+  "links": [
+   {
+    "url": "https://calwinecountry.com/goguette-bread-kokomo/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://threebestrated.com/bakeries-in-santa-rosa-ca",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "The Goose & Fern",
