@@ -540,6 +540,20 @@
      "https://www.postofficeviews.co.uk/national-consultation-team/stourvale-bh23-2aw-245508/supporting_documents/Stourvale%20BH23%202AW%20%20Updated%20Information%20Letter.pdf"
     ]
    }
+  },
+  {
+   "target": "Cook",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "36 High Street",
+    "start": 2024,
+    "category": "food",
+    "approx": true,
+    "links": [
+     "https://geolytix.com/blog/grocery-growth-uk-supermarket-convenience-openings-2024/",
+     "https://www.cookfood.net/shops/christchurch"
+    ]
+   }
   }
  ]
 }

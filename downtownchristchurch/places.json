@@ -2694,16 +2694,25 @@
  },
  {
   "name": "Cook",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "36 High Street",
+  "start": 2024,
   "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "category": "food",
+  "approx": true,
   "source": "osm",
   "note": "Open today (frozen food). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 50.7346868,
-  "lng": -1.7772419
+  "lat": 51.3948782,
+  "lng": 0.1787085,
+  "links": [
+   {
+    "url": "https://geolytix.com/blog/grocery-growth-uk-supermarket-convenience-openings-2024/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.cookfood.net/shops/christchurch",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Beacon Centre Christchurch Baptist Church",
