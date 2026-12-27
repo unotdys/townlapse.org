@@ -437,6 +437,18 @@
      "https://www.counsellingatthebaytree.co.uk/"
     ]
    }
+  },
+  {
+   "target": "Boots Opticians",
+   "target_address": "8 Saxon Square",
+   "fields": {
+    "start": 2015,
+    "approx": true,
+    "links": [
+     "https://assets.publishing.service.gov.uk/media/61655afce90e07197e16637e/Mr_S_Takhar_v__Boots_Opticians_Professional_Services_Ltd_____1401831.2019__Reasons.pdf",
+     "https://www.nhs.uk/services/service-directory/boots-christchurch/N11052090"
+    ]
+   }
   }
  ]
 }

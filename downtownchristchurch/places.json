@@ -2059,15 +2059,24 @@
  {
   "name": "Boots Opticians",
   "address": "8 Saxon Square",
-  "start": 2026,
+  "start": 2015,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (optician). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 50.7354629,
-  "lng": -1.7776124
+  "lng": -1.7776124,
+  "links": [
+   {
+    "url": "https://assets.publishing.service.gov.uk/media/61655afce90e07197e16637e/Mr_S_Takhar_v__Boots_Opticians_Professional_Services_Ltd_____1401831.2019__Reasons.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.nhs.uk/services/service-directory/boots-christchurch/N11052090",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Boots Hearing Care",
