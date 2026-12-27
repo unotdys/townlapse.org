@@ -3271,15 +3271,28 @@
  {
   "name": "Saturday Afternoon Club",
   "address": "430 10th St",
-  "start": 2026,
+  "start": 1908,
   "end": null,
   "category": "community",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (community centre). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4436801,
-  "lng": -122.7175721
+  "lng": -122.7175721,
+  "links": [
+   {
+    "url": "http://santarosahistory.com/wordpress/2012/01/the-saturday-afternoon-club/",
+    "kind": "History"
+   },
+   {
+    "url": "https://comstockhousehistory.blogspot.com/2012/01/saturday-afternoon-club.html",
+    "kind": "History"
+   },
+   {
+    "url": "https://thesaturdayafternoonclub.com/become-a-member",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Glaser Center",
