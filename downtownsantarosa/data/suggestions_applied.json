@@ -1067,6 +1067,18 @@
      "https://www.solasalonstudios.com/locations/santa-rosa"
     ]
    }
+  },
+  {
+   "target": "Ah Huevo!",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "1016 Santa Rosa Plaza",
+    "start": 2025,
+    "approx": true,
+    "links": [
+     "https://www.sonomamag.com/ah-huevo-brings-showstopping-latin-fusion-dishes-to-santa-rosa-plaza/"
+    ]
+   }
   }
  ]
 }

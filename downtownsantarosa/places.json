@@ -2856,16 +2856,21 @@
  },
  {
   "name": "Ah Huevo!",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "1016 Santa Rosa Plaza",
+  "start": 2025,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (fast food). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4394468,
-  "lng": -122.7159885
+  "lat": 38.4387767,
+  "lng": -122.7167739,
+  "links": [
+   {
+    "url": "https://www.sonomamag.com/ah-huevo-brings-showstopping-latin-fusion-dishes-to-santa-rosa-plaza/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Zoftig Eatery, Catering, & Coffee",
