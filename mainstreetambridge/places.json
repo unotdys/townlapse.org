@@ -258,6 +258,28 @@
   ]
  },
  {
+  "name": "Saints Peter and Paul Ukrainian Catholic Church",
+  "address": "592 Melrose Avenue",
+  "start": 1907,
+  "end": null,
+  "category": "worship",
+  "approx": true,
+  "note": "Ukrainian Catholic parish founded in 1907 after a spring meeting and purchase of a church site that August; the eparchy still lists it at 592 Melrose Avenue.",
+  "lat": 40.5867631,
+  "lng": -80.2262221,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.bcpahistory.org/beavercounty/BeaverCountyTopical/Churches/ChurchesbyDenomination/Catholic/CatholicAmbridgeMSU84.html",
+    "kind": "History"
+   },
+   {
+    "url": "https://stjosaphateparchy.com/parishes/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Saint Johns Church",
   "address": "address not listed",
   "start": 2026,
