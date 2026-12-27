@@ -306,6 +306,28 @@
   ]
  },
  {
+  "name": "Water Lily Cafe",
+  "address": "131 Barrack Road",
+  "start": 2014,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Community cafe at 131 Barrack Road, formerly Bailey's Cafe, taken over by the Water Lily Project in 2014. Current visitor listing still shows it operating there.",
+  "lat": 50.7429051,
+  "lng": -1.8028742,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.helpandkindness.co.uk/search/dorset/water",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.visit-christchurch.co.uk/listing/water-lily-cafe/392056301/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Bailey Bridge",
   "address": "Bailey Dr",
   "start": 2026,
