@@ -140,6 +140,32 @@
   ]
  },
  {
+  "name": "Bridgetown Taphouse",
+  "address": "939 Merchant Street",
+  "start": 2015,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Smoke-free neighborhood bar and restaurant that opened in March 2015 in a renovated existing bar building. Current listings still show it operating at 939 Merchant Street.",
+  "lat": 40.5908021,
+  "lng": -80.2299057,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://www.ambridgeconnection.com/ambridge-businesses/bridgetown-taphouse",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.ambridgeconnection.com/local-news/bridgetown-taphouse-set-to-open-in-ambridge",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.restaurantji.com/pa/ambridge/bridgetown-taphouse-/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Saint Johns Church",
   "address": "address not listed",
   "start": 2026,

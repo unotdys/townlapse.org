@@ -79,6 +79,20 @@
    "links": [
     "https://merchantcoffee15003.com/"
    ]
+  },
+  {
+   "name": "Bridgetown Taphouse",
+   "address": "939 Merchant Street",
+   "note": "Smoke-free neighborhood bar and restaurant that opened in March 2015 in a renovated existing bar building. Current listings still show it operating at 939 Merchant Street.",
+   "start": 2015,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "http://www.ambridgeconnection.com/ambridge-businesses/bridgetown-taphouse",
+    "https://www.ambridgeconnection.com/local-news/bridgetown-taphouse-set-to-open-in-ambridge",
+    "https://www.restaurantji.com/pa/ambridge/bridgetown-taphouse-/"
+   ]
   }
  ],
  "corrections": [
