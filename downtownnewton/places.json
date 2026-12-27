@@ -366,6 +366,32 @@
   ]
  },
  {
+  "name": "Karma Fine Crafts",
+  "address": "57 Union Street",
+  "start": 2006,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "Fair-trade handmade gift shop opened in Newton Centre in 2006 and still listed at 57 Union Street in a current local shopping guide.",
+  "lat": 42.3298421,
+  "lng": -71.1924089,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://figcitynews.com/2023/11/time-for-a-treasure-hunt-check-out-newtons-independent-shops/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://ournewton.org/where-to-shop-local-in-newton-this-holiday-season/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.figcitynews.com/2023/11/time-for-a-treasure-hunt-check-out-newtons-independent-shops/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Newton Fire Department - Station 3",
   "address": "31 Willow St",
   "start": 2017,
