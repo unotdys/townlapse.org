@@ -328,6 +328,24 @@
   ]
  },
  {
+  "name": "James and White",
+  "address": "17 Church Street",
+  "start": 2018,
+  "end": 2018,
+  "category": "food",
+  "approx": true,
+  "note": "Eatery listed at 17 Church Street in a 2018 Christchurch guide.",
+  "lat": 50.7330413,
+  "lng": -1.7754856,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.weekendr.co.uk/2018/08/21/beginners-guide-to-christchurch-dorset/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Bailey Bridge",
   "address": "Bailey Dr",
   "start": 2026,

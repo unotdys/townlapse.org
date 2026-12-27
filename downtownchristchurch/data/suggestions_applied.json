@@ -186,6 +186,18 @@
     "https://www.helpandkindness.co.uk/search/dorset/water",
     "https://www.visit-christchurch.co.uk/listing/water-lily-cafe/392056301/"
    ]
+  },
+  {
+   "name": "James and White",
+   "address": "17 Church Street",
+   "note": "Eatery listed at 17 Church Street in a 2018 Christchurch guide.",
+   "start": 2018,
+   "end": 2018,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.weekendr.co.uk/2018/08/21/beginners-guide-to-christchurch-dorset/"
+   ]
   }
  ],
  "corrections": [
