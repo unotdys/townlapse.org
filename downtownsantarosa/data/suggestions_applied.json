@@ -1687,6 +1687,18 @@
      "https://fluxsociety.org/wp-content/uploads/2023/08/Flux-Congress-2023_Program_Aug30.pdf"
     ]
    }
+  },
+  {
+   "target": "Augie's French",
+   "target_address": "535 4th St",
+   "fields": {
+    "start": 2023,
+    "approx": true,
+    "links": [
+     "https://augiesfrench.com/",
+     "https://bohemian.com/rosa-reborn-santa-rosa-renaissance/"
+    ]
+   }
   }
  ]
 }
