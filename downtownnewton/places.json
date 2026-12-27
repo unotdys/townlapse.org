@@ -414,6 +414,28 @@
   ]
  },
  {
+  "name": "Pon de Joy",
+  "address": "212 Sumner Street",
+  "start": 2023,
+  "end": 2026,
+  "category": "food",
+  "approx": true,
+  "note": "Mochi donut shop that opened at 212 Sumner Street, Newton Centre on February 12, 2023; Fig City News reported it closed quietly in early 2026, with Tea22 taking over the space.",
+  "lat": 42.3308802,
+  "lng": -71.1921205,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.figcitynews.com/2023/02/page/2/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.figcitynews.com/2026/08/what-opened-what-closed-and-whats-next-among-newtons-places-to-eat/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Newton Fire Department - Station 3",
   "address": "31 Willow St",
   "start": 2017,
