@@ -814,6 +814,18 @@
      "https://www.giftly.com/gift-card/daredevils-and-queens-salon-santa-rosa-3"
     ]
    }
+  },
+  {
+   "target": "Daredevils Barbershop",
+   "target_address": "122 4th St",
+   "fields": {
+    "start": 2010,
+    "approx": true,
+    "links": [
+     "https://www.daredevilsandqueens.com/",
+     "https://www.daredevilsandqueens.com/barbershop"
+    ]
+   }
   }
  ]
 }
