@@ -4074,15 +4074,24 @@
  {
   "name": "Voices",
   "address": "714 Mendocino Ave",
-  "start": 2026,
+  "start": 2017,
   "end": null,
   "category": "community",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (community centre). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4461866,
-  "lng": -122.7174388
+  "lng": -122.7174388,
+  "links": [
+   {
+    "url": "http://online.flipbuilder.com/opcf/wass/files/basic-html/page21.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://online.flipbuilder.com/opcf/wass/files/basic-html/page21.html",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Chevron",

@@ -1438,6 +1438,18 @@
      "https://www.northbaybiz.com/2015/02/26/inkwells-to-icons/"
     ]
    }
+  },
+  {
+   "target": "Voices",
+   "target_address": "714 Mendocino Ave",
+   "fields": {
+    "start": 2017,
+    "approx": true,
+    "links": [
+     "http://online.flipbuilder.com/opcf/wass/files/basic-html/page21.html",
+     "https://online.flipbuilder.com/opcf/wass/files/basic-html/page21.html"
+    ]
+   }
   }
  ]
 }
