@@ -74,6 +74,32 @@
   ]
  },
  {
+  "name": "United Presbyterian Church of Ambridge",
+  "address": "823 Maplewood Avenue",
+  "start": 1977,
+  "end": 2021,
+  "category": "worship",
+  "approx": true,
+  "note": "United Presbyterian resulted from the 1977 merger of Calvary on Maplewood Avenue and Grace on Merchant Street and worshiped in the Maplewood building; it worshiped there for the last time on Feb. 22, 2021, then joined Zion's First Lutheran. The former church building is now Trinity's Trophimus Center at 823 Maplewood Ave.",
+  "lat": 40.5892474,
+  "lng": -80.2304292,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://tas.edu/the-trophimus-center",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.adpgh.org/ordinations-of-shannon-ames-fuller-scott-means-and-shannon-reed/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.syntrinity.org/featured/taking-steps-of-faith-new-beginnings-for-united-presbyterian-church-in-ambridge/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Saint Johns Church",
   "address": "address not listed",
   "start": 2026,
