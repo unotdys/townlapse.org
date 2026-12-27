@@ -240,6 +240,28 @@
   ]
  },
  {
+  "name": "Christchurch Foot Clinic",
+  "address": "4 Wick Lane",
+  "start": 2021,
+  "end": null,
+  "category": "services",
+  "approx": true,
+  "note": "Podiatry clinic opened in 2021 at 4 Wick Lane; clinic website still lists that address in its August 2026 privacy policy.",
+  "lat": 50.7333149,
+  "lng": -1.7762619,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://christchurchdirectory.uk/listing/christchurch-foot-clinic-christchurch",
+    "kind": "Article"
+   },
+   {
+    "url": "https://christchurchfootclinic.co.uk/privacy-policy/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Bailey Bridge",
   "address": "Bailey Dr",
   "start": 2026,

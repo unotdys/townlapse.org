@@ -134,6 +134,19 @@
     "https://www.thepriory-restaurant.co.uk/",
     "https://www.totalguidetodorset.com/business/meets-the-priory-restaurant-dorset/"
    ]
+  },
+  {
+   "name": "Christchurch Foot Clinic",
+   "address": "4 Wick Lane",
+   "note": "Podiatry clinic opened in 2021 at 4 Wick Lane; clinic website still lists that address in its August 2026 privacy policy.",
+   "start": 2021,
+   "end": null,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://christchurchdirectory.uk/listing/christchurch-foot-clinic-christchurch",
+    "https://christchurchfootclinic.co.uk/privacy-policy/"
+   ]
   }
  ],
  "corrections": [
