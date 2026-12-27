@@ -1769,15 +1769,24 @@
  {
   "name": "Noble Folk",
   "address": "539 4th St",
-  "start": 2026,
+  "start": 2018,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (ice cream). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4403518,
-  "lng": -122.7145737
+  "lng": -122.7145737,
+  "links": [
+   {
+    "url": "https://www.sonomamag.com/healdsburgs-coolest-pie-and-ice-cream-shop-noble-folk-coming-to-santa-rosa/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/local-lgbtq-owned-businesses-to-support-this-pride-month-and-all-year-long/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Touch Lash & Body Studio",

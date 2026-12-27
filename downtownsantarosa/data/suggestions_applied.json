@@ -668,6 +668,18 @@
      "https://www.sonomamag.com/stout-brothers-2/"
     ]
    }
+  },
+  {
+   "target": "Noble Folk",
+   "target_address": "539 4th St",
+   "fields": {
+    "start": 2018,
+    "approx": true,
+    "links": [
+     "https://www.sonomamag.com/healdsburgs-coolest-pie-and-ice-cream-shop-noble-folk-coming-to-santa-rosa/",
+     "https://www.sonomamag.com/local-lgbtq-owned-businesses-to-support-this-pride-month-and-all-year-long/"
+    ]
+   }
   }
  ]
 }
