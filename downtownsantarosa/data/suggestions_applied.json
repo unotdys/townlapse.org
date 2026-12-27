@@ -677,6 +677,19 @@
    "links": [
     "https://davesneighborhoodmarket.com/about/"
    ]
+  },
+  {
+   "name": "La Gare French Restaurant",
+   "address": "208 Wilson Street",
+   "note": "French restaurant in Historic Railroad Square opened in July 1979 and still open seven nights a week.",
+   "start": 1979,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://lagarerestaurant.com/",
+    "https://www.santarosametrochamber.com/directory/la-gare-french-restaurant/"
+   ]
   }
  ],
  "corrections": [

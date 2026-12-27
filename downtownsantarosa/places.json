@@ -1168,6 +1168,28 @@
   ]
  },
  {
+  "name": "La Gare French Restaurant",
+  "address": "208 Wilson Street",
+  "start": 1979,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "French restaurant in Historic Railroad Square opened in July 1979 and still open seven nights a week.",
+  "lat": 38.4370383,
+  "lng": -122.7202728,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://lagarerestaurant.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.santarosametrochamber.com/directory/la-gare-french-restaurant/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
@@ -3383,28 +3405,6 @@
   "note": "Open today (car repair). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4464016,
   "lng": -122.703016
- },
- {
-  "name": "La Gare",
-  "address": "208 Wilson St",
-  "start": 1979,
-  "end": null,
-  "category": "food",
-  "approx": true,
-  "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4370383,
-  "lng": -122.7202728,
-  "links": [
-   {
-    "url": "https://lagarerestaurant.com/",
-    "kind": "Article"
-   },
-   {
-    "url": "https://www.sonomamag.com/santa-rosa-restaurant-to-be-featured-on-check-please/",
-    "kind": "Article"
-   }
-  ]
  },
  {
   "name": "Mi Pueblo",
