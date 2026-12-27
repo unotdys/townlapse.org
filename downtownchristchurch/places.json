@@ -1001,15 +1001,24 @@
  {
   "name": "Travelodge Christchurch",
   "address": "20 Saxon Square",
-  "start": 2026,
+  "start": 2014,
   "end": null,
   "category": "hotel",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (hotel). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 50.7358033,
-  "lng": -1.7777464
+  "lng": -1.7777464,
+  "links": [
+   {
+    "url": "https://hoteldesigns.net/page/3/?s=independent+hotel+show",
+    "kind": "Article"
+   },
+   {
+    "url": "https://ratings.food.gov.uk/business/1351726/travelodge-christchurch-christchurch/online-ratings",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Coral",

@@ -205,6 +205,18 @@
      "https://www.dorsetlifestyle.co.uk/info/starlight-indian-cuisine-christchurch"
     ]
    }
+  },
+  {
+   "target": "Travelodge Christchurch",
+   "target_address": "20 Saxon Square",
+   "fields": {
+    "start": 2014,
+    "approx": true,
+    "links": [
+     "https://hoteldesigns.net/page/3/?s=independent+hotel+show",
+     "https://ratings.food.gov.uk/business/1351726/travelodge-christchurch-christchurch/online-ratings"
+    ]
+   }
   }
  ]
 }
