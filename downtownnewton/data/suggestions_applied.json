@@ -164,6 +164,19 @@
     "https://www.figcitynews.com/2025/06/bmbi-fitness-studio-marks-5-years-on-union-street/",
     "https://www.mindbodyonline.com/explore/locations/bigger-muscles-better-intentions"
    ]
+  },
+  {
+   "name": "Lee's Burger Place",
+   "address": "216 Sumner Street",
+   "note": "Burger restaurant in Newton Centre described as brand new in April 2011. A current Newton Centre business listing still shows Lee's Burgers at 216 Sumner Street.",
+   "start": 2011,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.allovernewton.com/newton-centre-plaza",
+    "https://www.hercampus.com/school/bc/breaking-bc-bubble-discovering-newton-centre-0/"
+   ]
   }
  ],
  "corrections": [

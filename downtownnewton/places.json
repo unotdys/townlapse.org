@@ -300,6 +300,28 @@
   ]
  },
  {
+  "name": "Lee's Burger Place",
+  "address": "216 Sumner Street",
+  "start": 2011,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Burger restaurant in Newton Centre described as brand new in April 2011. A current Newton Centre business listing still shows Lee's Burgers at 216 Sumner Street.",
+  "lat": 42.3308802,
+  "lng": -71.1921205,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.allovernewton.com/newton-centre-plaza",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hercampus.com/school/bc/breaking-bc-bubble-discovering-newton-centre-0/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Newton Fire Department - Station 3",
   "address": "31 Willow St",
   "start": 2017,
