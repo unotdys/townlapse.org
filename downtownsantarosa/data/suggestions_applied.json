@@ -1517,6 +1517,19 @@
      "https://www.fashyas.com/US/Santa-Rosa/268812506524586/Forever-21"
     ]
    }
+  },
+  {
+   "target": "Hot Topic",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "1006 Santa Rosa Plaza",
+    "start": 2000,
+    "approx": true,
+    "links": [
+     "https://www.apparelnews.net/news/2001/may/04/torrid-hot-topics-alternative-retail-for-plus/",
+     "https://www.downtownsantarosa.org/explore/shop/clothing-and-accessories"
+    ]
+   }
   }
  ]
 }

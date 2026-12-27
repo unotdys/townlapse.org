@@ -4981,16 +4981,25 @@
  },
  {
   "name": "Hot Topic",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "1006 Santa Rosa Plaza",
+  "start": 2000,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4397613,
-  "lng": -122.7163951
+  "lat": 38.4387767,
+  "lng": -122.7167739,
+  "links": [
+   {
+    "url": "https://www.apparelnews.net/news/2001/may/04/torrid-hot-topics-alternative-retail-for-plus/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.downtownsantarosa.org/explore/shop/clothing-and-accessories",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Aeropostale",
