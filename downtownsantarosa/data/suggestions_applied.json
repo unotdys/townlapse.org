@@ -594,6 +594,18 @@
      "https://www.metroactive.com/bohemian/02.18.09/eats-0907.html"
     ]
    }
+  },
+  {
+   "target": "Augie's French",
+   "target_address": "535 4th St",
+   "fields": {
+    "start": 2023,
+    "approx": true,
+    "links": [
+     "https://augiesfrench.com/",
+     "https://www.sonomamag.com/new-augies-restaurant-in-downtown-santa-rosa-is-starks-style-french/"
+    ]
+   }
   }
  ]
 }
