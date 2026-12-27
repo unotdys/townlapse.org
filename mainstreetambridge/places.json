@@ -798,15 +798,20 @@
  {
   "name": "APlus",
   "address": "800 Merchant St",
-  "start": 2026,
+  "start": 1996,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (convenience). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 40.5894156,
-  "lng": -80.2289348
+  "lng": -80.2289348,
+  "links": [
+   {
+    "url": "https://benefitsexplorer.com/ebt-stores/pennsylvania/ambridge",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Zion's First Evangelical Lutheran Church-",
