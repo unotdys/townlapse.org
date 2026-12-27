@@ -684,6 +684,40 @@
   ]
  },
  {
+  "name": "Caritas Village",
+  "address": "516 Morgan St",
+  "start": 2022,
+  "end": null,
+  "category": "community",
+  "approx": true,
+  "note": "Catholic Charities' Caritas Center, the homeless-services component of Caritas Village, opened in fall/September 2022 on the Morgan/A/6th/7th block in downtown Santa Rosa; current Catholic Charities of California location list shows Caritas Village at 516 Morgan St, Santa Rosa, still operating.",
+  "lat": 38.4403705,
+  "lng": -122.7195713,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://catholiccharitiesca.org/location/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://content.govdelivery.com/accounts/CASANTA/bulletins/35c5282",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.srcity.org/2910/Caritas-Village",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.srcity.org/m/newsflash/Archive/Item/1920?arcId=5435",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.srcity.org/m/newsflash/Archive/Item/1920?arcId=5451",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,

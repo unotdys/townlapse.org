@@ -395,6 +395,22 @@
     "https://www.sonomamag.com/best-counter-service-restaurants-in-sonoma-county-2018/",
     "https://www.sonomamag.com/miracle-plum-closing-in-santa-rosa/"
    ]
+  },
+  {
+   "name": "Caritas Village",
+   "address": "516 Morgan St",
+   "note": "Catholic Charities' Caritas Center, the homeless-services component of Caritas Village, opened in fall/September 2022 on the Morgan/A/6th/7th block in downtown Santa Rosa; current Catholic Charities of California location list shows Caritas Village at 516 Morgan St, Santa Rosa, still operating.",
+   "start": 2022,
+   "end": null,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "https://catholiccharitiesca.org/location/",
+    "https://content.govdelivery.com/accounts/CASANTA/bulletins/35c5282",
+    "https://www.srcity.org/2910/Caritas-Village",
+    "https://www.srcity.org/m/newsflash/Archive/Item/1920?arcId=5435",
+    "https://www.srcity.org/m/newsflash/Archive/Item/1920?arcId=5451"
+   ]
   }
  ],
  "corrections": [
