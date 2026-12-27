@@ -3288,15 +3288,24 @@
  {
   "name": "Courtyard Santa Rosa",
   "address": "175 Railroad St",
-  "start": 2026,
+  "start": 1989,
   "end": null,
   "category": "hotel",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (hotel). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4355177,
-  "lng": -122.7207253
+  "lng": -122.7207253,
+  "links": [
+   {
+    "url": "https://us.trip.com/hotels/santa-rosa-hotel-detail-2247839/courtyard-by-marriott-santa-rosa/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.tripening.com/hotels/us-ca-santa-rosa/2070805-courtyard-by-marriott-santa-rosa",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Saturday Afternoon Club",

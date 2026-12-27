@@ -1207,6 +1207,18 @@
      "https://zodiaccalculator.com/psychic/us/santa-rosa"
     ]
    }
+  },
+  {
+   "target": "Courtyard Santa Rosa",
+   "target_address": "175 Railroad St",
+   "fields": {
+    "start": 1989,
+    "approx": true,
+    "links": [
+     "https://us.trip.com/hotels/santa-rosa-hotel-detail-2247839/courtyard-by-marriott-santa-rosa/",
+     "https://www.tripening.com/hotels/us-ca-santa-rosa/2070805-courtyard-by-marriott-santa-rosa"
+    ]
+   }
   }
  ]
 }
