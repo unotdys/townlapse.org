@@ -640,6 +640,28 @@
   ]
  },
  {
+  "name": "The Branch Line",
+  "address": "10 4th Street",
+  "start": 2022,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Plant-based eatery and mercantile opened in early 2022 in the former Flying Goat Coffee space in Old Railroad Square at 10 Fourth St.; Sonoma Magazine in April 2025 still described owner Kim Bourdet as owning The Branch Line at 10 Fourth St.",
+  "lat": 38.4368673,
+  "lng": -122.7212563,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.sonomamag.com/best-vegan-vegetarian-restaurants-in-sonoma-county/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/cafe-des-croissants-will-open-new-location-in-the-former-pharmacy-in-santa-rosa/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
