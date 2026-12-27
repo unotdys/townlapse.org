@@ -400,6 +400,19 @@
      "https://www.tickettailor.com/events/littletreasuresvillage/1687861"
     ]
    }
+  },
+  {
+   "target": "Dorset Blind Association",
+   "target_address": "13 Saxon Square",
+   "fields": {
+    "start": 2018,
+    "category": "retail",
+    "approx": true,
+    "links": [
+     "https://dorsetblind.org.uk/charity-shops/",
+     "https://dorsetblind.org.uk/our-second-charity-shop-officially-opened-in-christchurch/"
+    ]
+   }
   }
  ]
 }
