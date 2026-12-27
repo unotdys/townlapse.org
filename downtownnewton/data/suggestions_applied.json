@@ -26,6 +26,19 @@
     "https://stellanewtoncentre.com/",
     "https://www.bostonglobe.com/2023/08/03/lifestyle/south-end-favorite-stella-opens-newton-fields-west-brings-art-appetizers-allston/"
    ]
+  },
+  {
+   "name": "Hebrew College",
+   "address": "160 Herrick Road",
+   "note": "Moved into its Newton Centre campus in 2002; in December 2022 it was still at 160 Herrick Road and relocated to 1860 Washington Street effective Jan. 3, 2023.",
+   "start": 2002,
+   "end": 2023,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "https://hebrewcollege.edu/about/history/",
+    "https://t.e2ma.net/webview/mv32oh/dd53124707ede669752eb4b2ca4a3b1a"
+   ]
   }
  ],
  "corrections": [
