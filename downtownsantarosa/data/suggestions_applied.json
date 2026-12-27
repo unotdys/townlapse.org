@@ -2125,6 +2125,19 @@
      "https://www.sonomamag.com/page/204/?page_id=0"
     ]
    }
+  },
+  {
+   "target": "Saturday Afternoon Club",
+   "target_address": "430 10th St",
+   "fields": {
+    "start": 1908,
+    "approx": true,
+    "links": [
+     "https://online.flipbuilder.com/opcf/idkc/files/basic-html/page33.html",
+     "https://thesaturdayafternoonclub.com/history",
+     "https://www.charitynavigator.org/ein/941010616"
+    ]
+   }
   }
  ]
 }
