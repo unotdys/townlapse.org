@@ -2187,6 +2187,18 @@
      "https://www.tripadvisor.in/Restaurant_Review-g33055-d10431039-Reviews-Kafal_Restaurant-Santa_Rosa_Sonoma_County_California.html"
     ]
    }
+  },
+  {
+   "target": "Hotel La Rose",
+   "target_address": "308 Wilson St",
+   "fields": {
+    "start": 1907,
+    "approx": true,
+    "links": [
+     "https://www.hotellarose.com",
+     "https://www.santarosametrochamber.com/directory/hotel-la-rose/"
+    ]
+   }
   }
  ]
 }
