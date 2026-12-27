@@ -4279,15 +4279,24 @@
  {
   "name": "3 Disciples Brewing",
   "address": "501 Mendocino Ave",
-  "start": 2026,
+  "start": 2019,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (pub). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4423498,
-  "lng": -122.7157218
+  "lng": -122.7157218,
+  "links": [
+   {
+    "url": "https://bohemian.com/3-d-vision-1/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://drinkmemag.com/10-reasons-to-visit-sonoma-in-march",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Dierk's Parkside Cafe",

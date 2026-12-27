@@ -1462,6 +1462,18 @@
      "https://www.sonomamag.com/sonoma-county-restaurants-5-hot-places-to-eat-and-drink-right-now/"
     ]
    }
+  },
+  {
+   "target": "3 Disciples Brewing",
+   "target_address": "501 Mendocino Ave",
+   "fields": {
+    "start": 2019,
+    "approx": true,
+    "links": [
+     "https://bohemian.com/3-d-vision-1/",
+     "https://drinkmemag.com/10-reasons-to-visit-sonoma-in-march"
+    ]
+   }
   }
  ]
 }
