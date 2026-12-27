@@ -3050,15 +3050,32 @@
  {
   "name": "Santa Rosa Central Branch Sonoma County Library",
   "address": "211 E St",
-  "start": 2026,
+  "start": 1967,
   "end": null,
   "category": "civic",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (library). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4413719,
-  "lng": -122.7108408
+  "lng": -122.7108408,
+  "links": [
+   {
+    "url": "https://legacy.sonomalibrary.org/about/timeline",
+    "kind": "History"
+   },
+   {
+    "url": "https://legacy.sonomalibrary.org/locations/central-santa-rosa-library/about-central-library",
+    "kind": "History"
+   },
+   {
+    "url": "https://oac.cdlib.org/findaid/ark:/13030/c8j96dd6/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.downtownsantarosa.org/explore/parks-and-public-spaces",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Russian River Brewing Company",
