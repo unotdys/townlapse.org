@@ -241,15 +241,28 @@
  {
   "name": "The Moonbeam Jar",
   "address": "812 Merchant St",
-  "start": 2026,
+  "start": 2014,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (second hand). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 40.5895414,
-  "lng": -80.2290662
+  "lng": -80.2290662,
+  "links": [
+   {
+    "url": "http://www.ambridgeconnection.com/local-news/december-celebrations-fundraiser-and-more",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.ambridgeconnection.com/local-news/december-celebrations-fundraiser-and-more",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.ambridgeconnection.com/local-news/rewind-a-look-back-at-the-stories-of-2014",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Lottery Ticket",

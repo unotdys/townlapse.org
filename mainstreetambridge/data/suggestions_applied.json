@@ -25,6 +25,19 @@
      "https://www.ambridgeconnection.com/local-news/rewind-a-look-back-at-the-stories-of-2014"
     ]
    }
+  },
+  {
+   "target": "The Moonbeam Jar",
+   "target_address": "812 Merchant St",
+   "fields": {
+    "start": 2014,
+    "approx": true,
+    "links": [
+     "http://www.ambridgeconnection.com/local-news/december-celebrations-fundraiser-and-more",
+     "https://www.ambridgeconnection.com/local-news/december-celebrations-fundraiser-and-more",
+     "https://www.ambridgeconnection.com/local-news/rewind-a-look-back-at-the-stories-of-2014"
+    ]
+   }
   }
  ]
 }
