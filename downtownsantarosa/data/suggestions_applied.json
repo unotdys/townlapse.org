@@ -1258,6 +1258,18 @@
      "https://www.hotel-online.com/news/greystone-hotels-reveals-details-for-transformation-of-downtown-santa-rosa"
     ]
    }
+  },
+  {
+   "target": "Barnes & Noble",
+   "target_address": "700 4th St",
+   "fields": {
+    "start": 1995,
+    "approx": true,
+    "links": [
+     "http://adaptandreuse.com/this-moderne-style-barnes-noble-in-california-was-once-a-department-store/",
+     "https://stores.barnesandnoble.com/store/2603?type=AR"
+    ]
+   }
   }
  ]
 }
