@@ -359,6 +359,20 @@
      "https://www.postofficeviews.co.uk/national-consultation-team/christchurch-bh23-1bw-320508/results/christchurch320508-customerdecisionletter.pdf"
     ]
    }
+  },
+  {
+   "target": "Healthy Hearing",
+   "target_address": "3 Saxon Square",
+   "fields": {
+    "address": "3a Saxon Square",
+    "start": 2022,
+    "category": "services",
+    "approx": true,
+    "links": [
+     "https://www.healthyhearing.co.uk/centres/christchurch",
+     "https://www.yell.com/biz/healthy-hearing-christchurch-10265268/"
+    ]
+   }
   }
  ]
 }

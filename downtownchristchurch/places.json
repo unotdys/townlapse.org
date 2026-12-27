@@ -1975,16 +1975,25 @@
  },
  {
   "name": "Healthy Hearing",
-  "address": "3 Saxon Square",
-  "start": 2026,
+  "address": "3a Saxon Square",
+  "start": 2022,
   "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "category": "services",
+  "approx": true,
   "source": "osm",
   "note": "Open today (hearing aids). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 50.7352185,
-  "lng": -1.7773774
+  "lat": 50.7355955,
+  "lng": -1.7776772,
+  "links": [
+   {
+    "url": "https://www.healthyhearing.co.uk/centres/christchurch",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.yell.com/biz/healthy-hearing-christchurch-10265268/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Grape Tree",
