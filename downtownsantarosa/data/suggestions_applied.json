@@ -167,6 +167,19 @@
     "https://threebestrated.com/italian-restaurants-in-santa-rosa-ca",
     "https://www.lococos.net/"
    ]
+  },
+  {
+   "name": "Paradise Sushi & Grill",
+   "address": "119 4th St",
+   "note": "ThreeBestRated lists Paradise Sushi & Grill at 119 4th Street since 2016. The restaurant site confirms its Railroad Square location at 119 4th Street.",
+   "start": 2016,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://paradisesushi.net/",
+    "https://threebestrated.com/sushi-in-santa-rosa-ca"
+   ]
   }
  ],
  "corrections": [
