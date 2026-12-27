@@ -137,6 +137,20 @@
     "https://www.bostonmagazine.com/best-of-boston-2022/service/",
     "https://www.drmoranmedspa.com/mens-den/"
    ]
+  },
+  {
+   "name": "Panera Bread",
+   "address": "1241 Centre Street",
+   "note": "Bakery-cafe opened November 2010 at 1241 Centre Street in Newton Centre and closed December 15, 2020 when its lease ended.",
+   "start": 2010,
+   "end": 2020,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://nerej.com/panera-bread-opens-in-3-750-s-f-at-1241-centre-st-in-newton-centre",
+    "https://patch.com/massachusetts/newton/tatte-bakery-cafe-open-newton-centre",
+    "https://pintown.com/event/793348-many-businesses-expected-worst"
+   ]
   }
  ],
  "corrections": [

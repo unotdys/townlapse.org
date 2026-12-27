@@ -252,6 +252,32 @@
   ]
  },
  {
+  "name": "Panera Bread",
+  "address": "1241 Centre Street",
+  "start": 2010,
+  "end": 2020,
+  "category": "food",
+  "approx": true,
+  "note": "Bakery-cafe opened November 2010 at 1241 Centre Street in Newton Centre and closed December 15, 2020 when its lease ended.",
+  "lat": 42.3307631,
+  "lng": -71.1949222,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://nerej.com/panera-bread-opens-in-3-750-s-f-at-1241-centre-st-in-newton-centre",
+    "kind": "Article"
+   },
+   {
+    "url": "https://patch.com/massachusetts/newton/tatte-bakery-cafe-open-newton-centre",
+    "kind": "Article"
+   },
+   {
+    "url": "https://pintown.com/event/793348-many-businesses-expected-worst",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Newton Fire Department - Station 3",
   "address": "31 Willow St",
   "start": 2017,
