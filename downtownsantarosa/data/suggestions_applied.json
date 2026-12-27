@@ -425,6 +425,19 @@
     "https://www.sonomamag.com/americana-opens-in-santa-rosa-with-locally-sourced-comfort-food/",
     "https://www.sonomamag.com/estero-cafe-owners-open-americana-restaurant-in-santa-rosa/"
    ]
+  },
+  {
+   "name": "4th Street Social Club",
+   "address": "643 Fourth Street",
+   "note": "Downtown restaurant at 643 Fourth St. listed among Sonoma County's 2020 openings, having opened just weeks before shelter-in-place orders; Sonoma Magazine reported in October 2021 that owners decided to close Oct. 11, 2021 due to pandemic losses.",
+   "start": 2020,
+   "end": 2021,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.sonomamag.com/4th-street-social-club-closing-in-santa-rosa/",
+    "https://www.sonomamag.com/biggest-2020-sonoma-county-restaurant-openings-and-closings/"
+   ]
   }
  ],
  "corrections": [
