@@ -177,6 +177,19 @@
     "https://www.allovernewton.com/newton-centre-plaza",
     "https://www.hercampus.com/school/bc/breaking-bc-bubble-discovering-newton-centre-0/"
    ]
+  },
+  {
+   "name": "Vaiani & Clarke Salon",
+   "address": "15 Cypress Street",
+   "note": "Hair salon launched in 2013; its current site lists the salon at 15 Cypress Street in Newton with opening hours.",
+   "start": 2013,
+   "end": null,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://www.vaianiclarke.com/about",
+    "https://www.vaianiclarke.com/our-team"
+   ]
   }
  ],
  "corrections": [

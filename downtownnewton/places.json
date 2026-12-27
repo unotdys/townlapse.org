@@ -322,6 +322,28 @@
   ]
  },
  {
+  "name": "Vaiani & Clarke Salon",
+  "address": "15 Cypress Street",
+  "start": 2013,
+  "end": null,
+  "category": "services",
+  "approx": true,
+  "note": "Hair salon launched in 2013; its current site lists the salon at 15 Cypress Street in Newton with opening hours.",
+  "lat": 42.328603,
+  "lng": -71.1950682,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.vaianiclarke.com/about",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.vaianiclarke.com/our-team",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Newton Fire Department - Station 3",
   "address": "31 Willow St",
   "start": 2017,
