@@ -13,6 +13,19 @@
     "https://thelounges.co.uk/arcado/",
     "https://www.morningadvertiser.co.uk/Article/2012/09/04/Loungers-confirms-locations-of-north-west-openings/"
    ]
+  },
+  {
+   "name": "Regent Centre",
+   "address": "51 High St",
+   "note": "The Regent opened on Boxing Day 1931 as Christchurch's cinema and later became the Regent Centre arts venue. Visit Dorset places the Regent box office/information centre at 51 High Street.",
+   "start": 1983,
+   "end": null,
+   "category": "entertainment",
+   "approx": true,
+   "links": [
+    "https://www.bournemouth.co.uk/listing/the-regent-centre",
+    "https://www.visit-dorset.com/listing/christchurch-information-centre/65272301/"
+   ]
   }
  ],
  "corrections": [

@@ -26,6 +26,28 @@
   ]
  },
  {
+  "name": "Regent Centre",
+  "address": "51 High St",
+  "start": 1983,
+  "end": null,
+  "category": "entertainment",
+  "approx": true,
+  "note": "The Regent opened on Boxing Day 1931 as Christchurch's cinema and later became the Regent Centre arts venue. Visit Dorset places the Regent box office/information centre at 51 High Street.",
+  "lat": 51.394706,
+  "lng": 0.1794239,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.bournemouth.co.uk/listing/the-regent-centre",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.visit-dorset.com/listing/christchurch-information-centre/65272301/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Bailey Bridge",
   "address": "Bailey Dr",
   "start": 2026,
@@ -1187,19 +1209,6 @@
   "note": "Open today (jewelry). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 50.7355702,
   "lng": -1.7781677
- },
- {
-  "name": "Regent Centre",
-  "address": "51 High St",
-  "start": 2026,
-  "end": null,
-  "category": "entertainment",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (cinema). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 50.734142,
-  "lng": -1.7769703
  },
  {
   "name": "Superpet",
