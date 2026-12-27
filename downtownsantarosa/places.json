@@ -744,6 +744,32 @@
   ]
  },
  {
+  "name": "Fleet Feet",
+  "address": "720 3rd Street",
+  "start": 2021,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "Running store; Downtown Action Organization minutes for 8 March 2021 (in its FY2021 annual report, opened) say Fleet Feet was moving to 3rd Street in the next month, and current Fleet Feet and Downtown Santa Rosa listings (opened) place Fleet Feet at 720 3rd Street, still open.",
+  "lat": 38.4404353,
+  "lng": -122.7113258,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://visit-santa-rosa.s3.amazonaws.com/images/files/FY2021-Annual-Report_Final.pdf?v=1706527252",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.downtownsantarosa.org/explore/shop/clothing-and-accessories",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.fleetfeet.com/locations",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
