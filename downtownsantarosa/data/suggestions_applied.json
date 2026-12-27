@@ -964,6 +964,18 @@
      "https://www.sonomamag.com/tag/knitting-in-sonoma/"
     ]
    }
+  },
+  {
+   "target": "Old Town Furniture",
+   "target_address": "110 4th St",
+   "fields": {
+    "start": 1981,
+    "approx": true,
+    "links": [
+     "https://www.railroadsquare.net/business/old-town-furniture/",
+     "https://www.santarosametrochamber.com/directory/oldtown-furniture-furniture-depot/"
+    ]
+   }
   }
  ]
 }

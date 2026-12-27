@@ -2372,15 +2372,24 @@
  {
   "name": "Old Town Furniture",
   "address": "110 4th St",
-  "start": 2026,
+  "start": 1981,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (furniture). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4374935,
-  "lng": -122.7202228
+  "lng": -122.7202228,
+  "links": [
+   {
+    "url": "https://www.railroadsquare.net/business/old-town-furniture/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.santarosametrochamber.com/directory/oldtown-furniture-furniture-depot/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Abyssinia",
