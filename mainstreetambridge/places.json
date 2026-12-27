@@ -122,6 +122,24 @@
   ]
  },
  {
+  "name": "Merchant Coffee Co.",
+  "address": "922 Merchant Street",
+  "start": 2020,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Woman and veteran owned cafe that opened in September 2020 and expanded to a breakfast and lunch cafe in 2023. Its current website lists 922 Merchant Street, Ambridge, with daily hours.",
+  "lat": 40.5906641,
+  "lng": -80.2296362,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://merchantcoffee15003.com/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Saint Johns Church",
   "address": "address not listed",
   "start": 2026,

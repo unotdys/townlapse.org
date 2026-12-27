@@ -67,6 +67,18 @@
     "https://breweriesinpa.com/meet-the-brewers-mike-haas-donnie-cardone-of-altered-genius-brewing/",
     "https://www.newsworkslab.com/skill-games-removal-will-cost-bars-clubs-and-small-towns/"
    ]
+  },
+  {
+   "name": "Merchant Coffee Co.",
+   "address": "922 Merchant Street",
+   "note": "Woman and veteran owned cafe that opened in September 2020 and expanded to a breakfast and lunch cafe in 2023. Its current website lists 922 Merchant Street, Ambridge, with daily hours.",
+   "start": 2020,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://merchantcoffee15003.com/"
+   ]
   }
  ],
  "corrections": [
