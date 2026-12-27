@@ -120,6 +120,20 @@
     "https://progressivegrocer.com/delhaize-completes-sale-bottom-dollar-aldi",
     "https://www.prnewswire.com/news-releases/bottom-dollar-food-to-open-seven-additional-stores-in-the-greater-pittsburgh-and-youngstown-ohio-markets-on-thursday-feb-9-138595054.html"
    ]
+  },
+  {
+   "name": "Saints Peter and Paul Ukrainian Catholic Church",
+   "address": "404 6th Street",
+   "note": "Ukrainian Catholic parish founded in 1907, purchasing lots and a small brick church that August on the site of the present church. A 2023 bulletin lists it at 404 6th Street and its parish site remains active.",
+   "start": 1907,
+   "end": null,
+   "category": "worship",
+   "approx": true,
+   "links": [
+    "http://www.holytrinityucc.com/uploads/1/2/6/5/126533386/2023-03-19.pdf",
+    "https://www.bcpahistory.org/beavercounty/BeaverCountyTopical/Churches/ChurchesbyDenomination/Catholic/CatholicAmbridgeMSU84.html",
+    "https://www.sspeter-paul.com/"
+   ]
   }
  ],
  "corrections": [
