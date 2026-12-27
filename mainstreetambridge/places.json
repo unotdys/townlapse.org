@@ -1074,15 +1074,24 @@
  {
   "name": "Holy Ghost Orthodox Church",
   "address": "210 Maplewood Ave",
-  "start": 2026,
+  "start": 1907,
   "end": null,
   "category": "worship",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (place of worship). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 40.5807498,
-  "lng": -80.223763
+  "lng": -80.223763,
+  "links": [
+   {
+    "url": "https://www.holyghostoca.org/parishlife",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.ocadwpa.org/parishes",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Cobblestone Inn & Suites",
