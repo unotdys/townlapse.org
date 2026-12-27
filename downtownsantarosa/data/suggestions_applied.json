@@ -1040,6 +1040,19 @@
      "https://www.sonomamag.com/the-best-places-to-eat-in-santa-rosas-railroad-square/"
     ]
    }
+  },
+  {
+   "target": "Hotel La Rose",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "308 Wilson St",
+    "start": 1907,
+    "approx": true,
+    "links": [
+     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/78000802_text",
+     "https://www.hotellarose.com/about/faqs"
+    ]
+   }
   }
  ]
 }

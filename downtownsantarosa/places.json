@@ -2956,16 +2956,25 @@
  },
  {
   "name": "Hotel La Rose",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "308 Wilson St",
+  "start": 1907,
   "end": null,
   "category": "hotel",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (hotel). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.437973,
-  "lng": -122.720884
+  "lat": 38.4379273,
+  "lng": -122.7209244,
+  "links": [
+   {
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/78000802_text",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.hotellarose.com/about/faqs",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Sonoma County Museum",
