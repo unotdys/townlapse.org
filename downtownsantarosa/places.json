@@ -1654,7 +1654,7 @@
  {
   "name": "Kafal Restaurant",
   "address": "535 Ross St",
-  "start": 2022,
+  "start": 2016,
   "end": null,
   "category": "food",
   "approx": true,
@@ -1670,6 +1670,14 @@
    {
     "url": "https://www.doordash.com/store/1280510/",
     "kind": "Article"
+   },
+   {
+    "url": "https://www.restaurantji.com/ca/santa-rosa/kafal-restaurant-/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.tripadvisor.in/Restaurant_Review-g33055-d10431039-Reviews-Kafal_Restaurant-Santa_Rosa_Sonoma_County_California.html",
+    "kind": "Listing"
    }
   ]
  },

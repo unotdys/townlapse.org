@@ -2150,6 +2150,18 @@
      "https://www.charitynavigator.org/ein/941010616"
     ]
    }
+  },
+  {
+   "target": "Kafal Restaurant",
+   "target_address": "535 Ross St",
+   "fields": {
+    "start": 2016,
+    "approx": true,
+    "links": [
+     "https://www.restaurantji.com/ca/santa-rosa/kafal-restaurant-/",
+     "https://www.tripadvisor.in/Restaurant_Review-g33055-d10431039-Reviews-Kafal_Restaurant-Santa_Rosa_Sonoma_County_California.html"
+    ]
+   }
   }
  ]
 }
