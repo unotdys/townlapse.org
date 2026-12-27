@@ -260,6 +260,28 @@
   ]
  },
  {
+  "name": "Lococo's Cucina Rustica",
+  "address": "117 4th St",
+  "start": 2005,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "ThreeBestRated lists Lococo's Cucina Rustica at 117 4th Street since 2005. The restaurant's own site confirms the 117 4th Street address.",
+  "lat": 38.4378038,
+  "lng": -122.7202105,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://threebestrated.com/italian-restaurants-in-santa-rosa-ca",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.lococos.net/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
@@ -2643,19 +2665,6 @@
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.437755,
   "lng": -122.7203202
- },
- {
-  "name": "Lococo's Cucina Rustica",
-  "address": "117 4th St",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4378038,
-  "lng": -122.7202105
  },
  {
   "name": "Paradise Sushi & Grill",

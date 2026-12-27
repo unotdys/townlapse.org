@@ -154,6 +154,19 @@
     "https://www.keegancoppin.com/category/general/",
     "https://www.sonomamag.com/best-sonoma-county-breweries/"
    ]
+  },
+  {
+   "name": "Lococo's Cucina Rustica",
+   "address": "117 4th St",
+   "note": "ThreeBestRated lists Lococo's Cucina Rustica at 117 4th Street since 2005. The restaurant's own site confirms the 117 4th Street address.",
+   "start": 2005,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://threebestrated.com/italian-restaurants-in-santa-rosa-ca",
+    "https://www.lococos.net/"
+   ]
   }
  ],
  "corrections": [
