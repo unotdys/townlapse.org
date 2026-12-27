@@ -554,6 +554,20 @@
      "https://www.cookfood.net/shops/christchurch"
     ]
    }
+  },
+  {
+   "target": "The Smugglers Run",
+   "target_address": "7-9 Purewell",
+   "fields": {
+    "address": "7-9 Purewell",
+    "start": 2020,
+    "approx": true,
+    "links": [
+     "https://camra.org.uk/pubs/smugglers-christchurch-149582",
+     "https://find-and-update.company-information.service.gov.uk/company/12043730/filing-history",
+     "https://www.thai-basil.co.uk/restaurant/the-smugglers-christchurch/"
+    ]
+   }
   }
  ]
 }

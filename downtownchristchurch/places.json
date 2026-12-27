@@ -2795,15 +2795,28 @@
  {
   "name": "The Smugglers Run",
   "address": "7-9 Purewell",
-  "start": 2026,
+  "start": 2020,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (pub). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 50.7353484,
-  "lng": -1.7672976
+  "lng": -1.7672976,
+  "links": [
+   {
+    "url": "https://find-and-update.company-information.service.gov.uk/company/12043730/filing-history",
+    "kind": "History"
+   },
+   {
+    "url": "https://camra.org.uk/pubs/smugglers-christchurch-149582",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.thai-basil.co.uk/restaurant/the-smugglers-christchurch/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "The Boathouse",
