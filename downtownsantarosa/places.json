@@ -2533,15 +2533,24 @@
  {
   "name": "Steinhouse",
   "address": "631 4th St",
-  "start": 2026,
+  "start": 2023,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (chocolate). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4410389,
-  "lng": -122.7131248
+  "lng": -122.7131248,
+  "links": [
+   {
+    "url": "https://edition.pagesuite.com/tribune/article_popover.aspx?guid=e89dabda-a6e9-49e2-a775-40d271874a79",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.visitsantarosa.com/blog/steinhouse-chocolates-gourmet-foods/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Artistic Ink",

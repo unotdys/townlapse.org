@@ -851,6 +851,18 @@
      "https://bohemian.com/first-bite-1-117/"
     ]
    }
+  },
+  {
+   "target": "Steinhouse",
+   "target_address": "631 4th St",
+   "fields": {
+    "start": 2023,
+    "approx": true,
+    "links": [
+     "https://edition.pagesuite.com/tribune/article_popover.aspx?guid=e89dabda-a6e9-49e2-a775-40d271874a79",
+     "https://www.visitsantarosa.com/blog/steinhouse-chocolates-gourmet-foods/"
+    ]
+   }
   }
  ]
 }
