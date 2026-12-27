@@ -540,6 +540,28 @@
   ]
  },
  {
+  "name": "Third Street Aleworks",
+  "address": "610 3rd Street",
+  "start": 1995,
+  "end": 2023,
+  "category": "food",
+  "approx": true,
+  "note": "Brewpub opened in 1995 at 610 Third St.; its lease expired in 2023 and it ceased food and pub operations there, with Townes taking over the space.",
+  "lat": 38.4398907,
+  "lng": -122.7125197,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://whatnow.com/san-francisco/restaurants/a-new-restaurant-concept-townes-is-debuting-in-santa-rosa/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/unique-sonoma-venues-for-your-holiday-party/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,

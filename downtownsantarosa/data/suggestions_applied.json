@@ -314,6 +314,19 @@
     "https://bohemian.com/pharm-to-table-1/",
     "https://www.sonomamag.com/cafe-des-croissants-will-open-new-location-in-the-former-pharmacy-in-santa-rosa/"
    ]
+  },
+  {
+   "name": "Third Street Aleworks",
+   "address": "610 3rd Street",
+   "note": "Brewpub opened in 1995 at 610 Third St.; its lease expired in 2023 and it ceased food and pub operations there, with Townes taking over the space.",
+   "start": 1995,
+   "end": 2023,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://whatnow.com/san-francisco/restaurants/a-new-restaurant-concept-townes-is-debuting-in-santa-rosa/",
+    "https://www.sonomamag.com/unique-sonoma-venues-for-your-holiday-party/"
+   ]
   }
  ],
  "corrections": [
