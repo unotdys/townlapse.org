@@ -887,6 +887,19 @@
      "https://bohemian.com/first-bite-1-101/"
     ]
    }
+  },
+  {
+   "target": "19Ten Bar & Provisions",
+   "target_address": "115 4th Street",
+   "fields": {
+    "start": 2023,
+    "end": 2024,
+    "approx": true,
+    "links": [
+     "https://idiomstudio.com/blogs/feed/these-sonoma-county-restaurants-put-the-joy-back-into-dining-out",
+     "https://www.sonomamag.com/19ten-closes-in-santa-rosas-railroad-square/"
+    ]
+   }
   }
  ]
 }
