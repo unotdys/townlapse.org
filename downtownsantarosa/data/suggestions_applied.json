@@ -563,6 +563,18 @@
     "https://ausiellos5thstreetgrill.com/about",
     "https://www.visitsantarosa.com/directory/ausiellos-5th-street-bar-grill/"
    ]
+  },
+  {
+   "name": "Mac's Deli & Caf\u00e9",
+   "address": "630 4th Street",
+   "note": "New York-style deli and breakfast cafe opened in 1952 and bought by the Soltani family in 1970. A November 2025 Visit Santa Rosa guide lists it among institutions that continue to serve diners.",
+   "start": 1952,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.visitsantarosa.com/blog/dining-through-time-five-santa-rosa-restaurants-that-have-stood-the-test-of-time/"
+   ]
   }
  ],
  "corrections": [
