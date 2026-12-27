@@ -162,6 +162,28 @@
   ]
  },
  {
+  "name": "Majestic",
+  "address": "21e Saxon Square",
+  "start": 2025,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "Official page lists 21e Saxon Square; Retail Times reported Christchurch store opened on Saxon Square in Aug 2025 article. Letter suffix omitted.",
+  "lat": 50.7359558,
+  "lng": -1.7771254,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://retailtimes.co.uk/majestic-doubles-down-in-dorset-as-it-opens-for-bank-holiday-business-in-christchurch/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.majestic.co.uk/stores/christchurch",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Bailey Bridge",
   "address": "Bailey Dr",
   "start": 2026,
@@ -2682,19 +2704,6 @@
   "note": "Open today (frozen food). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 50.7346868,
   "lng": -1.7772419
- },
- {
-  "name": "Majestic",
-  "address": "21e Saxon Square",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (alcohol). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 50.7359558,
-  "lng": -1.7771254
  },
  {
   "name": "Beacon Centre Christchurch Baptist Church",

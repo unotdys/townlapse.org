@@ -92,6 +92,19 @@
     "https://house-mag.co.uk/the-future-of-advanced-beauty-is-now/",
     "https://house-mag.co.uk/theres-a-new-beauty-spot-in-christchurch/"
    ]
+  },
+  {
+   "name": "Majestic",
+   "address": "21e Saxon Square",
+   "note": "Official page lists 21e Saxon Square; Retail Times reported Christchurch store opened on Saxon Square in Aug 2025 article. Letter suffix omitted.",
+   "start": 2025,
+   "end": null,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://retailtimes.co.uk/majestic-doubles-down-in-dorset-as-it-opens-for-bank-holiday-business-in-christchurch/",
+    "https://www.majestic.co.uk/stores/christchurch"
+   ]
   }
  ],
  "corrections": [
