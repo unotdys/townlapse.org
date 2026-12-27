@@ -3015,15 +3015,24 @@
  {
   "name": "Sonoma County Museum",
   "address": "address not listed",
-  "start": 2026,
+  "start": 1985,
   "end": null,
   "category": "community",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (museum). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.441866,
-  "lng": -122.7184121
+  "lng": -122.7184121,
+  "links": [
+   {
+    "url": "https://sonomacounty.ca.gov/Historical-Records-Commission/Museums/",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.santarosametrochamber.com/directory/museum-of-sonoma-county/",
+    "kind": "History"
+   }
+  ]
  },
  {
   "name": "Santa Rosa Post Office",

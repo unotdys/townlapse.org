@@ -1103,6 +1103,19 @@
      "https://www.sonomamag.com/black-owned-businesses-in-sonoma-county/"
     ]
    }
+  },
+  {
+   "target": "Sonoma County Museum",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "425 Seventh Street",
+    "start": 1985,
+    "approx": true,
+    "links": [
+     "https://sonomacounty.ca.gov/Historical-Records-Commission/Museums/",
+     "https://www.santarosametrochamber.com/directory/museum-of-sonoma-county/"
+    ]
+   }
   }
  ]
 }
