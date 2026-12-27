@@ -1014,6 +1014,32 @@
   ]
  },
  {
+  "name": "Central Santa Rosa Library",
+  "address": "211 E Street",
+  "start": 1966,
+  "end": null,
+  "category": "civic",
+  "approx": true,
+  "note": "Central branch of Sonoma County Library in downtown Santa Rosa. The library facilities plan says the current 211 E Street structure was built in 1966, and it is still listed at that address.",
+  "lat": 38.4414259,
+  "lng": -122.710966,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://sonomalibrary.org/sites/default/files/attachments/facilities/FacilitiesMasterPlan.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://sonomalibrary.org/locations/central-santa-rosa-library",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.santarosametrochamber.com/directory/central-santa-rosa-library/",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
