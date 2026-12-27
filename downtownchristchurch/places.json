@@ -1779,16 +1779,25 @@
  },
  {
   "name": "Bona Fide",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "67 Bargates",
+  "start": 2021,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (alcohol). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 50.7375363,
-  "lng": -1.7807012
+  "lat": 50.7360115,
+  "lng": -1.7792696,
+  "links": [
+   {
+    "url": "https://find-and-update.company-information.service.gov.uk/company/05619894/filing-history",
+    "kind": "History"
+   },
+   {
+    "url": "https://bonafidewines.co.uk/pages/contact",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "meadowbrook Produce",

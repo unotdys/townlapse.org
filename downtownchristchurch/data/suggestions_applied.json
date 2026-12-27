@@ -334,6 +334,19 @@
      "https://newforestguide.com/christchurch-shops/"
     ]
    }
+  },
+  {
+   "target": "Bona Fide",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "67 Bargates",
+    "start": 2021,
+    "approx": true,
+    "links": [
+     "https://bonafidewines.co.uk/pages/contact",
+     "https://find-and-update.company-information.service.gov.uk/company/05619894/filing-history"
+    ]
+   }
   }
  ]
 }
