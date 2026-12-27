@@ -26,6 +26,20 @@
     "https://brewing.com/brewery/united-states/pennsylvania/ambridge/fermata-brewing-company/",
     "https://brilliantstream.com/2022/06/gore-realizes-dream-at-fermata-brewing/"
    ]
+  },
+  {
+   "name": "Ambridge Inn",
+   "address": "2934 Duss Avenue",
+   "note": "The hotel's own history says the 2010 building at 2934 Duss Ave. housed railroad crews and was closed to the public for years, then in 2021, under new ownership, opened its doors to everyone for the first time; Expedia's current listing for Ambridge Inn at 2934 Duss Ave. shows it still operating as a hotel with a restaurant.",
+   "start": 2021,
+   "end": null,
+   "category": "hotel",
+   "approx": true,
+   "links": [
+    "https://ambridgeinn.com/assets/index-DHKkmAAt.js",
+    "https://ambridgeinn.com/index.html",
+    "https://www.expedia.com/Pittsburgh-Hotels-Ambridge-Inn.h88663839.Hotel-Information"
+   ]
   }
  ],
  "corrections": [

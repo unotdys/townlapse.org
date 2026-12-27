@@ -48,6 +48,32 @@
   ]
  },
  {
+  "name": "Ambridge Inn",
+  "address": "2934 Duss Avenue",
+  "start": 2021,
+  "end": null,
+  "category": "hotel",
+  "approx": true,
+  "note": "The hotel's own history says the 2010 building at 2934 Duss Ave. housed railroad crews and was closed to the public for years, then in 2021, under new ownership, opened its doors to everyone for the first time; Expedia's current listing for Ambridge Inn at 2934 Duss Ave. shows it still operating as a hotel with a restaurant.",
+  "lat": 40.5996941,
+  "lng": -80.2262159,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://ambridgeinn.com/assets/index-DHKkmAAt.js",
+    "kind": "Article"
+   },
+   {
+    "url": "https://ambridgeinn.com/index.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.expedia.com/Pittsburgh-Hotels-Ambridge-Inn.h88663839.Hotel-Information",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Saint Johns Church",
   "address": "address not listed",
   "start": 2026,
