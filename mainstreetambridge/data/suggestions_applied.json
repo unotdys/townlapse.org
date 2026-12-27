@@ -134,6 +134,18 @@
     "https://www.bcpahistory.org/beavercounty/BeaverCountyTopical/Churches/ChurchesbyDenomination/Catholic/CatholicAmbridgeMSU84.html",
     "https://www.sspeter-paul.com/"
    ]
+  },
+  {
+   "name": "The Maple Restaurant",
+   "address": "463 Maplewood Avenue",
+   "note": "Family restaurant founded August 19, 1963 at its current Maplewood Avenue location, known for its hot roast beef sandwich; still operating.",
+   "start": 1963,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.themaplerestaurant.net/about-us/"
+   ]
   }
  ],
  "corrections": [

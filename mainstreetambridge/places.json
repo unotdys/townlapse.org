@@ -240,6 +240,24 @@
   ]
  },
  {
+  "name": "The Maple Restaurant",
+  "address": "463 Maplewood Avenue",
+  "start": 1963,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Family restaurant founded August 19, 1963 at its current Maplewood Avenue location, known for its hot roast beef sandwich; still operating.",
+  "lat": 40.5841565,
+  "lng": -80.2267949,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.themaplerestaurant.net/about-us/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Saint Johns Church",
   "address": "address not listed",
   "start": 2026,
