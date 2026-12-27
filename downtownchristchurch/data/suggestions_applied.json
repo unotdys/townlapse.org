@@ -500,6 +500,20 @@
      "https://www.linkedin.com/company/christchurch-timber-trading"
     ]
    }
+  },
+  {
+   "target": "Stour Road Post Office",
+   "target_address": "108-110 Stour Rd",
+   "fields": {
+    "address": "108-110 Stour Rd",
+    "start": 2008,
+    "approx": true,
+    "links": [
+     "https://commons.wikimedia.org/wiki/File:Christchurch",
+     "https://commons.wikimedia.org/wiki/File:Christchurch,_Stour_Road_Post_Office_-_geograph.org.uk_-_957277.jpg",
+     "https://www.postofficeviews.co.uk/national-consultation-team/stourvale-bh23-2aw-245508/supporting_documents/Stourvale%20BH23%202AW%20%20Updated%20Information%20Letter.pdf"
+    ]
+   }
   }
  ]
 }

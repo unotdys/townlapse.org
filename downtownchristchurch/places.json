@@ -2551,15 +2551,28 @@
  {
   "name": "Stour Road Post Office",
   "address": "108-110 Stour Rd",
-  "start": 2026,
+  "start": 2008,
   "end": null,
   "category": "civic",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (post office). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 50.733549,
-  "lng": -1.7865132
+  "lng": -1.7865132,
+  "links": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Christchurch,_Stour_Road_Post_Office_-_geograph.org.uk_-_957277.jpg",
+    "kind": "Photo"
+   },
+   {
+    "url": "https://www.postofficeviews.co.uk/national-consultation-team/stourvale-bh23-2aw-245508/supporting_documents/Stourvale%20BH23%202AW%20%20Updated%20Information%20Letter.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Christchurch",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Toolstation",
