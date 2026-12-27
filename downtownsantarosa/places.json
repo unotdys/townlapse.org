@@ -2280,15 +2280,28 @@
  {
   "name": "Welfare League Thrift Shop",
   "address": "126 4th St",
-  "start": 2026,
+  "start": 1961,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (charity). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4376998,
-  "lng": -122.7197584
+  "lng": -122.7197584,
+  "links": [
+   {
+    "url": "https://edms.srcity.org/WebLink/DocView.aspx?id=3431341&dbid=0&repo=LaserficheInternal",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.northbaybiz.com/2022/05/10/second-hand-magic/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomacounty.com/shopping/welfare-league-thrift-shop",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Blue Polish",

@@ -826,6 +826,19 @@
      "https://www.daredevilsandqueens.com/barbershop"
     ]
    }
+  },
+  {
+   "target": "Welfare League Thrift Shop",
+   "target_address": "126 4th St",
+   "fields": {
+    "start": 1961,
+    "approx": true,
+    "links": [
+     "https://edms.srcity.org/WebLink/DocView.aspx?id=3431341&dbid=0&repo=LaserficheInternal",
+     "https://www.northbaybiz.com/2022/05/10/second-hand-magic/",
+     "https://www.sonomacounty.com/shopping/welfare-league-thrift-shop"
+    ]
+   }
   }
  ]
 }
