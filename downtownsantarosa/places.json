@@ -2114,15 +2114,28 @@
  {
   "name": "Marla SR Bakery and Cafe",
   "address": "208 Davis St",
-  "start": 2026,
+  "start": 2023,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (bakery). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4375306,
-  "lng": -122.718912
+  "lng": -122.718912,
+  "links": [
+   {
+    "url": "https://jweekly.com/2024/11/13/marla-is-baking-swoon-worthy-rye-bread-in-the-north-bay/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/marla-bakery-opens-in-santa-rosas-railroad-square/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/marla-bakery-opens-in-santas-railroad-square/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Princess Boutique",
