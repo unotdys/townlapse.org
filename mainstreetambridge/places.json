@@ -280,6 +280,32 @@
   ]
  },
  {
+  "name": "The Epochary Inn",
+  "address": "1501 Church Street",
+  "start": 2022,
+  "end": null,
+  "category": "hotel",
+  "approx": true,
+  "note": "Fully vegan two-bedroom boutique inn/B&B in an 1824 Harmonist home at 1501 Church St; Pittsburgh City Paper article excerpt states it opened in 2022, HappyCow lists the Church Street address, and a Jan. 2026 Islands guide still describes it operating, so end is null.",
+  "lat": 40.597725,
+  "lng": -80.232347,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.islands.com/2070899/ambridge-pennsylvania-near-pittsburgh-borough-riverfront-walkable-historic-charm-tasty-eats/",
+    "kind": "History"
+   },
+   {
+    "url": "https://muckrack.com/myso_callife/articles",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.happycow.net/reviews/the-epochary-inn-ambridge-331740",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Saint Johns Church",
   "address": "address not listed",
   "start": 2026,

@@ -159,6 +159,20 @@
     "https://stjosaphateparchy.com/parishes/",
     "https://www.bcpahistory.org/beavercounty/BeaverCountyTopical/Churches/ChurchesbyDenomination/Catholic/CatholicAmbridgeMSU84.html"
    ]
+  },
+  {
+   "name": "The Epochary Inn",
+   "address": "1501 Church Street",
+   "note": "Fully vegan two-bedroom boutique inn/B&B in an 1824 Harmonist home at 1501 Church St; Pittsburgh City Paper article excerpt states it opened in 2022, HappyCow lists the Church Street address, and a Jan. 2026 Islands guide still describes it operating, so end is null.",
+   "start": 2022,
+   "end": null,
+   "category": "hotel",
+   "approx": true,
+   "links": [
+    "https://muckrack.com/myso_callife/articles",
+    "https://www.happycow.net/reviews/the-epochary-inn-ambridge-331740",
+    "https://www.islands.com/2070899/ambridge-pennsylvania-near-pittsburgh-borough-riverfront-walkable-historic-charm-tasty-eats/"
+   ]
   }
  ],
  "corrections": [
