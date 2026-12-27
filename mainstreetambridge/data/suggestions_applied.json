@@ -12,6 +12,19 @@
      "https://archpitt.org/place/ambridgepa-2/"
     ]
    }
+  },
+  {
+   "target": "AK's Gold Shop",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "648 Merchant Street",
+    "start": 2014,
+    "approx": true,
+    "links": [
+     "https://archive.constantcontact.com/fs183/1102037583765/archive/1120496021061.html",
+     "https://www.ambridgeconnection.com/local-news/rewind-a-look-back-at-the-stories-of-2014"
+    ]
+   }
   }
  ]
 }
