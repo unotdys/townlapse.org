@@ -632,6 +632,19 @@
      "https://www.gatorsports.com/story/newton-tab/2020/09/13/thistle-amp-leek-restaurant-offers-creative-dishes-in-newton-centre-with-video/42963703/"
     ]
    }
+  },
+  {
+   "target": "Sycamore",
+   "target_address": "755 Beacon St",
+   "fields": {
+    "start": 2012,
+    "approx": true,
+    "links": [
+     "https://crrc.charlesriverchamber.com/needtoknows/Details/michelin-s-favorite-suburban-zip-code-02459-374124",
+     "https://www.sycamorenewton.com/",
+     "https://www.tuftsdaily.com/article/2013/02/restaurant-review-sycamore-delights-patrons-with-thoughtful-preparation"
+    ]
+   }
   }
  ]
 }
