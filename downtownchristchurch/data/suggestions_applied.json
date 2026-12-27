@@ -714,6 +714,19 @@
      "https://www.companiesup.co.uk/72108/miller-bros-f-p-butler"
     ]
    }
+  },
+  {
+   "target": "Coast Coffee",
+   "target_address": "74 High St",
+   "fields": {
+    "note": "Independent High Street caf\u00e9 serving Christchurch since 2017. Food Standards Agency inspection recorded on 19 June 2024.",
+    "start": 2017,
+    "approx": true,
+    "links": [
+     "https://ratings.food.gov.uk/business/1351756/coast-coffee-74-christchurch",
+     "https://www.christchurchlifestyle.co.uk/info/best-coffee-shops-in-christchurch"
+    ]
+   }
   }
  ]
 }

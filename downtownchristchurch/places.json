@@ -960,17 +960,21 @@
  {
   "name": "Coast Coffee",
   "address": "74 High St",
-  "start": 2013,
+  "start": 2017,
   "end": null,
   "category": "food",
   "approx": true,
   "source": "osm",
-  "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Independent High Street café serving Christchurch since 2017. Food Standards Agency inspection recorded on 19 June 2024.",
   "lat": 50.7339561,
   "lng": -1.7761406,
   "links": [
    {
     "url": "https://ratings.food.gov.uk/business/1351756/coast-coffee-74-christchurch",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.christchurchlifestyle.co.uk/info/best-coffee-shops-in-christchurch",
     "kind": "Article"
    },
    {
