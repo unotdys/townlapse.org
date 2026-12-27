@@ -1530,6 +1530,17 @@
      "https://www.downtownsantarosa.org/explore/shop/clothing-and-accessories"
     ]
    }
+  },
+  {
+   "target": "Hyatt Regency Sonoma Wine Country",
+   "target_address": "170 Railroad St",
+   "fields": {
+    "start": 2018,
+    "approx": true,
+    "links": [
+     "https://www.santarosametrochamber.com/blog/hyatt-regency-sonoma-wine-country-reveals-its-complete-rebrand-and-redesign-offering-an-effortlessly-chic-retreat-new-brasserie/"
+    ]
+   }
   }
  ]
 }
