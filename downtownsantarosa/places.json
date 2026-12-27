@@ -562,6 +562,32 @@
   ]
  },
  {
+  "name": "Toad in the Hole",
+  "address": "116 5th Street",
+  "start": 2007,
+  "end": 2023,
+  "category": "food",
+  "approx": true,
+  "note": "English pub opened in 2007 and closed in February 2023; Goose & Fern later opened in the former Toad in the Hole bar at 116 Fifth St.",
+  "lat": 38.438339,
+  "lng": -122.720284,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://bohemian.com/bruisers-amp-mash-1/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/new-british-pub-the-goose-fern-opens-in-santa-rosa/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/toad-in-the-hole-pub-closure-will-leave-a-hole-in-locals-hearts/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,

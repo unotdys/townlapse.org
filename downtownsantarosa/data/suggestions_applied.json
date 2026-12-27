@@ -327,6 +327,20 @@
     "https://whatnow.com/san-francisco/restaurants/a-new-restaurant-concept-townes-is-debuting-in-santa-rosa/",
     "https://www.sonomamag.com/unique-sonoma-venues-for-your-holiday-party/"
    ]
+  },
+  {
+   "name": "Toad in the Hole",
+   "address": "116 5th Street",
+   "note": "English pub opened in 2007 and closed in February 2023; Goose & Fern later opened in the former Toad in the Hole bar at 116 Fifth St.",
+   "start": 2007,
+   "end": 2023,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://bohemian.com/bruisers-amp-mash-1/",
+    "https://www.sonomamag.com/new-british-pub-the-goose-fern-opens-in-santa-rosa/",
+    "https://www.sonomamag.com/toad-in-the-hole-pub-closure-will-leave-a-hole-in-locals-hearts/"
+   ]
   }
  ],
  "corrections": [
