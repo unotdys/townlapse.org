@@ -3240,15 +3240,24 @@
  {
   "name": "Psychic John",
   "address": "446 College Ave",
-  "start": 2026,
+  "start": 2019,
   "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "category": "services",
+  "approx": true,
   "source": "osm",
   "note": "Open today (psychic). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4454704,
-  "lng": -122.7187307
+  "lng": -122.7187307,
+  "links": [
+   {
+    "url": "https://www.sonomamag.com/how-to-do-a-girls-getaway-in-sonoma-county-a-la-amy-poehlers-wine-country-movie/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://zodiaccalculator.com/psychic/us/santa-rosa",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "440 Club",

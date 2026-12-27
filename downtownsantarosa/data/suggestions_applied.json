@@ -1194,6 +1194,19 @@
      "https://bohemian.com/the-spell-is-cast-1/"
     ]
    }
+  },
+  {
+   "target": "Psychic John",
+   "target_address": "446 College Ave",
+   "fields": {
+    "start": 2019,
+    "category": "services",
+    "approx": true,
+    "links": [
+     "https://www.sonomamag.com/how-to-do-a-girls-getaway-in-sonoma-county-a-la-amy-poehlers-wine-country-movie/",
+     "https://zodiaccalculator.com/psychic/us/santa-rosa"
+    ]
+   }
   }
  ]
 }
