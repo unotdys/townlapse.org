@@ -12,6 +12,20 @@
     "https://www.figcitynews.com/2025/10/sisters-newton-centre-bakery-hits-the-sweet-spot/",
     "https://www.figcitynews.com/2025/12/newtons-restaurant-scene-whats-changed-since-2023/"
    ]
+  },
+  {
+   "name": "Stella",
+   "address": "549 Commonwealth Avenue",
+   "note": "Boston Magazine's summer 2023 openings guide lists Stella, a casual Italian restaurant revived in Newton, at 549 Commonwealth Ave.; its current official site lists the same address and serving hours, so still open.",
+   "start": 2023,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://qa.bostonmagazine.com/restaurants/summer-2023-restaurant-openings-boston/",
+    "https://stellanewtoncentre.com/",
+    "https://www.bostonglobe.com/2023/08/03/lifestyle/south-end-favorite-stella-opens-newton-fields-west-brings-art-appetizers-allston/"
+   ]
   }
  ],
  "corrections": [

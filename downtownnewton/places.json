@@ -22,6 +22,32 @@
   ]
  },
  {
+  "name": "Stella",
+  "address": "549 Commonwealth Avenue",
+  "start": 2023,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Boston Magazine's summer 2023 openings guide lists Stella, a casual Italian restaurant revived in Newton, at 549 Commonwealth Ave.; its current official site lists the same address and serving hours, so still open.",
+  "lat": 42.3365547,
+  "lng": -71.1890786,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://qa.bostonmagazine.com/restaurants/summer-2023-restaurant-openings-boston/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://stellanewtoncentre.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.bostonglobe.com/2023/08/03/lifestyle/south-end-favorite-stella-opens-newton-fields-west-brings-art-appetizers-allston/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Newton Fire Department - Station 3",
   "address": "31 Willow St",
   "start": 2017,
