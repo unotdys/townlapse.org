@@ -665,6 +665,18 @@
    "links": [
     "https://www.sonomamag.com/classic-italian-dining-white-tablecloth-service-at-santa-rosas-cabianca/"
    ]
+  },
+  {
+   "name": "Dave's Neighborhood Market",
+   "address": "320 West 3rd Street",
+   "note": "Family-owned neighborhood market and deli at 320 W 3rd Street, family owned since 1989 and open daily per its current site.",
+   "start": 1989,
+   "end": null,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://davesneighborhoodmarket.com/about/"
+   ]
   }
  ],
  "corrections": [

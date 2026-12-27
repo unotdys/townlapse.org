@@ -1150,6 +1150,24 @@
   ]
  },
  {
+  "name": "Dave's Neighborhood Market",
+  "address": "320 West 3rd Street",
+  "start": 1989,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "Family-owned neighborhood market and deli at 320 W 3rd Street, family owned since 1989 and open daily per its current site.",
+  "lat": 38.4335764,
+  "lng": -122.7272775,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://davesneighborhoodmarket.com/about/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
