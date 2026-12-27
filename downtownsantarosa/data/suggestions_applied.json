@@ -288,6 +288,19 @@
     "https://edition.pagesuite.com/tribune/article_popover.aspx?guid=b6fd964e-fff9-4116-b446-d9825f726cb9",
     "https://hallel.info/events/volunteer-for-special-breakfast-at-the-soup-kitchen-prep-and-food-service/"
    ]
+  },
+  {
+   "name": "NY Pie",
+   "address": "65 Brookwood Avenue",
+   "note": "NY Pie originally opened in 2002 at 65 Brookwood Avenue, closed in late 2023, and reopened August 21, 2024 under new owners. A current ordering page shows it open now.",
+   "start": 2002,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://toast.app/r/nypie.pizza/order/r-f42974c3-d980-4044-8028-667c779cb282",
+    "https://www.sonomamag.com/ny-pie-reopens-in-santa-rosa/"
+   ]
   }
  ],
  "corrections": [
