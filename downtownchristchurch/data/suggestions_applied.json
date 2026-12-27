@@ -638,6 +638,17 @@
      "https://www.visit-christchurch.co.uk/listing/the-industry/329013301/"
     ]
    }
+  },
+  {
+   "target": "Lavender & Bay",
+   "target_address": "2 Wick Lane",
+   "fields": {
+    "start": 2011,
+    "approx": true,
+    "links": [
+     "https://www.greatbritishlife.co.uk/magazines/dorset/22627525.chilling-christchurch/"
+    ]
+   }
   }
  ]
 }

@@ -2612,15 +2612,20 @@
  {
   "name": "Lavender & Bay",
   "address": "2 Wick Lane",
-  "start": 2026,
+  "start": 2011,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (gift). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 50.7333328,
-  "lng": -1.7762155
+  "lng": -1.7762155,
+  "links": [
+   {
+    "url": "https://www.greatbritishlife.co.uk/magazines/dorset/22627525.chilling-christchurch/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Mobility Station",
