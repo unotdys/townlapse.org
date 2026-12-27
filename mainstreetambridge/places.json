@@ -166,6 +166,28 @@
   ]
  },
  {
+  "name": "Frank's Pizzeria",
+  "address": "618 Duss Avenue",
+  "start": 1958,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Frank's Pizzeria was opened by Frank Aloe in 1958 and remains family operated, selling cheese-under-the-sauce pizzas for takeout. Current listings place it at 618 Duss Avenue in Ambridge.",
+  "lat": 40.5879434,
+  "lng": -80.2246034,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://nextpittsburgh.com/features/a-day-trip-from-pittsburgh-for-food-lovers-and-history-buffs-try-ambridge/",
+    "kind": "History"
+   },
+   {
+    "url": "https://everafterinthewoods.com/pennsylvania-pizza-spots-serving-old-school-80s-style-pizza/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Saint Johns Church",
   "address": "address not listed",
   "start": 2026,

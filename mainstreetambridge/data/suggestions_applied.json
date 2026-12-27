@@ -93,6 +93,19 @@
     "https://www.ambridgeconnection.com/local-news/bridgetown-taphouse-set-to-open-in-ambridge",
     "https://www.restaurantji.com/pa/ambridge/bridgetown-taphouse-/"
    ]
+  },
+  {
+   "name": "Frank's Pizzeria",
+   "address": "618 Duss Avenue",
+   "note": "Frank's Pizzeria was opened by Frank Aloe in 1958 and remains family operated, selling cheese-under-the-sauce pizzas for takeout. Current listings place it at 618 Duss Avenue in Ambridge.",
+   "start": 1958,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://everafterinthewoods.com/pennsylvania-pizza-spots-serving-old-school-80s-style-pizza/",
+    "https://nextpittsburgh.com/features/a-day-trip-from-pittsburgh-for-food-lovers-and-history-buffs-try-ambridge/"
+   ]
   }
  ],
  "corrections": [
