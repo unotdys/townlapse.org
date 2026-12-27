@@ -566,6 +566,19 @@
      "https://www.dingskitchennewton.com/"
     ]
    }
+  },
+  {
+   "target": "Tatte Bakery & Cafe",
+   "target_address": "1241 Centre St",
+   "fields": {
+    "start": 2021,
+    "approx": true,
+    "links": [
+     "https://bmgator.org/28425/reviews/food-review-tatte-bakery-cafe-opens-in-newton/",
+     "https://tattebakery.com/locations/ma/newton/1241-centre-street/",
+     "https://www.itsinnewton.com/plaza-tuesdays"
+    ]
+   }
   }
  ]
 }
