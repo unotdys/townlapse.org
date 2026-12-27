@@ -968,15 +968,20 @@
  {
   "name": "Dollar General",
   "address": "612 Merchant St",
-  "start": 2026,
+  "start": 2005,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (variety store). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 40.5870591,
-  "lng": -80.2273725
+  "lng": -80.2273725,
+  "links": [
+   {
+    "url": "https://benefitsexplorer.com/ebt-stores/pennsylvania/ambridge",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "New Alliance Credit Union",

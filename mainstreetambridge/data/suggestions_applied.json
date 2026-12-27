@@ -207,6 +207,17 @@
      "https://benefitsexplorer.com/ebt-stores/pennsylvania/ambridge"
     ]
    }
+  },
+  {
+   "target": "Dollar General",
+   "target_address": "612 Merchant St",
+   "fields": {
+    "start": 2005,
+    "approx": true,
+    "links": [
+     "https://benefitsexplorer.com/ebt-stores/pennsylvania/ambridge"
+    ]
+   }
   }
  ]
 }
