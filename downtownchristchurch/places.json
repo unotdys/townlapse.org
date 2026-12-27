@@ -1178,17 +1178,22 @@
   "lng": -1.7788538
  },
  {
-  "name": "Mark Bennetts",
-  "address": "6 High St",
-  "start": 2026,
+  "name": "Patisserie Mark Bennett",
+  "address": "4-6 High Street",
+  "start": 2020,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (bakery). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 50.7354869,
-  "lng": -1.7783726
+  "lat": 51.3956758,
+  "lng": 0.1764743,
+  "links": [
+   {
+    "url": "https://patisseriemarkbennett.com/our-patisseries/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Bou-tiki",

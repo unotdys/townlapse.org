@@ -255,6 +255,19 @@
      "https://www.ukmicropubs.co.uk/the-saxon-bear-ale-house-now-open-in-christchurch/"
     ]
    }
+  },
+  {
+   "target": "Mark Bennetts",
+   "target_address": "6 High St",
+   "fields": {
+    "name": "Patisserie Mark Bennett",
+    "address": "4-6 High Street",
+    "start": 2020,
+    "approx": true,
+    "links": [
+     "https://patisseriemarkbennett.com/our-patisseries/"
+    ]
+   }
   }
  ]
 }
