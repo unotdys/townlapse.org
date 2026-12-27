@@ -78,6 +78,28 @@
   ]
  },
  {
+  "name": "Baccello",
+  "address": "72 High St",
+  "start": 2022,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Italian wine and cicchetti bar that opened in September 2022 at 72 High Street, Christchurch.",
+  "lat": 50.7339838,
+  "lng": -1.7762016,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://ratings.food.gov.uk/business/1351812/baccello-wine-cicchetti-christchurch",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.totalguidetodorset.com/eating-and-drinking/italian-restaurants-in-bournemouth-and-christchurch/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Bailey Bridge",
   "address": "Bailey Dr",
   "start": 2026,
@@ -1328,19 +1350,6 @@
   "note": "Open today (mobile phone). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 50.7339029,
   "lng": -1.7760625
- },
- {
-  "name": "Baccello",
-  "address": "72 High St",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 50.7339838,
-  "lng": -1.7762016
  },
  {
   "name": "Going for Bust",

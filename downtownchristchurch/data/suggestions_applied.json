@@ -41,6 +41,19 @@
     "https://www.bookendsonline.co.uk/pages/contact-us",
     "https://www.christchurchlifestyle.co.uk/info/shopping-in-christchurch"
    ]
+  },
+  {
+   "name": "Baccello",
+   "address": "72 High St",
+   "note": "Italian wine and cicchetti bar that opened in September 2022 at 72 High Street, Christchurch.",
+   "start": 2022,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://ratings.food.gov.uk/business/1351812/baccello-wine-cicchetti-christchurch",
+    "https://www.totalguidetodorset.com/eating-and-drinking/italian-restaurants-in-bournemouth-and-christchurch/"
+   ]
   }
  ],
  "corrections": [
