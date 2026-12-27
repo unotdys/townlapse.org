@@ -2720,12 +2720,25 @@
   "start": 2026,
   "end": null,
   "category": "worship",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (place of worship). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 50.7371107,
-  "lng": -1.7798959
+  "lng": -1.7798959,
+  "links": [
+   {
+    "url": "https://news.bournemouthone.com/89286/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://opencharities.uk/ew/1186334/files/2026-03-31-accounts.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.nationplayer.com/nation-radio-south/events/event/beacon-centre-community-open-day-and-new-church-opening/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Ableworld",

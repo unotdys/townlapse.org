@@ -568,6 +568,19 @@
      "https://www.thai-basil.co.uk/restaurant/the-smugglers-christchurch/"
     ]
    }
+  },
+  {
+   "target": "Beacon Centre Christchurch Baptist Church",
+   "target_address": "51 Bargates",
+   "fields": {
+    "start": 2026,
+    "approx": true,
+    "links": [
+     "https://news.bournemouthone.com/89286/",
+     "https://opencharities.uk/ew/1186334/files/2026-03-31-accounts.html",
+     "https://www.nationplayer.com/nation-radio-south/events/event/beacon-centre-community-open-day-and-new-church-opening/"
+    ]
+   }
   }
  ]
 }
