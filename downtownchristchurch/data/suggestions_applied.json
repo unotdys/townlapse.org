@@ -474,6 +474,18 @@
      "https://www.tomorrowscare.co.uk/care-sector-news/chec-introduces-its-eyecare-services-in-dorset"
     ]
    }
+  },
+  {
+   "target": "Cirqle",
+   "target_address": "1 Church St",
+   "fields": {
+    "start": 2025,
+    "approx": true,
+    "links": [
+     "https://prospeo.io/c/cirqle-cafe-bar",
+     "https://www.cirqlecafe.com/"
+    ]
+   }
   }
  ]
 }

@@ -2360,15 +2360,24 @@
  {
   "name": "Cirqle",
   "address": "1 Church St",
-  "start": 2026,
+  "start": 2025,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 50.7337137,
-  "lng": -1.7757769
+  "lng": -1.7757769,
+  "links": [
+   {
+    "url": "https://prospeo.io/c/cirqle-cafe-bar",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.cirqlecafe.com/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Fred Olsen",
