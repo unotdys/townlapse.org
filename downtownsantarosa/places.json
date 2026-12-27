@@ -1549,16 +1549,25 @@
  },
  {
   "name": "Surf City Squeeze",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "1071 Santa Rosa Plaza",
+  "start": 2005,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (fast food). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4389587,
-  "lng": -122.7164566
+  "lat": 38.4382752,
+  "lng": -122.7162981,
+  "links": [
+   {
+    "url": "https://bohemian.com/papers/sonoma/03.23.05/everyday-picks-0512.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.downtownsantarosa.org/dine-and-drink/coffee-tea-and-juice",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Sonoma Strength Academy",

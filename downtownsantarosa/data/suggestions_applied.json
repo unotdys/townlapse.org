@@ -618,6 +618,19 @@
      "https://www.sonomamag.com/boba-bubble-tea-santa-rosa-sonoma/"
     ]
    }
+  },
+  {
+   "target": "Surf City Squeeze",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "1071 Santa Rosa Plaza",
+    "start": 2005,
+    "approx": true,
+    "links": [
+     "https://bohemian.com/papers/sonoma/03.23.05/everyday-picks-0512.html",
+     "https://www.downtownsantarosa.org/dine-and-drink/coffee-tea-and-juice"
+    ]
+   }
   }
  ]
 }
