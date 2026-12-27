@@ -98,6 +98,19 @@
     "https://www.gayot.com/restaurants/menu/jumbo-seafood-newton-ma-02459_12bo060566-02.html",
     "https://www.newtonma.gov/home/showpublisheddocument/27059/637261465703930000#page=4"
    ]
+  },
+  {
+   "name": "Walgreens",
+   "address": "22 Langley Road",
+   "note": "Pharmacy/drugstore at 22-28 Langley Road, Newton Centre, in the former Medi-Mart building; tenant history lists Walgreens from circa late 1980s (start year approximate) to its 2022 closure, after which the space stayed vacant until Newton Asian Mart opened in 2026.",
+   "start": 1988,
+   "end": 2022,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://stephcrawfordgroup.com/blog/the-newton-centre-green-sat-half-empty-for-four-years-this-fall-every-storefront-clears-at-once",
+    "https://www.marketreportblog.com/2026/08/special-report-newton-asian-mart-newton.html"
+   ]
   }
  ],
  "corrections": [

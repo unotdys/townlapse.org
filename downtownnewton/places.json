@@ -186,6 +186,28 @@
   ]
  },
  {
+  "name": "Walgreens",
+  "address": "22 Langley Road",
+  "start": 1988,
+  "end": 2022,
+  "category": "retail",
+  "approx": true,
+  "note": "Pharmacy/drugstore at 22-28 Langley Road, Newton Centre, in the former Medi-Mart building; tenant history lists Walgreens from circa late 1980s (start year approximate) to its 2022 closure, after which the space stayed vacant until Newton Asian Mart opened in 2026.",
+  "lat": 42.3310032,
+  "lng": -71.1934587,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://stephcrawfordgroup.com/blog/the-newton-centre-green-sat-half-empty-for-four-years-this-fall-every-storefront-clears-at-once",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.marketreportblog.com/2026/08/special-report-newton-asian-mart-newton.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Newton Fire Department - Station 3",
   "address": "31 Willow St",
   "start": 2017,
