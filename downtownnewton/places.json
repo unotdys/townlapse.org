@@ -70,6 +70,28 @@
   ]
  },
  {
+  "name": "Sweet Dream",
+  "address": "91 Union Street",
+  "start": 2024,
+  "end": 2026,
+  "category": "food",
+  "approx": true,
+  "note": "Newton Centre chocolate and pastry shop opened in March 2024 at 91 Union Street; by 2026 it had closed and Tess boutique occupied the storefront.",
+  "lat": 42.3296819,
+  "lng": -71.1924732,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.figcitynews.com/2024/05/chocolate-lovers-sweet-dream-comes-true/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.figcitynews.com/2026/08/what-opened-what-closed-and-whats-next-among-newtons-places-to-eat/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Newton Fire Department - Station 3",
   "address": "31 Willow St",
   "start": 2017,
