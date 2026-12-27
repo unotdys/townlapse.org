@@ -190,6 +190,19 @@
     "https://www.vaianiclarke.com/about",
     "https://www.vaianiclarke.com/our-team"
    ]
+  },
+  {
+   "name": "Newton Montessori School",
+   "address": "80 Crescent Avenue",
+   "note": "Independent Montessori school founded in 2006 in Newton. It was renamed Wellan Montessori School effective July 1, 2019, and GreatSchools lists the school at 80 Crescent Avenue.",
+   "start": 2006,
+   "end": 2019,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "https://www.greatschools.org/massachusetts/newton/2414-Newton-Montessori-School/",
+    "https://www.wellan.org/single-post/2019/06/07/new-name-announcement-introducing-wellan-montessori-school"
+   ]
   }
  ],
  "corrections": [
