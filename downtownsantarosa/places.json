@@ -5086,16 +5086,25 @@
  },
  {
   "name": "St Luke's Lutheran Church",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "905 Mendocino Ave",
+  "start": 1948,
   "end": null,
   "category": "worship",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (place of worship). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4489257,
-  "lng": -122.7180459
+  "lat": 38.4490243,
+  "lng": -122.7183658,
+  "links": [
+   {
+    "url": "http://santarosahistory.com/wordpress/2018/08/",
+    "kind": "History"
+   },
+   {
+    "url": "https://stluke-lcms.org/plan-your-visit/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Santa Rosa City Hall",

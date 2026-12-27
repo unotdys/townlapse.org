@@ -1541,6 +1541,19 @@
      "https://www.santarosametrochamber.com/blog/hyatt-regency-sonoma-wine-country-reveals-its-complete-rebrand-and-redesign-offering-an-effortlessly-chic-retreat-new-brasserie/"
     ]
    }
+  },
+  {
+   "target": "St Luke's Lutheran Church",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "905 Mendocino Ave",
+    "start": 1948,
+    "approx": true,
+    "links": [
+     "http://santarosahistory.com/wordpress/2018/08/",
+     "https://stluke-lcms.org/plan-your-visit/"
+    ]
+   }
   }
  ]
 }
