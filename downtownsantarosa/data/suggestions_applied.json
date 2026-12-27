@@ -1487,6 +1487,21 @@
      "https://www.santarosametrochamber.com/membership/members/news/small-business-week-award-winner-dierks-parkside-caf%C3%A9/"
     ]
    }
+  },
+  {
+   "target": "Apple Store",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "1071 Santa Rosa Plaza",
+    "start": 2004,
+    "end": 2026,
+    "approx": true,
+    "links": [
+     "https://appleinsider.com/articles/26/01/13/apple-santa-rosa-plaza-to-move-to-larger-location----again",
+     "https://www.apple.com/newsroom/2004/10/14Apple-Unveils-New-Mini-Retail-Store-Design",
+     "https://www.simon.com/mall/santa-rosa-plaza/about"
+    ]
+   }
   }
  ]
 }

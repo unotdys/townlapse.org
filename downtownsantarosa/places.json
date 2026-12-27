@@ -4617,16 +4617,29 @@
  },
  {
   "name": "Apple Store",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
+  "address": "1071 Santa Rosa Plaza",
+  "start": 2004,
+  "end": 2026,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (electronics). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4382389,
-  "lng": -122.7164437
+  "lat": 38.4382752,
+  "lng": -122.7162981,
+  "links": [
+   {
+    "url": "https://appleinsider.com/articles/26/01/13/apple-santa-rosa-plaza-to-move-to-larger-location----again",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.apple.com/newsroom/2004/10/14Apple-Unveils-New-Mini-Retail-Store-Design",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.simon.com/mall/santa-rosa-plaza/about",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Fanzz",
