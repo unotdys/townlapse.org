@@ -4226,15 +4226,24 @@
  {
   "name": "Exchange Bank",
   "address": "545 4th St",
-  "start": 2026,
+  "start": 1890,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (bank). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4406806,
-  "lng": -122.7145504
+  "lng": -122.7145504,
+  "links": [
+   {
+    "url": "https://banrox.com/banks/ca/santa-rosa",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.northbaybiz.com/2015/02/26/inkwells-to-icons/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Best of Burma 2",

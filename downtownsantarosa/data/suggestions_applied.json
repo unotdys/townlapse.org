@@ -1426,6 +1426,18 @@
      "https://www.sonomamag.com/the-best-stores-for-holiday-shopping-in-sonoma-county/"
     ]
    }
+  },
+  {
+   "target": "Exchange Bank",
+   "target_address": "545 4th St",
+   "fields": {
+    "start": 1890,
+    "approx": true,
+    "links": [
+     "https://banrox.com/banks/ca/santa-rosa",
+     "https://www.northbaybiz.com/2015/02/26/inkwells-to-icons/"
+    ]
+   }
   }
  ]
 }
