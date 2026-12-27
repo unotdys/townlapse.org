@@ -2897,15 +2897,24 @@
  {
   "name": "Slick Bridge",
   "address": "1071 Santa Rosa Plaza",
-  "start": 2026,
+  "start": 2021,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4382752,
-  "lng": -122.7162981
+  "lng": -122.7162981,
+  "links": [
+   {
+    "url": "https://www.northbaybiz.com/2022/02/21/slick-bridge-clothing-store-connects-the-bay-to-the-north-bay/amp/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/black-owned-businesses-in-sonoma-county/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Kawaii Kaws",
