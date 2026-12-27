@@ -208,6 +208,28 @@
   ]
  },
  {
+  "name": "Jamie's on Union",
+  "address": "70 Union Street",
+  "start": 2020,
+  "end": 2022,
+  "category": "food",
+  "approx": true,
+  "note": "Restaurant in the former Newton Centre railroad station at 70 Union Street; Fig City News reports it replaced the Deluxe Station Diner in 2020 under the same ownership and closed in 2022, and the Charles River Regional Chamber reported its closure in 2022.",
+  "lat": 42.3295477,
+  "lng": -71.1924866,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://crrc.charlesriverchamber.com/needtoknows/Details/i-wasn-t-going-to-survive-in-the-post-pandemic-world-166458",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.figcitynews.com/2026/06/lockheart-restaurant-headed-to-newton-centres-former-train-station/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Newton Fire Department - Station 3",
   "address": "31 Willow St",
   "start": 2017,

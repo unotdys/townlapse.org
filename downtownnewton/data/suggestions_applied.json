@@ -111,6 +111,19 @@
     "https://stephcrawfordgroup.com/blog/the-newton-centre-green-sat-half-empty-for-four-years-this-fall-every-storefront-clears-at-once",
     "https://www.marketreportblog.com/2026/08/special-report-newton-asian-mart-newton.html"
    ]
+  },
+  {
+   "name": "Jamie's on Union",
+   "address": "70 Union Street",
+   "note": "Restaurant in the former Newton Centre railroad station at 70 Union Street; Fig City News reports it replaced the Deluxe Station Diner in 2020 under the same ownership and closed in 2022, and the Charles River Regional Chamber reported its closure in 2022.",
+   "start": 2020,
+   "end": 2022,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://crrc.charlesriverchamber.com/needtoknows/Details/i-wasn-t-going-to-survive-in-the-post-pandemic-world-166458",
+    "https://www.figcitynews.com/2026/06/lockheart-restaurant-headed-to-newton-centres-former-train-station/"
+   ]
   }
  ],
  "corrections": [
