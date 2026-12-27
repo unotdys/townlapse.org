@@ -618,16 +618,25 @@
  },
  {
   "name": "911 Center",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "351 14th Street",
+  "start": 2010,
   "end": null,
   "category": "civic",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (police). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 40.597473,
-  "lng": -80.2273657
+  "lat": 40.596771,
+  "lng": -80.227883,
+  "links": [
+   {
+    "url": "https://www.beavercountypa.gov/departments/emergency-services",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.securitymagazine.com/articles/83471-applying-business-focus-to-government-security",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "4th Street Beer",

@@ -142,6 +142,19 @@
      "https://www.restaurantji.com/pa/ambridge/vale-comer-/"
     ]
    }
+  },
+  {
+   "target": "911 Center",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "351 14th Street",
+    "start": 2010,
+    "approx": true,
+    "links": [
+     "https://www.beavercountypa.gov/departments/emergency-services",
+     "https://www.securitymagazine.com/articles/83471-applying-business-focus-to-government-security"
+    ]
+   }
   }
  ]
 }
