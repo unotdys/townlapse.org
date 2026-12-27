@@ -2293,16 +2293,21 @@
  },
  {
   "name": "PP Printing",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "20 Bargates",
+  "start": 2025,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (copyshop). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 50.7365009,
-  "lng": -1.7794751
+  "lat": 50.7363699,
+  "lng": -1.7798203,
+  "links": [
+   {
+    "url": "https://www.christchurchchamber.co.uk/s/Chamber-Chat-16-Summer-2025.pdf",
+    "kind": "Ad / newspaper"
+   }
+  ]
  },
  {
   "name": "Classic Kitchens",

@@ -449,6 +449,18 @@
      "https://www.nhs.uk/services/service-directory/boots-christchurch/N11052090"
     ]
    }
+  },
+  {
+   "target": "PP Printing",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "20 Bargates",
+    "start": 2025,
+    "approx": true,
+    "links": [
+     "https://www.christchurchchamber.co.uk/s/Chamber-Chat-16-Summer-2025.pdf"
+    ]
+   }
   }
  ]
 }
