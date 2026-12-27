@@ -656,6 +656,18 @@
      "https://www.tablehopper.com/707-scout/ubuntu-still-seeks-sale-the-thomas-opens-spinster-sisters-and-hard-cider-at-the-apple-fair/"
     ]
    }
+  },
+  {
+   "target": "Stout Brothers Irish Pub",
+   "target_address": "527 4th St",
+   "fields": {
+    "start": 2007,
+    "approx": true,
+    "links": [
+     "https://www.northbaybiz.com/?p=28603",
+     "https://www.sonomamag.com/stout-brothers-2/"
+    ]
+   }
   }
  ]
 }
