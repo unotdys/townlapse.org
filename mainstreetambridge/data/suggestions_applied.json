@@ -1,5 +1,19 @@
 {
- "additions": [],
+ "additions": [
+  {
+   "name": "The Trophimus Center",
+   "address": "899 Maplewood Avenue",
+   "note": "Trinity Anglican Seminary officially opened The Trophimus Center, a worship space and event center in the renovated former United Presbyterian Church, with a ribbon cutting on May 15, 2025. ACNA lists the center at 899 Maplewood Avenue.",
+   "start": 2025,
+   "end": null,
+   "category": "worship",
+   "approx": true,
+   "links": [
+    "https://anglicanchurch.net/provincial-council-2025/",
+    "https://tas.edu/blogs-news-updates/trophimus-opening"
+   ]
+  }
+ ],
  "corrections": [
   {
    "target": "Saint Mary's Byzantine Catholic",
