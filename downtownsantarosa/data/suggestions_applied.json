@@ -940,6 +940,18 @@
      "https://www.specialized.com/us/en/store-finder/norcal-bike-sport/6842554"
     ]
    }
+  },
+  {
+   "target": "Cafe Mimosa",
+   "target_address": "456 College Ave",
+   "fields": {
+    "start": 2020,
+    "approx": true,
+    "links": [
+     "https://cafemimosaaa.com:443/",
+     "https://www.sonomamag.com/local-restaurants-chains-in-sonoma-county/"
+    ]
+   }
   }
  ]
 }
