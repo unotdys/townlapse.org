@@ -1554,6 +1554,17 @@
      "https://stluke-lcms.org/plan-your-visit/"
     ]
    }
+  },
+  {
+   "target": "The Astro",
+   "target_address": "323 Santa Rosa Ave",
+   "fields": {
+    "start": 1963,
+    "approx": true,
+    "links": [
+     "https://www.retroroadmap.com/listing/the-astro-motel-mid-century-for-the-modern-traveler/"
+    ]
+   }
   }
  ]
 }

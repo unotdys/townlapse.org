@@ -5056,15 +5056,20 @@
  {
   "name": "The Astro",
   "address": "323 Santa Rosa Ave",
-  "start": 2026,
+  "start": 1963,
   "end": null,
   "category": "hotel",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (motel). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4345732,
-  "lng": -122.7124008
+  "lng": -122.7124008,
+  "links": [
+   {
+    "url": "https://www.retroroadmap.com/listing/the-astro-motel-mid-century-for-the-modern-traveler/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Hyatt Regency Sonoma Wine Country",
