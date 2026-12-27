@@ -1,1 +1,17 @@
-{"additions": [], "corrections": []}
+{
+ "additions": [],
+ "corrections": [
+  {
+   "target": "Saint Mary's Byzantine Catholic",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "624 Park Road",
+    "start": 1963,
+    "approx": true,
+    "links": [
+     "https://archpitt.org/place/ambridgepa-2/"
+    ]
+   }
+  }
+ ]
+}

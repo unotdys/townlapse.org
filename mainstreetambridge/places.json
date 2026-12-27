@@ -40,16 +40,21 @@
  },
  {
   "name": "Saint Mary's Byzantine Catholic",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "624 Park Road",
+  "start": 1963,
   "end": null,
   "category": "worship",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (place of worship). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 40.5866569,
-  "lng": -80.2295943
+  "lat": 40.5861371,
+  "lng": -80.2294421,
+  "links": [
+   {
+    "url": "https://archpitt.org/place/ambridgepa-2/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Subway",
