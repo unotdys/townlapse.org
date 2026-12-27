@@ -486,6 +486,20 @@
      "https://www.cirqlecafe.com/"
     ]
    }
+  },
+  {
+   "target": "Christchurch Timber",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "1 Stour Road",
+    "start": 1996,
+    "approx": true,
+    "links": [
+     "https://data.companieshouse.gov.uk/doc/company/03276440",
+     "https://www.christchurchtimber.co.uk/our-services/",
+     "https://www.linkedin.com/company/christchurch-timber-trading"
+    ]
+   }
   }
  ]
 }

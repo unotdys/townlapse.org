@@ -2589,16 +2589,25 @@
  },
  {
   "name": "Christchurch Timber",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "1 Stour Road",
+  "start": 1996,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (trade). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 50.7388006,
-  "lng": -1.7829764
+  "lat": 50.7357766,
+  "lng": -1.852275,
+  "links": [
+   {
+    "url": "https://data.companieshouse.gov.uk/doc/company/03276440",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.christchurchtimber.co.uk/our-services/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Very Good Nails",
@@ -2940,16 +2949,25 @@
  },
  {
   "name": "Christchurch Timber",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "1 Stour Road",
+  "start": 1996,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (hardware). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 50.7370484,
-  "lng": -1.7677233
+  "lat": 50.7357766,
+  "lng": -1.852275,
+  "links": [
+   {
+    "url": "https://data.companieshouse.gov.uk/doc/company/03276440",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.christchurchtimber.co.uk/our-services/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Magnet Trade",
