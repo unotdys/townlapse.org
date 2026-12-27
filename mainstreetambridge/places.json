@@ -858,16 +858,29 @@
  },
  {
   "name": "Bohn-Matich Funeral Home",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "1099 Maplewood Ave",
+  "start": 2006,
   "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "category": "services",
+  "approx": true,
   "source": "osm",
   "note": "Open today (funeral directors). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 40.5926334,
-  "lng": -80.2317245
+  "lat": 40.592701,
+  "lng": -80.231548,
+  "links": [
+   {
+    "url": "https://simplytrust.com/funeral-homes/pennsylvania/beaver/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.bohn-matich.com/our-staff",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.reputablebusinesses.com/190962/bohn-matich-funeral-cremation-services",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Bridge Auto Service & Equipment Service",

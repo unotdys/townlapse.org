@@ -181,6 +181,21 @@
      "https://www.reformedreader.org/history/associations/churchesofthe.pittsburgh.baptistassociation.fbcambridge.htm"
     ]
    }
+  },
+  {
+   "target": "Bohn-Matich Funeral Home",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "1099 Maplewood Ave",
+    "start": 2006,
+    "category": "services",
+    "approx": true,
+    "links": [
+     "https://simplytrust.com/funeral-homes/pennsylvania/beaver/",
+     "https://www.bohn-matich.com/our-staff",
+     "https://www.reputablebusinesses.com/190962/bohn-matich-funeral-cremation-services"
+    ]
+   }
   }
  ]
 }
