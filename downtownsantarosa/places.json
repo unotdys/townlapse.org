@@ -918,6 +918,40 @@
   ]
  },
  {
+  "name": "The Lost Church",
+  "address": "576 Ross Street",
+  "start": 2020,
+  "end": 2024,
+  "category": "entertainment",
+  "approx": true,
+  "note": "Intimate nonprofit performance venue that opened its Santa Rosa space in January 2020. It held its final show there on November 23, 2024 before seeking a new home.",
+  "lat": 38.4418641,
+  "lng": -122.7156396,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://somovillage.com/scenic-sonoma-county-12-epic-live-music-venues-to-explore/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://thelostchurch.org/august-3-2022/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.krcb.org/2024111596798/news-feed/the-lost-church-searches-for-a-new-home",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sfstation.com/the-lost-church-santa-rosa-b39004082",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomacounty.com/profiles/the-lost-church-santa-rosa",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
