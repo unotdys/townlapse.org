@@ -995,16 +995,25 @@
  },
  {
   "name": "New Alliance Credit Union",
-  "address": "925 Merchant St",
-  "start": 2026,
+  "address": "835 Merchant St",
+  "start": 1991,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (bank). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 40.5900757,
-  "lng": -80.2298419
+  "lat": 40.5894845,
+  "lng": -80.2294629,
+  "links": [
+   {
+    "url": "https://www.creditunionsonline.com/credit-union-7161.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.uahot.com/business-111497.html",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "PNC Bank",

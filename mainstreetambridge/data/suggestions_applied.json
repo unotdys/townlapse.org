@@ -254,6 +254,19 @@
      "https://www.ocadwpa.org/parishes"
     ]
    }
+  },
+  {
+   "target": "New Alliance Credit Union",
+   "target_address": "925 Merchant St",
+   "fields": {
+    "address": "835 Merchant St",
+    "start": 1991,
+    "approx": true,
+    "links": [
+     "https://www.creditunionsonline.com/credit-union-7161.html",
+     "https://www.uahot.com/business-111497.html"
+    ]
+   }
   }
  ]
 }
