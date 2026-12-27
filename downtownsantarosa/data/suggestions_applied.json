@@ -988,6 +988,20 @@
      "https://oldetownejewelers.com/blogs/news/aquamarine-the-story-behind-marchs-birthstone-and-why-it-endures"
     ]
    }
+  },
+  {
+   "target": "Grossman's Noshery & Bar",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "308 Wilson Street",
+    "start": 2020,
+    "approx": true,
+    "links": [
+     "https://starkrestaurants.com/wp-content/uploads/2025/09/Grossmans-Fact-Sheet-2025.pdf",
+     "https://www.24-7pressrelease.com/press-release/470916/grossmans-noshery-bar-to-open-in-santa-rosa-march-20",
+     "https://www.sonomamag.com/grossmans-jewish-deli-two-weeks-from-opening/"
+    ]
+   }
   }
  ]
 }

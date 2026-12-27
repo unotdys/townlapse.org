@@ -2756,16 +2756,29 @@
  },
  {
   "name": "Grossman's Noshery & Bar",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "308 Wilson Street",
+  "start": 2020,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4378746,
-  "lng": -122.7208963
+  "lat": 38.4379273,
+  "lng": -122.7209244,
+  "links": [
+   {
+    "url": "https://starkrestaurants.com/wp-content/uploads/2025/09/Grossmans-Fact-Sheet-2025.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.24-7pressrelease.com/press-release/470916/grossmans-noshery-bar-to-open-in-santa-rosa-march-20",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/grossmans-jewish-deli-two-weeks-from-opening/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Fiber Snob",
