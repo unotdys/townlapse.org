@@ -628,6 +628,18 @@
     "https://www.restaurantji.com/ca/santa-rosa/the-spinster-sisters-/",
     "https://www.sonomamag.com/best-sonoma-county-restaurant-openings-2012/"
    ]
+  },
+  {
+   "name": "6th Street Playhouse",
+   "address": "52 West 6th Street",
+   "note": "Theatre in the renovated Del Monte Cannery at 52 West 6th Street that opened in February 2005 and lists a current season.",
+   "start": 2005,
+   "end": null,
+   "category": "entertainment",
+   "approx": true,
+   "links": [
+    "https://6thstreetplayhouse.com/company-information/"
+   ]
   }
  ],
  "corrections": [

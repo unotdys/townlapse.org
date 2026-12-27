@@ -1084,6 +1084,24 @@
   ]
  },
  {
+  "name": "6th Street Playhouse",
+  "address": "52 West 6th Street",
+  "start": 2005,
+  "end": null,
+  "category": "entertainment",
+  "approx": true,
+  "note": "Theatre in the renovated Del Monte Cannery at 52 West 6th Street that opened in February 2005 and lists a current season.",
+  "lat": 38.4376841,
+  "lng": -122.7235038,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://6thstreetplayhouse.com/company-information/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
