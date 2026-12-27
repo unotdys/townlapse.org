@@ -3340,15 +3340,20 @@
  {
   "name": "Outer Planes",
   "address": "519 Mendocino Ave",
-  "start": 2026,
+  "start": 2009,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (books). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4427327,
-  "lng": -122.7160486
+  "lng": -122.7160486,
+  "links": [
+   {
+    "url": "https://bohemian.com/the-spell-is-cast-1/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Islamic Society of Santa Rosa",

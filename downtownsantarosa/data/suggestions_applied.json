@@ -1183,6 +1183,17 @@
      "https://www.doordash.com/sdl/store/Bliss-Sandwiches-Boba-Cafe-Santa-Rosa-28090323/"
     ]
    }
+  },
+  {
+   "target": "Outer Planes",
+   "target_address": "519 Mendocino Ave",
+   "fields": {
+    "start": 2009,
+    "approx": true,
+    "links": [
+     "https://bohemian.com/the-spell-is-cast-1/"
+    ]
+   }
   }
  ]
 }
