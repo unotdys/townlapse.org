@@ -952,6 +952,28 @@
   ]
  },
  {
+  "name": "Ausiello's 5th Street Bar & Grill",
+  "address": "609 5th Street",
+  "start": 2000,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Family-owned sports bar and grill established in 2000 in downtown Santa Rosa; current listing gives 609 5th Street and opening hours.",
+  "lat": 38.4413524,
+  "lng": -122.7142125,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://ausiellos5thstreetgrill.com/about",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.visitsantarosa.com/directory/ausiellos-5th-street-bar-grill/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
@@ -1786,28 +1808,6 @@
    },
    {
     "url": "https://www.bark.com/en/us/company/thai-time-asian-bistro/Ko0zE/",
-    "kind": "Article"
-   }
-  ]
- },
- {
-  "name": "Ausiello's Bar & Grill",
-  "address": "609 5th St",
-  "start": 2000,
-  "end": null,
-  "category": "food",
-  "approx": true,
-  "source": "osm",
-  "note": "Open today (bar). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4413524,
-  "lng": -122.7142125,
-  "links": [
-   {
-    "url": "https://ausiellos5thstreetgrill.com/about",
-    "kind": "Article"
-   },
-   {
-    "url": "https://www.santarosametrochamber.com/directory/ausiellos-5th-street-bar-grill/",
     "kind": "Article"
    }
   ]

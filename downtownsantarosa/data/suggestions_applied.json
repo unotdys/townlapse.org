@@ -550,6 +550,19 @@
     "https://www.sfstation.com/the-lost-church-santa-rosa-b39004082",
     "https://www.sonomacounty.com/profiles/the-lost-church-santa-rosa"
    ]
+  },
+  {
+   "name": "Ausiello's 5th Street Bar & Grill",
+   "address": "609 5th Street",
+   "note": "Family-owned sports bar and grill established in 2000 in downtown Santa Rosa; current listing gives 609 5th Street and opening hours.",
+   "start": 2000,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://ausiellos5thstreetgrill.com/about",
+    "https://www.visitsantarosa.com/directory/ausiellos-5th-street-bar-grill/"
+   ]
   }
  ],
  "corrections": [
