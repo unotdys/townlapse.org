@@ -92,6 +92,18 @@
      "https://livingnewdeal.org/sites/post-office-ambridge-pa/"
     ]
    }
+  },
+  {
+   "target": "4th Street Beer",
+   "target_address": "400 Maplewood Ave",
+   "fields": {
+    "start": 2016,
+    "category": "retail",
+    "approx": true,
+    "links": [
+     "https://www.foodbevg.com/US/Ambridge/414523311928038/4th-Street-Beer"
+    ]
+   }
   }
  ]
 }

@@ -619,15 +619,20 @@
  {
   "name": "4th Street Beer",
   "address": "400 Maplewood Ave",
-  "start": 2026,
+  "start": 2016,
   "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "category": "retail",
+  "approx": true,
   "source": "osm",
   "note": "Open today (alcohol). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 40.5835706,
-  "lng": -80.2260423
+  "lng": -80.2260423,
+  "links": [
+   {
+    "url": "https://www.foodbevg.com/US/Ambridge/414523311928038/4th-Street-Beer",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Ice Cream Therapy",
