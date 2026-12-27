@@ -373,6 +373,18 @@
      "https://www.yell.com/biz/healthy-hearing-christchurch-10265268/"
     ]
    }
+  },
+  {
+   "target": "Grape Tree",
+   "target_address": "4 Saxon Square",
+   "fields": {
+    "start": 2019,
+    "approx": true,
+    "links": [
+     "https://newforestguide.com/christchurch-shops/",
+     "https://ratings.food.gov.uk/business/1351948"
+    ]
+   }
   }
  ]
 }
