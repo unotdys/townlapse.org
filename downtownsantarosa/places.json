@@ -4138,16 +4138,29 @@
  },
  {
   "name": "La Vera Pizza",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "629 4th Street",
+  "start": 1983,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4411085,
-  "lng": -122.7132262
+  "lat": 38.4411537,
+  "lng": -122.7132391,
+  "links": [
+   {
+    "url": "https://edms.srcity.org/WebLink/DocView.aspx?id=3441684&dbid=0&repo=LaserficheInternal",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.metroactive.com/papers/sonoma/03.26.98/best-food-rd-9812.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.newswire.com/news/santa-rosa-pizzeria-la-vera-pizza-celebrates-three-delicious-decades-206931",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "El Fogan",

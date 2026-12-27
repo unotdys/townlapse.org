@@ -1400,6 +1400,20 @@
      "https://www.empirecleanersdrycleaning.com/"
     ]
    }
+  },
+  {
+   "target": "La Vera Pizza",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "629 4th Street",
+    "start": 1983,
+    "approx": true,
+    "links": [
+     "https://edms.srcity.org/WebLink/DocView.aspx?id=3441684&dbid=0&repo=LaserficheInternal",
+     "https://www.metroactive.com/papers/sonoma/03.26.98/best-food-rd-9812.html",
+     "https://www.newswire.com/news/santa-rosa-pizzeria-la-vera-pizza-celebrates-three-delicious-decades-206931"
+    ]
+   }
   }
  ]
 }
