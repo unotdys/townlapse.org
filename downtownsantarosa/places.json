@@ -304,6 +304,28 @@
   ]
  },
  {
+  "name": "Treehorn Books",
+  "address": "625 4th St",
+  "start": 1979,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "Sonoma Magazine says Treehorn Books was founded in 1979 and lists it at 625 Fourth St. Bohemian independently says the partners founded Treehorn in 1979 and locates it at 625 Fourth St.",
+  "lat": 38.4410807,
+  "lng": -122.7133138,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://bohemian.com/page-turner-1/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/best-sonoma-county-bookstores-because-reading-is-good-for-you/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
@@ -4108,19 +4130,6 @@
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4411085,
   "lng": -122.7132262
- },
- {
-  "name": "Treehorn Books",
-  "address": "625 4th St",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (books). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4410796,
-  "lng": -122.7133132
  },
  {
   "name": "El Fogan",

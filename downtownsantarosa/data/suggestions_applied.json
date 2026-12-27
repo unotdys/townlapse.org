@@ -180,6 +180,19 @@
     "https://paradisesushi.net/",
     "https://threebestrated.com/sushi-in-santa-rosa-ca"
    ]
+  },
+  {
+   "name": "Treehorn Books",
+   "address": "625 4th St",
+   "note": "Sonoma Magazine says Treehorn Books was founded in 1979 and lists it at 625 Fourth St. Bohemian independently says the partners founded Treehorn in 1979 and locates it at 625 Fourth St.",
+   "start": 1979,
+   "end": null,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://bohemian.com/page-turner-1/",
+    "https://www.sonomamag.com/best-sonoma-county-bookstores-because-reading-is-good-for-you/"
+   ]
   }
  ],
  "corrections": [
