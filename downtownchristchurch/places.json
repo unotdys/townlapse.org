@@ -140,6 +140,28 @@
   ]
  },
  {
+  "name": "The Venue",
+  "address": "40 High St",
+  "start": 2025,
+  "end": null,
+  "category": "services",
+  "approx": true,
+  "note": "The Venue beauty salon officially opened its Christchurch location at 40 High St; 2025 interview confirms Christchurch location and address.",
+  "lat": 51.3946292,
+  "lng": 0.1788873,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://house-mag.co.uk/the-future-of-advanced-beauty-is-now/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://house-mag.co.uk/theres-a-new-beauty-spot-in-christchurch/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Bailey Bridge",
   "address": "Bailey Dr",
   "start": 2026,

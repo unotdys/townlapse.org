@@ -79,6 +79,19 @@
    "links": [
     "https://ratings.food.gov.uk/business/1353474"
    ]
+  },
+  {
+   "name": "The Venue",
+   "address": "40 High St",
+   "note": "The Venue beauty salon officially opened its Christchurch location at 40 High St; 2025 interview confirms Christchurch location and address.",
+   "start": 2025,
+   "end": null,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://house-mag.co.uk/the-future-of-advanced-beauty-is-now/",
+    "https://house-mag.co.uk/theres-a-new-beauty-spot-in-christchurch/"
+   ]
   }
  ],
  "corrections": [
