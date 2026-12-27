@@ -637,15 +637,24 @@
  {
   "name": "Ice Cream Therapy",
   "address": "400 Merchant St",
-  "start": 2026,
+  "start": 1984,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 40.5840936,
-  "lng": -80.2251351
+  "lng": -80.2251351,
+  "links": [
+   {
+    "url": "https://www.kidsburgh.org/ice-cream-custard-and-more-where-to-find-the-perfect-frozen-treat-around-pittsburgh-2025/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kidsburgh.org/kidsburgh-neighborhood-guide-explore-ambridge/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Ambridge Volunteer Fire Department",

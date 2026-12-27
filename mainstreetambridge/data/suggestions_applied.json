@@ -104,6 +104,18 @@
      "https://www.foodbevg.com/US/Ambridge/414523311928038/4th-Street-Beer"
     ]
    }
+  },
+  {
+   "target": "Ice Cream Therapy",
+   "target_address": "400 Merchant St",
+   "fields": {
+    "start": 1984,
+    "approx": true,
+    "links": [
+     "https://www.kidsburgh.org/ice-cream-custard-and-more-where-to-find-the-perfect-frozen-treat-around-pittsburgh-2025/",
+     "https://www.kidsburgh.org/kidsburgh-neighborhood-guide-explore-ambridge/"
+    ]
+   }
   }
  ]
 }
