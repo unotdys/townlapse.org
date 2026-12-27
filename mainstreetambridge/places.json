@@ -405,16 +405,25 @@
  },
  {
   "name": "Una Bella",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "611 Merchant Street",
+  "start": 2016,
   "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "category": "services",
+  "approx": true,
   "source": "osm",
   "note": "Open today (yes). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 40.586801,
-  "lng": -80.2277355
+  "lat": 40.5867115,
+  "lng": -80.227574,
+  "links": [
+   {
+    "url": "http://www.ambridgeconnection.com/local-news/winner-announced-ambridge-connection-30-days-of-giveaways",
+    "kind": "Article"
+   },
+   {
+    "url": "http://www.unabellastudio.com/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Lickety Split Cafe",

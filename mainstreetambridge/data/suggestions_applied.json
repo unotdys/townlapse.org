@@ -51,6 +51,20 @@
      "https://www.ambridgeconnection.com/local-news/rewind-a-look-back-at-the-stories-of-2014"
     ]
    }
+  },
+  {
+   "target": "Una Bella",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "611 Merchant Street",
+    "start": 2016,
+    "category": "services",
+    "approx": true,
+    "links": [
+     "http://www.ambridgeconnection.com/local-news/winner-announced-ambridge-connection-30-days-of-giveaways",
+     "http://www.unabellastudio.com/"
+    ]
+   }
   }
  ]
 }
