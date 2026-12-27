@@ -653,6 +653,18 @@
     "https://travmedia.com/showPRPreview/100035882",
     "https://www.hungryonion.org/t/burmese-restaurant-monster-list-san-francisco-bay-area/15465"
    ]
+  },
+  {
+   "name": "Ca'Bianca Ristorante Italiano",
+   "address": "835 2nd Street",
+   "note": "Italian restaurant in an 1876 Victorian on Second Street; the Diana family took over the property in 1995 and it was still operating in 2026.",
+   "start": 1995,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.sonomamag.com/classic-italian-dining-white-tablecloth-service-at-santa-rosas-cabianca/"
+   ]
   }
  ],
  "corrections": [

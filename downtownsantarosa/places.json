@@ -1132,6 +1132,24 @@
   ]
  },
  {
+  "name": "Ca'Bianca Ristorante Italiano",
+  "address": "835 2nd Street",
+  "start": 1995,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Italian restaurant in an 1876 Victorian on Second Street; the Diana family took over the property in 1995 and it was still operating in 2026.",
+  "lat": 38.4412865,
+  "lng": -122.7084809,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.sonomamag.com/classic-italian-dining-white-tablecloth-service-at-santa-rosas-cabianca/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
