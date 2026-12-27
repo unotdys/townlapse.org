@@ -896,6 +896,28 @@
   ]
  },
  {
+  "name": "AC Hotel Santa Rosa Downtown",
+  "address": "300 Davis Street",
+  "start": 2020,
+  "end": null,
+  "category": "hotel",
+  "approx": true,
+  "note": "The 142-room AC Hotel officially opened in August 2020 in Railroad Square at 300 Davis Street. A current hotel listing still offers rooms at that address, now as AC Hotel Santa Rosa Sonoma Wine Country.",
+  "lat": 38.4384756,
+  "lng": -122.7193665,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.hotelnewsresource.com/article112234.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.trip.com/hotels/sonoma-county-hotel-detail-58046880/ac-hotel-santa-rosa-sonoma-wine-country/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
