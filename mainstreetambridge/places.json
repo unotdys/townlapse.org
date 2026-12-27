@@ -710,15 +710,28 @@
  {
   "name": "Ambridge Post Office",
   "address": "1020 Merchant St",
-  "start": 2026,
+  "start": 1936,
   "end": null,
   "category": "civic",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (post office). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 40.5923589,
-  "lng": -80.2299085
+  "lng": -80.2299085,
+  "links": [
+   {
+    "url": "https://about.usps.com/newsroom/local-releases/pa/2025/0331-spring-ahead-with-the-postal-service-ambridge.htm",
+    "kind": "Article"
+   },
+   {
+    "url": "https://ambridgememories.blogspot.com/2018/05/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://livingnewdeal.org/sites/post-office-ambridge-pa/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "CVS Pharmacy",

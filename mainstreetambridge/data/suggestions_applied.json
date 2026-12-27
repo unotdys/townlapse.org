@@ -79,6 +79,19 @@
      "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol34/34-7/34_7_not.pdf"
     ]
    }
+  },
+  {
+   "target": "Ambridge Post Office",
+   "target_address": "1020 Merchant St",
+   "fields": {
+    "start": 1936,
+    "approx": true,
+    "links": [
+     "https://about.usps.com/newsroom/local-releases/pa/2025/0331-spring-ahead-with-the-postal-service-ambridge.htm",
+     "https://ambridgememories.blogspot.com/2018/05/",
+     "https://livingnewdeal.org/sites/post-office-ambridge-pa/"
+    ]
+   }
   }
  ]
 }
