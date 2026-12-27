@@ -3758,16 +3758,25 @@
  },
  {
   "name": "6th St Play House",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "52 W 6th Street",
+  "start": 2005,
   "end": null,
   "category": "entertainment",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (theatre). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4375302,
-  "lng": -122.7233848
+  "lat": 38.4376841,
+  "lng": -122.7235038,
+  "links": [
+   {
+    "url": "https://6thstreetplayhouse.com/company-information/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://bohemian.com/sixth-street-playhouse-1/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Stark's Steakhouse",
