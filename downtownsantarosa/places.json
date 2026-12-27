@@ -366,6 +366,24 @@
   ]
  },
  {
+  "name": "Rollup To Coffee",
+  "address": "121 5th Street",
+  "start": 2025,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Announced before Black Friday planning 2026 events that Rollup cafe had just opened at 121 5th Street.",
+  "lat": 38.4382871,
+  "lng": -122.7208952,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://sh1.sendinblue.com/3i9lbt2cpdxpfe.html?t=1763757202131",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
