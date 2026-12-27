@@ -116,6 +116,19 @@
      "https://www.kidsburgh.org/kidsburgh-neighborhood-guide-explore-ambridge/"
     ]
    }
+  },
+  {
+   "target": "Aunt Bridget's Tea Room",
+   "target_address": "1400 Duss Ave",
+   "fields": {
+    "start": 2018,
+    "approx": true,
+    "links": [
+     "http://www.auntbridgetstearoom.wordpress.com/",
+     "https://auntbridgetstearoom.wordpress.com/",
+     "https://chineseteas101.com/best-tea-spots-in-pittsburgh/"
+    ]
+   }
   }
  ]
 }

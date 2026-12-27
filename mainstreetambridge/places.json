@@ -567,15 +567,28 @@
  {
   "name": "Aunt Bridget's Tea Room",
   "address": "1400 Duss Ave",
-  "start": 2026,
+  "start": 2018,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 40.5968748,
-  "lng": -80.2258864
+  "lng": -80.2258864,
+  "links": [
+   {
+    "url": "http://www.auntbridgetstearoom.wordpress.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://auntbridgetstearoom.wordpress.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://chineseteas101.com/best-tea-spots-in-pittsburgh/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Duss Ave Cafe",
