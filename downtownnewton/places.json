@@ -1,5 +1,27 @@
 [
  {
+  "name": "Luna's Cakes + Coffee",
+  "address": "1269 Centre Street",
+  "start": 2025,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Bakery/cafe opened October 2025 in former Starbucks space at 1269 Centre Street.",
+  "lat": 42.3302459,
+  "lng": -71.1950021,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.figcitynews.com/2025/10/sisters-newton-centre-bakery-hits-the-sweet-spot/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.figcitynews.com/2025/12/newtons-restaurant-scene-whats-changed-since-2023/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Newton Fire Department - Station 3",
   "address": "31 Willow St",
   "start": 2017,
