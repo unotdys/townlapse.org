@@ -1999,6 +1999,17 @@
      "https://www.sonomamag.com/local-restaurants-chains-in-sonoma-county/"
     ]
    }
+  },
+  {
+   "target": "Russian River Brewing Company",
+   "target_address": "725 4th St",
+   "fields": {
+    "start": 2004,
+    "approx": true,
+    "links": [
+     "https://www.cheesetrail.org/business-profile/russian-river-brewing-company-santa-rosa-95404"
+    ]
+   }
   }
  ]
 }
