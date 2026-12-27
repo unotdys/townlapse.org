@@ -260,6 +260,20 @@
     "https://www.opentable.com/r/kalimera-santa-rosa",
     "https://www.opentable.com/r/kalimera-santa-rosa?corrid=5a13e574-8f3e-4d91-8aa5-acaf60bef447"
    ]
+  },
+  {
+   "name": "Tipsy Taco",
+   "address": "505 Mendocino Avenue",
+   "note": "Sonoma Magazine's 2025 closures list says Tipsy Taco closed in March 2025 at 505 Mendocino Ave., Santa Rosa; a May 30, 2017 post called Tipsy Taco & Cantina brand new, supporting 2017 start.",
+   "start": 2017,
+   "end": 2025,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "http://blog.respage.com/creekside-park-apartment-homes/2017/05/30/sip-margaritas-at-the-tipsy-taco-cantina/",
+    "https://excelleraterealestate.com/blog/even-more-restaurant-openings-in-sonoma-county",
+    "https://www.sonomamag.com/sonoma-county-restaurants-that-closed-in-2025/"
+   ]
   }
  ],
  "corrections": [

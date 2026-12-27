@@ -444,6 +444,32 @@
   ]
  },
  {
+  "name": "Tipsy Taco",
+  "address": "505 Mendocino Avenue",
+  "start": 2017,
+  "end": 2025,
+  "category": "food",
+  "approx": true,
+  "note": "Sonoma Magazine's 2025 closures list says Tipsy Taco closed in March 2025 at 505 Mendocino Ave., Santa Rosa; a May 30, 2017 post called Tipsy Taco & Cantina brand new, supporting 2017 start.",
+  "lat": 38.4423688,
+  "lng": -122.7159471,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://blog.respage.com/creekside-park-apartment-homes/2017/05/30/sip-margaritas-at-the-tipsy-taco-cantina/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://excelleraterealestate.com/blog/even-more-restaurant-openings-in-sonoma-county",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/sonoma-county-restaurants-that-closed-in-2025/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
