@@ -1294,6 +1294,21 @@
      "https://bohemian.com/sixth-street-playhouse-1/"
     ]
    }
+  },
+  {
+   "target": "Stark's Steakhouse",
+   "target_address": "address not listed",
+   "fields": {
+    "name": "Stark's Steak & Seafood",
+    "address": "521 Adams Street",
+    "start": 2008,
+    "approx": true,
+    "links": [
+     "https://starkrestaurants.com/stark-restaurant/starks-steak-seafood/?menu=tab1",
+     "https://www.northbaybiz.com/2023/06/02/best-business-restaurant-starks-steak-seafood/",
+     "https://www.northbaybiz.com/2023/06/02/best-business-restaurant-starks-steak-seafood/amp/"
+    ]
+   }
   }
  ]
 }

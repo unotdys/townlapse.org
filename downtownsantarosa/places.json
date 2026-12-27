@@ -3779,17 +3779,30 @@
   ]
  },
  {
-  "name": "Stark's Steakhouse",
-  "address": "address not listed",
-  "start": 2026,
+  "name": "Stark's Steak & Seafood",
+  "address": "521 Adams Street",
+  "start": 2008,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4388782,
-  "lng": -122.7231854
+  "lat": 38.438889,
+  "lng": -122.7232196,
+  "links": [
+   {
+    "url": "https://starkrestaurants.com/stark-restaurant/starks-steak-seafood/?menu=tab1",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.northbaybiz.com/2023/06/02/best-business-restaurant-starks-steak-seafood/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.northbaybiz.com/2023/06/02/best-business-restaurant-starks-steak-seafood/amp/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Greater Power House Church of God in Christ",
