@@ -188,6 +188,32 @@
   ]
  },
  {
+  "name": "Bottom Dollar Food",
+  "address": "651 11th Street",
+  "start": 2012,
+  "end": 2015,
+  "category": "retail",
+  "approx": true,
+  "note": "Discount grocery store that opened Feb. 9, 2012 at 651 11th St. All 66 Bottom Dollar stores closed by Jan. 15, 2015.",
+  "lat": 40.5936533,
+  "lng": -80.2268024,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://communitynews.org/towns/bordentown-current/bottom-dollar-food-officially-closed/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://progressivegrocer.com/delhaize-completes-sale-bottom-dollar-aldi",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.prnewswire.com/news-releases/bottom-dollar-food-to-open-seven-additional-stores-in-the-greater-pittsburgh-and-youngstown-ohio-markets-on-thursday-feb-9-138595054.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Saint Johns Church",
   "address": "address not listed",
   "start": 2026,

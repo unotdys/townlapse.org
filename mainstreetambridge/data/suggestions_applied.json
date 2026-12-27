@@ -106,6 +106,20 @@
     "https://everafterinthewoods.com/pennsylvania-pizza-spots-serving-old-school-80s-style-pizza/",
     "https://nextpittsburgh.com/features/a-day-trip-from-pittsburgh-for-food-lovers-and-history-buffs-try-ambridge/"
    ]
+  },
+  {
+   "name": "Bottom Dollar Food",
+   "address": "651 11th Street",
+   "note": "Discount grocery store that opened Feb. 9, 2012 at 651 11th St. All 66 Bottom Dollar stores closed by Jan. 15, 2015.",
+   "start": 2012,
+   "end": 2015,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://communitynews.org/towns/bordentown-current/bottom-dollar-food-officially-closed/",
+    "https://progressivegrocer.com/delhaize-completes-sale-bottom-dollar-aldi",
+    "https://www.prnewswire.com/news-releases/bottom-dollar-food-to-open-seven-additional-stores-in-the-greater-pittsburgh-and-youngstown-ohio-markets-on-thursday-feb-9-138595054.html"
+   ]
   }
  ],
  "corrections": [
