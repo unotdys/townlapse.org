@@ -606,6 +606,18 @@
      "https://www.sonomamag.com/new-augies-restaurant-in-downtown-santa-rosa-is-starks-style-french/"
     ]
    }
+  },
+  {
+   "target": "Sunny's Boba & more",
+   "target_address": "519 4th St",
+   "fields": {
+    "start": 2015,
+    "approx": true,
+    "links": [
+     "https://madelocalmagazine.com/2018/07/cool-it/",
+     "https://www.sonomamag.com/boba-bubble-tea-santa-rosa-sonoma/"
+    ]
+   }
   }
  ]
 }

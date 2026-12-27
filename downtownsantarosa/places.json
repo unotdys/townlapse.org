@@ -1842,15 +1842,24 @@
  {
   "name": "Sunny's Boba & more",
   "address": "519 4th St",
-  "start": 2026,
+  "start": 2015,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4401181,
-  "lng": -122.7150646
+  "lng": -122.7150646,
+  "links": [
+   {
+    "url": "https://madelocalmagazine.com/2018/07/cool-it/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/boba-bubble-tea-santa-rosa-sonoma/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Sonoma Cutlery",
