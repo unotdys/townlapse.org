@@ -2079,15 +2079,28 @@
  {
   "name": "Mechanics Bank",
   "address": "201 3rd St",
-  "start": 2026,
+  "start": 2019,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (bank). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4374231,
-  "lng": -122.718837
+  "lng": -122.718837,
+  "links": [
+   {
+    "url": "https://dfpi.ca.gov/wp-content/uploads/2025/11/09-25-Summary.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.mechanicsbank.com/about-us/who-we-are/newsroom/2019-news-articles-press-releases/mechanics-bank-completes-acquisition-of-rabobank-na/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.santarosametrochamber.com/blog/rabobank-moves-its-santa-rosa-branch-to-a-more-convenient-location/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Stanroy",

@@ -776,6 +776,19 @@
      "https://www.sonomamag.com/boho-chic-shops-in-sonoma-county/"
     ]
    }
+  },
+  {
+   "target": "Mechanics Bank",
+   "target_address": "201 3rd St",
+   "fields": {
+    "start": 2019,
+    "approx": true,
+    "links": [
+     "https://dfpi.ca.gov/wp-content/uploads/2025/11/09-25-Summary.pdf",
+     "https://www.mechanicsbank.com/about-us/who-we-are/newsroom/2019-news-articles-press-releases/mechanics-bank-completes-acquisition-of-rabobank-na/",
+     "https://www.santarosametrochamber.com/blog/rabobank-moves-its-santa-rosa-branch-to-a-more-convenient-location/"
+    ]
+   }
   }
  ]
 }
