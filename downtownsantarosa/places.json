@@ -4191,15 +4191,24 @@
  {
   "name": "California Luggage Co.",
   "address": "609 4th St",
-  "start": 2026,
+  "start": 1980,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (bag). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4408488,
-  "lng": -122.7138227
+  "lng": -122.7138227,
+  "links": [
+   {
+    "url": "https://bohemian.com/courthouse-square-1/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/the-best-stores-for-holiday-shopping-in-sonoma-county/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Clone Digital Print & Copy",

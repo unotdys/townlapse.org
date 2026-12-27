@@ -1414,6 +1414,18 @@
      "https://www.newswire.com/news/santa-rosa-pizzeria-la-vera-pizza-celebrates-three-delicious-decades-206931"
     ]
    }
+  },
+  {
+   "target": "California Luggage Co.",
+   "target_address": "609 4th St",
+   "fields": {
+    "start": 1980,
+    "approx": true,
+    "links": [
+     "https://bohemian.com/courthouse-square-1/",
+     "https://www.sonomamag.com/the-best-stores-for-holiday-shopping-in-sonoma-county/"
+    ]
+   }
   }
  ]
 }
