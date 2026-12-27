@@ -385,6 +385,21 @@
      "https://ratings.food.gov.uk/business/1351948"
     ]
    }
+  },
+  {
+   "target": "Trove",
+   "target_address": "21b Saxon Square",
+   "fields": {
+    "address": "21b Saxon Square",
+    "start": 2021,
+    "approx": true,
+    "links": [
+     "https://buzz.bournemouth.ac.uk/2025/11/emporium-trove-empowers-local-buisnesses-with-new-shop-in-winton/",
+     "https://newforestguide.com/christchurch-shops/",
+     "https://www.christchurchlifestyle.co.uk/info/where-to-buy-art-in-christchurch",
+     "https://www.tickettailor.com/events/littletreasuresvillage/1687861"
+    ]
+   }
   }
  ]
 }
