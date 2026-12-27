@@ -4636,15 +4636,28 @@
  {
   "name": "The Salvation Army",
   "address": "1020 3rd St",
-  "start": 2026,
+  "start": 2007,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (charity). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Documented at 1020 Third Street in March 2007 by the North Bay Bohemian. The opening year is unknown.",
   "lat": 38.4427588,
-  "lng": -122.7060121
+  "lng": -122.7060121,
+  "links": [
+   {
+    "url": "https://eghbalilawfirm.com/osha/inspection/125540831",
+    "kind": "Article"
+   },
+   {
+    "url": "https://sanfranciscoarc.salvationarmy.org/san_francisco_adult_rehabilitation_center/shop-our-stores",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.metrosiliconvalley.com/bohemian/03.21.07/everyday-readers-choice-0712.html",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "AC Hotel by Marriott Santa Rosa Downtown",
