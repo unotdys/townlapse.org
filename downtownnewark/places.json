@@ -652,16 +652,29 @@
  },
  {
   "name": "Newark Police Department",
-  "address": "37101 Newark Blvd",
-  "start": 2026,
+  "address": "37077 Newark Blvd",
+  "start": 2021,
   "end": null,
   "category": "civic",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (police). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 37.5353041,
-  "lng": -122.0303822
+  "lat": 37.5362985,
+  "lng": -122.0291264,
+  "links": [
+   {
+    "url": "https://history.newarkca.gov/about/city-facilities/newark-police-department",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.newarkca.gov/departments/city-of-newark/new-civic-center",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.joinnpdca.com/about",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Newark Library",

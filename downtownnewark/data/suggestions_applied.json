@@ -194,6 +194,20 @@
      "https://www.marriott.com/en-us/hotels/sjcal-aloft-silicon-valley/overview/?EM=DNM_ALOFTSILICONVALLEY.COM"
     ]
    }
+  },
+  {
+   "target": "Newark Police Department",
+   "target_address": "37101 Newark Blvd",
+   "fields": {
+    "address": "37077 Newark Blvd",
+    "start": 2021,
+    "approx": true,
+    "links": [
+     "https://history.newarkca.gov/about/city-facilities/newark-police-department",
+     "https://www.joinnpdca.com/about",
+     "https://www.newarkca.gov/departments/city-of-newark/new-civic-center"
+    ]
+   }
   }
  ]
 }
