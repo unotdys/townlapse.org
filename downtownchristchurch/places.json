@@ -3184,16 +3184,29 @@
  },
  {
   "name": "The Industry",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "12a Wick Lane",
+  "start": 2005,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (beauty). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 50.7330657,
-  "lng": -1.7767089
+  "lat": 50.73277,
+  "lng": -1.7777402,
+  "links": [
+   {
+    "url": "https://bcpdirectory.com/guide/christchurch-area-guide",
+    "kind": "Article"
+   },
+   {
+    "url": "https://theindustrywicklane.co.uk/contact-us/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.visit-christchurch.co.uk/listing/the-industry/329013301/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Thomas Tripp",

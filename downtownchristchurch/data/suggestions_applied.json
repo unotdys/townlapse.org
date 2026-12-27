@@ -595,6 +595,20 @@
      "https://www.waitrose.com/find-a-store/christchurch"
     ]
    }
+  },
+  {
+   "target": "The Industry",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "12a Wick Lane",
+    "start": 2005,
+    "approx": true,
+    "links": [
+     "https://bcpdirectory.com/guide/christchurch-area-guide",
+     "https://theindustrywicklane.co.uk/contact-us/",
+     "https://www.visit-christchurch.co.uk/listing/the-industry/329013301/"
+    ]
+   }
   }
  ]
 }
