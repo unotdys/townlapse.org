@@ -690,6 +690,19 @@
     "https://lagarerestaurant.com/",
     "https://www.santarosametrochamber.com/directory/la-gare-french-restaurant/"
    ]
+  },
+  {
+   "name": "Brew Coffee and Beer House",
+   "address": "555 Healdsburg Ave",
+   "note": "Coffeehouse and craft-beer taproom opened in downtown Santa Rosa in 2015. A current Sonoma County tourism page still lists it serving coffee, beer and baked goods.",
+   "start": 2015,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.sonomacounty.com/things-to-do/lgbtq/celebrating-spirit-pride-month-sonoma-county/",
+    "https://www.sonomamag.com/santa-rosas-brew-coffeehouse-to-open-second-location-next-week/"
+   ]
   }
  ],
  "corrections": [

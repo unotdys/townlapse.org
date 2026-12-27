@@ -1190,6 +1190,28 @@
   ]
  },
  {
+  "name": "Brew Coffee and Beer House",
+  "address": "555 Healdsburg Ave",
+  "start": 2015,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Coffeehouse and craft-beer taproom opened in downtown Santa Rosa in 2015. A current Sonoma County tourism page still lists it serving coffee, beer and baked goods.",
+  "lat": 38.4433119,
+  "lng": -122.7180724,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.sonomacounty.com/things-to-do/lgbtq/celebrating-spirit-pride-month-sonoma-county/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/santa-rosas-brew-coffeehouse-to-open-second-location-next-week/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
@@ -3967,19 +3989,6 @@
   "note": "Open today (place of worship). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4432811,
   "lng": -122.7188715
- },
- {
-  "name": "Brew",
-  "address": "600 Healdsburg Ave",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4432951,
-  "lng": -122.7181028
  },
  {
   "name": "Midas",
