@@ -2934,16 +2934,25 @@
  },
  {
   "name": "A'Roma Roasters",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "95 5th St",
+  "start": 1991,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4380864,
-  "lng": -122.721513
+  "lat": 38.4380955,
+  "lng": -122.7214485,
+  "links": [
+   {
+    "url": "https://crystaldavisrealtor.com/blog/who-roasts-santa-rosas-coffee-from-railroad-square-to-summerfield-road",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/the-best-places-to-eat-in-santa-rosas-railroad-square/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Hotel La Rose",

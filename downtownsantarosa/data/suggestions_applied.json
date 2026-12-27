@@ -1027,6 +1027,19 @@
      "https://www.sonomamag.com/santa-rosas-loro-di-napoli-serves-some-of-the-best-pizza-this-side-of-the-atlantic/"
     ]
    }
+  },
+  {
+   "target": "A'Roma Roasters",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "95 5th St",
+    "start": 1991,
+    "approx": true,
+    "links": [
+     "https://crystaldavisrealtor.com/blog/who-roasts-santa-rosas-coffee-from-railroad-square-to-summerfield-road",
+     "https://www.sonomamag.com/the-best-places-to-eat-in-santa-rosas-railroad-square/"
+    ]
+   }
   }
  ]
 }
