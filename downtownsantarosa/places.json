@@ -1040,6 +1040,28 @@
   ]
  },
  {
+  "name": "Sprenger's Tap Room",
+  "address": "446 B Street",
+  "start": 2012,
+  "end": 2017,
+  "category": "food",
+  "approx": true,
+  "note": "Brickyard Center pub announced to open in mid-March 2012 with 32 beers on tap. Still operating at 446 B St. in October 2017, the last year sourced here.",
+  "lat": 38.441747,
+  "lng": -122.7168515,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.sonomamag.com/spring-and-beyond-restaurant-openings-in-sonoma-county/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/where-to-eat-restaurants-open-and-serving-in-sonoma-county/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,

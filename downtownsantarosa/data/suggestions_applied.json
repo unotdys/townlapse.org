@@ -602,6 +602,19 @@
     "https://sonomalibrary.org/sites/default/files/attachments/facilities/FacilitiesMasterPlan.pdf",
     "https://www.santarosametrochamber.com/directory/central-santa-rosa-library/"
    ]
+  },
+  {
+   "name": "Sprenger's Tap Room",
+   "address": "446 B Street",
+   "note": "Brickyard Center pub announced to open in mid-March 2012 with 32 beers on tap. Still operating at 446 B St. in October 2017, the last year sourced here.",
+   "start": 2012,
+   "end": 2017,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.sonomamag.com/spring-and-beyond-restaurant-openings-in-sonoma-county/",
+    "https://www.sonomamag.com/where-to-eat-restaurants-open-and-serving-in-sonoma-county/"
+   ]
   }
  ],
  "corrections": [
