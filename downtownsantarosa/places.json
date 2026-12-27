@@ -3715,15 +3715,20 @@
  {
   "name": "Revolution Moto",
   "address": "518 College Ave",
-  "start": 2026,
+  "start": 2011,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (scooter). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4452676,
-  "lng": -122.7168281
+  "lng": -122.7168281,
+  "links": [
+   {
+    "url": "https://www.metroactive.com/bohemian/05.18.11/summer-guide-1120.html",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Larry Conover Jewelers and Goldsmith",
