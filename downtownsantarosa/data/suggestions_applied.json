@@ -876,6 +876,17 @@
      "https://threebestrated.com/italian-restaurants-in-santa-rosa-ca"
     ]
    }
+  },
+  {
+   "target": "Khoom Lanna Thai Food",
+   "target_address": "107 4th St",
+   "fields": {
+    "start": 2007,
+    "approx": true,
+    "links": [
+     "https://bohemian.com/first-bite-1-101/"
+    ]
+   }
   }
  ]
 }

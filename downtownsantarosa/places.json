@@ -2603,15 +2603,20 @@
  {
   "name": "Khoom Lanna Thai Food",
   "address": "107 4th St",
-  "start": 2026,
+  "start": 2007,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4376729,
-  "lng": -122.7205111
+  "lng": -122.7205111,
+  "links": [
+   {
+    "url": "https://bohemian.com/first-bite-1-101/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Papillon Floral Design",
