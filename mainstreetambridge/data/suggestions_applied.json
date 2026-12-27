@@ -387,6 +387,19 @@
      "https://www.roadarch.com/signs/pa.html"
     ]
    }
+  },
+  {
+   "target": "CVS Pharmacy",
+   "target_address": "300 8th St",
+   "fields": {
+    "start": 2005,
+    "category": "retail",
+    "approx": true,
+    "links": [
+     "https://benefitsexplorer.com/ebt-stores/pennsylvania/ambridge",
+     "https://es.cvs.com/store-locator/ambridge-pa-pharmacies/300-8th-st-ambridge-pa-15003/storeid=4039"
+    ]
+   }
   }
  ]
 }
