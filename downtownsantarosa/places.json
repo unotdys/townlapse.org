@@ -2327,15 +2327,24 @@
  {
   "name": "Jackson's Bar and Oven",
   "address": "135 4th St",
-  "start": 2026,
+  "start": 2009,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (bar). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4380657,
-  "lng": -122.71966
+  "lng": -122.71966,
+  "links": [
+   {
+    "url": "https://www.opentable.com/r/jacksons-bar-and-oven-santa-rosa?corrid=8576a34d-40ac-46ea-a327-92c8a977b803&avt=eyJ2IjoyLCJtIjoxLCJwIjowLCJzIjowLCJuIjowfQ",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/jacksons-bar-oven-the-soul-of-railroad-square/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Furniture Depot",

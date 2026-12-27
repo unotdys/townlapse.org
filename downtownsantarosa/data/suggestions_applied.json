@@ -789,6 +789,18 @@
      "https://www.santarosametrochamber.com/blog/rabobank-moves-its-santa-rosa-branch-to-a-more-convenient-location/"
     ]
    }
+  },
+  {
+   "target": "Jackson's Bar and Oven",
+   "target_address": "135 4th St",
+   "fields": {
+    "start": 2009,
+    "approx": true,
+    "links": [
+     "https://www.opentable.com/r/jacksons-bar-and-oven-santa-rosa?corrid=8576a34d-40ac-46ea-a327-92c8a977b803&avt=eyJ2IjoyLCJtIjoxLCJwIjowLCJzIjowLCJuIjowfQ",
+     "https://www.sonomamag.com/jacksons-bar-oven-the-soul-of-railroad-square/"
+    ]
+   }
   }
  ]
 }
