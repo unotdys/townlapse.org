@@ -4011,16 +4011,25 @@
  },
  {
   "name": "Empire Cleaners",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "203 Santa Rosa Avenue",
+  "start": 1952,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (dry cleaning). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4363711,
-  "lng": -122.7125572
+  "lat": 38.4364567,
+  "lng": -122.7125126,
+  "links": [
+   {
+    "url": "https://threebestrated.com/dry-cleaners-in-santa-rosa-ca",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.empirecleanersdrycleaning.com/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Voices",

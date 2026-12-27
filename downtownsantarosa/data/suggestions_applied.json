@@ -1362,6 +1362,19 @@
      "https://www.krkmusic.com/pages/u-s-dealers"
     ]
    }
+  },
+  {
+   "target": "Empire Cleaners",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "203 Santa Rosa Avenue",
+    "start": 1952,
+    "approx": true,
+    "links": [
+     "https://threebestrated.com/dry-cleaners-in-santa-rosa-ca",
+     "https://www.empirecleanersdrycleaning.com/"
+    ]
+   }
   }
  ]
 }
