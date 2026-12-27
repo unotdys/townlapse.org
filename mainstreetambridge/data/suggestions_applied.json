@@ -12,6 +12,20 @@
     "https://anglicanchurch.net/provincial-council-2025/",
     "https://tas.edu/blogs-news-updates/trophimus-opening"
    ]
+  },
+  {
+   "name": "Fermata Brewing Company",
+   "address": "918 Merchant Street",
+   "note": "Brewery and taproom that first opened in March 2022 at 918 Merchant Street, Ambridge; a Dec 2026 listing from its own website still lists 918-920 Merchant St as its taproom address.",
+   "start": 2022,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://breweriesinpa.com/meet-the-brewer-alan-gore-of-fermata-brewing-company/",
+    "https://brewing.com/brewery/united-states/pennsylvania/ambridge/fermata-brewing-company/",
+    "https://brilliantstream.com/2022/06/gore-realizes-dream-at-fermata-brewing/"
+   ]
   }
  ],
  "corrections": [
