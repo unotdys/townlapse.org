@@ -1474,6 +1474,19 @@
      "https://drinkmemag.com/10-reasons-to-visit-sonoma-in-march"
     ]
    }
+  },
+  {
+   "target": "Dierk's Parkside Cafe",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "404 Santa Rosa Ave",
+    "start": 2006,
+    "approx": true,
+    "links": [
+     "https://bohemian.com/first-bite-1-71/",
+     "https://www.santarosametrochamber.com/membership/members/news/small-business-week-award-winner-dierks-parkside-caf%C3%A9/"
+    ]
+   }
   }
  ]
 }
