@@ -508,6 +508,19 @@
     "https://www.sonomamag.com/bollywood-charm-new-indian-restaurant-shines-in-santa-rosa/",
     "https://www.sonomamag.com/sudden-closure-for-popular-downtown-santa-rosa-restaurant/"
    ]
+  },
+  {
+   "name": "Bistro 29",
+   "address": "620 5th Street",
+   "note": "French bistro opened in 2008 and permanently closed April 25, 2020.",
+   "start": 2008,
+   "end": 2020,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.sonomamag.com/bistro-29-in-santa-rosa-closing-permanently/",
+    "https://www.sonomamag.com/holy-crepe-a-new-lunchtime-stop-in-santa-rosa/"
+   ]
   }
  ],
  "corrections": [
