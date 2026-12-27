@@ -823,16 +823,25 @@
  },
  {
   "name": "First Baptist Church",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "300 11th Street",
+  "start": 1916,
   "end": null,
   "category": "worship",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (place of worship). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 40.5927768,
-  "lng": -80.2310799
+  "lat": 40.5928127,
+  "lng": -80.2311798,
+  "links": [
+   {
+    "url": "https://www.reformedreader.org/history/associations/churchesofthe.pittsburgh.baptistassociation.fbcambridge.htm",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.legacy.com/us/obituaries/timesonline/name/robert-burke-obituary?id=8366277",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Ambridge Mini Mart",

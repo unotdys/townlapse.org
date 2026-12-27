@@ -168,6 +168,19 @@
      "https://www.jagoffsauce.com/pages/find-a-bottle-near-you"
     ]
    }
+  },
+  {
+   "target": "First Baptist Church",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "300 11th Street",
+    "start": 1916,
+    "approx": true,
+    "links": [
+     "https://www.legacy.com/us/obituaries/timesonline/name/robert-burke-obituary?id=8366277",
+     "https://www.reformedreader.org/history/associations/churchesofthe.pittsburgh.baptistassociation.fbcambridge.htm"
+    ]
+   }
   }
  ]
 }
