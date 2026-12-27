@@ -466,6 +466,19 @@
      "https://es.cvs.com/store-locator/ambridge-pa-pharmacies/300-8th-st-ambridge-pa-15003/storeid=4039"
     ]
    }
+  },
+  {
+   "target": "Saint Mary's Byzantine Catholic",
+   "target_address": "624 Park Road",
+   "fields": {
+    "name": "Saint Mary Byzantine Catholic Church",
+    "start": 1963,
+    "approx": true,
+    "links": [
+     "https://archpitt.org/pirohy/",
+     "https://archpitt.org/place/ambridgepa-2/"
+    ]
+   }
   }
  ]
 }

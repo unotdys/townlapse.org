@@ -319,7 +319,7 @@
   "lng": -80.2239247
  },
  {
-  "name": "Saint Mary's Byzantine Catholic",
+  "name": "Saint Mary Byzantine Catholic Church",
   "address": "624 Park Road",
   "start": 1963,
   "end": null,
@@ -332,6 +332,10 @@
   "links": [
    {
     "url": "https://archpitt.org/place/ambridgepa-2/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://archpitt.org/pirohy/",
     "kind": "Article"
    }
   ]
