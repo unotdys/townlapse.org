@@ -614,6 +614,32 @@
   ]
  },
  {
+  "name": "La Fondita",
+  "address": "630 3rd Street",
+  "start": 2022,
+  "end": 2026,
+  "category": "food",
+  "approx": true,
+  "note": "Mexican restaurant/cantina at 630 Third St.; Santa Rosa City Council minutes for March 29, 2022 report members attended its downtown grand opening, and Sonoma Magazine in May 2022 called it downtown's newest restaurant at that address. By June 2026 Cafe Carrusel had opened in the former La Fondita space at 630 Third St.",
+  "lat": 38.4399974,
+  "lng": -122.7122116,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://edms.srcity.org/WebLink/DocView.aspx?id=3692649&dbid=0&repo=LaserficheInternal",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/cafe-carrusel-brings-barbiecore-brunch-to-downtown-santa-rosa/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/la-fondita-brings-the-fiesta-to-downtown-santa-rosa/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
