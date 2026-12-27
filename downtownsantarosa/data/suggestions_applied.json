@@ -1245,6 +1245,19 @@
      "https://www.sonomamag.com/tag/la-rosa/"
     ]
    }
+  },
+  {
+   "target": "Hotel E",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "37 Old Courthouse Square",
+    "start": 2019,
+    "approx": true,
+    "links": [
+     "https://hotelesantarosa.com/about/hotel-history/",
+     "https://www.hotel-online.com/news/greystone-hotels-reveals-details-for-transformation-of-downtown-santa-rosa"
+    ]
+   }
   }
  ]
 }

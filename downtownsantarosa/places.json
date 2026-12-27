@@ -3501,16 +3501,25 @@
  },
  {
   "name": "Hotel E",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "37 Old Courthouse Square",
+  "start": 2019,
   "end": null,
   "category": "hotel",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (hotel). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4398031,
-  "lng": -122.7145562
+  "lat": 38.4398054,
+  "lng": -122.7145102,
+  "links": [
+   {
+    "url": "https://hotelesantarosa.com/about/hotel-history/",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.hotel-online.com/news/greystone-hotels-reveals-details-for-transformation-of-downtown-santa-rosa",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Barnes & Noble",
