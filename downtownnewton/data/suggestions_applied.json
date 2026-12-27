@@ -606,6 +606,19 @@
      "https://www.itsinnewton.com/plaza-tuesdays"
     ]
    }
+  },
+  {
+   "target": "Thistle & Leek",
+   "target_address": "105 Union St",
+   "fields": {
+    "start": 2020,
+    "approx": true,
+    "links": [
+     "https://www.bostonglobe.com/2020/09/03/lifestyle/scampo-reopens-thistle-leek-gastropub-debuts-newton-centre-nightshade-noodle-bar-lynn-plans-superette/",
+     "https://www.figcitynews.com/2025/11/thistle-leek-earns-michelin-guide-recognition/",
+     "https://www.gatorsports.com/story/newton-tab/2020/09/13/thistle-amp-leek-restaurant-offers-creative-dishes-in-newton-centre-with-video/42963703/"
+    ]
+   }
   }
  ]
 }
