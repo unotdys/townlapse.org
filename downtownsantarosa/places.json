@@ -588,6 +588,32 @@
   ]
  },
  {
+  "name": "Vegan Mob",
+  "address": "13 West 3rd Street",
+  "start": 2023,
+  "end": 2024,
+  "category": "food",
+  "approx": true,
+  "note": "Plant-based barbecue food truck/restaurant at the Culture Experience Center; Sonoma Magazine reported it recently arrived and open at 13 W. Third St. in October 2023, and still listed it at that address in January 2024 (last-shown year; no current still-open source found).",
+  "lat": 38.4351509,
+  "lng": -122.7233529,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://VegNews.com/vegan-restaurant-news-of-the-week-october-31",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/buzzy-meatless-barbecue-spot-opens-in-santa-rosa/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/predicted-food-trends-for-2024-and-where-to-get-a-taste-in-sonoma-county/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
