@@ -927,15 +927,24 @@
  {
   "name": "Starlight",
   "address": "54 Bargates",
-  "start": 2026,
+  "start": 1991,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 50.7372418,
-  "lng": -1.7807359
+  "lng": -1.7807359,
+  "links": [
+   {
+    "url": "https://starlightindianchristchurch.co.uk/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.dorsetlifestyle.co.uk/info/starlight-indian-cuisine-christchurch",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Chicken & Blues",
