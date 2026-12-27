@@ -644,6 +644,18 @@
      "https://www.tripadvisor.co.nz/ShowUserReviews-g33055-d17511702-r932469295-Criminal_Bakery-Santa_Rosa_Sonoma_County_California.html"
     ]
    }
+  },
+  {
+   "target": "Spinster Sisters",
+   "target_address": "401 South A St",
+   "fields": {
+    "start": 2012,
+    "approx": true,
+    "links": [
+     "https://www.sonomamag.com/spinster-sisters/",
+     "https://www.tablehopper.com/707-scout/ubuntu-still-seeks-sale-the-thomas-opens-spinster-sisters-and-hard-cider-at-the-apple-fair/"
+    ]
+   }
   }
  ]
 }
