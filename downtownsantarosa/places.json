@@ -4109,15 +4109,24 @@
  {
   "name": "The Naked Pig",
   "address": "544 Mendocino Ave",
-  "start": 2026,
+  "start": 2018,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4437167,
-  "lng": -122.7161787
+  "lng": -122.7161787,
+  "links": [
+   {
+    "url": "https://www.slowfoodsonomacountynorth.org/2018/02/the-rebirth-of-the-naked-pig-culinary-adventures-with-dalia-martinez-and-jason-sakach/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/sonoma-county-restaurants-5-hot-places-to-eat-and-drink-right-now/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "The New Sizzling Tandoor",

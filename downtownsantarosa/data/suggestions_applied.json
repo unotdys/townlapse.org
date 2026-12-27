@@ -1450,6 +1450,18 @@
      "https://online.flipbuilder.com/opcf/wass/files/basic-html/page21.html"
     ]
    }
+  },
+  {
+   "target": "The Naked Pig",
+   "target_address": "544 Mendocino Ave",
+   "fields": {
+    "start": 2018,
+    "approx": true,
+    "links": [
+     "https://www.slowfoodsonomacountynorth.org/2018/02/the-rebirth-of-the-naked-pig-culinary-adventures-with-dalia-martinez-and-jason-sakach/",
+     "https://www.sonomamag.com/sonoma-county-restaurants-5-hot-places-to-eat-and-drink-right-now/"
+    ]
+   }
   }
  ]
 }
