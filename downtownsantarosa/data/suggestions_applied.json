@@ -411,6 +411,20 @@
     "https://www.srcity.org/m/newsflash/Archive/Item/1920?arcId=5435",
     "https://www.srcity.org/m/newsflash/Archive/Item/1920?arcId=5451"
    ]
+  },
+  {
+   "name": "Americana",
+   "address": "205 5th Street",
+   "note": "Farm-to-table American comfort-food restaurant at 205 Fifth St. in Railroad Square, opened March 2020 in the former Pullman Kitchen space; put into hibernation during the pandemic and reopened in spring 2021, and its official site currently lists breakfast/lunch hours at 205 5th St.",
+   "start": 2020,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://americanasonomacounty.com/santa-rosa/",
+    "https://www.sonomamag.com/americana-opens-in-santa-rosa-with-locally-sourced-comfort-food/",
+    "https://www.sonomamag.com/estero-cafe-owners-open-americana-restaurant-in-santa-rosa/"
+   ]
   }
  ],
  "corrections": [
