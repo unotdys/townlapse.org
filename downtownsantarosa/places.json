@@ -3003,15 +3003,32 @@
  {
   "name": "NorCal Bike Sport",
   "address": "425 College Ave",
-  "start": 2026,
+  "start": 1985,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (bicycle). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4459521,
-  "lng": -122.7195405
+  "lng": -122.7195405,
+  "links": [
+   {
+    "url": "https://reviews.birdeye.com/norcal-bike-sport-149143611171391?rsource=110&filter=newest",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.eventbrite.com.mx/o/norcal-bike-sport-74233894083",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.specialized.com/us/en/store-finder/norcal-bike-sport/6842554",
+    "kind": "Article"
+   },
+   {
+    "url": "https://mapquest.com/us/california/norcal-bike-sport-12099725",
+    "kind": "Listing"
+   }
+  ]
  },
  {
   "name": "Cafe Mimosa",

@@ -926,6 +926,20 @@
      "https://www.sonomamag.com/19ten-closes-in-santa-rosas-railroad-square/"
     ]
    }
+  },
+  {
+   "target": "NorCal Bike Sport",
+   "target_address": "425 College Ave",
+   "fields": {
+    "start": 1985,
+    "approx": true,
+    "links": [
+     "https://mapquest.com/us/california/norcal-bike-sport-12099725",
+     "https://reviews.birdeye.com/norcal-bike-sport-149143611171391?rsource=110&filter=newest",
+     "https://www.eventbrite.com.mx/o/norcal-bike-sport-74233894083",
+     "https://www.specialized.com/us/en/store-finder/norcal-bike-sport/6842554"
+    ]
+   }
   }
  ]
 }
