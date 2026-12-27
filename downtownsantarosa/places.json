@@ -1597,16 +1597,25 @@
  },
  {
   "name": "Criminal Baking Company",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "808 Donahue St",
+  "start": 2019,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.440479,
-  "lng": -122.7241894
+  "lat": 38.440574,
+  "lng": -122.724141,
+  "links": [
+   {
+    "url": "https://criminalbakingcompany.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.tripadvisor.co.nz/ShowUserReviews-g33055-d17511702-r932469295-Criminal_Bakery-Santa_Rosa_Sonoma_County_California.html",
+    "kind": "Listing"
+   }
+  ]
  },
  {
   "name": "Speedway Express",
