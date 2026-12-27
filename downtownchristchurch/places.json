@@ -2176,15 +2176,24 @@
  {
   "name": "Boots",
   "address": "23 Saxon Square",
-  "start": 2026,
+  "start": 2016,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (chemist). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 50.7353237,
-  "lng": -1.7772712
+  "lng": -1.7772712,
+  "links": [
+   {
+    "url": "https://inspections.pharmacyregulation.org/pharmacy/download/1030553-2025-09-02-24784.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.boots.com/stores/438-christchurch-saxon-square-bh23-1qb",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Bay Tree",

@@ -413,6 +413,18 @@
      "https://dorsetblind.org.uk/our-second-charity-shop-officially-opened-in-christchurch/"
     ]
    }
+  },
+  {
+   "target": "Boots",
+   "target_address": "23 Saxon Square",
+   "fields": {
+    "start": 2016,
+    "approx": true,
+    "links": [
+     "https://inspections.pharmacyregulation.org/pharmacy/download/1030553-2025-09-02-24784.pdf",
+     "https://www.boots.com/stores/438-christchurch-saxon-square-bh23-1qb"
+    ]
+   }
   }
  ]
 }
