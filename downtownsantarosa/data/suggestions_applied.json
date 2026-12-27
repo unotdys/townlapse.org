@@ -382,6 +382,19 @@
     "https://www.sonomamag.com/best-vegan-vegetarian-restaurants-in-sonoma-county/",
     "https://www.sonomamag.com/cafe-des-croissants-will-open-new-location-in-the-former-pharmacy-in-santa-rosa/"
    ]
+  },
+  {
+   "name": "Miracle Plum",
+   "address": "208 Davis St",
+   "note": "Gourmet pantry/wine shop at 208 Davis St operating by Oct. 2018; Sonoma Magazine reported Dec. 15, 2022 it would officially close Jan. 1 after four years, remaining open through New Year's Eve 2022, so 2022 is its last year at this address.",
+   "start": 2018,
+   "end": 2022,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://www.sonomamag.com/best-counter-service-restaurants-in-sonoma-county-2018/",
+    "https://www.sonomamag.com/miracle-plum-closing-in-santa-rosa/"
+   ]
   }
  ],
  "corrections": [

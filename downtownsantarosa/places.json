@@ -662,6 +662,28 @@
   ]
  },
  {
+  "name": "Miracle Plum",
+  "address": "208 Davis St",
+  "start": 2018,
+  "end": 2022,
+  "category": "retail",
+  "approx": true,
+  "note": "Gourmet pantry/wine shop at 208 Davis St operating by Oct. 2018; Sonoma Magazine reported Dec. 15, 2022 it would officially close Jan. 1 after four years, remaining open through New Year's Eve 2022, so 2022 is its last year at this address.",
+  "lat": 38.4375306,
+  "lng": -122.718912,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.sonomamag.com/best-counter-service-restaurants-in-sonoma-county-2018/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/miracle-plum-closing-in-santa-rosa/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
