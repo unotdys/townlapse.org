@@ -1945,6 +1945,18 @@
      "https://www.metrosiliconvalley.com/bohemian/03.21.07/everyday-readers-choice-0712.html"
     ]
    }
+  },
+  {
+   "target": "Cafe Mimosa",
+   "target_address": "456 College Ave",
+   "fields": {
+    "start": 2020,
+    "approx": true,
+    "links": [
+     "https://cafemimosaaa.com:443/",
+     "https://www.sonomamag.com/local-restaurants-chains-in-sonoma-county/"
+    ]
+   }
   }
  ]
 }
