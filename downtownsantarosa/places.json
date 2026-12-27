@@ -384,6 +384,36 @@
   ]
  },
  {
+  "name": "Mechanics Bank",
+  "address": "640 3rd St",
+  "start": 2025,
+  "end": null,
+  "category": "services",
+  "approx": true,
+  "note": "FDIC records list Santa Rosa branch opened Nov 10 2025, relocated branch.",
+  "lat": 38.4400654,
+  "lng": -122.7118464,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://dfpi.ca.gov/wp-content/uploads/2025/12/11-25-Summary.pdf#page=3",
+    "kind": "History"
+   },
+   {
+    "url": "https://banrox.com/banks/ca/santa-rosa",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.branchspot.com/ca/santa-rosa/mechanics-bank/640-3rd-st/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.santarosametrochamber.com/membership/members/news/ribbon-cutting-mechanics-bank/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
@@ -744,19 +774,6 @@
     "kind": "Article"
    }
   ]
- },
- {
-  "name": "U.S. Bank",
-  "address": "50 Old Courthouse Square",
-  "start": 2026,
-  "end": null,
-  "category": "services",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (bank). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4402349,
-  "lng": -122.7129527
  },
  {
   "name": "4th Street Deli",
@@ -3478,19 +3495,6 @@
   "note": "Open today (bank). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.439469,
   "lng": -122.7128659
- },
- {
-  "name": "First Republic Bank",
-  "address": "640 3rd St",
-  "start": 2026,
-  "end": null,
-  "category": "services",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (bank). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4400653,
-  "lng": -122.7118464
  },
  {
   "name": "Bank of Marin",

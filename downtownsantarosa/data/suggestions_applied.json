@@ -230,6 +230,21 @@
    "links": [
     "https://sh1.sendinblue.com/3i9lbt2cpdxpfe.html?t=1763757202131"
    ]
+  },
+  {
+   "name": "Mechanics Bank",
+   "address": "640 3rd St",
+   "note": "FDIC records list Santa Rosa branch opened Nov 10 2025, relocated branch.",
+   "start": 2025,
+   "end": null,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://banrox.com/banks/ca/santa-rosa",
+    "https://dfpi.ca.gov/wp-content/uploads/2025/12/11-25-Summary.pdf#page=3",
+    "https://www.branchspot.com/ca/santa-rosa/mechanics-bank/640-3rd-st/",
+    "https://www.santarosametrochamber.com/membership/members/news/ribbon-cutting-mechanics-bank/"
+   ]
   }
  ],
  "corrections": [
