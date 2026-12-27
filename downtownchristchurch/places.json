@@ -122,6 +122,24 @@
   ]
  },
  {
+  "name": "Lemon Garden",
+  "address": "18 High St",
+  "start": 2023,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "First shown in 2023: the Food Standards Agency lists Lemongarden at 18-20 High Street, Christchurch (entered as 18 High St for the range), inspected 5 October 2023.",
+  "lat": 50.7132256,
+  "lng": -1.9878748,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://ratings.food.gov.uk/business/1353474",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Bailey Bridge",
   "address": "Bailey Dr",
   "start": 2026,

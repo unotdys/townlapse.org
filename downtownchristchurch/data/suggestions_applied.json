@@ -67,6 +67,18 @@
     "https://ratings.food.gov.uk/business/1351986",
     "https://www.dorsetcouncil.gov.uk/documents/35024/369456/Volume+2+Bournemouth+Christchurch+and+East+Dorset+Joint+Retail+and+Leisure+Study.pdf/6a59b526-15a0-4c59-919c-b8e9a47eb152"
    ]
+  },
+  {
+   "name": "Lemon Garden",
+   "address": "18 High St",
+   "note": "First shown in 2023: the Food Standards Agency lists Lemongarden at 18-20 High Street, Christchurch (entered as 18 High St for the range), inspected 5 October 2023.",
+   "start": 2023,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://ratings.food.gov.uk/business/1353474"
+   ]
   }
  ],
  "corrections": [
