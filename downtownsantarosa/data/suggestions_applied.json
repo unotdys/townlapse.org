@@ -1661,6 +1661,19 @@
      "https://www.retroroadmap.com/listing/the-astro-motel-mid-century-for-the-modern-traveler/"
     ]
    }
+  },
+  {
+   "target": "The Dirty",
+   "target_address": "616 Mendocino Ave",
+   "fields": {
+    "start": 2023,
+    "end": 2024,
+    "approx": true,
+    "links": [
+     "https://bohemian.com/iconic-gay-dive-bar-in-santa-rosa-bites-the-dust/",
+     "https://fluxsociety.org/wp-content/uploads/2023/08/Flux-Congress-2023_Program_Aug30.pdf"
+    ]
+   }
   }
  ]
 }

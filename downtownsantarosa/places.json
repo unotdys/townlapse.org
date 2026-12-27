@@ -3773,15 +3773,24 @@
  {
   "name": "The Dirty",
   "address": "616 Mendocino Ave",
-  "start": 2026,
-  "end": null,
+  "start": 2023,
+  "end": 2024,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (bar). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4451021,
-  "lng": -122.7172269
+  "lng": -122.7172269,
+  "links": [
+   {
+    "url": "https://fluxsociety.org/wp-content/uploads/2023/08/Flux-Congress-2023_Program_Aug30.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://bohemian.com/iconic-gay-dive-bar-in-santa-rosa-bites-the-dust/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Faith Tattoo",
