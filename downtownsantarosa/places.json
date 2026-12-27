@@ -470,6 +470,32 @@
   ]
  },
  {
+  "name": "Jesus Cares 2020 Ministries Community Kitchen",
+  "address": "610 Wilson Street",
+  "start": 2021,
+  "end": null,
+  "category": "community",
+  "approx": true,
+  "note": "Community soup kitchen operated by Jesus Cares 2020 Ministries since 2021; service halted in March 2024 and the kitchen reopened October 1, 2025. A later event listing shows it still operating at this address.",
+  "lat": 38.4398583,
+  "lng": -122.7223391,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://edition.pagesuite.com/popovers/dynamic_article_popover.aspx?guid=c5cb8c7c-43f1-4fa0-b7da-7bc09435ebaf&appcode=PRE341&eguid=97095636-791e-4027-bec6-29153bbd63d0&pnum=1",
+    "kind": "Article"
+   },
+   {
+    "url": "https://edition.pagesuite.com/tribune/article_popover.aspx?guid=b6fd964e-fff9-4116-b446-d9825f726cb9",
+    "kind": "Article"
+   },
+   {
+    "url": "https://hallel.info/events/volunteer-for-special-breakfast-at-the-soup-kitchen-prep-and-food-service/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
