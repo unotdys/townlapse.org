@@ -764,6 +764,18 @@
      "https://www.sonomamag.com/marla-bakery-opens-in-santas-railroad-square/"
     ]
    }
+  },
+  {
+   "target": "Punch 20",
+   "target_address": "711 4th St",
+   "fields": {
+    "start": 2000,
+    "approx": true,
+    "links": [
+     "https://www.apparelnews.net/news/2003/jul/04/suburban-outfitters/",
+     "https://www.sonomamag.com/boho-chic-shops-in-sonoma-county/"
+    ]
+   }
   }
  ]
 }

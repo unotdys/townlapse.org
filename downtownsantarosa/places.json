@@ -1524,15 +1524,24 @@
  {
   "name": "Punch 20",
   "address": "711 4th St",
-  "start": 2026,
+  "start": 2000,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4415499,
-  "lng": -122.7119499
+  "lng": -122.7119499,
+  "links": [
+   {
+    "url": "https://www.apparelnews.net/news/2003/jul/04/suburban-outfitters/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/boho-chic-shops-in-sonoma-county/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Buckle",
