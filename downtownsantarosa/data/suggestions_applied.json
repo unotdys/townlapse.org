@@ -1130,6 +1130,18 @@
      "https://www.downtownsantarosa.org/explore/parks-and-public-spaces"
     ]
    }
+  },
+  {
+   "target": "Russian River Brewing Company",
+   "target_address": "725 4th St",
+   "fields": {
+    "start": 2004,
+    "approx": true,
+    "links": [
+     "https://www.cheesetrail.org/business-profile/russian-river-brewing-company-santa-rosa-95404",
+     "https://www.santarosametrochamber.com/membership/members/news/russian-river-brewing-to-be-honored-as-outstanding-small-business/"
+    ]
+   }
   }
  ]
 }

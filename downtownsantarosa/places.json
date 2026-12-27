@@ -3080,15 +3080,24 @@
  {
   "name": "Russian River Brewing Company",
   "address": "725 4th St",
-  "start": 2026,
+  "start": 2004,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (pub). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4417991,
-  "lng": -122.7116623
+  "lng": -122.7116623,
+  "links": [
+   {
+    "url": "https://www.cheesetrail.org/business-profile/russian-river-brewing-company-santa-rosa-95404",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.santarosametrochamber.com/membership/members/news/russian-river-brewing-to-be-honored-as-outstanding-small-business/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "St Rose Catholic Church",
