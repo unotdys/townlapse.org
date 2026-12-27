@@ -160,6 +160,19 @@
     "https://dorsetexplored.co.uk/places-to-eat/nusara-thai/",
     "https://ratings.food.gov.uk/business/1351786"
    ]
+  },
+  {
+   "name": "The Railway Hotel",
+   "address": "2 Stour Road",
+   "note": "Pub listed as Railway inn at 2 Stour Road in a 1911 directory; Food Standards Agency inspected The Railway Hotel pub/bar at the same address on 23 January 2025.",
+   "start": 1911,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://pubwiki.co.uk/Hampshire/Hampshire1911/Hampshire1911QR.shtml",
+    "https://ratings.food.gov.uk/business/1351884"
+   ]
   }
  ],
  "corrections": [
