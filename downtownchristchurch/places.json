@@ -210,6 +210,36 @@
   ]
  },
  {
+  "name": "The Priory Restaurant",
+  "address": "11 Church Street",
+  "start": 2023,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Bistro-style restaurant, bar and coffee shop on cobbled Church Street that opened in March 2023. Its own website still lists 11 Church Street, Christchurch BH23 1BW with opening hours.",
+  "lat": 50.7133524,
+  "lng": -1.9890653,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://ratings.food.gov.uk/business/1351759",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.TOTALGUIDETOPOOLE.COM/business/meets-the-priory-restaurant-dorset/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.thepriory-restaurant.co.uk/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.totalguidetodorset.com/business/meets-the-priory-restaurant-dorset/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Bailey Bridge",
   "address": "Bailey Dr",
   "start": 2026,

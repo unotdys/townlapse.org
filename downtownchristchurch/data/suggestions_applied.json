@@ -119,6 +119,21 @@
     "https://www.commercialnewsmedia.com/archives/8103",
     "https://www.tripadvisor.ca/Restaurant_Review-g190800-d3345241-Reviews-or270-PizzaExpress-Christchurch_Bournemouth_Christchurch_and_Poole_Dorset_England.html"
    ]
+  },
+  {
+   "name": "The Priory Restaurant",
+   "address": "11 Church Street",
+   "note": "Bistro-style restaurant, bar and coffee shop on cobbled Church Street that opened in March 2023. Its own website still lists 11 Church Street, Christchurch BH23 1BW with opening hours.",
+   "start": 2023,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://ratings.food.gov.uk/business/1351759",
+    "https://www.TOTALGUIDETOPOOLE.COM/business/meets-the-priory-restaurant-dorset/",
+    "https://www.thepriory-restaurant.co.uk/",
+    "https://www.totalguidetodorset.com/business/meets-the-priory-restaurant-dorset/"
+   ]
   }
  ],
  "corrections": [
