@@ -2048,15 +2048,24 @@
  {
   "name": "The Goose & Fern",
   "address": "116 5th St",
-  "start": 2026,
+  "start": 2023,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (pub). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.438339,
-  "lng": -122.720284
+  "lng": -122.720284,
+  "links": [
+   {
+    "url": "https://www.sonomamag.com/best-sonoma-county-restaurant-openings-2023/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/new-british-pub-the-goose-fern-opens-in-santa-rosa/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Mechanics Bank",

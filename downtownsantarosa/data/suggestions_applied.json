@@ -728,6 +728,18 @@
      "https://threebestrated.com/bakeries-in-santa-rosa-ca"
     ]
    }
+  },
+  {
+   "target": "The Goose & Fern",
+   "target_address": "116 5th St",
+   "fields": {
+    "start": 2023,
+    "approx": true,
+    "links": [
+     "https://www.sonomamag.com/best-sonoma-county-restaurant-openings-2023/",
+     "https://www.sonomamag.com/new-british-pub-the-goose-fern-opens-in-santa-rosa/"
+    ]
+   }
   }
  ]
 }
