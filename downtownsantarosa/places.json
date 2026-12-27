@@ -792,6 +792,36 @@
   ]
  },
  {
+  "name": "Botany Zhi",
+  "address": "311 D Street",
+  "start": 2021,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "NorthBay biz, published May 6, 2021, calls BotanyZhi a recently opened downtown Santa Rosa plant store; Made Local Magazine (Nov. 2021) lists Botany Zhi, a newcomer indoor-plant shop, at 311 D Street, Santa Rosa; California Department of Food and Agriculture nursery-license listing still shows Botanical House LLC DBA Botany Zhi at 311 D St., Santa Rosa.",
+  "lat": 38.4415699,
+  "lng": -122.7128203,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://plant.cdfa.ca.gov/nurserylicense/nlviewp.asp?ci=&co=&i=468590&rd=8/4/2025",
+    "kind": "History"
+   },
+   {
+    "url": "https://madelocalmagazine.com/2021/11/plants-matter/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.northbaybiz.com/2021/05/06/botanyzhi-a-new-plant-shop-takes-root-in-downtown-santa-rosa/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.northbaybiz.com/2021/05/06/botanyzhi-a-new-plant-shop-takes-root-in-downtown-santa-rosa/amp/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
