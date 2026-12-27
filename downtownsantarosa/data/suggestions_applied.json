@@ -1323,6 +1323,19 @@
      "https://www.santarosametrochamber.com/directory/redwood-gospel-mission/"
     ]
    }
+  },
+  {
+   "target": "Grocery Outlet",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "1116 4th St",
+    "start": 2012,
+    "approx": true,
+    "links": [
+     "http://www.ladyministry.com/2012/12/savings-pick-discount-grocery-more.html",
+     "https://www.srcity.org/DocumentCenter/View/23525/Appendix-K"
+    ]
+   }
   }
  ]
 }

@@ -3867,16 +3867,25 @@
  },
  {
   "name": "Grocery Outlet",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "1116 4th St",
+  "start": 2012,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (supermarket). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4444694,
-  "lng": -122.7039683
+  "lat": 38.4444956,
+  "lng": -122.7039637,
+  "links": [
+   {
+    "url": "http://www.ladyministry.com/2012/12/savings-pick-discount-grocery-more.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.srcity.org/DocumentCenter/View/23525/Appendix-K",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "YMCA",
