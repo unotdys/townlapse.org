@@ -1219,6 +1219,19 @@
      "https://www.tripening.com/hotels/us-ca-santa-rosa/2070805-courtyard-by-marriott-santa-rosa"
     ]
    }
+  },
+  {
+   "target": "Roxy 14",
+   "target_address": "85 Santa Rosa Ave",
+   "fields": {
+    "start": 2000,
+    "approx": true,
+    "links": [
+     "https://cinematreasures.org/theaters/28447",
+     "https://edms.srcity.org/WebLink/DocView.aspx?id=1282576&dbid=0&repo=LaserficheInternal",
+     "https://www.santarosametrochamber.com/directory/roxy-stadium-14/"
+    ]
+   }
   }
  ]
 }
