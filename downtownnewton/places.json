@@ -392,6 +392,28 @@
   ]
  },
  {
+  "name": "Folklorica",
+  "address": "61 Union Street",
+  "start": 1972,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "Independent gift store at 61 Union Street that had recently turned 50 in December 2022 and is still listed as a current Newton Centre shop.",
+  "lat": 42.3298421,
+  "lng": -71.1924089,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://ournewton.org/where-to-shop-local-in-newton-this-holiday-season/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.figcitynews.com/2022/12/independent-shops-in-newton-offer-last-minute-one-of-a-kind-holiday-finds/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Newton Fire Department - Station 3",
   "address": "31 Willow St",
   "start": 2017,
