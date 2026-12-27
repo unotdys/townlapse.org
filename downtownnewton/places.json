@@ -404,15 +404,24 @@
  {
   "name": "The Silver Woman",
   "address": "49 Union St",
-  "start": 2026,
-  "end": null,
+  "start": 2003,
+  "end": 2023,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (jewelry). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 42.3299162,
-  "lng": -71.1920386
+  "lng": -71.1920386,
+  "links": [
+   {
+    "url": "https://www.figcitynews.com/2023/02/the-silver-woman-jewelry-store-in-newton-centre-is-closing-up-shop/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.jckonline.com/editorial-article/roll-call-2023-departing-retailers/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Talori",

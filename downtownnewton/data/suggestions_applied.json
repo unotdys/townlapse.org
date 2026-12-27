@@ -429,6 +429,19 @@
      "https://www.bc.edu/bc-web/offices/missionministry/sites/campus-ministry/faith-prayer/multi-faith-programs/off-campus-worship.html"
     ]
    }
+  },
+  {
+   "target": "The Silver Woman",
+   "target_address": "49 Union St",
+   "fields": {
+    "start": 2003,
+    "end": 2023,
+    "approx": true,
+    "links": [
+     "https://www.figcitynews.com/2023/02/the-silver-woman-jewelry-store-in-newton-centre-is-closing-up-shop/",
+     "https://www.jckonline.com/editorial-article/roll-call-2023-departing-retailers/"
+    ]
+   }
   }
  ]
 }
