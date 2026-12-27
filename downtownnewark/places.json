@@ -522,15 +522,24 @@
  {
   "name": "Chavez Supermarket",
   "address": "5453 Thornton Ave",
-  "start": 2026,
+  "start": 2025,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (supermarket). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 37.5437608,
-  "lng": -122.0271945
+  "lng": -122.0271945,
+  "links": [
+   {
+    "url": "https://abasto.com/en/news/chavez-supermarket-debuts-12th-bay-area-location/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://tricityvoice.com/hispanic-supermarket-opens-in-newark/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Allstar Burger",
