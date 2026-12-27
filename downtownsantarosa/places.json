@@ -2391,15 +2391,24 @@
  {
   "name": "La Gare",
   "address": "208 Wilson St",
-  "start": 2026,
+  "start": 1979,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4370383,
-  "lng": -122.7202728
+  "lng": -122.7202728,
+  "links": [
+   {
+    "url": "https://lagarerestaurant.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/santa-rosa-restaurant-to-be-featured-on-check-please/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Mi Pueblo",

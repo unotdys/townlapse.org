@@ -704,6 +704,18 @@
      "https://santarosa.wbu.com/content_section/show/264436"
     ]
    }
+  },
+  {
+   "target": "La Gare",
+   "target_address": "208 Wilson St",
+   "fields": {
+    "start": 1979,
+    "approx": true,
+    "links": [
+     "https://lagarerestaurant.com/",
+     "https://www.sonomamag.com/santa-rosa-restaurant-to-be-featured-on-check-please/"
+    ]
+   }
   }
  ]
 }
