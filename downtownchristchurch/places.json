@@ -386,6 +386,32 @@
   ]
  },
  {
+  "name": "Naseby Care Home",
+  "address": "8 Avenue Road",
+  "start": 2011,
+  "end": null,
+  "category": "services",
+  "approx": true,
+  "note": "A CQC inspection report records Naseby Care Home operating at 8 Avenue Road, with a previous inspection in January 2016 and a further inspection in May 2018. Agincare currently lists the care home at the same address.",
+  "lat": 50.7396937,
+  "lng": -1.7901423,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.agincare.com/care-homes/dorset/naseby-care-home-christchurch/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.cqc.org.uk/location/1-203826740/reports",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.medirate.org/cqc-report/42febb4a-63a2-4908-821d-913232f67873",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Bailey Bridge",
   "address": "Bailey Dr",
   "start": 2026,

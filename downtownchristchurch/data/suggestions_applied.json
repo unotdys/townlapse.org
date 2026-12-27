@@ -223,6 +223,20 @@
     "http://www.willowwaymarina.co.uk/",
     "https://find-and-update.company-information.service.gov.uk/company/06758336/filing-history?category=accounts"
    ]
+  },
+  {
+   "name": "Naseby Care Home",
+   "address": "8 Avenue Road",
+   "note": "A CQC inspection report records Naseby Care Home operating at 8 Avenue Road, with a previous inspection in January 2016 and a further inspection in May 2018. Agincare currently lists the care home at the same address.",
+   "start": 2011,
+   "end": null,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://www.agincare.com/care-homes/dorset/naseby-care-home-christchurch/",
+    "https://www.cqc.org.uk/location/1-203826740/reports",
+    "https://www.medirate.org/cqc-report/42febb4a-63a2-4908-821d-913232f67873"
+   ]
   }
  ],
  "corrections": [
