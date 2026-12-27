@@ -1309,6 +1309,20 @@
      "https://www.northbaybiz.com/2023/06/02/best-business-restaurant-starks-steak-seafood/amp/"
     ]
    }
+  },
+  {
+   "target": "Redwood Gospel Mission",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "101 Sixth Street",
+    "start": 1963,
+    "category": "community",
+    "approx": true,
+    "links": [
+     "https://www.rgm.org/about/",
+     "https://www.santarosametrochamber.com/directory/redwood-gospel-mission/"
+    ]
+   }
   }
  ]
 }

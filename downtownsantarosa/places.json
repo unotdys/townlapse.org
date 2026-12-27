@@ -3820,15 +3820,24 @@
  {
   "name": "Redwood Gospel Mission",
   "address": "address not listed",
-  "start": 2026,
+  "start": 1963,
   "end": null,
-  "category": "worship",
-  "approx": false,
-  "start_unknown": true,
+  "category": "community",
+  "approx": true,
   "source": "osm",
   "note": "Open today (place of worship). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4389984,
-  "lng": -122.7215386
+  "lng": -122.7215386,
+  "links": [
+   {
+    "url": "https://www.rgm.org/about/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.santarosametrochamber.com/directory/redwood-gospel-mission/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "9th St Market",
