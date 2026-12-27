@@ -218,6 +218,18 @@
      "https://benefitsexplorer.com/ebt-stores/pennsylvania/ambridge"
     ]
    }
+  },
+  {
+   "target": "CVS Pharmacy",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "300 8th St",
+    "start": 2005,
+    "approx": true,
+    "links": [
+     "https://benefitsexplorer.com/ebt-stores/pennsylvania/ambridge"
+    ]
+   }
   }
  ]
 }
