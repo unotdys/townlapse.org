@@ -1958,15 +1958,20 @@
  {
   "name": "Christchurch Post Office",
   "address": "3b Saxon Square",
-  "start": 2026,
+  "start": 2018,
   "end": null,
   "category": "civic",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (post office). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 50.7351703,
-  "lng": -1.7774507
+  "lng": -1.7774507,
+  "links": [
+   {
+    "url": "https://www.postofficeviews.co.uk/national-consultation-team/christchurch-bh23-1bw-320508/results/christchurch320508-customerdecisionletter.pdf",
+    "kind": "Ad / newspaper"
+   }
+  ]
  },
  {
   "name": "Healthy Hearing",

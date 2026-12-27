@@ -347,6 +347,18 @@
      "https://find-and-update.company-information.service.gov.uk/company/05619894/filing-history"
     ]
    }
+  },
+  {
+   "target": "Christchurch Post Office",
+   "target_address": "3b Saxon Square",
+   "fields": {
+    "address": "3b Saxon Square",
+    "start": 2018,
+    "approx": true,
+    "links": [
+     "https://www.postofficeviews.co.uk/national-consultation-team/christchurch-bh23-1bw-320508/results/christchurch320508-customerdecisionletter.pdf"
+    ]
+   }
   }
  ]
 }
