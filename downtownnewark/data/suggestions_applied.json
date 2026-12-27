@@ -219,6 +219,19 @@
      "https://tricityvoice.com/pan-y-cafe-brings-the-sweetness/"
     ]
    }
+  },
+  {
+   "target": "Chavez Supermarket",
+   "target_address": "5453 Thornton Ave",
+   "fields": {
+    "start": 2025,
+    "approx": true,
+    "links": [
+     "https://abasto.com/en/news/chavez-supermarket-debuts-12th-bay-area-location/",
+     "https://chavezsuper.applicantstack.com/x/apply/a2wlhkt768l7",
+     "https://tricityvoice.com/hispanic-supermarket-opens-in-newark/"
+    ]
+   }
   }
  ]
 }
