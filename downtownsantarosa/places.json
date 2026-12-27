@@ -3886,15 +3886,28 @@
  {
   "name": "Heavenly Treasures",
   "address": "576 Mendocino Ave",
-  "start": 2026,
+  "start": 1997,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (second hand). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4443879,
-  "lng": -122.7166493
+  "lng": -122.7166493,
+  "links": [
+   {
+    "url": "https://www.findglocal.com/US/Santa-Rosa/89433370794/Heavenly-Treasures-Thrift-Store",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.globuya.com/US/Santa-Rosa/89433370794/Heavenly-Treasures-Thrift-Store",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/best-back-to-school-fashion-shopping-in-santa-rosa-when-youre-on-a-budget/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Church of the Incarnation",
