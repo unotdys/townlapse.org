@@ -1062,6 +1062,28 @@
   ]
  },
  {
+  "name": "The Spinster Sisters",
+  "address": "401 South A Street",
+  "start": 2012,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Restaurant in Santa Rosa's South of A Street arts district that opened in late summer 2012 and is still listed with current hours at 401 South A Street.",
+  "lat": 38.432901,
+  "lng": -122.7151215,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.restaurantji.com/ca/santa-rosa/the-spinster-sisters-/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/best-sonoma-county-restaurant-openings-2012/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
@@ -2418,28 +2440,6 @@
   "note": "Open today (mobile phone). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4458458,
   "lng": -122.717246
- },
- {
-  "name": "Spinster Sisters",
-  "address": "401 South A St",
-  "start": 2012,
-  "end": null,
-  "category": "food",
-  "approx": true,
-  "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.432901,
-  "lng": -122.7151215,
-  "links": [
-   {
-    "url": "https://www.sonomamag.com/spinster-sisters/",
-    "kind": "Article"
-   },
-   {
-    "url": "https://www.tablehopper.com/707-scout/ubuntu-still-seeks-sale-the-thomas-opens-spinster-sisters-and-hard-cider-at-the-apple-fair/",
-    "kind": "Article"
-   }
-  ]
  },
  {
   "name": "Ooh La Lux California Clothing",

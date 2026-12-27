@@ -615,6 +615,19 @@
     "https://www.sonomamag.com/spring-and-beyond-restaurant-openings-in-sonoma-county/",
     "https://www.sonomamag.com/where-to-eat-restaurants-open-and-serving-in-sonoma-county/"
    ]
+  },
+  {
+   "name": "The Spinster Sisters",
+   "address": "401 South A Street",
+   "note": "Restaurant in Santa Rosa's South of A Street arts district that opened in late summer 2012 and is still listed with current hours at 401 South A Street.",
+   "start": 2012,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.restaurantji.com/ca/santa-rosa/the-spinster-sisters-/",
+    "https://www.sonomamag.com/best-sonoma-county-restaurant-openings-2012/"
+   ]
   }
  ],
  "corrections": [
