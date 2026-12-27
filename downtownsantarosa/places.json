@@ -414,6 +414,36 @@
   ]
  },
  {
+  "name": "Kalimera Bar & Grill",
+  "address": "458 B Street",
+  "start": 2025,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Reopened at 458 B Street in April 2025 after leaving Santa Rosa Plaza, formerly Grill Santa Rosa; own site lists current hours at address.",
+  "lat": 38.4420327,
+  "lng": -122.7169463,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://kalimerabarandgrill.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://kalimerabarandgrill.com/press/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.opentable.com/r/kalimera-santa-rosa",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.opentable.com/r/kalimera-santa-rosa?corrid=5a13e574-8f3e-4d91-8aa5-acaf60bef447",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,

@@ -245,6 +245,21 @@
     "https://www.branchspot.com/ca/santa-rosa/mechanics-bank/640-3rd-st/",
     "https://www.santarosametrochamber.com/membership/members/news/ribbon-cutting-mechanics-bank/"
    ]
+  },
+  {
+   "name": "Kalimera Bar & Grill",
+   "address": "458 B Street",
+   "note": "Reopened at 458 B Street in April 2025 after leaving Santa Rosa Plaza, formerly Grill Santa Rosa; own site lists current hours at address.",
+   "start": 2025,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://kalimerabarandgrill.com/",
+    "https://kalimerabarandgrill.com/press/",
+    "https://www.opentable.com/r/kalimera-santa-rosa",
+    "https://www.opentable.com/r/kalimera-santa-rosa?corrid=5a13e574-8f3e-4d91-8aa5-acaf60bef447"
+   ]
   }
  ],
  "corrections": [
