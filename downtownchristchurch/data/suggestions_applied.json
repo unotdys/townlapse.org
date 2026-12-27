@@ -727,6 +727,17 @@
      "https://www.christchurchlifestyle.co.uk/info/best-coffee-shops-in-christchurch"
     ]
    }
+  },
+  {
+   "target": "Starlight",
+   "target_address": "54 Bargates",
+   "fields": {
+    "start": 1991,
+    "approx": true,
+    "links": [
+     "https://www.dorsetlifestyle.co.uk/info/starlight-indian-cuisine-christchurch"
+    ]
+   }
   }
  ]
 }
