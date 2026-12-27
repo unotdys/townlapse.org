@@ -2682,15 +2682,24 @@
  {
   "name": "Miller Bros & F P Butler Ltd",
   "address": "119 Bargates",
-  "start": 2026,
+  "start": 1910,
   "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "category": "services",
+  "approx": true,
   "source": "osm",
   "note": "Open today (funeral directors). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 50.7387566,
-  "lng": -1.7821179
+  "lng": -1.7821179,
+  "links": [
+   {
+    "url": "https://topukdirectory.co.uk/home/entertainment-lifestyle/funeral-directors/miller-bros-f-p-butler-ltd.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.companiesup.co.uk/72108/miller-bros-f-p-butler",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Christchurch Timber",

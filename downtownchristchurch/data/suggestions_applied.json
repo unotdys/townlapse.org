@@ -649,6 +649,19 @@
      "https://www.greatbritishlife.co.uk/magazines/dorset/22627525.chilling-christchurch/"
     ]
    }
+  },
+  {
+   "target": "Miller Bros & F P Butler Ltd",
+   "target_address": "119 Bargates",
+   "fields": {
+    "start": 1910,
+    "category": "services",
+    "approx": true,
+    "links": [
+     "https://topukdirectory.co.uk/home/entertainment-lifestyle/funeral-directors/miller-bros-f-p-butler-ltd.html",
+     "https://www.companiesup.co.uk/72108/miller-bros-f-p-butler"
+    ]
+   }
   }
  ]
 }
