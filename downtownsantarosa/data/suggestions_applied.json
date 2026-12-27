@@ -2111,6 +2111,20 @@
      "https://www.visitsantarosa.com/blog/dining-through-time-five-santa-rosa-restaurants-that-have-stood-the-test-of-time/"
     ]
    }
+  },
+  {
+   "target": "Miracle Plum",
+   "target_address": "208 Davis St",
+   "fields": {
+    "start": 2018,
+    "end": 2023,
+    "approx": true,
+    "links": [
+     "https://bohemian.com/stamping-workshop/",
+     "https://www.sonomamag.com/miracle-plum-closing-in-santa-rosa/",
+     "https://www.sonomamag.com/page/204/?page_id=0"
+    ]
+   }
   }
  ]
 }
