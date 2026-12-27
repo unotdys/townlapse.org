@@ -2083,15 +2083,20 @@
  {
   "name": "Stanroy",
   "address": "850 4th St",
-  "start": 2026,
+  "start": 2014,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (musical instrument). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4425855,
-  "lng": -122.7089557
+  "lng": -122.7089557,
+  "links": [
+   {
+    "url": "https://thelostchurch.org/march-2-2022-ticket-giveaway-stanroy-stories-film-comes-to-tlc-sr-stellar-songwriters-and-more/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Twyla & Co.",

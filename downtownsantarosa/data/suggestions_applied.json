@@ -740,6 +740,17 @@
      "https://www.sonomamag.com/new-british-pub-the-goose-fern-opens-in-santa-rosa/"
     ]
    }
+  },
+  {
+   "target": "Stanroy",
+   "target_address": "850 4th St",
+   "fields": {
+    "start": 2014,
+    "approx": true,
+    "links": [
+     "https://thelostchurch.org/march-2-2022-ticket-giveaway-stanroy-stories-film-comes-to-tlc-sr-stellar-songwriters-and-more/"
+    ]
+   }
   }
  ]
 }
