@@ -1502,6 +1502,21 @@
      "https://www.simon.com/mall/santa-rosa-plaza/about"
     ]
    }
+  },
+  {
+   "target": "Forever 21",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "600 Santa Rosa Plaza",
+    "start": 2010,
+    "end": 2024,
+    "approx": true,
+    "links": [
+     "https://en.wikipedia.org/wiki/Santa_Rosa_Plaza",
+     "https://wanderlog.com/place/details/1776288/forever-21",
+     "https://www.fashyas.com/US/Santa-Rosa/268812506524586/Forever-21"
+    ]
+   }
   }
  ]
 }

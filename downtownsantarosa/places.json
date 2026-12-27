@@ -4838,16 +4838,29 @@
  },
  {
   "name": "Forever 21",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
+  "address": "600 Santa Rosa Plaza",
+  "start": 2010,
+  "end": 2024,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4393773,
-  "lng": -122.7171601
+  "lat": 38.4387767,
+  "lng": -122.7167739,
+  "links": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Santa_Rosa_Plaza",
+    "kind": "Article"
+   },
+   {
+    "url": "https://wanderlog.com/place/details/1776288/forever-21",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.fashyas.com/US/Santa-Rosa/268812506524586/Forever-21",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Kay Jewelers",
