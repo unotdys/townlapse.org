@@ -217,6 +217,18 @@
      "https://ratings.food.gov.uk/business/1351726/travelodge-christchurch-christchurch/online-ratings"
     ]
    }
+  },
+  {
+   "target": "Handmade Kitchens of Christchurch",
+   "target_address": "6 Fountain Waym",
+   "fields": {
+    "address": "Units 6 and 7, Fountain Way",
+    "start": 2001,
+    "approx": true,
+    "links": [
+     "https://www.christchurchlifestyle.co.uk/info/top-home-design-studios-in-christchurch"
+    ]
+   }
   }
  ]
 }

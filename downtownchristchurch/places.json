@@ -975,15 +975,20 @@
  {
   "name": "Handmade Kitchens of Christchurch",
   "address": "6 Fountain Waym",
-  "start": 2026,
+  "start": 2001,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (kitchen). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 50.7361141,
-  "lng": -1.7784631
+  "lng": -1.7784631,
+  "links": [
+   {
+    "url": "https://www.christchurchlifestyle.co.uk/info/top-home-design-studios-in-christchurch",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "All Aboard",
