@@ -527,6 +527,19 @@
      "https://www.figcitynews.com/2026/08/cork-and-board-celebrates-four-years-in-newton-centre/"
     ]
    }
+  },
+  {
+   "target": "Ding's Kitchen",
+   "target_address": "10 Langley Rd",
+   "fields": {
+    "start": 2022,
+    "approx": true,
+    "links": [
+     "https://bcheights.com/200004/metro/cantonese-cuisine-and-then-some-at-dings-kitchen/",
+     "https://crrc.charlesriverchamber.com/needtoknows/Details/from-brown-banana-to-real-estate-renaissance-166457",
+     "https://www.dingskitchennewton.com/"
+    ]
+   }
   }
  ]
 }
