@@ -100,6 +100,28 @@
   ]
  },
  {
+  "name": "Card Factory",
+  "address": "52 High St",
+  "start": 2017,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "First shown in 2017: the August 2017 Christchurch land-use survey lists Card Factory among town-centre retailers, and the Food Standards Agency lists Card Factory at 52 High Street, Christchurch.",
+  "lat": 51.3944877,
+  "lng": 0.1792991,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://ratings.food.gov.uk/business/1351986",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.dorsetcouncil.gov.uk/documents/35024/369456/Volume+2+Bournemouth+Christchurch+and+East+Dorset+Joint+Retail+and+Leisure+Study.pdf/6a59b526-15a0-4c59-919c-b8e9a47eb152",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Bailey Bridge",
   "address": "Bailey Dr",
   "start": 2026,
@@ -1441,19 +1463,6 @@
   "note": "Open today (charity). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 50.7342937,
   "lng": -1.7766461
- },
- {
-  "name": "Card Factory",
-  "address": "52 High St",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (gift). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 50.7343306,
-  "lng": -1.7766969
  },
  {
   "name": "Christchurch Nails",

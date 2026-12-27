@@ -54,6 +54,19 @@
     "https://ratings.food.gov.uk/business/1351812/baccello-wine-cicchetti-christchurch",
     "https://www.totalguidetodorset.com/eating-and-drinking/italian-restaurants-in-bournemouth-and-christchurch/"
    ]
+  },
+  {
+   "name": "Card Factory",
+   "address": "52 High St",
+   "note": "First shown in 2017: the August 2017 Christchurch land-use survey lists Card Factory among town-centre retailers, and the Food Standards Agency lists Card Factory at 52 High Street, Christchurch.",
+   "start": 2017,
+   "end": null,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://ratings.food.gov.uk/business/1351986",
+    "https://www.dorsetcouncil.gov.uk/documents/35024/369456/Volume+2+Bournemouth+Christchurch+and+East+Dorset+Joint+Retail+and+Leisure+Study.pdf/6a59b526-15a0-4c59-919c-b8e9a47eb152"
+   ]
   }
  ],
  "corrections": [
