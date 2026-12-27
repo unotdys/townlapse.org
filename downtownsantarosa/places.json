@@ -518,6 +518,28 @@
   ]
  },
  {
+  "name": "The Pharmacy",
+  "address": "990 Sonoma Avenue",
+  "start": 2016,
+  "end": 2024,
+  "category": "food",
+  "approx": true,
+  "note": "Health-focused cafe in a former pharmacy building, first shown in 2016 as a two-month-old restaurant; it closed in November 2024.",
+  "lat": 38.4399298,
+  "lng": -122.7017009,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://bohemian.com/pharm-to-table-1/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/cafe-des-croissants-will-open-new-location-in-the-former-pharmacy-in-santa-rosa/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,

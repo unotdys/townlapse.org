@@ -301,6 +301,19 @@
     "https://toast.app/r/nypie.pizza/order/r-f42974c3-d980-4044-8028-667c779cb282",
     "https://www.sonomamag.com/ny-pie-reopens-in-santa-rosa/"
    ]
+  },
+  {
+   "name": "The Pharmacy",
+   "address": "990 Sonoma Avenue",
+   "note": "Health-focused cafe in a former pharmacy building, first shown in 2016 as a two-month-old restaurant; it closed in November 2024.",
+   "start": 2016,
+   "end": 2024,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://bohemian.com/pharm-to-table-1/",
+    "https://www.sonomamag.com/cafe-des-croissants-will-open-new-location-in-the-former-pharmacy-in-santa-rosa/"
+   ]
   }
  ],
  "corrections": [
