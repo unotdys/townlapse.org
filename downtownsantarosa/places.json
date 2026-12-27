@@ -822,6 +822,36 @@
   ]
  },
  {
+  "name": "Mercato Pasta and Produce",
+  "address": "630 3rd Street",
+  "start": 2018,
+  "end": 2019,
+  "category": "food",
+  "approx": true,
+  "note": "Italian restaurant and market replacing Bibi's Burger Bar; soft-opened Nov. 9, 2018 at 630 Third St and closed in 2020.",
+  "lat": 38.4399974,
+  "lng": -122.7122116,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://new.patch.com/california/rohnertpark-cotati/wine-country-specials-new-italian-restaurant-market-north-bay",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/3-big-restaurant-openings-in-sonoma-county/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/popular-mexican-restaurant-la-fondita-opens-in-downtown-santa-rosa/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/sudden-closure-for-popular-downtown-santa-rosa-restaurant/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
