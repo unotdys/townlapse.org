@@ -262,6 +262,28 @@
   ]
  },
  {
+  "name": "Nusara",
+  "address": "8 Castle Street",
+  "start": 2024,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Thai restaurant at 8-10 Castle Street; first Nusara restaurant established in 2020 and Christchurch location still listed in 2025 guide.",
+  "lat": 50.7339004,
+  "lng": -1.7753436,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://dorsetexplored.co.uk/places-to-eat/nusara-thai/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://ratings.food.gov.uk/business/1351786",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Bailey Bridge",
   "address": "Bailey Dr",
   "start": 2026,

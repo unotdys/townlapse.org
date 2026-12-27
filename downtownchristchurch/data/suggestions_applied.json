@@ -147,6 +147,19 @@
     "https://christchurchdirectory.uk/listing/christchurch-foot-clinic-christchurch",
     "https://christchurchfootclinic.co.uk/privacy-policy/"
    ]
+  },
+  {
+   "name": "Nusara",
+   "address": "8 Castle Street",
+   "note": "Thai restaurant at 8-10 Castle Street; first Nusara restaurant established in 2020 and Christchurch location still listed in 2025 guide.",
+   "start": 2024,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://dorsetexplored.co.uk/places-to-eat/nusara-thai/",
+    "https://ratings.food.gov.uk/business/1351786"
+   ]
   }
  ],
  "corrections": [
