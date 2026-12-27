@@ -3915,16 +3915,25 @@
  },
  {
   "name": "SoCo Coffee",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "1015 4th St",
+  "start": 2011,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4438847,
-  "lng": -122.7070938
+  "lat": 38.4438551,
+  "lng": -122.707027,
+  "links": [
+   {
+    "url": "https://www.poetryflash.org/calendar/?r=norcal&y=2011&m=07&d=01",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.restaurantji.com/ca/santa-rosa/soco-coffee-/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Community First Credit Union",

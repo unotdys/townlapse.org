@@ -1336,6 +1336,19 @@
      "https://www.srcity.org/DocumentCenter/View/23525/Appendix-K"
     ]
    }
+  },
+  {
+   "target": "SoCo Coffee",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "1015 4th St",
+    "start": 2011,
+    "approx": true,
+    "links": [
+     "https://www.poetryflash.org/calendar/?r=norcal&y=2011&m=07&d=01",
+     "https://www.restaurantji.com/ca/santa-rosa/soco-coffee-/"
+    ]
+   }
   }
  ]
 }
