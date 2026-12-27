@@ -2567,16 +2567,25 @@
  },
  {
   "name": "Ca'Bianca Italian Restaurant",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "835 2nd St",
+  "start": 1995,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4412365,
-  "lng": -122.7087324
+  "lat": 38.4412865,
+  "lng": -122.7084809,
+  "links": [
+   {
+    "url": "https://edition.pagesuite.com/tribune/article_popover.aspx?guid=1cc23981-43de-46a2-920b-06524c679fff",
+    "kind": "Article"
+   },
+   {
+    "url": "https://threebestrated.com/italian-restaurants-in-santa-rosa-ca",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Little Princess Boutique",

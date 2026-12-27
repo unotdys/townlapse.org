@@ -863,6 +863,19 @@
      "https://www.visitsantarosa.com/blog/steinhouse-chocolates-gourmet-foods/"
     ]
    }
+  },
+  {
+   "target": "Ca'Bianca Italian Restaurant",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "835 2nd St",
+    "start": 1995,
+    "approx": true,
+    "links": [
+     "https://edition.pagesuite.com/tribune/article_popover.aspx?guid=1cc23981-43de-46a2-920b-06524c679fff",
+     "https://threebestrated.com/italian-restaurants-in-santa-rosa-ca"
+    ]
+   }
   }
  ]
 }
