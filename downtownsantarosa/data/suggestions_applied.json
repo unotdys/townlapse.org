@@ -495,6 +495,19 @@
     "https://www.sonomamag.com/popular-mexican-restaurant-la-fondita-opens-in-downtown-santa-rosa/",
     "https://www.sonomamag.com/sudden-closure-for-popular-downtown-santa-rosa-restaurant/"
    ]
+  },
+  {
+   "name": "Bollywood Bar & Clay Oven",
+   "address": "535 4th Street",
+   "note": "Indian restaurant opened late October 2018 at 535 Fourth St and marked its last day in October 2020.",
+   "start": 2018,
+   "end": 2020,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.sonomamag.com/bollywood-charm-new-indian-restaurant-shines-in-santa-rosa/",
+    "https://www.sonomamag.com/sudden-closure-for-popular-downtown-santa-rosa-restaurant/"
+   ]
   }
  ],
  "corrections": [

@@ -852,6 +852,28 @@
   ]
  },
  {
+  "name": "Bollywood Bar & Clay Oven",
+  "address": "535 4th Street",
+  "start": 2018,
+  "end": 2020,
+  "category": "food",
+  "approx": true,
+  "note": "Indian restaurant opened late October 2018 at 535 Fourth St and marked its last day in October 2020.",
+  "lat": 38.4403478,
+  "lng": -122.7146208,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.sonomamag.com/bollywood-charm-new-indian-restaurant-shines-in-santa-rosa/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/sudden-closure-for-popular-downtown-santa-rosa-restaurant/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
