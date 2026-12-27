@@ -680,6 +680,18 @@
      "https://www.sonomamag.com/local-lgbtq-owned-businesses-to-support-this-pride-month-and-all-year-long/"
     ]
    }
+  },
+  {
+   "target": "Omelette Express",
+   "target_address": "112 4th St",
+   "fields": {
+    "start": 1977,
+    "approx": true,
+    "links": [
+     "https://www.sonoma.com/businesses?category=Restaurants&q&tags=santa-rosa",
+     "https://www.visitsantarosa.com/directory/omelette-express/"
+    ]
+   }
   }
  ]
 }
