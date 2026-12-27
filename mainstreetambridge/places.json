@@ -501,16 +501,29 @@
  },
  {
   "name": "WesBanco",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "506 Merchant Street",
+  "start": 2015,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (bank). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 40.5854442,
-  "lng": -80.2261266
+  "lat": 40.5854278,
+  "lng": -80.2261387,
+  "links": [
+   {
+    "url": "https://www.clevelandfed.org/-/media/project/clevelandfedtenant/clevelandfedsite/banking/fry6-reports/2016/wesbanco-inc-wheeling-wv-1070448.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol34/34-7/34_7_not.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://investor.wesbanco.com/news/news-details/2015/WesBanco-Inc.-Consummates-Merger-with-ESB-Financial-Corporation-and-Appoints-Directors/default.aspx",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Attic Attractions",

@@ -65,6 +65,20 @@
      "http://www.unabellastudio.com/"
     ]
    }
+  },
+  {
+   "target": "WesBanco",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "506 Merchant Street",
+    "start": 2015,
+    "approx": true,
+    "links": [
+     "https://investor.wesbanco.com/news/news-details/2015/WesBanco-Inc.-Consummates-Merger-with-ESB-Financial-Corporation-and-Appoints-Directors/default.aspx",
+     "https://www.clevelandfed.org/-/media/project/clevelandfedtenant/clevelandfedsite/banking/fry6-reports/2016/wesbanco-inc-wheeling-wv-1070448.pdf",
+     "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol34/34-7/34_7_not.pdf"
+    ]
+   }
   }
  ]
 }
