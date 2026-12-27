@@ -267,6 +267,19 @@
      "https://www.uahot.com/business-111497.html"
     ]
    }
+  },
+  {
+   "target": "Sweet Pickles Treasures",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "656 Duss Avenue",
+    "start": 2014,
+    "approx": true,
+    "links": [
+     "https://archive.constantcontact.com/fs183/1102037583765/archive/1120496021061.html",
+     "https://www.ambridgeconnection.com/local-news/rewind-a-look-back-at-the-stories-of-2014"
+    ]
+   }
   }
  ]
 }

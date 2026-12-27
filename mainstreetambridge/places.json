@@ -1043,16 +1043,25 @@
  },
  {
   "name": "Sweet Pickles Treasures",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "656 Duss Avenue",
+  "start": 2014,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (second hand). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 40.5884935,
-  "lng": -80.2290948
+  "lat": 40.5882504,
+  "lng": -80.2246367,
+  "links": [
+   {
+    "url": "https://archive.constantcontact.com/fs183/1102037583765/archive/1120496021061.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.ambridgeconnection.com/local-news/rewind-a-look-back-at-the-stories-of-2014",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "The Eye Center",
