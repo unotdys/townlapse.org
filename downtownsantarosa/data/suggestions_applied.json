@@ -839,6 +839,18 @@
      "https://www.sonomacounty.com/shopping/welfare-league-thrift-shop"
     ]
    }
+  },
+  {
+   "target": "Abyssinia",
+   "target_address": "913 4th St",
+   "fields": {
+    "start": 2008,
+    "approx": true,
+    "links": [
+     "http://norwitz.net/blog/2008/11/22/abyssinia/",
+     "https://bohemian.com/first-bite-1-117/"
+    ]
+   }
   }
  ]
 }
