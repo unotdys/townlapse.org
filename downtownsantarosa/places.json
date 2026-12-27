@@ -2175,15 +2175,24 @@
  {
   "name": "Daredevil & Queens Salon",
   "address": "122 4th St",
-  "start": 2026,
+  "start": 2005,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (hairdresser). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4376375,
-  "lng": -122.7199096
+  "lng": -122.7199096,
+  "links": [
+   {
+    "url": "https://bohemian.com/wheels-of-steel-1/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.daredevilsandqueens.com/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Daredevils Barbershop",

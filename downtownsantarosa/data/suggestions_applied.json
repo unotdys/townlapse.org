@@ -801,6 +801,19 @@
      "https://www.sonomamag.com/jacksons-bar-oven-the-soul-of-railroad-square/"
     ]
    }
+  },
+  {
+   "target": "Daredevil & Queens Salon",
+   "target_address": "122 4th St",
+   "fields": {
+    "start": 2005,
+    "approx": true,
+    "links": [
+     "https://bohemian.com/wheels-of-steel-1/",
+     "https://www.daredevilsandqueens.com/",
+     "https://www.giftly.com/gift-card/daredevils-and-queens-salon-santa-rosa-3"
+    ]
+   }
   }
  ]
 }
