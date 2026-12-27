@@ -1079,6 +1079,18 @@
      "https://www.sonomamag.com/ah-huevo-brings-showstopping-latin-fusion-dishes-to-santa-rosa-plaza/"
     ]
    }
+  },
+  {
+   "target": "Zoftig Eatery, Catering, & Coffee",
+   "target_address": "57 Montgomery Dr",
+   "fields": {
+    "start": 2018,
+    "approx": true,
+    "links": [
+     "https://www.sonomamag.com/biggest-sonoma-county-restaurant-openings-and-closings-2018/",
+     "https://www.sonomamag.com/zofitg-is-a-juicy-new-santa-rosa-lunch-restaurant/"
+    ]
+   }
   }
  ]
 }

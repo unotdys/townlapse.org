@@ -2875,15 +2875,24 @@
  {
   "name": "Zoftig Eatery, Catering, & Coffee",
   "address": "57 Montgomery Dr",
-  "start": 2026,
+  "start": 2018,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4421856,
-  "lng": -122.7034901
+  "lng": -122.7034901,
+  "links": [
+   {
+    "url": "https://www.sonomamag.com/biggest-sonoma-county-restaurant-openings-and-closings-2018/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/zofitg-is-a-juicy-new-santa-rosa-lunch-restaurant/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Slick Bridge",
