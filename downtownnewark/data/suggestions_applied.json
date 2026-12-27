@@ -168,6 +168,20 @@
      "https://tricityvoice.com/hispanic-supermarket-opens-in-newark/"
     ]
    }
+  },
+  {
+   "target": "Extra Space Storage",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "6680 Clark Ave",
+    "start": 2021,
+    "category": "services",
+    "approx": true,
+    "links": [
+     "http://www.prnewswire.com:443/news-releases/opening-of-omps-first-self-storage-development-301214302.html",
+     "https://www.extraspace.com/storage/facilities/us/california/newark/7539/"
+    ]
+   }
   }
  ]
 }

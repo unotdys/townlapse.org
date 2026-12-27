@@ -556,16 +556,25 @@
  },
  {
   "name": "Extra Space Storage",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "6680 Clark Ave",
+  "start": 2021,
   "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "category": "services",
+  "approx": true,
   "source": "osm",
   "note": "Open today (storage rental). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 37.5283269,
-  "lng": -122.0288457
+  "lat": 37.5287166,
+  "lng": -122.0281618,
+  "links": [
+   {
+    "url": "http://www.prnewswire.com:443/news-releases/opening-of-omps-first-self-storage-development-301214302.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.extraspace.com/storage/facilities/us/california/newark/7539/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "The Home Depot",
