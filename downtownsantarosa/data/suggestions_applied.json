@@ -575,6 +575,19 @@
    "links": [
     "https://www.visitsantarosa.com/blog/dining-through-time-five-santa-rosa-restaurants-that-have-stood-the-test-of-time/"
    ]
+  },
+  {
+   "name": "Adel's Restaurant",
+   "address": "456 College Avenue",
+   "note": "24-hour diner at the triangular junction of College Avenue, Mendocino Avenue and B Street, purchased by Mike Atallah in 1986. It closed in June 2019 after 33 years so the space could be renovated as Cafe Mimosa.",
+   "start": 1986,
+   "end": 2019,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://en.wikipedia.org/wiki/Adel%27s_Restaurant",
+    "https://www.sonomamag.com/adels-closes-in-santa-rosa-but-bottomless-mimosas-are-coming/"
+   ]
   }
  ],
  "corrections": [

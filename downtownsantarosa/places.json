@@ -992,6 +992,28 @@
   ]
  },
  {
+  "name": "Adel's Restaurant",
+  "address": "456 College Avenue",
+  "start": 1986,
+  "end": 2019,
+  "category": "food",
+  "approx": true,
+  "note": "24-hour diner at the triangular junction of College Avenue, Mendocino Avenue and B Street, purchased by Mike Atallah in 1986. It closed in June 2019 after 33 years so the space could be renovated as Cafe Mimosa.",
+  "lat": 38.4454336,
+  "lng": -122.7180003,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Adel%27s_Restaurant",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/adels-closes-in-santa-rosa-but-bottomless-mimosas-are-coming/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
