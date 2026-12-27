@@ -2938,15 +2938,32 @@
  {
   "name": "Waitrose",
   "address": "33 Bargates",
-  "start": 2026,
+  "start": 2007,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (supermarket). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 50.736575,
-  "lng": -1.778247
+  "lng": -1.778247,
+  "links": [
+   {
+    "url": "https://builtin.com/job/supermarket-assistant-christmas/7569168",
+    "kind": "Article"
+   },
+   {
+    "url": "https://ratings.food.gov.uk/business/1351965/waitrose-christchurch",
+    "kind": "Article"
+   },
+   {
+    "url": "https://waitrosememorystore.org.uk/content/new-contributions/christchurch-opening",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.waitrose.com/find-a-store/christchurch",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "East Dorset Indoor Bowls Club",

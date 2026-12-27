@@ -581,6 +581,20 @@
      "https://www.nationplayer.com/nation-radio-south/events/event/beacon-centre-community-open-day-and-new-church-opening/"
     ]
    }
+  },
+  {
+   "target": "Waitrose",
+   "target_address": "33 Bargates",
+   "fields": {
+    "start": 2007,
+    "approx": true,
+    "links": [
+     "https://builtin.com/job/supermarket-assistant-christmas/7569168",
+     "https://ratings.food.gov.uk/business/1351965/waitrose-christchurch",
+     "https://waitrosememorystore.org.uk/content/new-contributions/christchurch-opening",
+     "https://www.waitrose.com/find-a-store/christchurch"
+    ]
+   }
   }
  ]
 }
