@@ -326,6 +326,24 @@
   ]
  },
  {
+  "name": "El Fogon",
+  "address": "623 4th St",
+  "start": 2023,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "First shown in 2023: Sonoma Magazine's July 2023 new-restaurants roundup lists El Fogon (source spelling) at 623 Fourth St, with April 14, 2023 photos of the Santa Rosa shop.",
+  "lat": 38.4410423,
+  "lng": -122.7133969,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.sonomamag.com/5-new-restaurants-to-try-in-sonoma-county-july-2023/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,

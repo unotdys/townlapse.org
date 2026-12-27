@@ -193,6 +193,18 @@
     "https://bohemian.com/page-turner-1/",
     "https://www.sonomamag.com/best-sonoma-county-bookstores-because-reading-is-good-for-you/"
    ]
+  },
+  {
+   "name": "El Fogon",
+   "address": "623 4th St",
+   "note": "First shown in 2023: Sonoma Magazine's July 2023 new-restaurants roundup lists El Fogon (source spelling) at 623 Fourth St, with April 14, 2023 photos of the Santa Rosa shop.",
+   "start": 2023,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.sonomamag.com/5-new-restaurants-to-try-in-sonoma-county-july-2023/"
+   ]
   }
  ],
  "corrections": [
