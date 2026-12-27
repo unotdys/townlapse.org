@@ -959,16 +959,21 @@
  },
  {
   "name": "Huntington",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "700 Merchant St",
+  "start": 2012,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (bank). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 40.5881806,
-  "lng": -80.2283039
+  "lat": 40.588081,
+  "lng": -80.228359,
+  "links": [
+   {
+    "url": "https://www.justice.gov/archive/usao/paw/news/2012/2012_july/2012_07_10_05.html",
+    "kind": "History"
+   }
+  ]
  },
  {
   "name": "Dollar General",
