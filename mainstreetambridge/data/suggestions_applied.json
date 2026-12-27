@@ -54,6 +54,19 @@
     "https://www.adpgh.org/ordinations-of-shannon-ames-fuller-scott-means-and-shannon-reed/",
     "https://www.syntrinity.org/featured/taking-steps-of-faith-new-beginnings-for-united-presbyterian-church-in-ambridge/"
    ]
+  },
+  {
+   "name": "Altered Genius Brewing Company",
+   "address": "411 Merchant Street",
+   "note": "Craft brewery that first started offering beer in May 2020 at 411 Merchant Street in a former hot dog shop and barber school, with an onsite kitchen. A recent article still lists Altered Genius at 411 Merchant Street.",
+   "start": 2020,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://breweriesinpa.com/meet-the-brewers-mike-haas-donnie-cardone-of-altered-genius-brewing/",
+    "https://www.newsworkslab.com/skill-games-removal-will-cost-bars-clubs-and-small-towns/"
+   ]
   }
  ],
  "corrections": [

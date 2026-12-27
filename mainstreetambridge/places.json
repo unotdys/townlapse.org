@@ -100,6 +100,28 @@
   ]
  },
  {
+  "name": "Altered Genius Brewing Company",
+  "address": "411 Merchant Street",
+  "start": 2020,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Craft brewery that first started offering beer in May 2020 at 411 Merchant Street in a former hot dog shop and barber school, with an onsite kitchen. A recent article still lists Altered Genius at 411 Merchant Street.",
+  "lat": 40.5838791,
+  "lng": -80.2254407,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://breweriesinpa.com/meet-the-brewers-mike-haas-donnie-cardone-of-altered-genius-brewing/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.newsworkslab.com/skill-games-removal-will-cost-bars-clubs-and-small-towns/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Saint Johns Church",
   "address": "address not listed",
   "start": 2026,
