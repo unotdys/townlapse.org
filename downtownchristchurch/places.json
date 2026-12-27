@@ -2324,16 +2324,25 @@
  },
  {
   "name": "CHEC",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "17 Bargates",
+  "start": 2022,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (optician). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 50.7361148,
-  "lng": -1.7790343
+  "lat": 50.7383293,
+  "lng": -1.7817935,
+  "links": [
+   {
+    "url": "https://dsptoolkit.nhs.uk/OrganisationSearch/Z9P4H",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.tomorrowscare.co.uk/care-sector-news/chec-introduces-its-eyecare-services-in-dorset",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Pizza Hut Delivery",

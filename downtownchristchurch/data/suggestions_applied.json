@@ -461,6 +461,19 @@
      "https://www.christchurchchamber.co.uk/s/Chamber-Chat-16-Summer-2025.pdf"
     ]
    }
+  },
+  {
+   "target": "CHEC",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "17 Bargates",
+    "start": 2022,
+    "approx": true,
+    "links": [
+     "https://dsptoolkit.nhs.uk/OrganisationSearch/Z9P4H",
+     "https://www.tomorrowscare.co.uk/care-sector-news/chec-introduces-its-eyecare-services-in-dorset"
+    ]
+   }
   }
  ]
 }
