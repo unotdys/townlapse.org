@@ -230,6 +230,28 @@
   ]
  },
  {
+  "name": "The Men's Den",
+  "address": "97M Union Street",
+  "start": 2021,
+  "end": null,
+  "category": "services",
+  "approx": true,
+  "note": "Men-only medical-aesthetics spa space downstairs with separate entrance at 97M Union Street; official site says opened in 2021 and lists current hours.",
+  "lat": 42.3296819,
+  "lng": -71.1924732,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.bostonmagazine.com/best-of-boston-2022/service/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.drmoranmedspa.com/mens-den/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Newton Fire Department - Station 3",
   "address": "31 Willow St",
   "start": 2017,
