@@ -1016,6 +1016,17 @@
      "https://www.santarosametrochamber.com/membership/members/news/ribbon-cutting-fiber-snob"
     ]
    }
+  },
+  {
+   "target": "L'Oro di Napoli",
+   "target_address": "629 4th St",
+   "fields": {
+    "start": 2022,
+    "approx": true,
+    "links": [
+     "https://www.sonomamag.com/santa-rosas-loro-di-napoli-serves-some-of-the-best-pizza-this-side-of-the-atlantic/"
+    ]
+   }
   }
  ]
 }
