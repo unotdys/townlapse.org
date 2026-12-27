@@ -344,6 +344,28 @@
   ]
  },
  {
+  "name": "Aroma de Cafe",
+  "address": "115 4th Street",
+  "start": 2025,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Relocated/opened summer 2025 former 19Ten space, 115 Fourth St.",
+  "lat": 38.4378118,
+  "lng": -122.7202752,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.sonomamag.com/pop-up-at-new-aroma-de-cafe-spot-features-top-healdsburg-chef/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/railroad-squares-19ten-bar-becomes-aroma-de-cafe/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,

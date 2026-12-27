@@ -205,6 +205,19 @@
    "links": [
     "https://www.sonomamag.com/5-new-restaurants-to-try-in-sonoma-county-july-2023/"
    ]
+  },
+  {
+   "name": "Aroma de Cafe",
+   "address": "115 4th Street",
+   "note": "Relocated/opened summer 2025 former 19Ten space, 115 Fourth St.",
+   "start": 2025,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.sonomamag.com/pop-up-at-new-aroma-de-cafe-spot-features-top-healdsburg-chef/",
+    "https://www.sonomamag.com/railroad-squares-19ten-bar-becomes-aroma-de-cafe/"
+   ]
   }
  ],
  "corrections": [
