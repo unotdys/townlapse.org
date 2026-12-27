@@ -321,6 +321,19 @@
      "https://patisseriemarkbennett.com/our-patisseries/"
     ]
    }
+  },
+  {
+   "target": "Keith Bryant",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "69 Bargates",
+    "start": 2000,
+    "approx": true,
+    "links": [
+     "https://bcpdirectory.com/guide/christchurch-area-guide",
+     "https://newforestguide.com/christchurch-shops/"
+    ]
+   }
   }
  ]
 }
