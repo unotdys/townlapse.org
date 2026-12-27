@@ -711,15 +711,28 @@
  {
   "name": "Vale Comer",
   "address": "199 Park Rd",
-  "start": 2026,
+  "start": 2025,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 40.5799084,
-  "lng": -80.2248349
+  "lng": -80.2248349,
+  "links": [
+   {
+    "url": "https://nextpittsburgh.com/eatdrink/pittsburghs-newest-restaurants-and-cafes-to-try-this-november/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://valecomerpa.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.restaurantji.com/pa/ambridge/vale-comer-/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Game Masters Realm",

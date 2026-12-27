@@ -129,6 +129,19 @@
      "https://chineseteas101.com/best-tea-spots-in-pittsburgh/"
     ]
    }
+  },
+  {
+   "target": "Vale Comer",
+   "target_address": "199 Park Rd",
+   "fields": {
+    "start": 2025,
+    "approx": true,
+    "links": [
+     "https://nextpittsburgh.com/eatdrink/pittsburghs-newest-restaurants-and-cafes-to-try-this-november/",
+     "https://valecomerpa.com/",
+     "https://www.restaurantji.com/pa/ambridge/vale-comer-/"
+    ]
+   }
   }
  ]
 }
