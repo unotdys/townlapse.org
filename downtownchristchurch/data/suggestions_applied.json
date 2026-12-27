@@ -425,6 +425,18 @@
      "https://www.boots.com/stores/438-christchurch-saxon-square-bh23-1qb"
     ]
    }
+  },
+  {
+   "target": "Bay Tree",
+   "target_address": "24 Saxon Square",
+   "fields": {
+    "start": 2006,
+    "approx": true,
+    "links": [
+     "https://ratings.food.gov.uk/business/1351913",
+     "https://www.counsellingatthebaytree.co.uk/"
+    ]
+   }
   }
  ]
 }
