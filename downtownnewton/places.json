@@ -278,6 +278,28 @@
   ]
  },
  {
+  "name": "BMBI Fitness",
+  "address": "81 Union Street",
+  "start": 2020,
+  "end": null,
+  "category": "fitness",
+  "approx": true,
+  "note": "Personal training studio BMBI Fitness opened at 81 Union Street in 2020 and marked its fifth anniversary there in June 2025; current listings still show it active at that address.",
+  "lat": 42.3296819,
+  "lng": -71.1924732,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.figcitynews.com/2025/06/bmbi-fitness-studio-marks-5-years-on-union-street/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.mindbodyonline.com/explore/locations/bigger-muscles-better-intentions",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Newton Fire Department - Station 3",
   "address": "31 Willow St",
   "start": 2017,

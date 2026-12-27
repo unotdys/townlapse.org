@@ -151,6 +151,19 @@
     "https://patch.com/massachusetts/newton/tatte-bakery-cafe-open-newton-centre",
     "https://pintown.com/event/793348-many-businesses-expected-worst"
    ]
+  },
+  {
+   "name": "BMBI Fitness",
+   "address": "81 Union Street",
+   "note": "Personal training studio BMBI Fitness opened at 81 Union Street in 2020 and marked its fifth anniversary there in June 2025; current listings still show it active at that address.",
+   "start": 2020,
+   "end": null,
+   "category": "fitness",
+   "approx": true,
+   "links": [
+    "https://www.figcitynews.com/2025/06/bmbi-fitness-studio-marks-5-years-on-union-street/",
+    "https://www.mindbodyonline.com/explore/locations/bigger-muscles-better-intentions"
+   ]
   }
  ],
  "corrections": [
