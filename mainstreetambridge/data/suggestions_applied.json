@@ -155,6 +155,19 @@
      "https://www.securitymagazine.com/articles/83471-applying-business-focus-to-government-security"
     ]
    }
+  },
+  {
+   "target": "Ambridge Home Center",
+   "target_address": "500 Ohio River Blvd",
+   "fields": {
+    "start": 1995,
+    "approx": true,
+    "links": [
+     "https://thehardwareconnection.com/retail-beacon-award-ambridge-do-it-best-home-center/",
+     "https://www.doitbest.com/ambridge-home-center/services/equipment-rental/",
+     "https://www.jagoffsauce.com/pages/find-a-bottle-near-you"
+    ]
+   }
   }
  ]
 }

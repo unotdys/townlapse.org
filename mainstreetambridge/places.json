@@ -876,15 +876,28 @@
  {
   "name": "Ambridge Home Center",
   "address": "500 Ohio River Blvd",
-  "start": 2026,
+  "start": 1995,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (doityourself). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 40.5842311,
-  "lng": -80.2286259
+  "lng": -80.2286259,
+  "links": [
+   {
+    "url": "https://thehardwareconnection.com/retail-beacon-award-ambridge-do-it-best-home-center/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.doitbest.com/ambridge-home-center/services/equipment-rental/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.jagoffsauce.com/pages/find-a-bottle-near-you",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Vic's Trim Shop",
