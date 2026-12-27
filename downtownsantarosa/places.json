@@ -3296,16 +3296,25 @@
  },
  {
   "name": "Glaser Center",
-  "address": "Mendocino Ave",
-  "start": 2026,
+  "address": "547 Mendocino Ave",
+  "start": 2004,
   "end": null,
   "category": "worship",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (place of worship). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4433319,
-  "lng": -122.7166429
+  "lat": 38.4434366,
+  "lng": -122.7164584,
+  "links": [
+   {
+    "url": "https://bohemian.com/seasons-sounds-1/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.uusantarosa.org/about/for-newcomers",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Outer Planes",

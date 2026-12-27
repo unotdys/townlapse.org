@@ -1155,6 +1155,19 @@
      "https://thesaturdayafternoonclub.com/become-a-member"
     ]
    }
+  },
+  {
+   "target": "Glaser Center",
+   "target_address": "Mendocino Ave",
+   "fields": {
+    "address": "547 Mendocino Ave",
+    "start": 2004,
+    "approx": true,
+    "links": [
+     "https://bohemian.com/seasons-sounds-1/",
+     "https://www.uusantarosa.org/about/for-newcomers"
+    ]
+   }
   }
  ]
 }
