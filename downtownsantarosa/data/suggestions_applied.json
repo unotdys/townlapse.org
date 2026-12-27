@@ -1053,6 +1053,20 @@
      "https://www.hotellarose.com/about/faqs"
     ]
    }
+  },
+  {
+   "target": "Sola Salons",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "1071 Santa Rosa Plaza",
+    "start": 2022,
+    "approx": true,
+    "links": [
+     "https://kalkinemedia.com/news/world-news/over-30-local-beauty-businesses-now-open-at-sola-salons-santa-rosa",
+     "https://www.einpresswire.com/article-print/779367662/over-30-local-beauty-businesses-now-open-at-sola-salons-santa-rosa",
+     "https://www.solasalonstudios.com/locations/santa-rosa"
+    ]
+   }
   }
  ]
 }

@@ -2830,16 +2830,29 @@
  },
  {
   "name": "Sola Salons",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "1071 Santa Rosa Plaza",
+  "start": 2022,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (beauty). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4398226,
-  "lng": -122.7161622
+  "lat": 38.4382752,
+  "lng": -122.7162981,
+  "links": [
+   {
+    "url": "https://kalkinemedia.com/news/world-news/over-30-local-beauty-businesses-now-open-at-sola-salons-santa-rosa",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.einpresswire.com/article-print/779367662/over-30-local-beauty-businesses-now-open-at-sola-salons-santa-rosa",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.solasalonstudios.com/locations/santa-rosa",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Ah Huevo!",
