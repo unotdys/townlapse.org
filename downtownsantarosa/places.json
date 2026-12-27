@@ -770,6 +770,28 @@
   ]
  },
  {
+  "name": "Art House Hotel",
+  "address": "620 7th Street",
+  "start": 2021,
+  "end": null,
+  "category": "hotel",
+  "approx": true,
+  "note": "Boutique hotel with a gallery lounge at 620 7th Street; Santa Rosa tourism report says it opened August 2021 with 36 rooms, and its current official site lists it operating at that address.",
+  "lat": 38.4426568,
+  "lng": -122.7144298,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://arthousesantarosa.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://cities-index.com/santa_rosa/2022-08-23-city-council/attachment-exhibit-a-srtbia-report-2022-2023-45392.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,

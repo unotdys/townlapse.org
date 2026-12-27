@@ -452,6 +452,19 @@
     "https://www.downtownsantarosa.org/explore/shop/clothing-and-accessories",
     "https://www.fleetfeet.com/locations"
    ]
+  },
+  {
+   "name": "Art House Hotel",
+   "address": "620 7th Street",
+   "note": "Boutique hotel with a gallery lounge at 620 7th Street; Santa Rosa tourism report says it opened August 2021 with 36 rooms, and its current official site lists it operating at that address.",
+   "start": 2021,
+   "end": null,
+   "category": "hotel",
+   "approx": true,
+   "links": [
+    "https://arthousesantarosa.com/",
+    "https://cities-index.com/santa_rosa/2022-08-23-city-council/attachment-exhibit-a-srtbia-report-2022-2023-45392.html"
+   ]
   }
  ],
  "corrections": [
