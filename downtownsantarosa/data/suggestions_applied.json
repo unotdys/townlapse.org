@@ -1349,6 +1349,19 @@
      "https://www.restaurantji.com/ca/santa-rosa/soco-coffee-/"
     ]
    }
+  },
+  {
+   "target": "Bananas at Large",
+   "target_address": "College Ave",
+   "fields": {
+    "address": "531 College Ave",
+    "start": 1974,
+    "approx": true,
+    "links": [
+     "https://www.bananas.com/pages/our-santa-rosa-location",
+     "https://www.krkmusic.com/pages/u-s-dealers"
+    ]
+   }
   }
  ]
 }

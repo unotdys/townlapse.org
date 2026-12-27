@@ -3950,16 +3950,25 @@
  },
  {
   "name": "Bananas at Large",
-  "address": "College Ave",
-  "start": 2026,
+  "address": "531 College Ave",
+  "start": 1974,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (musical instrument). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4459089,
-  "lng": -122.716539
+  "lat": 38.4458155,
+  "lng": -122.7165178,
+  "links": [
+   {
+    "url": "https://www.bananas.com/pages/our-santa-rosa-location",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.krkmusic.com/pages/u-s-dealers",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Bike Peddler",
