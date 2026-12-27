@@ -250,15 +250,24 @@
  {
   "name": "Fred's Divot",
   "address": "816 Merchant St",
-  "start": 2026,
+  "start": 1962,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (bar). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 40.5895921,
-  "lng": -80.2291107
+  "lng": -80.2291107,
+  "links": [
+   {
+    "url": "https://law.justia.com/cases/pennsylvania/superior-court/2019/1608-wda-2018.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.roadarch.com/signs/pa.html",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "The Moonbeam Jar",

@@ -294,6 +294,18 @@
      "https://www.ambridgeconnection.com/local-news/rewind-a-look-back-at-the-stories-of-2014"
     ]
    }
+  },
+  {
+   "target": "Fred's Divot",
+   "target_address": "816 Merchant St",
+   "fields": {
+    "start": 1962,
+    "approx": true,
+    "links": [
+     "https://law.justia.com/cases/pennsylvania/superior-court/2019/1608-wda-2018.html",
+     "https://www.roadarch.com/signs/pa.html"
+    ]
+   }
   }
  ]
 }
