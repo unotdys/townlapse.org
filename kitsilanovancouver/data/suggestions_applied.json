@@ -1168,6 +1168,17 @@
      "https://newsroom.bmo.com/2011-03-14-BMO-Announces-Relocation-of-Full-Service-Branch-in-Vancouvers-Kitsilano-Neighbourhood"
     ]
    }
+  },
+  {
+   "target": "Au Comptoir",
+   "target_address": "2278 West 4th Ave",
+   "fields": {
+    "start": 2014,
+    "approx": true,
+    "links": [
+     "https://myvancity.ca/2017/03/10/exclusive-six-course-feast-melds-mcgees-classic-french-bistro-fare-alvarezs-signature-progressive-latin-cuisine-includes-wine-cocktail-pairings/"
+    ]
+   }
   }
  ]
 }

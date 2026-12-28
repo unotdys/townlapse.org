@@ -5234,15 +5234,20 @@
  {
   "name": "Au Comptoir",
   "address": "2278 West 4th Ave",
-  "start": 2026,
+  "start": 2014,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2680391,
-  "lng": -123.157013
+  "lng": -123.157013,
+  "links": [
+   {
+    "url": "https://myvancity.ca/2017/03/10/exclusive-six-course-feast-melds-mcgees-classic-french-bistro-fare-alvarezs-signature-progressive-latin-cuisine-includes-wine-cocktail-pairings/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Spectus Eyewear",
