@@ -366,6 +366,18 @@
    "links": [
     "https://ambridgememories.blogspot.com/2015/05/john-vlasic-groceries.html"
    ]
+  },
+  {
+   "name": "Holy Trinity Greek Orthodox Church",
+   "address": "300 Maplewood Ave",
+   "note": "Greek Orthodox church consecrated at 300 Maplewood Avenue in 1919. The parish moved to Beaver Road in 1979.",
+   "start": 1919,
+   "end": 1979,
+   "category": "worship",
+   "approx": true,
+   "links": [
+    "https://www.getgreece.com/churches/holy-trinity-greek-orthodox-church-of-ambridge-pa"
+   ]
   }
  ],
  "corrections": [
