@@ -361,6 +361,19 @@
     "https://www.newtonma.gov/government/parks-recreation-culture/aquatics/crystal-lake",
     "https://www.newtonma.gov/home/showpublisheddocument/90482/639142831660138817"
    ]
+  },
+  {
+   "name": "Gene Brown Motors",
+   "address": "714 Beacon Street",
+   "note": "Rambler and Volvo dealer at 714 Beacon Street, Newton Centre, listed in the 1963 Newton city directory; it became New England's first Volvo dealership in 1957, and Ray Ciccolo bought it in 1963 and renamed the store Volvo Village.",
+   "start": 1957,
+   "end": 1963,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://ldsgenealogy.com/MA/books/Newton-Middlesex-County-Mass-city-directory-1963-part-2.htm",
+    "https://www.bostonvolvocars.com/boston-volvo-dealership-history.htm"
+   ]
   }
  ],
  "corrections": [
