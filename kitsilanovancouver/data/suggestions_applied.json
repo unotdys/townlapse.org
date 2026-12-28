@@ -3930,6 +3930,18 @@
      "https://www.clevercanadian.ca/best-flower-delivery-services-vancouver/"
     ]
    }
+  },
+  {
+   "target": "Topaz Facial Studio",
+   "target_address": "3749 West 10th Ave",
+   "fields": {
+    "start": 2023,
+    "approx": true,
+    "links": [
+     "https://www.topazfacialstudio.com/about/",
+     "https://www.topazfacialstudio.com/contact-us/"
+    ]
+   }
   }
  ]
 }
