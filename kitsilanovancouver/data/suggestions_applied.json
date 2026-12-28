@@ -139,6 +139,18 @@
      "https://scoutmagazine.ca/scout-list-vol-591/"
     ]
    }
+  },
+  {
+   "target": "Cloverdale Paint",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "2555 Arbutus St",
+    "start": 2016,
+    "approx": true,
+    "links": [
+     "https://www.develop.bc.ca/wp-content/uploads/2017/08/2016_04-STAR-Newsletter-Spring-2016-Digital.pdf?ver=1789058671"
+    ]
+   }
   }
  ]
 }

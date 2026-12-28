@@ -553,16 +553,21 @@
  },
  {
   "name": "Cloverdale Paint",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "2555 Arbutus St",
+  "start": 2016,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (paint). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2631947,
-  "lng": -123.1532669
+  "lat": 49.2632058,
+  "lng": -123.15331,
+  "links": [
+   {
+    "url": "https://www.develop.bc.ca/wp-content/uploads/2017/08/2016_04-STAR-Newsletter-Spring-2016-Digital.pdf?ver=1789058671",
+    "kind": "Ad / newspaper"
+   }
+  ]
  },
  {
   "name": "Earls",
