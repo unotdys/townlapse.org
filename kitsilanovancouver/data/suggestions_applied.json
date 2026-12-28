@@ -467,6 +467,19 @@
     "https://biminis1975.ca/",
     "https://www.kitsilano.ca/2024/12/21/biminis-pub-to-reopen-with-a-fresh-look-and-classic-charm/"
    ]
+  },
+  {
+   "name": "Maenam",
+   "address": "1938 West 4th Ave",
+   "note": "Thai restaurant opened in May 2009 at 1938 West 4th Avenue, per its official about page and Scout Magazine launch retrospective.",
+   "start": 2009,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://maenam.ca/about",
+    "https://scoutmagazine.ca/tbt-its-been-8-years-this-week-since-the-launch-of-w-4ths-award-winning-maenam/"
+   ]
   }
  ],
  "corrections": [
