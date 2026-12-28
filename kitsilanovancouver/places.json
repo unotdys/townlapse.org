@@ -9282,17 +9282,26 @@
   ]
  },
  {
-  "name": "Marian Scott Gallery",
+  "name": "Marion Scott Gallery",
   "address": "2423 Granville St",
-  "start": 2026,
+  "start": 2011,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (art). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2641412,
-  "lng": -123.1387499
+  "lng": -123.1387499,
+  "links": [
+   {
+    "url": "https://marionscottgallery.com/wp-content/uploads/2018/08/PR-IteePootoogook-110224.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://marionscottgallery.com/wp-content/uploads/2020/05/SUNKG-IteeMove110310.pdf",
+    "kind": "Ad / newspaper"
+   }
+  ]
  },
  {
   "name": "Freshii",

@@ -2476,6 +2476,19 @@
      "https://www.couchhaus.com/blogs/guides/couchhaus-new-showroom-in-south-granville"
     ]
    }
+  },
+  {
+   "target": "Marian Scott Gallery",
+   "target_address": "2423 Granville St",
+   "fields": {
+    "name": "Marion Scott Gallery",
+    "start": 2011,
+    "approx": true,
+    "links": [
+     "https://marionscottgallery.com/wp-content/uploads/2018/08/PR-IteePootoogook-110224.pdf",
+     "https://marionscottgallery.com/wp-content/uploads/2020/05/SUNKG-IteeMove110310.pdf"
+    ]
+   }
   }
  ]
 }
