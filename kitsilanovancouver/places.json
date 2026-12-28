@@ -3789,15 +3789,24 @@
  {
   "name": "Footworks Relaxology",
   "address": "2992 West Broadway",
-  "start": 2026,
+  "start": 2011,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (massage). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2639931,
-  "lng": -123.1718054
+  "lng": -123.1718054,
+  "links": [
+   {
+    "url": "https://vancouver.page/business/footworks-relaxology/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vanmag.com/style/beauty/vancouvers-best-spas/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "HuTong",

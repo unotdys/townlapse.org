@@ -920,6 +920,18 @@
      "https://www.waterviewvancouver.com/asian-grocery-stores-vancouver/"
     ]
    }
+  },
+  {
+   "target": "Footworks Relaxology",
+   "target_address": "2992 West Broadway",
+   "fields": {
+    "start": 2011,
+    "approx": true,
+    "links": [
+     "https://vancouver.page/business/footworks-relaxology/",
+     "https://vanmag.com/style/beauty/vancouvers-best-spas/"
+    ]
+   }
   }
  ]
 }
