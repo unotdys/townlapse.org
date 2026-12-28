@@ -413,6 +413,19 @@
     "https://retail-insider.com/retail-insider/2016/01/aesop-kitsilano/",
     "https://www.aesop.ca/en/stores/ca/bc/vancouver/16005.html"
    ]
+  },
+  {
+   "name": "Hill\u2019s Dry Goods",
+   "address": "2081 West 4th Ave",
+   "note": "Women's clothing boutique (Hill's Dry Goods) in a restored historic building on West 4th Avenue in Kitsilano. It opened in 2015 as an offshoot of Hill's of Kerrisdale and remains open.",
+   "start": 2015,
+   "end": null,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://www.hillsdrygoods.com/pages/about",
+    "https://www.hunterrealestate.ca/blog/christmas-shopping-west-4th-avenue-kitsilano/"
+   ]
   }
  ],
  "corrections": [
