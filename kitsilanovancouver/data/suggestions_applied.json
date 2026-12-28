@@ -2390,6 +2390,18 @@
      "https://boardroomshop.com/pages/about-us"
     ]
    }
+  },
+  {
+   "target": "Mousse Salon",
+   "target_address": "West 4th Ave",
+   "fields": {
+    "address": "2641 West 4th Ave",
+    "start": 2010,
+    "approx": true,
+    "links": [
+     "https://modernmixvancouver.com/2010/09/07/mousse-salon-interview-with-owner-hairstylist-donald-chu/"
+    ]
+   }
   }
  ]
 }
