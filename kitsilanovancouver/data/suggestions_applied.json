@@ -4724,6 +4724,17 @@
      "https://www.mclarenvancouver.com/new/motorcycles/McLaren.html"
     ]
    }
+  },
+  {
+   "target": "Hunters Garden Centre",
+   "target_address": "2560 West Broadway",
+   "fields": {
+    "start": 2012,
+    "approx": true,
+    "links": [
+     "https://huntersgardencentre.com/about-us/our-history/"
+    ]
+   }
   }
  ]
 }
