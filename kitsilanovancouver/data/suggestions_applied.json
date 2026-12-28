@@ -4253,6 +4253,18 @@
      "https://vancouver.ca/doing-business/cannabis-retail-dealer-business-licence.aspx"
     ]
    }
+  },
+  {
+   "target": "Citizen",
+   "target_address": "2970 West Broadway",
+   "fields": {
+    "start": 2022,
+    "approx": true,
+    "links": [
+     "https://ca.nutrifinder.net/en-ca/i/83061-citizen/",
+     "https://www.citizenyvr.com/"
+    ]
+   }
   }
  ]
 }

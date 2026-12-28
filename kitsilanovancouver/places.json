@@ -16081,15 +16081,24 @@
  {
   "name": "Citizen",
   "address": "2970 West Broadway",
-  "start": 2026,
+  "start": 2022,
   "end": null,
   "category": "fitness",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (fitness centre). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2639892,
-  "lng": -123.1716064
+  "lng": -123.1716064,
+  "links": [
+   {
+    "url": "https://ca.nutrifinder.net/en-ca/i/83061-citizen/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.citizenyvr.com/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Oxygen Smoke Shop",
