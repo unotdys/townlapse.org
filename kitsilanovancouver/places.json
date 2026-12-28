@@ -5654,15 +5654,20 @@
  {
   "name": "TD",
   "address": "1911 West 4th Ave",
-  "start": 2026,
+  "start": 2012,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (bank). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2682279,
-  "lng": -123.1484608
+  "lng": -123.1484608,
+  "links": [
+   {
+    "url": "https://stories.td.com/ca/en/news/2012-09-08-td-canada-trust-opens-new-branch-in-the-heart-of-kitsilano",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Pure Nail Bar",

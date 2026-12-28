@@ -1274,6 +1274,17 @@
      "https://myvancity.ca/2019/10/07/tacofinos-newest-location-opens-at-1909-west-4th-avenue-in-kitsilano-on-october-8/?utm_source=rss&utm_medium=rss&utm_campaign=tacofinos-newest-location-opens-at-1909-west-4th-avenue-in-kitsilano-on-october-8"
     ]
    }
+  },
+  {
+   "target": "TD",
+   "target_address": "1911 West 4th Ave",
+   "fields": {
+    "start": 2012,
+    "approx": true,
+    "links": [
+     "https://stories.td.com/ca/en/news/2012-09-08-td-canada-trust-opens-new-branch-in-the-heart-of-kitsilano"
+    ]
+   }
   }
  ]
 }
