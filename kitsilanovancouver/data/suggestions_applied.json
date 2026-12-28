@@ -1049,6 +1049,17 @@
      "https://www.pellvetica.com/projects/tag/2019"
     ]
    }
+  },
+  {
+   "target": "Moltan",
+   "target_address": "1941 Cornwall Ave",
+   "fields": {
+    "start": 2021,
+    "approx": true,
+    "links": [
+     "https://www.enprimeurclub.com/restaurants/moltan-vancouver-restaurant"
+    ]
+   }
   }
  ]
 }

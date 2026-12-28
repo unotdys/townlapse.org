@@ -4693,15 +4693,20 @@
  {
   "name": "Moltan",
   "address": "1941 Cornwall Ave",
-  "start": 2026,
+  "start": 2021,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2726305,
-  "lng": -123.148677
+  "lng": -123.148677,
+  "links": [
+   {
+    "url": "https://www.enprimeurclub.com/restaurants/moltan-vancouver-restaurant",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Cornwall Drycleaners",
