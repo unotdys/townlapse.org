@@ -148,6 +148,19 @@
    "links": [
     "https://retail-insider.com/retail-insider/2023/07/vancouvers-west-4th-retail-district-thriving-amidst-growing-popularity-and-upscale-competing-brands-feature/"
    ]
+  },
+  {
+   "name": "Uno Gelato",
+   "address": "2579 West Broadway",
+   "note": "Uno Gelato opened in September 2018, with its Kitsilano shop at 2579 West Broadway.",
+   "start": 2018,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://modernmixvancouver.com/2018/09/05/former-bella-gelateria-owner-opens-three-new-uno-gelato-locations-in-vancouver/",
+    "https://www.destinationvancouver.com/inspirations/food-and-drink/the-inside-scoop-new-sweet-eats-in-vancouver"
+   ]
   }
  ],
  "corrections": [

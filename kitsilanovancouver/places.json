@@ -236,6 +236,28 @@
   ]
  },
  {
+  "name": "Uno Gelato",
+  "address": "2579 West Broadway",
+  "start": 2018,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Uno Gelato opened in September 2018, with its Kitsilano shop at 2579 West Broadway.",
+  "lat": 49.2633166,
+  "lng": -123.120854,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://modernmixvancouver.com/2018/09/05/former-bella-gelateria-owner-opens-three-new-uno-gelato-locations-in-vancouver/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.destinationvancouver.com/inspirations/food-and-drink/the-inside-scoop-new-sweet-eats-in-vancouver",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
