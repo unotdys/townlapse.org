@@ -5423,6 +5423,19 @@
      "https://nomsmagazine.com/bowling-themed-premium-sashimi-bowl-restaurant/"
     ]
    }
+  },
+  {
+   "target": "Hanoi Old Quarter Restaurant",
+   "target_address": "3105 West Broadway",
+   "fields": {
+    "start": 2024,
+    "approx": true,
+    "links": [
+     "https://nomsmagazine.com/northern-vietnamese-restaurant-reopens-hanoi-old-quarters/",
+     "https://vanmag.com/taste/restaurants/new-vancouver-restaurants-spring-2025/",
+     "https://www.hanoioldquarter.ca/"
+    ]
+   }
   }
  ]
 }
