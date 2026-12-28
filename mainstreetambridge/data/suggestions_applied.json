@@ -775,6 +775,19 @@
      "https://www.paheritage.org/sites-on-the-pa-trails-of-history/resources/trails-of-history/trails-of-history-sites.html"
     ]
    }
+  },
+  {
+   "target": "Saints Peter and Paul Ukrainian Catholic Church",
+   "target_address": "404 6th Street",
+   "fields": {
+    "start": 1907,
+    "approx": true,
+    "links": [
+     "https://www.bcpahistory.org/beavercounty/BeaverCountyTopical/Churches/ChurchesbyDenomination/Catholic/CatholicAmbridgeMSU84.html",
+     "https://www.catholicconnect.io/parish/sts-peter-and-paul-ukrainian-ambridge-pa",
+     "https://www.sspeter-paul.com/"
+    ]
+   }
   }
  ]
 }
