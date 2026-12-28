@@ -722,6 +722,18 @@
    "links": [
     "https://nomsmagazine.com/kitsilano-purebread-west-4th-closure/"
    ]
+  },
+  {
+   "name": "Romer's Burger Bar",
+   "address": "1873 West 4th Ave",
+   "note": "Original Kitsilano burger restaurant operated from 2010 until closing October 27, 2024.",
+   "start": 2010,
+   "end": 2024,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.kitsilano.ca/2024/10/23/romers-burger-bar-bids-farewell-to-kitsilano-after-14-years/"
+   ]
   }
  ],
  "corrections": [
