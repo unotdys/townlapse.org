@@ -7880,15 +7880,24 @@
  {
   "name": "Breka Bakery & Café",
   "address": "3750 West 4th Ave",
-  "start": 2026,
+  "start": 2017,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2684823,
-  "lng": -123.1867573
+  "lng": -123.1867573,
+  "links": [
+   {
+    "url": "https://vancouver.cafe/breka-bakery-west-4th-kitsilano/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kuipra.ca/blog/breka-24-hour-bakery-teardown/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Jericho Pharmacy & Health Food Store",

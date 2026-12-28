@@ -2031,6 +2031,18 @@
      "https://nomsmagazine.com/northern-vietnamese-restaurant-reopens-hanoi-old-quarters/"
     ]
    }
+  },
+  {
+   "target": "Breka Bakery & Caf\u00e9",
+   "target_address": "3750 West 4th Ave",
+   "fields": {
+    "start": 2017,
+    "approx": true,
+    "links": [
+     "https://vancouver.cafe/breka-bakery-west-4th-kitsilano/",
+     "https://www.kuipra.ca/blog/breka-24-hour-bakery-teardown/"
+    ]
+   }
   }
  ]
 }
