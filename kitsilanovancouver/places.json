@@ -14844,17 +14844,26 @@
   "lng": -123.1661807
  },
  {
-  "name": "Poppy Hair Boutique",
+  "name": "Poppy Hair Salon",
   "address": "2686 West 4th Ave",
-  "start": 2026,
+  "start": 2008,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (hairdresser). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2681969,
-  "lng": -123.1659042
+  "lng": -123.1659042,
+  "links": [
+   {
+    "url": "http://www.poppyhairsalonvancouver.ca/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.poppyhairsalonvancouver.ca/about",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "La Veronica Beauty",

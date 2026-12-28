@@ -5205,6 +5205,20 @@
      "https://montecristomagazine.com/style/kenyan-canadian-african-artistry"
     ]
    }
+  },
+  {
+   "target": "Poppy Hair Boutique",
+   "target_address": "2686 West 4th Ave",
+   "fields": {
+    "name": "Poppy Hair Salon",
+    "start": 2008,
+    "approx": true,
+    "links": [
+     "http://www.poppyhairsalonvancouver.ca/",
+     "https://www.linkedin.com/company/poppy-hair-boutique",
+     "https://www.poppyhairsalonvancouver.ca/about"
+    ]
+   }
   }
  ]
 }
