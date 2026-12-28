@@ -1344,6 +1344,24 @@
   ]
  },
  {
+  "name": "Terra Breads",
+  "address": "2380 West 4th Avenue",
+  "start": 1993,
+  "end": 2022,
+  "category": "food",
+  "approx": true,
+  "note": "Bakery cafe first opened in Kitsilano in 1993 and shuttered this West 4th location on December 31, 2022.",
+  "lat": 49.2681101,
+  "lng": -123.1592724,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.kitsilano.ca/2022/11/03/terra-breads-to-close-west-4th-location/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
