@@ -10586,15 +10586,20 @@
  {
   "name": "Rice and Noodle",
   "address": "2857 West Broadway",
-  "start": 2026,
+  "start": 2020,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2642338,
-  "lng": -123.1694864
+  "lng": -123.1694864,
+  "links": [
+   {
+    "url": "https://foodgressing.com/rice-noodle-kitsilano-west-broadway/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "The Corner Hotpot",

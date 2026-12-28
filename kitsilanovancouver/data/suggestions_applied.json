@@ -2843,6 +2843,17 @@
      "https://www.youngpostclub.com/yp/learn/learning-resources/english-exercises/article/3217414/study-buddy-explorer-how-hong-kong-couple-opened-casual-asian-bao-burger-restaurant-vancouver"
     ]
    }
+  },
+  {
+   "target": "Rice and Noodle",
+   "target_address": "2857 West Broadway",
+   "fields": {
+    "start": 2020,
+    "approx": true,
+    "links": [
+     "https://foodgressing.com/rice-noodle-kitsilano-west-broadway/"
+    ]
+   }
   }
  ]
 }
