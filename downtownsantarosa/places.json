@@ -1988,6 +1988,24 @@
   ]
  },
  {
+  "name": "Masonic Scottish Rite Temple",
+  "address": "441 B Street",
+  "start": 1949,
+  "end": 1978,
+  "category": "community",
+  "approx": true,
+  "note": "First shown here in a 1949 Press Democrat feature; torn down in 1978, where Macy's parking garage now stands.",
+  "lat": 38.4411512,
+  "lng": -122.71659,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://santarosahistory.com/wordpress/2022/04/once-we-had-an-attic-of-treasures/",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
