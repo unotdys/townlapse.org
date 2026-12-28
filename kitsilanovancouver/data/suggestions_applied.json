@@ -1682,6 +1682,17 @@
      "https://www.kitsilano.ca/2011/12/04/the-miracle-on-west-4th-streetwide-holiday-shopping-event-is-this-week/"
     ]
    }
+  },
+  {
+   "target": "Mine & Yours",
+   "target_address": "2061 West 4th Ave",
+   "fields": {
+    "start": 2023,
+    "approx": true,
+    "links": [
+     "https://www.kitsilano.ca/2026/02/04/how-luxury-resale-became-a-kitsilano-style-destination/"
+    ]
+   }
   }
  ]
 }
