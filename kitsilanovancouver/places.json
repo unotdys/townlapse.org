@@ -3679,15 +3679,24 @@
  {
   "name": "Uncle Pu's Sichuan Taste",
   "address": "3132 West Broadway",
-  "start": 2026,
+  "start": 2018,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2640543,
-  "lng": -123.1748733
+  "lng": -123.1748733,
+  "links": [
+   {
+    "url": "https://myvancity.ca/2018/10/12/feast-asian-dining-festival-metro-vancouver-officially-launches/?utm_source=rss&utm_medium=rss&utm_campaign=feast-asian-dining-festival-metro-vancouver-officially-launches",
+    "kind": "Article"
+   },
+   {
+    "url": "https://opengovca.com/vancouver-business/17-145067",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Turnabout",

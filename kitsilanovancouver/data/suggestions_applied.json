@@ -839,6 +839,18 @@
      "https://www.mamalee.ca/story"
     ]
    }
+  },
+  {
+   "target": "Uncle Pu's Sichuan Taste",
+   "target_address": "3132 West Broadway",
+   "fields": {
+    "start": 2018,
+    "approx": true,
+    "links": [
+     "https://myvancity.ca/2018/10/12/feast-asian-dining-festival-metro-vancouver-officially-launches/?utm_source=rss&utm_medium=rss&utm_campaign=feast-asian-dining-festival-metro-vancouver-officially-launches",
+     "https://opengovca.com/vancouver-business/17-145067"
+    ]
+   }
   }
  ]
 }
