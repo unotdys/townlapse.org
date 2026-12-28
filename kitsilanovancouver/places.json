@@ -2164,15 +2164,28 @@
  {
   "name": "Bau-Xi Gallery",
   "address": "3045 Granville St",
-  "start": 2026,
+  "start": 1979,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (gallery). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.258494,
-  "lng": -123.139033
+  "lng": -123.139033,
+  "links": [
+   {
+    "url": "https://bau-xi.com/pages/gallery-history",
+    "kind": "History"
+   },
+   {
+    "url": "http://www.sim-publishing.com/bca/gallery.htm",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.vancouverisawesome.com/courier-archive/general-archive/bau-xi-gallery-celebrates-50-years-of-fine-arts-2997979",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Gary's",

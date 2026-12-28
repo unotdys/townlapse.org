@@ -527,6 +527,19 @@
      "https://montecristomagazine.com/magazine/winter-2013/dianes-lingerie"
     ]
    }
+  },
+  {
+   "target": "Bau-Xi Gallery",
+   "target_address": "3045 Granville St",
+   "fields": {
+    "start": 1979,
+    "approx": true,
+    "links": [
+     "http://www.sim-publishing.com/bca/gallery.htm",
+     "https://bau-xi.com/pages/gallery-history",
+     "https://www.vancouverisawesome.com/courier-archive/general-archive/bau-xi-gallery-celebrates-50-years-of-fine-arts-2997979"
+    ]
+   }
   }
  ]
 }
