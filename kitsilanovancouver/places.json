@@ -12990,15 +12990,20 @@
  {
   "name": "Nostos Taverna",
   "address": "3162 West Broadway",
-  "start": 2026,
+  "start": 2022,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2640543,
-  "lng": -123.1753237
+  "lng": -123.1753237,
+  "links": [
+   {
+    "url": "https://foodgressing.com/nostos-taverna-vancouver-greek-restaurant-kitsilano/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Oakberry",

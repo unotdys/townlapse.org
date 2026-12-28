@@ -3378,6 +3378,17 @@
      "https://www.straight.com/listings/venues/116336"
     ]
    }
+  },
+  {
+   "target": "Nostos Taverna",
+   "target_address": "3162 West Broadway",
+   "fields": {
+    "start": 2022,
+    "approx": true,
+    "links": [
+     "https://foodgressing.com/nostos-taverna-vancouver-greek-restaurant-kitsilano/"
+    ]
+   }
   }
  ]
 }
