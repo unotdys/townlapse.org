@@ -7762,12 +7762,25 @@
   "start": 2026,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (ice cream). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.264266,
-  "lng": -123.171855
+  "lng": -123.171855,
+  "links": [
+   {
+    "url": "https://kitsonbroadway.com/2026/04/20/new-to-the-neighbourhood-little-spoon-ice-cream-brings-small-batch-scoops-to-west-broadway/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://nomsmagazine.com/new-little-spoons-ice-cream-soft-open/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.littlespoonicecream.com/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Erbil Barber Shop",
