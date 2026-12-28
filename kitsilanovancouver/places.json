@@ -541,16 +541,29 @@
  },
  {
   "name": "Oasis Flowers",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "2793 Arbutus St",
+  "start": 2015,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (florist). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2612486,
-  "lng": -123.1532663
+  "note": "Documented at 2793 Arbutus Street in Kitsilano in February 2015. The opening year is unconfirmed.",
+  "lat": 49.2612075,
+  "lng": -123.1532695,
+  "links": [
+   {
+    "url": "https://opengovca.com/vancouver-business/16-141035",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.vancouvermom.ca/for-mom/style/pretty-petals/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.yellowpages.ca/pl/shop-the-neighbourhood-highlights-in-vancouver-P2721",
+    "kind": "Listing"
+   }
+  ]
  },
  {
   "name": "Indishspensable",

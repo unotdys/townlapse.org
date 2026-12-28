@@ -706,6 +706,21 @@
      "https://scoutmagazine.ca/opening-soon-new-prado-opens-tomorrow-just-around-the-corner-from-granville-island/"
     ]
    }
+  },
+  {
+   "target": "Oasis Flowers",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "2793 Arbutus St",
+    "note": "Documented at 2793 Arbutus Street in Kitsilano in February 2015. The opening year is unconfirmed.",
+    "start": 2015,
+    "approx": true,
+    "links": [
+     "https://opengovca.com/vancouver-business/16-141035",
+     "https://www.vancouvermom.ca/for-mom/style/pretty-petals/",
+     "https://www.yellowpages.ca/pl/shop-the-neighbourhood-highlights-in-vancouver-P2721"
+    ]
+   }
   }
  ]
 }
