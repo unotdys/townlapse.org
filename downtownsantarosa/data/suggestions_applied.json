@@ -1110,6 +1110,20 @@
     "https://noehill.com/sonoma/nat1994001497.asp",
     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/94001497_text"
    ]
+  },
+  {
+   "name": "Santa Rosa Free Public Library",
+   "address": "211 E Street",
+   "note": "Carnegie library at Fourth and E Streets, opened March 1904 and closed November 1960; replacement library built on same site, addressed 211 E Street.",
+   "start": 1904,
+   "end": 1960,
+   "category": "civic",
+   "approx": true,
+   "links": [
+    "https://historicalsocietysantarosa.org/wp-content/uploads/Summer-2026.pdf",
+    "https://researchworks.oclc.org/archivegrid/archiveComponent/921898798",
+    "https://www.carnegie-libraries.org/california/regions/northcoast/santarosa.html"
+   ]
   }
  ],
  "corrections": [

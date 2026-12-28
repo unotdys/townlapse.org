@@ -1906,6 +1906,32 @@
   ]
  },
  {
+  "name": "Santa Rosa Free Public Library",
+  "address": "211 E Street",
+  "start": 1904,
+  "end": 1960,
+  "category": "civic",
+  "approx": true,
+  "note": "Carnegie library at Fourth and E Streets, opened March 1904 and closed November 1960; replacement library built on same site, addressed 211 E Street.",
+  "lat": 38.4414259,
+  "lng": -122.710966,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://historicalsocietysantarosa.org/wp-content/uploads/Summer-2026.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.carnegie-libraries.org/california/regions/northcoast/santarosa.html",
+    "kind": "History"
+   },
+   {
+    "url": "https://researchworks.oclc.org/archivegrid/archiveComponent/921898798",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
