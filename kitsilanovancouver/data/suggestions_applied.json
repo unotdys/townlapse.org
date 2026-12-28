@@ -4952,6 +4952,18 @@
      "https://www.homehardware.ca/en/store/55013"
     ]
    }
+  },
+  {
+   "target": "Fairview Presbyterian Church",
+   "target_address": "2725 Fir St",
+   "fields": {
+    "start": 1925,
+    "approx": true,
+    "links": [
+     "https://channelsmagazine.ca/49/",
+     "https://sofiascompass.ca/community-help-vancouver-places-of-worship"
+    ]
+   }
   }
  ]
 }

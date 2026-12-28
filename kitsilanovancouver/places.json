@@ -18123,15 +18123,24 @@
  {
   "name": "Fairview Presbyterian Church",
   "address": "2725 Fir St",
-  "start": 2026,
+  "start": 1925,
   "end": null,
   "category": "worship",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (place of worship). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2615037,
-  "lng": -123.1414275
+  "lng": -123.1414275,
+  "links": [
+   {
+    "url": "https://channelsmagazine.ca/49/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://sofiascompass.ca/community-help-vancouver-places-of-worship",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "St. Augustine's",
