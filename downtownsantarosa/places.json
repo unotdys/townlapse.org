@@ -1880,6 +1880,28 @@
   ]
  },
  {
+  "name": "Santa Rosa Main Post Office",
+  "address": "730 2nd Street",
+  "start": 1965,
+  "end": null,
+  "category": "civic",
+  "approx": true,
+  "note": "Santa Rosa History records that the current post office was built in 1965 on Second Street, replacing the 1910 Fifth Street post office; USPS lists the Main Office at 730 2nd Street and it remains in operation.",
+  "lat": 38.4397867,
+  "lng": -122.7100857,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://santarosahistory.com/wordpress/category/architects/page/4/",
+    "kind": "History"
+   },
+   {
+    "url": "https://about.usps.com/news/state-releases/ca/2017/ca_2017_1015a.htm",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
@@ -4587,19 +4609,6 @@
     "kind": "History"
    }
   ]
- },
- {
-  "name": "Santa Rosa Post Office",
-  "address": "730 2nd St",
-  "start": 2026,
-  "end": null,
-  "category": "civic",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (post office). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4398151,
-  "lng": -122.7100671
  },
  {
   "name": "Santa Rosa Central Branch Sonoma County Library",

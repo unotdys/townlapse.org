@@ -1070,6 +1070,19 @@
     "https://edition.pagesuite.com/popovers/dynamic_article_popover.aspx?artguid=325d3835-0a51-4fac-bfd5-cd95bee3f721&appcode=PRE341&eguid=e47e53d4-7eff-4b01-849f-b707b35c1b22&pnum=9#",
     "https://www.sonoma.com/blog/retro-diners-motels-in-sonoma/"
    ]
+  },
+  {
+   "name": "Santa Rosa Main Post Office",
+   "address": "730 2nd Street",
+   "note": "Santa Rosa History records that the current post office was built in 1965 on Second Street, replacing the 1910 Fifth Street post office; USPS lists the Main Office at 730 2nd Street and it remains in operation.",
+   "start": 1965,
+   "end": null,
+   "category": "civic",
+   "approx": true,
+   "links": [
+    "http://santarosahistory.com/wordpress/category/architects/page/4/",
+    "https://about.usps.com/news/state-releases/ca/2017/ca_2017_1015a.htm"
+   ]
   }
  ],
  "corrections": [
