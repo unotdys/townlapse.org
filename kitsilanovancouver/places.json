@@ -846,6 +846,32 @@
   ]
  },
  {
+  "name": "Lavidas Restaurant",
+  "address": "1961 West 4th Ave",
+  "start": 2023,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Lavidas at 1961 W 4th Ave began under this name in 2023, a name change from La Cigale Bistro at the same Kitsilano location.",
+  "lat": 49.2682668,
+  "lng": -123.1494224,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://shinyandbright.wordpress.com/2025/06/08/restaurant-review-lavidas/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.opentable.com/restaurant/profile/96958",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.tripadvisor.ca/Restaurant_Review-g154943-d26999169-Reviews-Lavidas-Vancouver_British_Columbia.html",
+    "kind": "Listing"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -16509,19 +16535,6 @@
   "note": "Open today (pharmacy). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2821257,
   "lng": -123.1341832
- },
- {
-  "name": "Lavidas Restaurant",
-  "address": "1961 West 4th Ave",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2682188,
-  "lng": -123.1494206
  },
  {
   "name": "Las Margaritas",

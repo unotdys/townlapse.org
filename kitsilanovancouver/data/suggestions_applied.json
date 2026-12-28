@@ -504,6 +504,20 @@
    "links": [
     "https://blog.rachaelashe.com/2006/10/page/2/"
    ]
+  },
+  {
+   "name": "Lavidas Restaurant",
+   "address": "1961 West 4th Ave",
+   "note": "Lavidas at 1961 W 4th Ave began under this name in 2023, a name change from La Cigale Bistro at the same Kitsilano location.",
+   "start": 2023,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://shinyandbright.wordpress.com/2025/06/08/restaurant-review-lavidas/",
+    "https://www.opentable.com/restaurant/profile/96958",
+    "https://www.tripadvisor.ca/Restaurant_Review-g154943-d26999169-Reviews-Lavidas-Vancouver_British_Columbia.html"
+   ]
   }
  ],
  "corrections": [
