@@ -18014,15 +18014,24 @@
  {
   "name": "Granville Island Stage",
   "address": "1585 Johnston St",
-  "start": 2026,
+  "start": 1979,
   "end": null,
   "category": "entertainment",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (theatre). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2721763,
-  "lng": -123.1343859
+  "lng": -123.1343859,
+  "links": [
+   {
+    "url": "https://artsclub.com/about/our-story",
+    "kind": "Article"
+   },
+   {
+    "url": "https://artsclub.com/about/venue-rentals/lindsay-family-stage-at-granville-island",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Home Hardware",

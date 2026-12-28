@@ -4855,6 +4855,18 @@
      "https://retail-insider.com/retail-insider/2016/07/structube-2/"
     ]
    }
+  },
+  {
+   "target": "Granville Island Stage",
+   "target_address": "1585 Johnston St",
+   "fields": {
+    "start": 1979,
+    "approx": true,
+    "links": [
+     "https://artsclub.com/about/our-story",
+     "https://artsclub.com/about/venue-rentals/lindsay-family-stage-at-granville-island"
+    ]
+   }
   }
  ]
 }
