@@ -13424,15 +13424,20 @@
  {
   "name": "Killer Ice Cream",
   "address": "3659 West 4th Ave",
-  "start": 2026,
+  "start": 2024,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (ice cream). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2687605,
-  "lng": -123.1848136
+  "lng": -123.1848136,
+  "links": [
+   {
+    "url": "https://nomsmagazine.com/killer-ice-cream-gulab-jamun-sundae/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "My Favorite Nails Spa",
