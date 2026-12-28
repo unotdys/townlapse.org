@@ -16944,15 +16944,24 @@
  {
   "name": "Ramen Danbo",
   "address": "1833 West 4th Ave",
-  "start": 2026,
+  "start": 2015,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2682591,
-  "lng": -123.1463977
+  "lng": -123.1463977,
+  "links": [
+   {
+    "url": "https://ramendanbo.com/news/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.easttable.com/eat-out/ramen-danbo-yaletown-vancouver",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Hills",
