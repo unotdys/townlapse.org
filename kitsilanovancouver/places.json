@@ -360,6 +360,28 @@
   ]
  },
  {
+  "name": "Nooroongji Books",
+  "address": "1666 Johnston St",
+  "start": 2022,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "Multilingual bookstore opened in summer 2022 in the Net Loft on Granville Island.",
+  "lat": 49.271934,
+  "lng": -123.135606,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://europeanbooksellers.eu/members/nooroongji",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.destinationvancouver.com/inspirations/city/quirky-independent-bookstores-in-vancouver",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -12842,19 +12864,6 @@
   "note": "Open today (books). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2704633,
   "lng": -123.1343324
- },
- {
-  "name": "Nooroongji Books",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (books). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2719769,
-  "lng": -123.1355194
  },
  {
   "name": "Le Coq Frit",
