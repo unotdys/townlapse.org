@@ -724,6 +724,18 @@
      "https://ambridgememories.blogspot.com/2019/06/ambridges-sears-roebuck-and-co.html"
     ]
    }
+  },
+  {
+   "target": "Old Economy Village",
+   "target_address": "270 16th Street, Ambridge, PA 15003",
+   "fields": {
+    "start": 1916,
+    "approx": true,
+    "links": [
+     "https://theclio.com/entry/27540",
+     "https://www.paheritage.org/sites-on-the-pa-trails-of-history/resources/trails-of-history/trails-of-history-sites.html"
+    ]
+   }
   }
  ]
 }

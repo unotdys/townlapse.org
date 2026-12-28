@@ -384,7 +384,7 @@
  {
   "name": "Old Economy Village",
   "address": "270 16th Street, Ambridge, PA 15003",
-  "start": 1919,
+  "start": 1916,
   "end": null,
   "category": "landmark",
   "approx": true,
@@ -398,7 +398,15 @@
     "kind": "History"
    },
    {
+    "url": "https://www.paheritage.org/sites-on-the-pa-trails-of-history/resources/trails-of-history/trails-of-history-sites.html",
+    "kind": "History"
+   },
+   {
     "url": "https://daysout.com/attractions/old-economy-village-visitor-center",
+    "kind": "Article"
+   },
+   {
+    "url": "https://theclio.com/entry/27540",
     "kind": "Article"
    }
   ]
