@@ -212,6 +212,18 @@
     "https://kleincommercial.ca/case-studies/the-sale-of-paper-ya-granville-island/",
     "https://vancouvermix.com/posts/best-gift-shops-vancouver"
    ]
+  },
+  {
+   "name": "Aritzia",
+   "address": "2199 West 4th Ave",
+   "note": "Aritzia opened its Kitsilano boutique at 2199 West 4th Avenue in 2025.",
+   "start": 2025,
+   "end": null,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://www.kitsilano.ca/2025/05/18/aritzia-2199-west-4th-avenue/"
+   ]
   }
  ],
  "corrections": [
