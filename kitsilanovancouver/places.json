@@ -18459,15 +18459,20 @@
  {
   "name": "Carter Honda",
   "address": "2390 Burrard St",
-  "start": 2026,
+  "start": 1974,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (car). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2648468,
-  "lng": -123.1453648
+  "lng": -123.1453648,
+  "links": [
+   {
+    "url": "https://www.carterhonda.com/blog/every-hybrid-honda-and-honda-ev-you-can-buy-in-canada/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Regency Lexus",

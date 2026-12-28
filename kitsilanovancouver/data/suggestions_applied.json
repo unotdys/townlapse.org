@@ -5018,6 +5018,17 @@
      "https://blog.openroadautogroup.com/openroad-celebrates-10-years-of-rolls-royce-in-vancouver-with-diamonds-studded-event/"
     ]
    }
+  },
+  {
+   "target": "Carter Honda",
+   "target_address": "2390 Burrard St",
+   "fields": {
+    "start": 1974,
+    "approx": true,
+    "links": [
+     "https://www.carterhonda.com/blog/every-hybrid-honda-and-honda-ev-you-can-buy-in-canada/"
+    ]
+   }
   }
  ]
 }
