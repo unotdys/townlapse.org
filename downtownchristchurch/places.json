@@ -484,7 +484,7 @@
  {
   "name": "The Regent Centre",
   "address": "51 High Street, Christchurch",
-  "start": 1983,
+  "start": 1931,
   "end": null,
   "category": "entertainment",
   "approx": true,
@@ -499,6 +499,14 @@
    },
    {
     "url": "https://www.yell.com/biz/the-regent-centre-christchurch-5805104/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.dorsetlifestyle.co.uk/info/best-cinemas-in-dorset",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.dorsetlifestyle.co.uk/info/events-at-the-regent-centre",
     "kind": "Article"
    }
   ]

@@ -881,6 +881,19 @@
      "https://www.christchurchlifestyle.co.uk/info/shopping-in-christchurch"
     ]
    }
+  },
+  {
+   "target": "The Regent Centre",
+   "target_address": "51 High Street, Christchurch",
+   "fields": {
+    "start": 1931,
+    "approx": true,
+    "links": [
+     "https://www.bournemouth.co.uk/listing/the-regent-centre",
+     "https://www.dorsetlifestyle.co.uk/info/best-cinemas-in-dorset",
+     "https://www.dorsetlifestyle.co.uk/info/events-at-the-regent-centre"
+    ]
+   }
   }
  ]
 }
