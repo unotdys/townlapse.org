@@ -199,6 +199,19 @@
     "https://takemetotn.com/11-pizzerias-in-pennsylvania-where-a-hot-slice-makes-holiday-shopping-even-better/",
     "https://www.pittsburghmagazine.com/the-boom-in-new-business-is-fueling-a-comeback-in-ambridge/"
    ]
+  },
+  {
+   "name": "Old Economy Village",
+   "address": "270 16th Street, Ambridge, PA 15003",
+   "note": "Six-acre National Historic Landmark preserving the Harmony Society village, administered by the Pennsylvania Historical and Museum Commission since 1919. Its visitor center is at 270 16th Street and current listings show it still open, including through the 1990s.",
+   "start": 1919,
+   "end": null,
+   "category": "landmark",
+   "approx": true,
+   "links": [
+    "https://daysout.com/attractions/old-economy-village-visitor-center",
+    "https://pittsburghmuseums.org/southwestern-pennsylvania/old-economy-village"
+   ]
   }
  ],
  "corrections": [
