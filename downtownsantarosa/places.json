@@ -1720,6 +1720,32 @@
   ]
  },
  {
+  "name": "The Astro Motel",
+  "address": "323 Santa Rosa Avenue",
+  "start": 1963,
+  "end": null,
+  "category": "hotel",
+  "approx": true,
+  "note": "Motor lodge originally opened in 1963 as part of a small space-themed chain, so it was operating through the 1970s. It was remodelled and reopened in January 2018 and remains listed as a current downtown motel.",
+  "lat": 38.4346018,
+  "lng": -122.7123945,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.downtownsantarosa.org/go/the-astro",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.retroroadmap.com/listing/the-astro-motel-mid-century-for-the-modern-traveler/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/2-local-motels-named-among-best-in-california-by-national-geographic/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
@@ -6389,24 +6415,6 @@
   "note": "Open today (tattoo). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4348683,
   "lng": -122.7117267
- },
- {
-  "name": "The Astro",
-  "address": "323 Santa Rosa Ave",
-  "start": 1963,
-  "end": null,
-  "category": "hotel",
-  "approx": true,
-  "source": "osm",
-  "note": "Open today (motel). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4345732,
-  "lng": -122.7124008,
-  "links": [
-   {
-    "url": "https://www.retroroadmap.com/listing/the-astro-motel-mid-century-for-the-modern-traveler/",
-    "kind": "Article"
-   }
-  ]
  },
  {
   "name": "Hyatt Regency Sonoma Wine Country",

@@ -989,6 +989,20 @@
     "https://edms.srcity.org/WebLink/DocView.aspx?id=1212292&dbid=0&repo=LaserficheInternal",
     "https://santa-rosa.legistar.com/LegislationDetail.aspx?G=B50F27F7-D674-4B6A-B219-1F40792100B6&GUID=E1AA0804-1204-40A8-A279-334AB0EABFB1&ID=2015502&Options=&Search="
    ]
+  },
+  {
+   "name": "The Astro Motel",
+   "address": "323 Santa Rosa Avenue",
+   "note": "Motor lodge originally opened in 1963 as part of a small space-themed chain, so it was operating through the 1970s. It was remodelled and reopened in January 2018 and remains listed as a current downtown motel.",
+   "start": 1963,
+   "end": null,
+   "category": "hotel",
+   "approx": true,
+   "links": [
+    "https://www.downtownsantarosa.org/go/the-astro",
+    "https://www.retroroadmap.com/listing/the-astro-motel-mid-century-for-the-modern-traveler/",
+    "https://www.sonomamag.com/2-local-motels-named-among-best-in-california-by-national-geographic/"
+   ]
   }
  ],
  "corrections": [
