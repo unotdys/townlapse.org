@@ -3317,6 +3317,17 @@
      "https://www.einpresswire.com/article/768834758/vesperia-manga-comics-celebrates-its-grand-opening-on-west-broadway"
     ]
    }
+  },
+  {
+   "target": "Oid\u00e9 Coffee",
+   "target_address": "1548 West 2nd Ave",
+   "fields": {
+    "start": 2023,
+    "approx": true,
+    "links": [
+     "https://www.chopsbook.com/en/blogs/vancouver-specialty-coffee-cafe-hopping-guide"
+    ]
+   }
   }
  ]
 }

@@ -12767,15 +12767,20 @@
  {
   "name": "Oidé Coffee",
   "address": "1548 West 2nd Ave",
-  "start": 2026,
+  "start": 2023,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.269559,
-  "lng": -123.1402111
+  "lng": -123.1402111,
+  "links": [
+   {
+    "url": "https://www.chopsbook.com/en/blogs/vancouver-specialty-coffee-cafe-hopping-guide",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "The Cycle Collective",
