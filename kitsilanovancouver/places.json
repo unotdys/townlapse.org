@@ -12899,15 +12899,28 @@
  {
   "name": "Akbar's Own",
   "address": "1905 West Broadway",
-  "start": 2026,
+  "start": 1995,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2639462,
-  "lng": -123.1483305
+  "lng": -123.1483305,
+  "links": [
+   {
+    "url": "https://akbarsvancouver.com/about",
+    "kind": "Article"
+   },
+   {
+    "url": "https://akbarsvancouver.com/about-us/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.straight.com/listings/venues/116336",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "HD Nail Spa",

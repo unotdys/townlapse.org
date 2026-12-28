@@ -3365,6 +3365,19 @@
      "https://www.thebestvancouver.com/top-fried-chicken-restaurants-vancouver/"
     ]
    }
+  },
+  {
+   "target": "Akbar's Own",
+   "target_address": "1905 West Broadway",
+   "fields": {
+    "start": 1995,
+    "approx": true,
+    "links": [
+     "https://akbarsvancouver.com/about",
+     "https://akbarsvancouver.com/about-us/",
+     "https://www.straight.com/listings/venues/116336"
+    ]
+   }
   }
  ]
 }
