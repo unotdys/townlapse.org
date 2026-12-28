@@ -4494,6 +4494,17 @@
      "https://www.foodbevg.com/CA/Vancouver/201490059708457/Meet-O-Meat"
     ]
    }
+  },
+  {
+   "target": "Burdy Sandwiches",
+   "target_address": "1441 Anderson St",
+   "fields": {
+    "start": 2026,
+    "approx": true,
+    "links": [
+     "https://nomsmagazine.com/new-burdy-granville-island-open/"
+    ]
+   }
   }
  ]
 }
