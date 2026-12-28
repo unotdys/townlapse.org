@@ -4111,6 +4111,18 @@
      "https://retail-insider.com/retail-insider/2018/10/black-goat-cashmere-opens-1st-shopping-centre-retail-space/"
     ]
    }
+  },
+  {
+   "target": "Body Energy Club",
+   "target_address": "2146 West Broadway",
+   "fields": {
+    "start": 2019,
+    "approx": true,
+    "links": [
+     "https://westcoastfood.ca/luv-the-grub-giving-second-chances-in-more-ways-than-one/",
+     "https://www.bodyenergyclub.com/pages/cities/vancouver"
+    ]
+   }
   }
  ]
 }

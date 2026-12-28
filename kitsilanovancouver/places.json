@@ -15812,15 +15812,24 @@
  {
   "name": "Body Energy Club",
   "address": "2146 West Broadway",
-  "start": 2026,
+  "start": 2019,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (nutrition supplements). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2636757,
-  "lng": -123.1537679
+  "lng": -123.1537679,
+  "links": [
+   {
+    "url": "https://westcoastfood.ca/luv-the-grub-giving-second-chances-in-more-ways-than-one/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.bodyenergyclub.com/pages/cities/vancouver",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Aeryon Wellness",
