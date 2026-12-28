@@ -5056,6 +5056,19 @@
      "https://scoutmagazine.ca/grounds-for-coffee-is-celebrating-30-years-this-week-may-10th/"
     ]
    }
+  },
+  {
+   "target": "Kitsilano Showboat",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "2300 Cornwall Ave",
+    "start": 1935,
+    "approx": true,
+    "links": [
+     "https://parkboardmeetings.vancouver.ca/2011/111212/KitsilanoShowBoatLeaseRenewal.pdf",
+     "https://www.wbn.digital/kitsilano-showboat-turns-90-lets-celebrate/"
+    ]
+   }
   }
  ]
 }

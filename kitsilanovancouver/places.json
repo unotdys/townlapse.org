@@ -18532,16 +18532,25 @@
  },
  {
   "name": "Kitsilano Showboat",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "2300 Cornwall Ave",
+  "start": 1935,
   "end": null,
   "category": "entertainment",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (theatre). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.273383,
-  "lng": -123.1582729
+  "lat": 49.2726241,
+  "lng": -123.1574554,
+  "links": [
+   {
+    "url": "https://parkboardmeetings.vancouver.ca/2011/111212/KitsilanoShowBoatLeaseRenewal.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.wbn.digital/kitsilano-showboat-turns-90-lets-celebrate/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Popina",
