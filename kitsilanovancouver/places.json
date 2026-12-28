@@ -5549,15 +5549,24 @@
  {
   "name": "49th Parallel & Lucky's Doughnuts Cafe",
   "address": "2198 West 4th Ave",
-  "start": 2026,
+  "start": 2013,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2680344,
-  "lng": -123.154818
+  "lng": -123.154818,
+  "links": [
+   {
+    "url": "https://scoutmagazine.ca/diner-luckys-doughnuts-49th-parallel-replacing-kits-coffee-company-on-4th-ave/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vancouver.cafe/49th-parallel-kitsilano/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Beverly's The Spa On 4th",

@@ -1238,6 +1238,18 @@
      "https://retail-insider.com/retail-insider/2023/06/sustainable-footwear-brand-vivobarefoot-opens-first-north-american-store-in-vancouvers-kitsilano-interview-photos/"
     ]
    }
+  },
+  {
+   "target": "49th Parallel & Lucky's Doughnuts Cafe",
+   "target_address": "2198 West 4th Ave",
+   "fields": {
+    "start": 2013,
+    "approx": true,
+    "links": [
+     "https://scoutmagazine.ca/diner-luckys-doughnuts-49th-parallel-replacing-kits-coffee-company-on-4th-ave/",
+     "https://vancouver.cafe/49th-parallel-kitsilano/"
+    ]
+   }
   }
  ]
 }
