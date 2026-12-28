@@ -1121,6 +1121,18 @@
      "https://scoutmagazine.ca/goods-gravitypope-set-to-host-first-outlet-sale-of-2017-at-24-w-7th-ave-apr-27-to-may-1/"
     ]
    }
+  },
+  {
+   "target": "Market Meats",
+   "target_address": "2326 West 4th Ave",
+   "fields": {
+    "start": 1998,
+    "approx": true,
+    "links": [
+     "https://montecristomagazine.com/magazine/summer-2017/market-meats",
+     "https://pressadvantage.com/pdf/1429-kitsilano-butcher-announces-homemade-sausages-and-stocks/"
+    ]
+   }
   }
  ]
 }

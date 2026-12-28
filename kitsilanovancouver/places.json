@@ -5020,15 +5020,24 @@
  {
   "name": "Market Meats",
   "address": "2326 West 4th Ave",
-  "start": 2026,
+  "start": 1998,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (butcher). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2680982,
-  "lng": -123.1581353
+  "lng": -123.1581353,
+  "links": [
+   {
+    "url": "https://montecristomagazine.com/magazine/summer-2017/market-meats",
+    "kind": "Article"
+   },
+   {
+    "url": "https://pressadvantage.com/pdf/1429-kitsilano-butcher-announces-homemade-sausages-and-stocks/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Peaceful Restaurant",
