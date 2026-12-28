@@ -5582,15 +5582,24 @@
  {
   "name": "Poppy Barley",
   "address": "2144 West 4th Ave",
-  "start": 2026,
+  "start": 2023,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2680195,
-  "lng": -123.153879
+  "lng": -123.153879,
+  "links": [
+   {
+    "url": "https://poppybarley.com/blogs/the-read/picking-perfect-retail-space-poppy-barley-vancouver",
+    "kind": "Article"
+   },
+   {
+    "url": "https://retail-insider.com/retail-insider/2023/05/edmonton-based-brand-poppy-barley-expands-into-vancouver-with-1st-store-interview-photos/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Vivobarefoot",
