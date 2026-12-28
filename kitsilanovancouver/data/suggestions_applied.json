@@ -210,6 +210,18 @@
      "https://www.yellowpages.ca/pl/great-spots-for-a-beer-on-vancouver-s-granville-island-P4377/"
     ]
    }
+  },
+  {
+   "target": "Tony's Fish and Oyster Caf\u00e9",
+   "target_address": "1511 Anderson St",
+   "fields": {
+    "start": 2002,
+    "approx": true,
+    "links": [
+     "https://www.tonysfishandoystercafe.com/about",
+     "https://www.yellowpages.ca/pl/great-spots-for-a-beer-on-vancouver-s-granville-island-P4377/"
+    ]
+   }
   }
  ]
 }
