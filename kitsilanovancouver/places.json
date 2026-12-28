@@ -15682,15 +15682,24 @@
  {
   "name": "Kitsilano Fairview Community Policing Centre",
   "address": "1687 West Broadway",
-  "start": 2026,
+  "start": 2018,
   "end": null,
   "category": "civic",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (police). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2638398,
-  "lng": -123.1431734
+  "lng": -123.1431734,
+  "links": [
+   {
+    "url": "https://cyclingmagazine.ca/sections/news/vancouver-twitter-users-rally-get-local-homeless-man-back-saddle/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vpd.ca/community/community-policing-centres/kitsilano-fairview-cpc/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Sumire Sushi",

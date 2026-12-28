@@ -4169,6 +4169,18 @@
      "https://www.fairviewbaptistvancouver.ca/about/our-history"
     ]
    }
+  },
+  {
+   "target": "Kitsilano Fairview Community Policing Centre",
+   "target_address": "1687 West Broadway",
+   "fields": {
+    "start": 2018,
+    "approx": true,
+    "links": [
+     "https://cyclingmagazine.ca/sections/news/vancouver-twitter-users-rally-get-local-homeless-man-back-saddle/",
+     "https://vpd.ca/community/community-policing-centres/kitsilano-fairview-cpc/"
+    ]
+   }
   }
  ]
 }
