@@ -2247,6 +2247,17 @@
      "https://www.vancouvermom.ca/eats/sweet-pleasures-at-vancouver-restaurant-plaisir-sucre/"
     ]
    }
+  },
+  {
+   "target": "Bento Cafe",
+   "target_address": "1822 West 1st Ave",
+   "fields": {
+    "start": 2025,
+    "approx": true,
+    "links": [
+     "https://nomsmagazine.com/new-bento-cafe-kerrisdale-spotted/"
+    ]
+   }
   }
  ]
 }
