@@ -550,6 +550,32 @@
   ]
  },
  {
+  "name": "Ambridge First United Methodist Church",
+  "address": "649 Maplewood Avenue",
+  "start": 1909,
+  "end": null,
+  "category": "worship",
+  "approx": true,
+  "note": "Methodist church at the corner of Seventh Street and Maplewood Avenue; its building there was dedicated in 1909, with an education building added in 1926. Conference church records updated in 2026 still list it at this address.",
+  "lat": 40.5868084,
+  "lng": -80.2287887,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.wpaumc.org/files/resource/historical_records/2016+church+records.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.wpaumc.org/files/resource/historical_records/church+records/church+records.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://paperzz.com/doc/9306441/western-pennsylvania",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Saint Johns Church",
   "address": "address not listed",
   "start": 2026,
