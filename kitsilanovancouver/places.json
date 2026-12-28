@@ -11141,15 +11141,20 @@
  {
   "name": "Turnabout Luxe",
   "address": "3135 Granville St",
-  "start": 2026,
-  "end": null,
+  "start": 2019,
+  "end": 2026,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2576498,
-  "lng": -123.13905
+  "lng": -123.13905,
+  "links": [
+   {
+    "url": "https://retail-insider.com/retail-insider/2026/12/vancouver-luxury-resale-pioneer-turnabout-expands-after-48-years-in-business/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Paper-Ya",

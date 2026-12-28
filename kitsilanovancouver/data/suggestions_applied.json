@@ -2962,6 +2962,18 @@
      "https://foodgressing.com/beach-avenue-bar-and-grill-vancouver/"
     ]
    }
+  },
+  {
+   "target": "Turnabout Luxe",
+   "target_address": "3135 Granville St",
+   "fields": {
+    "start": 2019,
+    "end": 2026,
+    "approx": true,
+    "links": [
+     "https://retail-insider.com/retail-insider/2026/12/vancouver-luxury-resale-pioneer-turnabout-expands-after-48-years-in-business/"
+    ]
+   }
   }
  ]
 }
