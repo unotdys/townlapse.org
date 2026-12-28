@@ -1278,6 +1278,28 @@
   ]
  },
  {
+  "name": "Hang Ah Dim Sum",
+  "address": "2130 Armory Drive",
+  "start": 2008,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Dim sum restaurant that opened in May 2008 in a former A&W at 2130 Armory Drive. A current listing still shows it at that address, since 2008.",
+  "lat": 38.45914,
+  "lng": -122.725429,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://bohemian.com/first-bite-1-137/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://threebestrated.com/chinese-restaurants-in-santa-rosa-ca",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,

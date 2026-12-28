@@ -742,6 +742,19 @@
     "https://kingsflowernursery.com/rose-list/",
     "https://online.flipbuilder.com/opcf/jzpi/files/basic-html/page15.html"
    ]
+  },
+  {
+   "name": "Hang Ah Dim Sum",
+   "address": "2130 Armory Drive",
+   "note": "Dim sum restaurant that opened in May 2008 in a former A&W at 2130 Armory Drive. A current listing still shows it at that address, since 2008.",
+   "start": 2008,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://bohemian.com/first-bite-1-137/",
+    "https://threebestrated.com/chinese-restaurants-in-santa-rosa-ca"
+   ]
   }
  ],
  "corrections": [
