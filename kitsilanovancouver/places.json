@@ -6143,15 +6143,24 @@
  {
   "name": "Miz Mooz",
   "address": "2177 West 4th Ave",
-  "start": 2026,
+  "start": 2011,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (shoes). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2682867,
-  "lng": -123.1545241
+  "lng": -123.1545241,
+  "links": [
+   {
+    "url": "https://pagesarchive.blackpress.ca/BC/Processed/VAN/110331/VANN110331_A01REV.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.kitsilano.ca/2011/12/04/the-miracle-on-west-4th-streetwide-holiday-shopping-event-is-this-week/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "great glasses",
