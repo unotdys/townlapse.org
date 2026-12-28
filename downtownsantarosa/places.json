@@ -2390,6 +2390,24 @@
   ]
  },
  {
+  "name": "The Gift Shop",
+  "address": "626 4th Street",
+  "start": 1910,
+  "end": 1912,
+  "category": "retail",
+  "approx": true,
+  "note": "The Companeros' Gift Shop art/gift store formally opened at 626 Fourth Street in June 1910 and was around at least through 1912, per Santa Rosa History citing Press Democrat items.",
+  "lat": 38.4407616,
+  "lng": -122.7130565,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://santarosahistory.com/wordpress/category/companeros/",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,

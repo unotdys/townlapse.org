@@ -1361,6 +1361,18 @@
     "https://sonoma-county.granicus.com/MetaViewer.php?clip_id=85&meta_id=23901&view_id=2#page=2",
     "https://www.srcity.org/DocumentCenter/View/3054/Design-Guidelines-47-Historic-Districts-PDF#page=8"
    ]
+  },
+  {
+   "name": "The Gift Shop",
+   "address": "626 4th Street",
+   "note": "The Companeros' Gift Shop art/gift store formally opened at 626 Fourth Street in June 1910 and was around at least through 1912, per Santa Rosa History citing Press Democrat items.",
+   "start": 1910,
+   "end": 1912,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "http://santarosahistory.com/wordpress/category/companeros/"
+   ]
   }
  ],
  "corrections": [
