@@ -15471,16 +15471,25 @@
  },
  {
   "name": "Fit First Footwear",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "3545 West 4th Ave",
+  "start": 2025,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (shoes). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2687092,
-  "lng": -123.1827331
+  "lat": 49.2688292,
+  "lng": -123.1827583,
+  "links": [
+   {
+    "url": "https://us11.campaign-archive.com/?u=6724a3409cb4edb6280e0ccdd&id=1695484c74",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.fitfirst.ca/pages/about-us",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "ELLIPSIS",

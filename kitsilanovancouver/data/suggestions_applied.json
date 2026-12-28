@@ -3954,6 +3954,19 @@
      "https://www.kitsilano.ca/2025/12/13/fresh-street-market-west-4th-kitsilano/"
     ]
    }
+  },
+  {
+   "target": "Fit First Footwear",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "3545 West 4th Ave",
+    "start": 2025,
+    "approx": true,
+    "links": [
+     "https://us11.campaign-archive.com/?u=6724a3409cb4edb6280e0ccdd&id=1695484c74",
+     "https://www.fitfirst.ca/pages/about-us"
+    ]
+   }
   }
  ]
 }
