@@ -1262,6 +1262,32 @@
   ]
  },
  {
+  "name": "Cockney Kings Fish & Chips",
+  "address": "1935 Cornwall Ave",
+  "start": 2023,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Kitsilano location of the family fish-and-chips chain opened in 2023; still listed as operating alongside the newer Main Street location in 2026.",
+  "lat": 49.2726255,
+  "lng": -123.1484837,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://cockneykings.ca/our-story/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://nomsmagazine.com/fishandchips-cockney-kings-main-street-open/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vieamaggi.com/food/cockney-kings/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -5827,32 +5853,6 @@
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.272609,
   "lng": -123.147975
- },
- {
-  "name": "Cockney Kings",
-  "address": "1935 Cornwall Ave",
-  "start": 2023,
-  "end": null,
-  "category": "food",
-  "approx": true,
-  "source": "osm",
-  "note": "Open today (fast food). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2726255,
-  "lng": -123.1484837,
-  "links": [
-   {
-    "url": "https://chefsfav.com/blog/fit-for-a-king-the-60-year-legacy-of-cockney-kings-steps-from-kits-beach",
-    "kind": "Article"
-   },
-   {
-    "url": "https://nomsmagazine.com/fishandchips-cockney-kings-main-street-open/",
-    "kind": "Article"
-   },
-   {
-    "url": "https://vieamaggi.com/food/cockney-kings/",
-    "kind": "Article"
-   }
-  ]
  },
  {
   "name": "Moltan",

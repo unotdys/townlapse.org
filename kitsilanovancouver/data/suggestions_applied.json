@@ -758,6 +758,20 @@
    "links": [
     "https://nomsmagazine.com/kitsilano-cafe-closes-lumierecafe/"
    ]
+  },
+  {
+   "name": "Cockney Kings Fish & Chips",
+   "address": "1935 Cornwall Ave",
+   "note": "Kitsilano location of the family fish-and-chips chain opened in 2023; still listed as operating alongside the newer Main Street location in 2026.",
+   "start": 2023,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://cockneykings.ca/our-story/",
+    "https://nomsmagazine.com/fishandchips-cockney-kings-main-street-open/",
+    "https://vieamaggi.com/food/cockney-kings/"
+   ]
   }
  ],
  "corrections": [
