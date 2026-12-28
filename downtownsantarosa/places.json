@@ -1850,6 +1850,28 @@
   ]
  },
  {
+  "name": "Foster's Freeze",
+  "address": "1400 4th Street",
+  "start": 1949,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Opened October 1, 1949 as Santa Rosa's first drive-in ice cream parlor; the Press Democrat marked its 75th anniversary in 2024 at the same Fourth Street stand, and it is still listed at 1400 4th Street.",
+  "lat": 38.446879,
+  "lng": -122.7015225,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://edition.pagesuite.com/popovers/dynamic_article_popover.aspx?artguid=325d3835-0a51-4fac-bfd5-cd95bee3f721&appcode=PRE341&eguid=e47e53d4-7eff-4b01-849f-b707b35c1b22&pnum=9#",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonoma.com/blog/retro-diners-motels-in-sonoma/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
