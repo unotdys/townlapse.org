@@ -1772,6 +1772,28 @@
   ]
  },
  {
+  "name": "Santa Rosa Transit Mall",
+  "address": "500 2nd Street",
+  "start": 1987,
+  "end": null,
+  "category": "civic",
+  "approx": true,
+  "note": "The city turned a section of Second Street into the transit mall in 1987. It remains in use as Santa Rosa's downtown bus transfer point at 500 2nd Street.",
+  "lat": 38.4387038,
+  "lng": -122.7136899,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://santarosahistory.com/wordpress/category/1987/",
+    "kind": "History"
+   },
+   {
+    "url": "https://page.alertsense.com/content/2006/123895",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
@@ -4870,28 +4892,6 @@
   "note": "Open today (bank). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4392795,
   "lng": -122.7148666
- },
- {
-  "name": "La Rosa",
-  "address": "500 4th St",
-  "start": 2011,
-  "end": null,
-  "category": "food",
-  "approx": true,
-  "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4399452,
-  "lng": -122.7146668,
-  "links": [
-   {
-    "url": "https://bohemian.com/new-and-notable-1/",
-    "kind": "Article"
-   },
-   {
-    "url": "https://www.sonomamag.com/tag/la-rosa/",
-    "kind": "Article"
-   }
-  ]
  },
  {
   "name": "Hotel E",
