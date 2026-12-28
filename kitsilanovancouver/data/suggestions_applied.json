@@ -4964,6 +4964,20 @@
      "https://sofiascompass.ca/community-help-vancouver-places-of-worship"
     ]
    }
+  },
+  {
+   "target": "St. Augustine's",
+   "target_address": "2028 West 7th Ave",
+   "fields": {
+    "start": 1932,
+    "approx": true,
+    "links": [
+     "https://files.tilmaplatform.com/system/resources/W1siZiIsIjIwMjQvMDQvMTUvNjBqZWFsdXpjOV9UcmVhc3VyZXNvZlN0LkF1Z3VzdGluZXNfMDQxNDI0LnBkZiJdXQ/TreasuresofSt.Augustines_041424.pdf#page=1",
+     "https://saug.ca/about/history",
+     "https://staugustineschurch.ca/system/resources/W1siZiIsIjIwMjQvMDUvMTEvdjQ1NWtmejFrX1Byb2plY3RBZHZhbmNlX05ld3NfTWF5LjI0LnBkZiJdXQ/ProjectAdvance_News_May.24.pdf#page=1",
+     "https://www.catholicconnect.io/parish/st-augustine-vancouver-vancouver-bc"
+    ]
+   }
   }
  ]
 }

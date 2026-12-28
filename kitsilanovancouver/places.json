@@ -18145,15 +18145,32 @@
  {
   "name": "St. Augustine's",
   "address": "2028 West 7th Ave",
-  "start": 2026,
+  "start": 1932,
   "end": null,
   "category": "worship",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (place of worship). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2651319,
-  "lng": -123.1510952
+  "lng": -123.1510952,
+  "links": [
+   {
+    "url": "https://saug.ca/about/history",
+    "kind": "History"
+   },
+   {
+    "url": "https://files.tilmaplatform.com/system/resources/W1siZiIsIjIwMjQvMDQvMTUvNjBqZWFsdXpjOV9UcmVhc3VyZXNvZlN0LkF1Z3VzdGluZXNfMDQxNDI0LnBkZiJdXQ/TreasuresofSt.Augustines_041424.pdf#page=1",
+    "kind": "Article"
+   },
+   {
+    "url": "https://staugustineschurch.ca/system/resources/W1siZiIsIjIwMjQvMDUvMTEvdjQ1NWtmejFrX1Byb2plY3RBZHZhbmNlX05ld3NfTWF5LjI0LnBkZiJdXQ/ProjectAdvance_News_May.24.pdf#page=1",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.catholicconnect.io/parish/st-augustine-vancouver-vancouver-bc",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Nook",
