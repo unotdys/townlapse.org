@@ -9620,15 +9620,24 @@
  {
   "name": "Breakfast Table",
   "address": "3014 Granville St",
-  "start": 2026,
+  "start": 2020,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2585455,
-  "lng": -123.1385207
+  "lng": -123.1385207,
+  "links": [
+   {
+    "url": "http://www.breakfasttable.ca/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://ubz.ca/listing/breakfast-table-south-granville",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Z&W Shanghai Kitchen",

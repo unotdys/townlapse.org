@@ -2536,6 +2536,18 @@
      "https://vanmag.com/taste/restaurants/the-undeniable-greatness-of-the-patty-shop/"
     ]
    }
+  },
+  {
+   "target": "Breakfast Table",
+   "target_address": "3014 Granville St",
+   "fields": {
+    "start": 2020,
+    "approx": true,
+    "links": [
+     "http://www.breakfasttable.ca/",
+     "https://ubz.ca/listing/breakfast-table-south-granville"
+    ]
+   }
   }
  ]
 }
