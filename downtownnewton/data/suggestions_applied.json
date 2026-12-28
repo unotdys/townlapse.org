@@ -738,6 +738,18 @@
      "https://www.findglocal.com/US/Newton/140444105995113/Johnny%27s-Luncheonette"
     ]
    }
+  },
+  {
+   "target": "Rosenfeld's Bagels",
+   "target_address": "1280 Centre St",
+   "fields": {
+    "start": 1973,
+    "approx": true,
+    "links": [
+     "https://rosenfeldsbagels.com/a-little-refresh-for-rosenfelds/",
+     "https://stirmgroup.com/where-to-find-some-of-the-best-bagels-in-the-boston-area/"
+    ]
+   }
   }
  ]
 }
