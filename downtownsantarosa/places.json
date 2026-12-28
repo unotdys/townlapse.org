@@ -1858,7 +1858,7 @@
   ]
  },
  {
-  "name": "Foster's Freeze",
+  "name": "Fosters Freeze",
   "address": "1400 4th Street",
   "start": 1949,
   "end": null,
@@ -1875,6 +1875,10 @@
    },
    {
     "url": "https://www.sonoma.com/blog/retro-diners-motels-in-sonoma/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/california-restaurant-chains-that-became-an-instant-hit-in-sonoma-county/",
     "kind": "Article"
    }
   ]

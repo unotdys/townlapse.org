@@ -2717,6 +2717,18 @@
      "https://www.srcity.org/DocumentCenter/View/39402/Downtown-Station-Area-Historic-Resource-Eval-21123#page=63"
     ]
    }
+  },
+  {
+   "target": "Foster's Freeze",
+   "target_address": "1400 4th Street",
+   "fields": {
+    "name": "Fosters Freeze",
+    "start": 1949,
+    "approx": true,
+    "links": [
+     "https://www.sonomamag.com/california-restaurant-chains-that-became-an-instant-hit-in-sonoma-county/"
+    ]
+   }
   }
  ]
 }
