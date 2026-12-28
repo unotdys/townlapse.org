@@ -2273,6 +2273,17 @@
      "https://villagebloomery.com/"
     ]
    }
+  },
+  {
+   "target": "Amethyst Creations",
+   "target_address": "2746 West 4th Ave",
+   "fields": {
+    "start": 1986,
+    "approx": true,
+    "links": [
+     "https://vancouver.page/business/amethyst-creations/"
+    ]
+   }
   }
  ]
 }

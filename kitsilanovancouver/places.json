@@ -8642,15 +8642,20 @@
  {
   "name": "Amethyst Creations",
   "address": "2746 West 4th Ave",
-  "start": 2026,
+  "start": 1986,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (gift). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2682383,
-  "lng": -123.167293
+  "lng": -123.167293,
+  "links": [
+   {
+    "url": "https://vancouver.page/business/amethyst-creations/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "PC Galore",
