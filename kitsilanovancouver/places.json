@@ -8307,15 +8307,20 @@
  {
   "name": "Dark Table",
   "address": "2611 West 4th Ave",
-  "start": 2026,
+  "start": 2012,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2684412,
-  "lng": -123.1647514
+  "lng": -123.1647514,
+  "links": [
+   {
+    "url": "https://www.newswire.ca/news-releases/dark-table-brings-blind-dining-to-vancouver-510679521.html",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "California Closets",

@@ -2197,6 +2197,17 @@
      "https://elysiancoffee.com/pages/about-us"
     ]
    }
+  },
+  {
+   "target": "Dark Table",
+   "target_address": "2611 West 4th Ave",
+   "fields": {
+    "start": 2012,
+    "approx": true,
+    "links": [
+     "https://www.newswire.ca/news-releases/dark-table-brings-blind-dining-to-vancouver-510679521.html"
+    ]
+   }
   }
  ]
 }
