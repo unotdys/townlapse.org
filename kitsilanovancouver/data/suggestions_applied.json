@@ -2693,6 +2693,18 @@
      "https://forerunners.ca/story/"
     ]
    }
+  },
+  {
+   "target": "Enroute Cycling & Cafe",
+   "target_address": "2205 West 1st Ave",
+   "fields": {
+    "start": 2020,
+    "approx": true,
+    "links": [
+     "https://enroute.cc/pages/cafe-retail",
+     "https://www.vancouvercoffeesnob.com/news/vancouver-coffee-shops-coming-in-2020/"
+    ]
+   }
   }
  ]
 }

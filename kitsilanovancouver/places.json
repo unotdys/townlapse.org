@@ -10262,15 +10262,24 @@
  {
   "name": "Enroute Cycling & Cafe",
   "address": "2205 West 1st Ave",
-  "start": 2026,
+  "start": 2020,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2709358,
-  "lng": -123.1553877
+  "lng": -123.1553877,
+  "links": [
+   {
+    "url": "https://enroute.cc/pages/cafe-retail",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.vancouvercoffeesnob.com/news/vancouver-coffee-shops-coming-in-2020/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Uno Gelato",
