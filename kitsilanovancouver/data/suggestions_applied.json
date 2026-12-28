@@ -3488,6 +3488,17 @@
      "https://www.donaluciaesthetics.com/contact/"
     ]
    }
+  },
+  {
+   "target": "Unveil Coffee Roasters",
+   "target_address": "2815 West Broadway",
+   "fields": {
+    "start": 2026,
+    "approx": true,
+    "links": [
+     "https://nomsmagazine.com/new-unveil-coffee-greektown-open/"
+    ]
+   }
   }
  ]
 }

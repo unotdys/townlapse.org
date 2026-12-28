@@ -13291,12 +13291,17 @@
   "start": 2026,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2642357,
-  "lng": -123.1688772
+  "lng": -123.1688772,
+  "links": [
+   {
+    "url": "https://nomsmagazine.com/new-unveil-coffee-greektown-open/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Quesada",
