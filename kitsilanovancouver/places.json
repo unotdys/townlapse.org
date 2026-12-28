@@ -5512,15 +5512,32 @@
  {
   "name": "Canvas",
   "address": "2254 West 4th Ave",
-  "start": 2026,
+  "start": 2008,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (hairdresser). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2680295,
-  "lng": -123.1563989
+  "lng": -123.1563989,
+  "links": [
+   {
+    "url": "https://canvassalon.ca/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://canvassalon.ca/pages/brand-story",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.canvassalon.ca/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kitsilano.ca/2011/12/04/the-miracle-on-west-4th-streetwide-holiday-shopping-event-is-this-week/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Best Falafel",
