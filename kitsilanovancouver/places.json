@@ -5733,15 +5733,24 @@
  {
   "name": "Core Community",
   "address": "1926 West 4th Ave",
-  "start": 2026,
+  "start": 2020,
   "end": null,
   "category": "fitness",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (fitness centre). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2679336,
-  "lng": -123.1487073
+  "lng": -123.1487073,
+  "links": [
+   {
+    "url": "https://retail-insider.com/retail-insider/2026/12/core-community-expands-into-vancouvers-yaletown-through-form-body-lab-acquisition/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vanmag.com/city/health-and-fitness/the-burn-core-community-does-pandemic-friendly-pilates/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Rains",
