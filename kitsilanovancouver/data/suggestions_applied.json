@@ -772,6 +772,20 @@
     "https://nomsmagazine.com/fishandchips-cockney-kings-main-street-open/",
     "https://vieamaggi.com/food/cockney-kings/"
    ]
+  },
+  {
+   "name": "Brasserie Coquette",
+   "address": "2685 Arbutus Street, Vancouver, BC",
+   "note": "French-inspired brasserie opened in July 2022 at 2685 Arbutus Street; official site shows current operation.",
+   "start": 2022,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "http://brasseriecoquette.ca/",
+    "https://curiocity.com/new-restaurants-vancouver-september/",
+    "https://www.kitsilano.ca/2022/07/15/french-bistro-brasserie-coquette-opens-doors-in-kits/"
+   ]
   }
  ],
  "corrections": [

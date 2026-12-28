@@ -1292,6 +1292,32 @@
   ]
  },
  {
+  "name": "Brasserie Coquette",
+  "address": "2685 Arbutus Street, Vancouver, BC",
+  "start": 2022,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "French-inspired brasserie opened in July 2022 at 2685 Arbutus Street; official site shows current operation.",
+  "lat": 49.2621248,
+  "lng": -123.1532374,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://brasseriecoquette.ca/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://curiocity.com/new-restaurants-vancouver-september/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kitsilano.ca/2022/07/15/french-bistro-brasserie-coquette-opens-doors-in-kits/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -1833,28 +1859,6 @@
   "note": "Open today (fast food). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2625141,
   "lng": -123.1527767
- },
- {
-  "name": "Coquette",
-  "address": "2685 Arbutus St",
-  "start": 2022,
-  "end": null,
-  "category": "food",
-  "approx": true,
-  "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2621248,
-  "lng": -123.1532374,
-  "links": [
-   {
-    "url": "https://curiocity.com/new-restaurants-vancouver-september/",
-    "kind": "Article"
-   },
-   {
-    "url": "https://scoutmagazine.ca/scout-list-vol-591/",
-    "kind": "Article"
-   }
-  ]
  },
  {
   "name": "Cloverdale Paint",
