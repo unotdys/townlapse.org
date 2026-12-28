@@ -6086,15 +6086,24 @@
  {
   "name": "Knix",
   "address": "2146 West 4th Ave",
-  "start": 2026,
+  "start": 2022,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2680205,
-  "lng": -123.153962
+  "lng": -123.153962,
+  "links": [
+   {
+    "url": "https://BuiltIn.com/job/sales-associate/7067042",
+    "kind": "Article"
+   },
+   {
+    "url": "https://retail-insider.com/retail-insider/2023/03/canadian-womens-undergarment-brand-knix-expanding-further-with-stores-and-significant-growth-founder-interview/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "John Fluevog",
