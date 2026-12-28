@@ -4867,6 +4867,19 @@
      "https://artsclub.com/about/venue-rentals/lindsay-family-stage-at-granville-island"
     ]
    }
+  },
+  {
+   "target": "Go Fish",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "1505 West 1st Ave",
+    "start": 2004,
+    "approx": true,
+    "links": [
+     "https://eatvancouver.net/2005/11/bigger-fish-to-fry/",
+     "https://montecristomagazine.com/food-and-drink/go-fish-ocean-emporium"
+    ]
+   }
   }
  ]
 }
