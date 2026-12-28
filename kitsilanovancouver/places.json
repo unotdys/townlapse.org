@@ -3153,15 +3153,20 @@
  {
   "name": "Arbutus Coffee",
   "address": "2200 West 6th Ave",
-  "start": 2026,
+  "start": 2002,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2663008,
-  "lng": -123.152679
+  "lng": -123.152679,
+  "links": [
+   {
+    "url": "https://www.arbutuscoffee.ca/arbutus-bumble-bees/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Land Rover Vancouver Service Centre",
