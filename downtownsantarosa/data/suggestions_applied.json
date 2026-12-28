@@ -1083,6 +1083,20 @@
     "http://santarosahistory.com/wordpress/category/architects/page/4/",
     "https://about.usps.com/news/state-releases/ca/2017/ca_2017_1015a.htm"
    ]
+  },
+  {
+   "name": "St. Rose School",
+   "address": "560 Ninth Street",
+   "note": "Mediterranean Revival school built/opened in 1931 at 560 Ninth Street next to St. Rose Church; Historical Society memoir records kindergarten enrollment in 1953/54 there, and the school history says it moved from downtown to Larkfield in 1985.",
+   "start": 1931,
+   "end": 1985,
+   "category": "civic",
+   "approx": true,
+   "links": [
+    "https://conventionforce.com/app/tourmap.cfm?userid=29&screenwidth=1024&bidid=615&tourid=643",
+    "https://historicalsocietysantarosa.org/wp-content/uploads/fall-2014-news-small.pdf",
+    "https://strosecatholicschool.org/about-us/history"
+   ]
   }
  ],
  "corrections": [
