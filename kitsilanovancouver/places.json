@@ -9082,15 +9082,24 @@
  {
   "name": "North Ink Tattoo",
   "address": "2685 West 4th Ave",
-  "start": 2026,
+  "start": 2024,
   "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "category": "services",
+  "approx": true,
   "source": "osm",
   "note": "Open today (tattoo). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2684576,
-  "lng": -123.1659877
+  "lng": -123.1659877,
+  "links": [
+   {
+    "url": "https://north.ink/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://north.ink/the-road-to-our-business-license/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Thai Ni Yom",
