@@ -1608,6 +1608,28 @@
   ]
  },
  {
+  "name": "Cabrera Auto Body",
+  "address": "355 West 9th Street",
+  "start": 1998,
+  "end": 2012,
+  "category": "services",
+  "approx": true,
+  "note": "Auto body/repair shop at 355 West 9th Street; California issued its Automotive Repair Dealer registration in about 1998 and the registration expired September 30, 2012.",
+  "lat": 38.4417699,
+  "lng": -122.7277462,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.bar.ca.gov/pdf/accusations/ard201524_2013_06_25_dec.PDF",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://eghbalilawfirm.com/osha/inspection/313837601",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,

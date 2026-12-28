@@ -935,6 +935,19 @@
     "https://edms.srcity.org/WebLink/DocView.aspx?id=1253440&dbid=0&repo=LaserficheInternal",
     "https://www.greenbelt.org/blog/mixed-use-stumbles-without-the-mix/"
    ]
+  },
+  {
+   "name": "Cabrera Auto Body",
+   "address": "355 West 9th Street",
+   "note": "Auto body/repair shop at 355 West 9th Street; California issued its Automotive Repair Dealer registration in about 1998 and the registration expired September 30, 2012.",
+   "start": 1998,
+   "end": 2012,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://eghbalilawfirm.com/osha/inspection/313837601",
+    "https://www.bar.ca.gov/pdf/accusations/ard201524_2013_06_25_dec.PDF"
+   ]
   }
  ],
  "corrections": [
