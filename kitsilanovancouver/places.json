@@ -10705,15 +10705,28 @@
  {
   "name": "VIP Fitness & Lifestyle",
   "address": "1541 West Broadway",
-  "start": 2026,
+  "start": 2018,
   "end": null,
   "category": "fitness",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (fitness centre). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2638095,
-  "lng": -123.1398968
+  "lng": -123.1398968,
+  "links": [
+   {
+    "url": "https://vitamagazine.com/2024/03/09/vancouvers-5-top-women-in-fitness/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.vipfitnessvancouver.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.vipfitnessvancouver.com/team-vip",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Robsons Barbers",
