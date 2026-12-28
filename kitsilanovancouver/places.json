@@ -6599,15 +6599,24 @@
  {
   "name": "Their There",
   "address": "2042 West 4th Ave",
-  "start": 2026,
-  "end": null,
+  "start": 2018,
+  "end": 2026,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2679703,
-  "lng": -123.1514278
+  "lng": -123.1514278,
+  "links": [
+   {
+    "url": "https://myvancity.ca/2023/01/16/their-there-introduces-all-day-brunch/?utm_source=rss&utm_medium=rss&utm_campaign=their-there-introduces-all-day-brunch",
+    "kind": "Article"
+   },
+   {
+    "url": "https://nomsmagazine.com/their-there-kitsilano-final-days/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Lumine Coffee",
