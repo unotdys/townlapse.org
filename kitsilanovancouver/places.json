@@ -3129,15 +3129,28 @@
  {
   "name": "Pane From Heaven",
   "address": "1670 Cypress St",
-  "start": 2026,
+  "start": 2001,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.270906,
-  "lng": -123.1476544
+  "lng": -123.1476544,
+  "links": [
+   {
+    "url": "http://panefromheaven.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.panefromheaven.com/hiring",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.panefromheaven.com/our-story",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Octopus Garden",
