@@ -302,6 +302,24 @@
   ]
  },
  {
+  "name": "Fraser Valley Juice & Salad",
+  "address": "1689 Johnston St",
+  "start": 1979,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Fraser Valley Juice & Salad was an original Granville Island Public Market tenant when the market opened on July 12, 1979.",
+  "lat": 49.2727362,
+  "lng": -123.1352818,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://granvilleisland.com/archive/the-public-markets-44th-anniversary",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -7773,19 +7791,6 @@
   "lng": -123.1393334
  },
  {
-  "name": "Fraser Valley Juice & Salad",
-  "address": "1689 Johnston St",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (fast food). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2726083,
-  "lng": -123.1354295
- },
- {
   "name": "Afghan Horsemen Restaurant",
   "address": "Anderson St",
   "start": 2026,
@@ -14422,19 +14427,6 @@
   "note": "Open today (deli). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2724988,
   "lng": -123.135401
- },
- {
-  "name": "Chilliwack River Valley Natural Honey",
-  "address": "1689 Johnston St",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (honey). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2725437,
-  "lng": -123.1352822
  },
  {
   "name": "Union Salon",

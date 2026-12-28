@@ -187,6 +187,18 @@
     "https://www.nasdaq.com/press-release/happy-bellys-heal-wellness-qsr-announces-opening-its-newest-location-vancouvers",
     "https://www.shopwest4th.com/neighbourhood"
    ]
+  },
+  {
+   "name": "Fraser Valley Juice & Salad",
+   "address": "1689 Johnston St",
+   "note": "Fraser Valley Juice & Salad was an original Granville Island Public Market tenant when the market opened on July 12, 1979.",
+   "start": 1979,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://granvilleisland.com/archive/the-public-markets-44th-anniversary"
+   ]
   }
  ],
  "corrections": [
