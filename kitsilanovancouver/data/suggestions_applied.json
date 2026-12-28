@@ -1761,6 +1761,19 @@
      "https://www.shopwest4th.com/about"
     ]
    }
+  },
+  {
+   "target": "Kitsilano Massage Therapy",
+   "target_address": "2085 West 4th Ave",
+   "fields": {
+    "start": 1988,
+    "approx": true,
+    "links": [
+     "http://www.kitsmassage.com/",
+     "https://kitsmassage.janeapp.com/locations/kitsilano-massage-therapy",
+     "https://vancouver.page/business/kitsilano-massage-therapy/"
+    ]
+   }
   }
  ]
 }
