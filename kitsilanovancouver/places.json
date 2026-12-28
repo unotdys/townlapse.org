@@ -1,5 +1,27 @@
 [
  {
+  "name": "Longliner Seafood",
+  "address": "1689 Johnston St",
+  "start": 1979,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Original tenant of Granville Island Public Market, which opened July 12, 1979; fresh and smoked local seafood shop.",
+  "lat": 49.2727362,
+  "lng": -123.1352818,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://granvilleisland.com/archive/the-public-markets-44th-anniversary",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.flavournetwork.ca/article/best-granville-island-public-market-stands/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -2435,19 +2457,6 @@
   "lng": -123.135014
  },
  {
-  "name": "Seafood City",
-  "address": "1689 Johnston St",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (seafood). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2721327,
-  "lng": -123.134934
- },
- {
   "name": "Tenderland Meats",
   "address": "1689 Johnston St",
   "start": 2026,
@@ -2719,19 +2728,6 @@
   "note": "Open today (fast food). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2727116,
   "lng": -123.1352446
- },
- {
-  "name": "Longliner Seafood",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (seafood). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2726481,
-  "lng": -123.135655
  },
  {
   "name": "Celine's Fish & Chips",

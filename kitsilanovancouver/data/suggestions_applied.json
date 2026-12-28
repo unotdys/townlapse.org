@@ -1,5 +1,19 @@
 {
- "additions": [],
+ "additions": [
+  {
+   "name": "Longliner Seafood",
+   "address": "1689 Johnston St",
+   "note": "Original tenant of Granville Island Public Market, which opened July 12, 1979; fresh and smoked local seafood shop.",
+   "start": 1979,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://granvilleisland.com/archive/the-public-markets-44th-anniversary",
+    "https://www.flavournetwork.ca/article/best-granville-island-public-market-stands/"
+   ]
+  }
+ ],
  "corrections": [
   {
    "target": "Ride On Again",
