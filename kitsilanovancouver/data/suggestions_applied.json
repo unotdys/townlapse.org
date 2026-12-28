@@ -246,6 +246,18 @@
      "https://theimprovcentre.ca/support/"
     ]
    }
+  },
+  {
+   "target": "Crystal Ark",
+   "target_address": "1496 Cartwright St",
+   "fields": {
+    "start": 1987,
+    "approx": true,
+    "links": [
+     "https://opengovca.com/vancouver-business/03-400310",
+     "https://vancouver.page/business/the-crystal-ark-granville-island/"
+    ]
+   }
   }
  ]
 }
