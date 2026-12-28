@@ -14290,15 +14290,24 @@
  {
   "name": "Land Rover",
   "address": "1788 West 4th Ave",
-  "start": 2026,
+  "start": 2023,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (car). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2678206,
-  "lng": -123.1450573
+  "lng": -123.1450573,
+  "links": [
+   {
+    "url": "https://www.kitsilano.ca/2023/11/21/dilawri-auto-group-opens-state-of-the-art-showroom-at-west-4th-burrard/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.newswire.ca/news-releases/dilawri-opens-new-state-of-the-art-multi-storey-jaguar-land-rover-vancouver-sales-facility-847348285.html",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "El Cafecito",
