@@ -7841,16 +7841,21 @@
  },
  {
   "name": "Aphrodite's Organic Cafe",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
+  "address": "3605 West 4th Ave",
+  "start": 2003,
+  "end": 2025,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2687697,
-  "lng": -123.1838359
+  "lat": 49.2677862,
+  "lng": -123.137351,
+  "links": [
+   {
+    "url": "https://nomsmagazine.com/vancouver-brunch-cafe-closure-aphroditescafe/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Blenz Coffee",

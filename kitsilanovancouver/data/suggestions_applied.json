@@ -2080,6 +2080,19 @@
      "https://www.kitsilano.ca/2011/05/24/specialty-sandwich-trend-arrives-in-kits/"
     ]
    }
+  },
+  {
+   "target": "Aphrodite's Organic Cafe",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "3605 West 4th Ave",
+    "start": 2003,
+    "end": 2025,
+    "approx": true,
+    "links": [
+     "https://nomsmagazine.com/vancouver-brunch-cafe-closure-aphroditescafe/"
+    ]
+   }
   }
  ]
 }
