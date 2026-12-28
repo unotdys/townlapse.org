@@ -2130,6 +2130,17 @@
      "https://www.createastir.ca/articles/bikeennale-walkennale-charcuterie-liber-stir-pairing"
     ]
    }
+  },
+  {
+   "target": "Healthy Noodle House",
+   "target_address": "2716 West 4th Ave",
+   "fields": {
+    "start": 2004,
+    "approx": true,
+    "links": [
+     "http://www.newasianrestaurantnews.com/service/431.html"
+    ]
+   }
   }
  ]
 }
