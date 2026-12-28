@@ -996,6 +996,19 @@
      "https://threebestrated.ca/sushi-in-vancouver-bc"
     ]
    }
+  },
+  {
+   "target": "Cockney Kings",
+   "target_address": "1935 Cornwall Ave",
+   "fields": {
+    "start": 2023,
+    "approx": true,
+    "links": [
+     "https://chefsfav.com/blog/fit-for-a-king-the-60-year-legacy-of-cockney-kings-steps-from-kits-beach",
+     "https://nomsmagazine.com/fishandchips-cockney-kings-main-street-open/",
+     "https://vieamaggi.com/food/cockney-kings/"
+    ]
+   }
   }
  ]
 }

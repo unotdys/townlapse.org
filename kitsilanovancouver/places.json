@@ -4624,15 +4624,28 @@
  {
   "name": "Cockney Kings",
   "address": "1935 Cornwall Ave",
-  "start": 2026,
+  "start": 2023,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (fast food). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2726255,
-  "lng": -123.1484837
+  "lng": -123.1484837,
+  "links": [
+   {
+    "url": "https://chefsfav.com/blog/fit-for-a-king-the-60-year-legacy-of-cockney-kings-steps-from-kits-beach",
+    "kind": "Article"
+   },
+   {
+    "url": "https://nomsmagazine.com/fishandchips-cockney-kings-main-street-open/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vieamaggi.com/food/cockney-kings/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Moltan",
