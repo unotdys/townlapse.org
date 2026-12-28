@@ -80,6 +80,32 @@
   ]
  },
  {
+  "name": "Life Story Beauty",
+  "address": "2137 West 4th Ave",
+  "start": 2022,
+  "end": null,
+  "category": "services",
+  "approx": true,
+  "note": "Life Story Beauty opened its West 4th Avenue Kitsilano injectables studio in September 2022.",
+  "lat": 49.2682758,
+  "lng": -123.15375,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://bcbuylocal.com/business/lifestorybeauty/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.lifestorybeauty.com/location",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.lifestorybeauty.com/medicalteam",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -6168,19 +6194,6 @@
   "note": "Open today (health food). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2680269,
   "lng": -123.154134
- },
- {
-  "name": "Life Story Beauty",
-  "address": "2137 West 4th Ave",
-  "start": 2026,
-  "end": null,
-  "category": "services",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (beauty). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2682758,
-  "lng": -123.15375
  },
  {
   "name": "Running Room",

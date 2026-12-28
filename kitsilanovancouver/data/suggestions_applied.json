@@ -49,6 +49,20 @@
    "links": [
     "https://www.vancouvermom.ca/eats/vancouver-restaurant-enjoy-a-cuppa-at-granville-island-tea-company/"
    ]
+  },
+  {
+   "name": "Life Story Beauty",
+   "address": "2137 West 4th Ave",
+   "note": "Life Story Beauty opened its West 4th Avenue Kitsilano injectables studio in September 2022.",
+   "start": 2022,
+   "end": null,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://bcbuylocal.com/business/lifestorybeauty/",
+    "https://www.lifestorybeauty.com/location",
+    "https://www.lifestorybeauty.com/medicalteam"
+   ]
   }
  ],
  "corrections": [
