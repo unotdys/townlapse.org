@@ -7496,15 +7496,24 @@
  {
   "name": "City Avenue Market",
   "address": "3151 West Broadway",
-  "start": 2026,
+  "start": 2022,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (supermarket). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2643382,
-  "lng": -123.175158
+  "lng": -123.175158,
+  "links": [
+   {
+    "url": "https://bccycletourism.ca/wwc/stop/5f18ea8874/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://portcoquitlamlocal.ca/listing/city-avenue-market",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Stong's Market",

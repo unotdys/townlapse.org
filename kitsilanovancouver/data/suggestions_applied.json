@@ -1973,6 +1973,18 @@
      "http://yagotosushi.com/"
     ]
    }
+  },
+  {
+   "target": "City Avenue Market",
+   "target_address": "3151 West Broadway",
+   "fields": {
+    "start": 2022,
+    "approx": true,
+    "links": [
+     "https://bccycletourism.ca/wwc/stop/5f18ea8874/",
+     "https://portcoquitlamlocal.ca/listing/city-avenue-market"
+    ]
+   }
   }
  ]
 }
