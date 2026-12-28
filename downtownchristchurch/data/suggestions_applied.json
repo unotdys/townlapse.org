@@ -868,6 +868,19 @@
      "https://waitrosememorystore.org.uk/content/new-contributions/christchurch-opening"
     ]
    }
+  },
+  {
+   "target": "Bookends",
+   "target_address": "67 High St",
+   "fields": {
+    "start": 1976,
+    "approx": true,
+    "links": [
+     "https://christchurch-ws.newmindmedia.com/things-to-do/bookends-p2873423",
+     "https://newforestguide.com/christchurch-shops/",
+     "https://www.christchurchlifestyle.co.uk/info/shopping-in-christchurch"
+    ]
+   }
   }
  ]
 }
