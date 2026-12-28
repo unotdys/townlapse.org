@@ -1544,15 +1544,20 @@
  {
   "name": "Bar Asra",
   "address": "1480 West 11th Ave",
-  "start": 2026,
+  "start": 2025,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (bar). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2615783,
-  "lng": -123.1380707
+  "lng": -123.1380707,
+  "links": [
+   {
+    "url": "https://vancouver.foodiepulse.com/bold-flavours-global-inspiration-bar-asra-opens-in-south-granville/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "VPL: Firehall Branch",

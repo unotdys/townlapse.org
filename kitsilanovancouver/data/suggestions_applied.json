@@ -344,6 +344,17 @@
      "https://www.therightshoe.ca/pages/faq"
     ]
    }
+  },
+  {
+   "target": "Bar Asra",
+   "target_address": "1480 West 11th Ave",
+   "fields": {
+    "start": 2025,
+    "approx": true,
+    "links": [
+     "https://vancouver.foodiepulse.com/bold-flavours-global-inspiration-bar-asra-opens-in-south-granville/"
+    ]
+   }
   }
  ]
 }
