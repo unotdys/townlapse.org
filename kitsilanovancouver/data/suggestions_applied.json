@@ -5411,6 +5411,18 @@
      "https://nomsmagazine.com/killer-ice-cream-gulab-jamun-sundae/"
     ]
    }
+  },
+  {
+   "target": "Toyokan Bowl",
+   "target_address": "1896 West 1st Ave",
+   "fields": {
+    "start": 2024,
+    "approx": true,
+    "links": [
+     "https://bowl.toyokan.ca/",
+     "https://nomsmagazine.com/bowling-themed-premium-sashimi-bowl-restaurant/"
+    ]
+   }
   }
  ]
 }
