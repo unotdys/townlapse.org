@@ -1091,15 +1091,20 @@
  {
   "name": "Heffel Fine Art Auction House",
   "address": "2247 Granville St",
-  "start": 2026,
+  "start": 1995,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (art). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.265448,
-  "lng": -123.1387802
+  "lng": -123.1387802,
+  "links": [
+   {
+    "url": "https://www.sgga.ca/sgga-members/heffel-fine-art-auction-house",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Sushi Hanabi",

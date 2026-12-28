@@ -258,6 +258,17 @@
      "https://vancouver.page/business/the-crystal-ark-granville-island/"
     ]
    }
+  },
+  {
+   "target": "Heffel Fine Art Auction House",
+   "target_address": "2247 Granville St",
+   "fields": {
+    "start": 1995,
+    "approx": true,
+    "links": [
+     "https://www.sgga.ca/sgga-members/heffel-fine-art-auction-house"
+    ]
+   }
   }
  ]
 }
