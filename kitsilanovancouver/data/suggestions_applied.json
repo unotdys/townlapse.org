@@ -1548,6 +1548,19 @@
      "https://nomsmagazine.com/vancouvers-cafe-cowdog-soft-opening-kitsilano/"
     ]
    }
+  },
+  {
+   "target": "Pure Barre",
+   "target_address": "1907 West 4th Ave",
+   "fields": {
+    "start": 2016,
+    "approx": true,
+    "links": [
+     "https://www.newswire.ca/news-releases/pure-barre-opens-doors-to-first-international-studio-569968341.html",
+     "https://www.purebarre.com/location/vancouver-kitsilano-bc",
+     "https://www.sololisa.com/2016/03/review-pure-barre-vancouver-kitsilano.html"
+    ]
+   }
   }
  ]
 }

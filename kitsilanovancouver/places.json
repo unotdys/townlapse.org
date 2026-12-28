@@ -5994,15 +5994,28 @@
  {
   "name": "Pure Barre",
   "address": "1907 West 4th Ave",
-  "start": 2026,
+  "start": 2016,
   "end": null,
   "category": "fitness",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (fitness centre). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2681966,
-  "lng": -123.1483498
+  "lng": -123.1483498,
+  "links": [
+   {
+    "url": "https://www.newswire.ca/news-releases/pure-barre-opens-doors-to-first-international-studio-569968341.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.purebarre.com/location/vancouver-kitsilano-bc",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sololisa.com/2016/03/review-pure-barre-vancouver-kitsilano.html",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Westbeach",
