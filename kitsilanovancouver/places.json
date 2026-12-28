@@ -40,6 +40,28 @@
   ]
  },
  {
+  "name": "Granville Island Spice Co.",
+  "address": "1689 Johnston St",
+  "start": 1987,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "Founded as South China Seas Trading Co. in Granville Island Public Market in 1987; rebranded as Granville Island Spice Co. in 2021.",
+  "lat": 49.2727362,
+  "lng": -123.1352818,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://SouthChinaSeas.ca/pages/about",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.granvilleislandspiceco.com/pages/about",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -2814,32 +2836,6 @@
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2724188,
   "lng": -123.134633
- },
- {
-  "name": "Granville Island Tea Company",
-  "address": "1689 Johnston St",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (tea). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2723314,
-  "lng": -123.134841
- },
- {
-  "name": "Granville Island Spice Co.",
-  "address": "1689 Johnston St",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (spices). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2723025,
-  "lng": -123.134808
  },
  {
   "name": "Stone Tile",
