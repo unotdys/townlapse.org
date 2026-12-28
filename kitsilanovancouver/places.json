@@ -13643,15 +13643,24 @@
  {
   "name": "Best Rugs Gallery",
   "address": "2574 West Broadway",
-  "start": 2026,
+  "start": 1997,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (carpet). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2638242,
-  "lng": -123.1641373
+  "lng": -123.1641373,
+  "links": [
+   {
+    "url": "https://bestrugsgallery.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://bestrugsgallery.com/pages/about-us",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "YNP Dunbar Pharmacy",

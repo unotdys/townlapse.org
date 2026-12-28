@@ -3595,6 +3595,18 @@
      "https://nuvomagazine.com/daily-edit/welcome-to-lappartement"
     ]
    }
+  },
+  {
+   "target": "Best Rugs Gallery",
+   "target_address": "2574 West Broadway",
+   "fields": {
+    "start": 1997,
+    "approx": true,
+    "links": [
+     "https://bestrugsgallery.com/",
+     "https://bestrugsgallery.com/pages/about-us"
+    ]
+   }
   }
  ]
 }
