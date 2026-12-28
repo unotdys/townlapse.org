@@ -648,6 +648,19 @@
     "https://www.travelawaits.com/2704724/vancouver-granville-island-best-foods-to-try/",
     "https://www.waterviewvancouver.com/best-soups-vancouver/"
    ]
+  },
+  {
+   "name": "The Ellis",
+   "address": "2204 York Ave",
+   "note": "Gastropub at 2204 York Avenue; reviewed in November 2017 and announced last evening of service December 6, 2025 after eight years.",
+   "start": 2017,
+   "end": 2025,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://nomsmagazine.com/heartbreak-kitsilano-the-ellis-closing/",
+    "https://www.shermansfoodadventures.com/2017/11/the-ellis.html"
+   ]
   }
  ],
  "corrections": [

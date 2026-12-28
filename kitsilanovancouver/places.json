@@ -1092,6 +1092,28 @@
   ]
  },
  {
+  "name": "The Ellis",
+  "address": "2204 York Ave",
+  "start": 2017,
+  "end": 2025,
+  "category": "food",
+  "approx": true,
+  "note": "Gastropub at 2204 York Avenue; reviewed in November 2017 and announced last evening of service December 6, 2025 after eight years.",
+  "lat": 49.2715914,
+  "lng": -123.155409,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://nomsmagazine.com/heartbreak-kitsilano-the-ellis-closing/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.shermansfoodadventures.com/2017/11/the-ellis.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
