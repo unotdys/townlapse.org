@@ -5637,6 +5637,24 @@
      "https://www.jositaliandeli.com/copy-of-about-new"
     ]
    }
+  },
+  {
+   "target": "Chocolate Arts",
+   "target_address": "1620 West 3rd Ave",
+   "fields": {
+    "note": "Chocolate shop and caf\u00e9 moved to West 3rd Avenue in 2012 and announced its closure for April 2020.",
+    "start": 2012,
+    "end": 2020,
+    "approx": true,
+    "links": [
+     "https://dailyhive.com/vancouver/vancouver-chocolate-arts-closed",
+     "https://modernmixvancouver.com/2013/02/07/celebrating-20-years-of-chocolate-arts-and-sweet-delights/",
+     "https://montecristomagazine.com/magazine/spring-2015/chocolate-arts",
+     "https://scoutmagazine.ca/chocolate-arts/",
+     "https://vancouverfoodster.com/page/142/?p=ygscljgkmm",
+     "https://www.straight.com/food/1328616/kitsilanos-chocolate-arts-will-be-closing-down-2020-owner-grateful-longtime-support"
+    ]
+   }
   }
  ]
 }

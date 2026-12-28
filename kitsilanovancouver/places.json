@@ -4560,11 +4560,11 @@
   "name": "Chocolate Arts",
   "address": "1620 West 3rd Ave",
   "start": 2012,
-  "end": null,
+  "end": 2020,
   "category": "food",
   "approx": true,
   "source": "osm",
-  "note": "Open today (confectionery). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Chocolate shop and café moved to West 3rd Avenue in 2012 and announced its closure for April 2020.",
   "lat": 49.2687057,
   "lng": -123.1416,
   "links": [
@@ -4574,6 +4574,22 @@
    },
    {
     "url": "https://scoutmagazine.ca/chocolate-arts/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://dailyhive.com/vancouver/vancouver-chocolate-arts-closed",
+    "kind": "Article"
+   },
+   {
+    "url": "https://montecristomagazine.com/magazine/spring-2015/chocolate-arts",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vancouverfoodster.com/page/142/?p=ygscljgkmm",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.straight.com/food/1328616/kitsilanos-chocolate-arts-will-be-closing-down-2020-owner-grateful-longtime-support",
     "kind": "Article"
    }
   ]
