@@ -1300,6 +1300,20 @@
     "https://www.taverntrove.com/grace-bros-brewery-of-santa-rosa-california-usa-br-8014.html",
     "https://www.taverntrove.com/grace-bros-brewery-of-santa-rosa-california-usa-br-8014.html?pID=99435"
    ]
+  },
+  {
+   "name": "Santa Rosa High School",
+   "address": "756 Humboldt Street",
+   "note": "Humboldt/Benton campus opened fall 1895, so 1920 first year in assigned decade; building destroyed by fire Nov 15 1921. Site now Santa Rosa Charter School for the Arts at 756 Humboldt per CDE.",
+   "start": 1895,
+   "end": 1921,
+   "category": "civic",
+   "approx": true,
+   "links": [
+    "http://santarosahistory.com/wordpress/2017/11/the-fall-and-rise-of-santa-rosa-high-pt-1/",
+    "https://srhsf.org/alumni-resources/history-traditions/",
+    "https://www.cde.ca.gov/sdprofile/details.aspx?cds=49709120113530"
+   ]
   }
  ],
  "corrections": [

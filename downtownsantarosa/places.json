@@ -2266,6 +2266,32 @@
   ]
  },
  {
+  "name": "Santa Rosa High School",
+  "address": "756 Humboldt Street",
+  "start": 1895,
+  "end": 1921,
+  "category": "civic",
+  "approx": true,
+  "note": "Humboldt/Benton campus opened fall 1895, so 1920 first year in assigned decade; building destroyed by fire Nov 15 1921. Site now Santa Rosa Charter School for the Arts at 756 Humboldt per CDE.",
+  "lat": 38.4469767,
+  "lng": -122.7141762,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://santarosahistory.com/wordpress/2017/11/the-fall-and-rise-of-santa-rosa-high-pt-1/",
+    "kind": "History"
+   },
+   {
+    "url": "https://srhsf.org/alumni-resources/history-traditions/",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.cde.ca.gov/sdprofile/details.aspx?cds=49709120113530",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
