@@ -13593,17 +13593,26 @@
   ]
  },
  {
-  "name": "Vanvouver Olive Oil Company",
+  "name": "Vancouver Olive Oil Company",
   "address": "2571 West Broadway",
-  "start": 2026,
+  "start": 2012,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (health food). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2641602,
-  "lng": -123.164054
+  "lng": -123.164054,
+  "links": [
+   {
+    "url": "https://josephmallozzi.com/2012/08/17/august-17-2012-vancouver-olive-oil-company-the-weird-food-purchase-of-the-week-returns-days-of-stargate-atlantis-past-the-tao-of-rodney/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://thelasource.com/columns/2012/11/19/vancouver-olive-oil-company/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "L’Appartement",
