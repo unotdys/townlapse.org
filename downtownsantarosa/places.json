@@ -1462,6 +1462,28 @@
   ]
  },
  {
+  "name": "Paolini's",
+  "address": "512 Wilson Street",
+  "start": 1920,
+  "end": 2007,
+  "category": "retail",
+  "approx": true,
+  "note": "Oreste Paolini opened a shoe repair shop at 512 Wilson Street in 1920, later expanding into men's clothing and work clothes. Paolini's closed in 2007.",
+  "lat": 38.4392105,
+  "lng": -122.7218521,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://santarosahistory.com/wordpress/category/industry/",
+    "kind": "History"
+   },
+   {
+    "url": "https://northbaydigital.sonoma.edu/digital/collection/Lebaron/id/114/rec/70",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,

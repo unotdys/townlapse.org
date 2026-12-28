@@ -846,6 +846,19 @@
     "https://threebestrated.com/cakes-in-santa-rosa-ca",
     "https://www.restaurantji.com/ca/santa-rosa/cristina-pasteles-bakery-/"
    ]
+  },
+  {
+   "name": "Paolini's",
+   "address": "512 Wilson Street",
+   "note": "Oreste Paolini opened a shoe repair shop at 512 Wilson Street in 1920, later expanding into men's clothing and work clothes. Paolini's closed in 2007.",
+   "start": 1920,
+   "end": 2007,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "http://santarosahistory.com/wordpress/category/industry/",
+    "https://northbaydigital.sonoma.edu/digital/collection/Lebaron/id/114/rec/70"
+   ]
   }
  ],
  "corrections": [
