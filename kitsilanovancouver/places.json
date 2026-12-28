@@ -13704,15 +13704,24 @@
  {
   "name": "Hestia Kitchen Lab",
   "address": "2209 West 1st Ave",
-  "start": 2026,
+  "start": 2021,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2709497,
-  "lng": -123.1554915
+  "lng": -123.1554915,
+  "links": [
+   {
+    "url": "https://www.hestiakitchenlab.ca/about-beyond",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.thebestvancouver.com/kitsilano-beach-restaurants/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Whole Foods Market",

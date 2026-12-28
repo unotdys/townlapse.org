@@ -3607,6 +3607,19 @@
      "https://bestrugsgallery.com/pages/about-us"
     ]
    }
+  },
+  {
+   "target": "Hestia Kitchen Lab",
+   "target_address": "2209 West 1st Ave",
+   "fields": {
+    "start": 2021,
+    "approx": true,
+    "links": [
+     "https://www.hestiakitchenlab.ca/about-beyond",
+     "https://www.linkedin.com/company/hestiarestaurants",
+     "https://www.thebestvancouver.com/kitsilano-beach-restaurants/"
+    ]
+   }
   }
  ]
 }
