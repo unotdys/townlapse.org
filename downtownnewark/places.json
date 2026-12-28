@@ -394,6 +394,28 @@
   ]
  },
  {
+  "name": "Ohlone Humane Society Wildlife Rehabilitation Center",
+  "address": "37175 Hickory Street",
+  "start": 1997,
+  "end": null,
+  "category": "community",
+  "approx": true,
+  "note": "The Ohlone Humane Society's wildlife rehabilitation center at 37175 Hickory Street in Newark has been in operation since 1997, treating injured and orphaned native wildlife. It was still operating in 2024, when it held its annual open house at that address.",
+  "lat": 37.5222825,
+  "lng": -122.0565983,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://ohlonehumanesociety.org/wp-content/uploads/2025/04/Our-Organization-OHSWRC-Job-Role.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://tricityvoice.com/wildlife-center-invites-public/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Church of Christ",
   "address": "address not listed",
   "start": 2026,
