@@ -4904,6 +4904,17 @@
      "https://trtrades.com/about-us/our-history/"
     ]
    }
+  },
+  {
+   "target": "Weissach Vancouver",
+   "target_address": "1757 West 2nd Ave",
+   "fields": {
+    "start": 1996,
+    "approx": true,
+    "links": [
+     "https://www.weissach.com/blog/weissach-announces-the-official-launch-of-weissach-ineos-grenadier-the-brands-first-location-serving-western-canada/"
+    ]
+   }
   }
  ]
 }
