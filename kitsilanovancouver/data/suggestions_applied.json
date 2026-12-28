@@ -464,6 +464,18 @@
      "https://alaskanfishfactory.com/about/"
     ]
    }
+  },
+  {
+   "target": "Boboli",
+   "target_address": "2776 Granville St",
+   "fields": {
+    "start": 1985,
+    "approx": true,
+    "links": [
+     "https://bcliving.ca/shopping-style/shopping/7-of-Vancouvers-Oldest-and-Independent-Boutiques/",
+     "https://boboli.ca/pages/about"
+    ]
+   }
   }
  ]
 }

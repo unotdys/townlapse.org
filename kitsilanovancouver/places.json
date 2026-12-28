@@ -2094,15 +2094,24 @@
  {
   "name": "Boboli",
   "address": "2776 Granville St",
-  "start": 2026,
+  "start": 1985,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2610476,
-  "lng": -123.1384475
+  "lng": -123.1384475,
+  "links": [
+   {
+    "url": "https://bcliving.ca/shopping-style/shopping/7-of-Vancouvers-Oldest-and-Independent-Boutiques/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://boboli.ca/pages/about",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Bacci's",
