@@ -220,15 +220,20 @@
  {
   "name": "Broadway Beer Wine & Spirits",
   "address": "2752 West Broadway",
-  "start": 2026,
+  "start": 1986,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (alcohol). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2638747,
-  "lng": -123.1673418
+  "lng": -123.1673418,
+  "links": [
+   {
+    "url": "https://www.broadwaybeerwine.ca/about.html",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Folke",

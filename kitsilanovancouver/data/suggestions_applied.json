@@ -35,6 +35,17 @@
      "https://www.choicesmarkets.com/company/"
     ]
    }
+  },
+  {
+   "target": "Broadway Beer Wine & Spirits",
+   "target_address": "2752 West Broadway",
+   "fields": {
+    "start": 1986,
+    "approx": true,
+    "links": [
+     "https://www.broadwaybeerwine.ca/about.html"
+    ]
+   }
   }
  ]
 }
