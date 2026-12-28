@@ -611,6 +611,18 @@
      "https://vjplantshop.com/pages/our-story"
     ]
    }
+  },
+  {
+   "target": "Petit Ami",
+   "target_address": "1689 Johnston St",
+   "fields": {
+    "start": 2007,
+    "approx": true,
+    "links": [
+     "https://cafeami.ca/pages/about-us",
+     "https://montecristomagazine.com/food-and-drink/petit-ami-coffee"
+    ]
+   }
   }
  ]
 }
