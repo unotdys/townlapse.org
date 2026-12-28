@@ -7518,15 +7518,24 @@
  {
   "name": "Stong's Market",
   "address": "4221 Dunbar St",
-  "start": 2026,
+  "start": 2016,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (supermarket). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2482911,
-  "lng": -123.185444
+  "lng": -123.185444,
+  "links": [
+   {
+    "url": "https://vancouver.ca/files/cov/2016-12-02-stongs-market.PDF",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.stongs.com/contact-online/new-vendor-request",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Yak & Yeti Bistro",

@@ -1985,6 +1985,18 @@
      "https://portcoquitlamlocal.ca/listing/city-avenue-market"
     ]
    }
+  },
+  {
+   "target": "Stong's Market",
+   "target_address": "4221 Dunbar St",
+   "fields": {
+    "start": 2016,
+    "approx": true,
+    "links": [
+     "https://vancouver.ca/files/cov/2016-12-02-stongs-market.PDF",
+     "https://www.stongs.com/contact-online/new-vendor-request"
+    ]
+   }
   }
  ]
 }
