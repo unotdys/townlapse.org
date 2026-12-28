@@ -3285,12 +3285,17 @@
   "start": 2026,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.266589,
-  "lng": -123.155343
+  "lng": -123.155343,
+  "links": [
+   {
+    "url": "https://dailycoffeenews.com/2026/04/06/nomad-bringing-no-waste-mission-to-more-vancouver-area-cafes/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Westbridge Fine Art Auction House",
