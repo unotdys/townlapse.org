@@ -908,6 +908,18 @@
      "https://curiocity.com/new-restaurants-opening-vancouver-march-2023/"
     ]
    }
+  },
+  {
+   "target": "La Win Supermarket",
+   "target_address": "1702 West Broadway",
+   "fields": {
+    "start": 2023,
+    "approx": true,
+    "links": [
+     "https://www.smoochfood.com/2023/01/la-win-supermarket-with-bakery-is-now.html",
+     "https://www.waterviewvancouver.com/asian-grocery-stores-vancouver/"
+    ]
+   }
   }
  ]
 }

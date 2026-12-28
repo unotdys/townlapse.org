@@ -3994,15 +3994,24 @@
  {
   "name": "La Win Supermarket",
   "address": "1702 West Broadway",
-  "start": 2026,
+  "start": 2023,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (supermarket). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2635319,
-  "lng": -123.143643
+  "lng": -123.143643,
+  "links": [
+   {
+    "url": "https://www.smoochfood.com/2023/01/la-win-supermarket-with-bakery-is-now.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.waterviewvancouver.com/asian-grocery-stores-vancouver/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Burrard Laptops",
