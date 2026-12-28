@@ -594,6 +594,19 @@
    "links": [
     "https://halsa.ca/about/"
    ]
+  },
+  {
+   "name": "Darby's Pub",
+   "address": "2001 Macdonald Street, Vancouver, BC",
+   "note": "Neighbourhood pub founded in 1981 at West 4th and Macdonald; closed November 1, 2025 ahead of redevelopment, liquor store relocated separately to West 4th.",
+   "start": 1981,
+   "end": 2025,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://nomsmagazine.com/darbys-kits-building-vancouver-demolished/",
+    "https://vancouver.page/business/darbys-liquor-store/"
+   ]
   }
  ],
  "corrections": [

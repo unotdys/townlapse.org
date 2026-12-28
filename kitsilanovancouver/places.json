@@ -996,6 +996,28 @@
   ]
  },
  {
+  "name": "Darby's Pub",
+  "address": "2001 Macdonald Street, Vancouver, BC",
+  "start": 1981,
+  "end": 2025,
+  "category": "food",
+  "approx": true,
+  "note": "Neighbourhood pub founded in 1981 at West 4th and Macdonald; closed November 1, 2025 ahead of redevelopment, liquor store relocated separately to West 4th.",
+  "lat": 49.268155,
+  "lng": -123.1685962,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://nomsmagazine.com/darbys-kits-building-vancouver-demolished/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vancouver.page/business/darbys-liquor-store/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
