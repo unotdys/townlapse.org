@@ -1794,6 +1794,32 @@
   ]
  },
  {
+  "name": "Wards Department Store",
+  "address": "411 Mendocino Avenue",
+  "start": 1936,
+  "end": 1970,
+  "category": "retail",
+  "approx": true,
+  "note": "Montgomery Ward department store first shown at this address in a June 1951 Press Democrat advertisement. The condemned store building was among the earliest demolitions right after the start of 1970, following the October 1969 earthquakes.",
+  "lat": 38.4413911,
+  "lng": -122.715343,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://cdnc.ucr.edu/?a=d&d=SRPD19510605.1.3&dliv=none&st=1",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "http://santarosahistory.com/wordpress/category/1970/",
+    "kind": "History"
+   },
+   {
+    "url": "https://digital.sonomalibrary.org/Documents/Detail/mendocino-avenue-santa-rosa-california-in-1936-showing-montgomery-ward-bobs-service-station-hancock-storage-e.-h.-lamb-lloyds-cafe-and-the-press-democrat-building/82323",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
