@@ -1234,6 +1234,28 @@
   ]
  },
  {
+  "name": "Criminal Baking Co. & Noshery",
+  "address": "463 Sebastopol Avenue",
+  "start": 2014,
+  "end": 2017,
+  "category": "food",
+  "approx": true,
+  "note": "Bakery/cafe at 463 Sebastopol Ave, first shown there in a December 2014 guide and last shown there in March 2017 Restaurant Week coverage; it later relocated to Donahue Street.",
+  "lat": 38.4333833,
+  "lng": -122.7140871,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://bohemian.com/local-knowledge-1/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/sonoma-county-restaurant-week-2017/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,

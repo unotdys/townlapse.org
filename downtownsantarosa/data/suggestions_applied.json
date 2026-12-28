@@ -716,6 +716,19 @@
     "https://ae.trip.com/hotels/santa-rosa-hotel-detail-45749200/my-big-art-project/",
     "https://www.TripAdvisor.ca/ShowUserReviews-g33055-d17453706-r969805471-My_Big_Art_Project-Santa_Rosa_Sonoma_County_California.html"
    ]
+  },
+  {
+   "name": "Criminal Baking Co. & Noshery",
+   "address": "463 Sebastopol Avenue",
+   "note": "Bakery/cafe at 463 Sebastopol Ave, first shown there in a December 2014 guide and last shown there in March 2017 Restaurant Week coverage; it later relocated to Donahue Street.",
+   "start": 2014,
+   "end": 2017,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://bohemian.com/local-knowledge-1/",
+    "https://www.sonomamag.com/sonoma-county-restaurant-week-2017/"
+   ]
   }
  ],
  "corrections": [
