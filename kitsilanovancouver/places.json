@@ -500,6 +500,32 @@
   ]
  },
  {
+  "name": "Olde World Fudge",
+  "address": "1689 Johnston St",
+  "start": 1979,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Olde World Fudge is an original Granville Island Public Market tenant: the market opened July 12, 1979 with 21 tenants and it is one of six original tenants still there. BBB lists it at 133-1689 Johnston Street.",
+  "lat": 49.2727362,
+  "lng": -123.1352818,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://granvilleisland.com/directory/olde-world-fudge",
+    "kind": "Article"
+   },
+   {
+    "url": "https://granvilleisland.com/archive/the-public-markets-44th-anniversary",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.bbb.org/ca/bc/vancouver/profile/chocolate/olde-world-fudge-0037-1213531/more-info",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -14846,19 +14872,6 @@
     "kind": "Article"
    }
   ]
- },
- {
-  "name": "Olde World Fudge",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (chocolate). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2724262,
-  "lng": -123.1351977
  },
  {
   "name": "Fable Café",

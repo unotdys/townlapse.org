@@ -304,6 +304,20 @@
     "https://Www.Tripadvisor.ca/Attraction_Review-g154943-d13520069-Reviews-The_Nut_Merchant-Vancouver_British_Columbia.html",
     "https://vancouver.page/business/the-nut-merchant/"
    ]
+  },
+  {
+   "name": "Olde World Fudge",
+   "address": "1689 Johnston St",
+   "note": "Olde World Fudge is an original Granville Island Public Market tenant: the market opened July 12, 1979 with 21 tenants and it is one of six original tenants still there. BBB lists it at 133-1689 Johnston Street.",
+   "start": 1979,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "http://granvilleisland.com/directory/olde-world-fudge",
+    "https://granvilleisland.com/archive/the-public-markets-44th-anniversary",
+    "https://www.bbb.org/ca/bc/vancouver/profile/chocolate/olde-world-fudge-0037-1213531/more-info"
+   ]
   }
  ],
  "corrections": [
