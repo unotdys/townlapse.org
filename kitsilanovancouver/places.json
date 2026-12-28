@@ -5055,15 +5055,24 @@
  {
   "name": "Arc'teryx",
   "address": "2201 West 4th Ave",
-  "start": 2026,
+  "start": 2022,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.268327,
-  "lng": -123.155426
+  "lng": -123.155426,
+  "links": [
+   {
+    "url": "https://blog.arcteryx.com/news/the-bird-reborn-arcteryx-returns-to-its-roots-with-new-pinnacle-hometown-store-and-rebird-service-center-in-kitsilano/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://retail-insider.com/retail-insider/2022/11/arcteryx-launches-1st-pinnacle-flagship-concept-store-in-vancouvers-kitsilano-area-interview-photos/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Synergy",

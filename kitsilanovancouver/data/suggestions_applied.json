@@ -1133,6 +1133,18 @@
      "https://pressadvantage.com/pdf/1429-kitsilano-butcher-announces-homemade-sausages-and-stocks/"
     ]
    }
+  },
+  {
+   "target": "Arc'teryx",
+   "target_address": "2201 West 4th Ave",
+   "fields": {
+    "start": 2022,
+    "approx": true,
+    "links": [
+     "https://blog.arcteryx.com/news/the-bird-reborn-arcteryx-returns-to-its-roots-with-new-pinnacle-hometown-store-and-rebird-service-center-in-kitsilano/",
+     "https://retail-insider.com/retail-insider/2022/11/arcteryx-launches-1st-pinnacle-flagship-concept-store-in-vancouvers-kitsilano-area-interview-photos/"
+    ]
+   }
   }
  ]
 }
