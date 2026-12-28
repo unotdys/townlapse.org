@@ -9345,15 +9345,24 @@
  {
   "name": "Jumper Zhang",
   "address": "2207 Granville St",
-  "start": 2026,
+  "start": 2024,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2660298,
-  "lng": -123.1386715
+  "lng": -123.1386715,
+  "links": [
+   {
+    "url": "https://jumperzhang.ca/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.oliobymarilyn.com/2026/03/fashion-designer-jumperzhang-modern-luxury-womenswear-romantic-craftsmanship.html",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Nordic Vape",
