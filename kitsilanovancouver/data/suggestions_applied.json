@@ -3182,6 +3182,18 @@
      "https://www.heritagesitefinder.ca/location/3123-w-broadway-vancouver-bc"
     ]
    }
+  },
+  {
+   "target": "Superbolt Lab",
+   "target_address": "1849 West 1st Ave",
+   "fields": {
+    "start": 2025,
+    "approx": true,
+    "links": [
+     "http://www.superbolt-tea.com/",
+     "https://nomsmagazine.com/new-matcha-tea-bar-opens-vancouver-superbolt/"
+    ]
+   }
   }
  ]
 }
