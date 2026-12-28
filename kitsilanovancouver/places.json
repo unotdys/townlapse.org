@@ -736,6 +736,36 @@
   ]
  },
  {
+  "name": "Zulu Records",
+  "address": "1972 West 4th Ave",
+  "start": 1999,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "Independent record store in Kitsilano selling new and used vinyl and CDs, with listening stations and in-store performances. Founded elsewhere in 1981, it moved to this 1900-block West Fourth location about five years before a 2004 article, and remains open.",
+  "lat": 49.2678928,
+  "lng": -123.1496448,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://scoutmagazine.ca/zulu/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.mbrl.ae/web/guest/asset-details?documentId=summon____FETCH-proquest_newspapers_2694006433",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.straight.com/blogra/523096/lease-signs-zulu-records-signal-changes",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.thevinylfactory.com/features/record-stores-vancouver",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -17058,19 +17088,6 @@
   "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2679318,
   "lng": -123.1519571
- },
- {
-  "name": "Zulu Records",
-  "address": "1972 West 4th Ave",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (music). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2678487,
-  "lng": -123.1496468
  },
  {
   "name": "MCL Motor Cars",
