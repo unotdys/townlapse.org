@@ -532,15 +532,24 @@
  {
   "name": "Coquette",
   "address": "2685 Arbutus St",
-  "start": 2026,
+  "start": 2022,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2621248,
-  "lng": -123.1532374
+  "lng": -123.1532374,
+  "links": [
+   {
+    "url": "https://curiocity.com/new-restaurants-vancouver-september/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://scoutmagazine.ca/scout-list-vol-591/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Cloverdale Paint",

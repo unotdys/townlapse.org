@@ -127,6 +127,18 @@
      "https://www.vancouvermom.ca/for-kids/gear/hip-baby-review/"
     ]
    }
+  },
+  {
+   "target": "Coquette",
+   "target_address": "2685 Arbutus St",
+   "fields": {
+    "start": 2022,
+    "approx": true,
+    "links": [
+     "https://curiocity.com/new-restaurants-vancouver-september/",
+     "https://scoutmagazine.ca/scout-list-vol-591/"
+    ]
+   }
   }
  ]
 }
