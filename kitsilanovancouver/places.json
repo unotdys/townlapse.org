@@ -766,6 +766,28 @@
   ]
  },
  {
+  "name": "Bimini's Since 1975",
+  "address": "2010 West 4th Ave",
+  "start": 1975,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Neighbourhood pub and sports bar on West Fourth Avenue in Kitsilano, described as British Columbia's first neighbourhood pub. It has operated at this address since 1975, apart from a closure after a 2007 fire before reopening in 2011, and remains open.",
+  "lat": 49.2678874,
+  "lng": -123.1508522,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://biminis1975.ca/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kitsilano.ca/2024/12/21/biminis-pub-to-reopen-with-a-fresh-look-and-classic-charm/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -17101,19 +17123,6 @@
   "note": "Open today (car). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2686114,
   "lng": -123.1435554
- },
- {
-  "name": "Bimini's Since 1975",
-  "address": "2010 West 4th Ave",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (pub). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2678807,
-  "lng": -123.1508521
  },
  {
   "name": "Lamborghini Vancouver",

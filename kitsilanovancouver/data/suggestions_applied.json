@@ -454,6 +454,19 @@
     "https://www.straight.com/blogra/523096/lease-signs-zulu-records-signal-changes",
     "https://www.thevinylfactory.com/features/record-stores-vancouver"
    ]
+  },
+  {
+   "name": "Bimini's Since 1975",
+   "address": "2010 West 4th Ave",
+   "note": "Neighbourhood pub and sports bar on West Fourth Avenue in Kitsilano, described as British Columbia's first neighbourhood pub. It has operated at this address since 1975, apart from a closure after a 2007 fire before reopening in 2011, and remains open.",
+   "start": 1975,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://biminis1975.ca/",
+    "https://www.kitsilano.ca/2024/12/21/biminis-pub-to-reopen-with-a-fresh-look-and-classic-charm/"
+   ]
   }
  ],
  "corrections": [
