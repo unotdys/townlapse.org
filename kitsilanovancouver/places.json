@@ -916,6 +916,28 @@
   ]
  },
  {
+  "name": "Gourmet Wok",
+  "address": "1689 Johnston St",
+  "start": 2003,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "First-shown year: named among Granville Island Public Market merchants in 2003 program; address 1689 Johnston St per listing.",
+  "lat": 49.2727362,
+  "lng": -123.1352818,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://positivelypositive.ca/hiv-aids-news/AccolAIDS_2003_Program.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.tripadvisor.ca/Restaurant_Review-g154943-d2239904-Reviews-Gourmet_Wok-Vancouver_British_Columbia.html",
+    "kind": "Listing"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
