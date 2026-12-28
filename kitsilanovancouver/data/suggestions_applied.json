@@ -970,6 +970,19 @@
      "https://www.tripadvisor.co.nz/ShowUserReviews-g154943-d1484274-r171100321-Alma_Beach_Suites-Vancouver_British_Columbia.html"
     ]
    }
+  },
+  {
+   "target": "Kibune Sushi",
+   "target_address": "1508 Yew St",
+   "fields": {
+    "start": 1982,
+    "end": 2025,
+    "approx": true,
+    "links": [
+     "https://nomsmagazine.com/vancouvers-oldest-japanese-restaurants-closes-kibune/",
+     "https://vanmag.com/taste/restaurants/top-stops-for-eating-your-way-down-yew-street/"
+    ]
+   }
   }
  ]
 }

@@ -4329,15 +4329,24 @@
  {
   "name": "Kibune Sushi",
   "address": "1508 Yew St",
-  "start": 2026,
-  "end": null,
+  "start": 1982,
+  "end": 2025,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2724034,
-  "lng": -123.1548232
+  "lng": -123.1548232,
+  "links": [
+   {
+    "url": "https://nomsmagazine.com/vancouvers-oldest-japanese-restaurants-closes-kibune/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vanmag.com/taste/restaurants/top-stops-for-eating-your-way-down-yew-street/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "COBS Bread",
