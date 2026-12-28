@@ -1802,6 +1802,19 @@
      "https://verasburgershack.com/store-locations/"
     ]
    }
+  },
+  {
+   "target": "Charqui",
+   "target_address": "1955 Cornwall Ave",
+   "fields": {
+    "start": 2012,
+    "approx": true,
+    "links": [
+     "https://newcanadianmedia.ca/covid-19-and-the-day-live-music-died/",
+     "https://opengovca.com/vancouver-business/26-121130",
+     "https://www.linkedin.com/company/charqui-grill"
+    ]
+   }
   }
  ]
 }
