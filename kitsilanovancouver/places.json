@@ -382,6 +382,32 @@
   ]
  },
  {
+  "name": "Bon Macaron Patisserie",
+  "address": "1689 Johnston St",
+  "start": 2015,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "French macaron shop in the Granville Island Public Market at 1689 Johnston St. Its retail shop in the Public Market opened in 2015, as part of the patisserie expanding to Vancouver that year.",
+  "lat": 49.2727362,
+  "lng": -123.1352818,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://bonmacaronpatisserie.com/pages/about-us",
+    "kind": "Article"
+   },
+   {
+    "url": "https://mailchi.mp/d437cb3d81a7/new-current-granville-island-tenant-announcements-4316816",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vancouverfoodster.com/2015/09/03/first-taste-of-bon-macaron/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -14904,19 +14930,6 @@
   "note": "Open today (beauty). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2572067,
   "lng": -123.1392552
- },
- {
-  "name": "Bon Macaron Patisserie",
-  "address": "1689 Johnston St",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (bakery). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2723784,
-  "lng": -123.1346796
  },
  {
   "name": "Armando's Finest Quality Meats",

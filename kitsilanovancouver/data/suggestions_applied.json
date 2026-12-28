@@ -237,6 +237,20 @@
     "https://europeanbooksellers.eu/members/nooroongji",
     "https://www.destinationvancouver.com/inspirations/city/quirky-independent-bookstores-in-vancouver"
    ]
+  },
+  {
+   "name": "Bon Macaron Patisserie",
+   "address": "1689 Johnston St",
+   "note": "French macaron shop in the Granville Island Public Market at 1689 Johnston St. Its retail shop in the Public Market opened in 2015, as part of the patisserie expanding to Vancouver that year.",
+   "start": 2015,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://bonmacaronpatisserie.com/pages/about-us",
+    "https://mailchi.mp/d437cb3d81a7/new-current-granville-island-tenant-announcements-4316816",
+    "https://vancouverfoodster.com/2015/09/03/first-taste-of-bon-macaron/"
+   ]
   }
  ],
  "corrections": [
