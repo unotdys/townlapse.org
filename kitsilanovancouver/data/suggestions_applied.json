@@ -2595,6 +2595,18 @@
      "https://www.kitsilano.ca/2014/11/04/g-commits-to-support-kits-community/"
     ]
    }
+  },
+  {
+   "target": "Baroness",
+   "target_address": "2790 West Broadway",
+   "fields": {
+    "start": 2019,
+    "approx": true,
+    "links": [
+     "https://nomsmagazine.com/bubble-tea-spot-closes-downtown-vancouver-baroness/",
+     "https://vanfoodies.com/2019/09/25/baroness-vancouver/"
+    ]
+   }
   }
  ]
 }

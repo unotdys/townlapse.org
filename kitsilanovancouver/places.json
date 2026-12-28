@@ -9817,15 +9817,24 @@
  {
   "name": "Baroness",
   "address": "2790 West Broadway",
-  "start": 2026,
+  "start": 2019,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2639357,
-  "lng": -123.1679165
+  "lng": -123.1679165,
+  "links": [
+   {
+    "url": "https://nomsmagazine.com/bubble-tea-spot-closes-downtown-vancouver-baroness/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vanfoodies.com/2019/09/25/baroness-vancouver/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Storm City Coffee",
