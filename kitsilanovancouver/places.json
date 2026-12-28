@@ -55,15 +55,24 @@
  {
   "name": "Choices Market",
   "address": "2627 West 16th Ave",
-  "start": 2026,
+  "start": 1990,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (supermarket). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2578707,
-  "lng": -123.1656956
+  "lng": -123.1656956,
+  "links": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Choices_Markets",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.choicesmarkets.com/company/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "7-Eleven",
