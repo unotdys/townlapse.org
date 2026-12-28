@@ -270,6 +270,18 @@
     "https://restaurantjump.com/cafe-sol-azteca-02459/",
     "https://www.opentable.ca/r/sol-azteca-newton-center"
    ]
+  },
+  {
+   "name": "Mason-Rice Elementary School",
+   "address": "149 Pleasant Street",
+   "note": "Current Mason-Rice School was built and opened in 1959 to replace the Mason and Rice schools. Its official school page lists it at 149 Pleasant Street in Newton Centre.",
+   "start": 1959,
+   "end": null,
+   "category": "civic",
+   "approx": true,
+   "links": [
+    "https://masonrice.newton.k12.ma.us/our-school"
+   ]
   }
  ],
  "corrections": [

@@ -484,6 +484,24 @@
   ]
  },
  {
+  "name": "Mason-Rice Elementary School",
+  "address": "149 Pleasant Street",
+  "start": 1959,
+  "end": null,
+  "category": "civic",
+  "approx": true,
+  "note": "Current Mason-Rice School was built and opened in 1959 to replace the Mason and Rice schools. Its official school page lists it at 149 Pleasant Street in Newton Centre.",
+  "lat": 42.3325898,
+  "lng": -71.19935,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://masonrice.newton.k12.ma.us/our-school",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Newton Fire Department - Station 3",
   "address": "31 Willow St",
   "start": 2017,
