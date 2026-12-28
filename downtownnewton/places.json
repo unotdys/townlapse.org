@@ -756,6 +756,28 @@
   ]
  },
  {
+  "name": "The Hut",
+  "address": "69 Tyler Terrace",
+  "start": 1916,
+  "end": null,
+  "category": "community",
+  "approx": true,
+  "note": "Former Episcopal Church building known as The Hut moved onto Newton Centre Playground along Tyler Terrace in 1916; City of Newton still lists HUT at 69 Tyler Terrace in 2026 park schedule.",
+  "lat": 42.3325557,
+  "lng": -71.1972451,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://newtonconservators.org/wp-content/uploads/2024/11/Newsletter-2025-Winter-History-of-Newton-Parks.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.newtonma.gov/Home/Components/Calendar/Event/5937/280?npage=11&toggle=allupcoming",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Newton Fire Department - Station 3",
   "address": "31 Willow St",
   "start": 2017,

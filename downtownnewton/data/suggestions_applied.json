@@ -437,6 +437,19 @@
     "https://ldsgenealogy.com/MA/books/Newton-Middlesex-County-Mass-city-directory-1940-part-101.htm",
     "https://www.wellan.org/school-history"
    ]
+  },
+  {
+   "name": "The Hut",
+   "address": "69 Tyler Terrace",
+   "note": "Former Episcopal Church building known as The Hut moved onto Newton Centre Playground along Tyler Terrace in 1916; City of Newton still lists HUT at 69 Tyler Terrace in 2026 park schedule.",
+   "start": 1916,
+   "end": null,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "https://newtonconservators.org/wp-content/uploads/2024/11/Newsletter-2025-Winter-History-of-Newton-Parks.pdf",
+    "https://www.newtonma.gov/Home/Components/Calendar/Event/5937/280?npage=11&toggle=allupcoming"
+   ]
   }
  ],
  "corrections": [
