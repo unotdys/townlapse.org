@@ -755,6 +755,21 @@
     "https://bohemian.com/first-bite-1-137/",
     "https://threebestrated.com/chinese-restaurants-in-santa-rosa-ca"
    ]
+  },
+  {
+   "name": "Brasa Churrascaria and Brew Pub",
+   "address": "505 Mendocino Avenue",
+   "note": "Brazilian churrascaria and brewpub that recently opened in downtown Santa Rosa by July 2014 at 505 Mendocino Avenue. It abruptly closed in 2016, reported in June 2016.",
+   "start": 2014,
+   "end": 2016,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.opentable.com/brasa-churrascaria-and-brewpub?scpref=104",
+    "https://www.sonomamag.com/brasa-churrascaria-santa-rosa/",
+    "https://www.sonomamag.com/rossis-change-johnny-garlics-closed-new-tenant-at-brasa/",
+    "https://www.sonomamag.com/whats-new-on-the-santa-rosa-dining-scene/"
+   ]
   }
  ],
  "corrections": [

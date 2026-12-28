@@ -1300,6 +1300,36 @@
   ]
  },
  {
+  "name": "Brasa Churrascaria and Brew Pub",
+  "address": "505 Mendocino Avenue",
+  "start": 2014,
+  "end": 2016,
+  "category": "food",
+  "approx": true,
+  "note": "Brazilian churrascaria and brewpub that recently opened in downtown Santa Rosa by July 2014 at 505 Mendocino Avenue. It abruptly closed in 2016, reported in June 2016.",
+  "lat": 38.4423688,
+  "lng": -122.7159471,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.opentable.com/brasa-churrascaria-and-brewpub?scpref=104",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/brasa-churrascaria-santa-rosa/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/rossis-change-johnny-garlics-closed-new-tenant-at-brasa/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/whats-new-on-the-santa-rosa-dining-scene/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
