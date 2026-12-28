@@ -746,6 +746,18 @@
    "links": [
     "https://nomsmagazine.com/vancouvers-italian-spot-shuts-down-kitsilano/"
    ]
+  },
+  {
+   "name": "Lumiere Cafe",
+   "address": "2815 West Broadway",
+   "note": "Greektown cafe opened in late 2024 and permanently closed as of January 29, 2026.",
+   "start": 2024,
+   "end": 2026,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://nomsmagazine.com/kitsilano-cafe-closes-lumierecafe/"
+   ]
   }
  ],
  "corrections": [

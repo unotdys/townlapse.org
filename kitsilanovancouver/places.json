@@ -1244,6 +1244,24 @@
   ]
  },
  {
+  "name": "Lumiere Cafe",
+  "address": "2815 West Broadway",
+  "start": 2024,
+  "end": 2026,
+  "category": "food",
+  "approx": true,
+  "note": "Greektown cafe opened in late 2024 and permanently closed as of January 29, 2026.",
+  "lat": 49.2642357,
+  "lng": -123.1688772,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://nomsmagazine.com/kitsilano-cafe-closes-lumierecafe/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
