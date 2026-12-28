@@ -3656,6 +3656,18 @@
      "https://www.newswire.ca/news-releases/dilawri-opens-new-state-of-the-art-multi-storey-jaguar-land-rover-vancouver-sales-facility-847348285.html"
     ]
    }
+  },
+  {
+   "target": "Jaguar Vancouver",
+   "target_address": "1788 West 4th Ave",
+   "fields": {
+    "start": 2023,
+    "approx": true,
+    "links": [
+     "https://www.dilawri.ca/en/news/view/dilawri-opens-new-state-of-the-art-multi-storey-jaguar-land-rover-vancouver-sales-facility/122298",
+     "https://www.newswire.ca/news-releases/dilawri-opens-new-state-of-the-art-multi-storey-jaguar-land-rover-vancouver-sales-facility-847348285.html"
+    ]
+   }
   }
  ]
 }

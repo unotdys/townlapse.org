@@ -14277,15 +14277,24 @@
  {
   "name": "Jaguar Vancouver",
   "address": "1788 West 4th Ave",
-  "start": 2026,
+  "start": 2023,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (car). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2678213,
-  "lng": -123.1452923
+  "lng": -123.1452923,
+  "links": [
+   {
+    "url": "https://www.dilawri.ca/en/news/view/dilawri-opens-new-state-of-the-art-multi-storey-jaguar-land-rover-vancouver-sales-facility/122298",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.newswire.ca/news-releases/dilawri-opens-new-state-of-the-art-multi-storey-jaguar-land-rover-vancouver-sales-facility-847348285.html",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Land Rover",
