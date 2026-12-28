@@ -1207,6 +1207,20 @@
     "https://www.SRCity.org/DocumentCenter/View/26429/Caritas-Village---Appendiz-F---Historical_Resources_Report",
     "https://www.srcity.org/DocumentCenter/View/26429/Caritas-Village---Appendiz-F---Historical_Resources_Report#page=21"
    ]
+  },
+  {
+   "name": "Santa Rosa Junior High School",
+   "address": "756 Humboldt Street",
+   "note": "Public junior high school in the former high-school annex at Humboldt and Benton, on the site now addressed as 756 Humboldt Street. It was christened Santa Rosa Junior High School in 1942, and its staff traded buildings with Fremont School in 1949.",
+   "start": 1942,
+   "end": 1949,
+   "category": "civic",
+   "approx": true,
+   "links": [
+    "http://santarosahistory.com/wordpress/2014/03/santa-rosa-high-school-version-2-1/",
+    "https://northbaydigital.sonoma.edu/digital/collection/Lebaron/id/1160/rec/13",
+    "https://sd.cde.ca.gov/schooldirectory/details?cdscode=49709120113530"
+   ]
   }
  ],
  "corrections": [

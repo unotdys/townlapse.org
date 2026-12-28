@@ -2088,6 +2088,32 @@
   ]
  },
  {
+  "name": "Santa Rosa Junior High School",
+  "address": "756 Humboldt Street",
+  "start": 1942,
+  "end": 1949,
+  "category": "civic",
+  "approx": true,
+  "note": "Public junior high school in the former high-school annex at Humboldt and Benton, on the site now addressed as 756 Humboldt Street. It was christened Santa Rosa Junior High School in 1942, and its staff traded buildings with Fremont School in 1949.",
+  "lat": 38.4469767,
+  "lng": -122.7141762,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://santarosahistory.com/wordpress/2014/03/santa-rosa-high-school-version-2-1/",
+    "kind": "History"
+   },
+   {
+    "url": "https://sd.cde.ca.gov/schooldirectory/details?cdscode=49709120113530",
+    "kind": "History"
+   },
+   {
+    "url": "https://northbaydigital.sonoma.edu/digital/collection/Lebaron/id/1160/rec/13",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
