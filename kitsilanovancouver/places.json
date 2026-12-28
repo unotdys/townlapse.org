@@ -6124,15 +6124,24 @@
  {
   "name": "Ray Rickburn",
   "address": "2100 West 4th Ave",
-  "start": 2026,
+  "start": 2004,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2679903,
-  "lng": -123.152966
+  "lng": -123.152966,
+  "links": [
+   {
+    "url": "https://www.grantedclothing.com/blogs/news/15577425-store-feature-hills-of-kerrisdale",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hunterrealestate.ca/blog/christmas-shopping-west-4th-avenue-kitsilano/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Old Faithful Shop",

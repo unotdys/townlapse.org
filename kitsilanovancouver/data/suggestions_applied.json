@@ -1573,6 +1573,18 @@
      "https://www.goldiesdonuts.ca/"
     ]
    }
+  },
+  {
+   "target": "Ray Rickburn",
+   "target_address": "2100 West 4th Ave",
+   "fields": {
+    "start": 2004,
+    "approx": true,
+    "links": [
+     "https://www.grantedclothing.com/blogs/news/15577425-store-feature-hills-of-kerrisdale",
+     "https://www.hunterrealestate.ca/blog/christmas-shopping-west-4th-avenue-kitsilano/"
+    ]
+   }
   }
  ]
 }
