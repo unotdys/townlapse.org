@@ -6656,15 +6656,32 @@
  {
   "name": "Bloodline Design",
   "address": "2005 West 4th Ave",
-  "start": 2026,
+  "start": 2022,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Bloodline Design opened its permanent jewellery boutique at 2005 West 4th Avenue in 2022 following a successful nearby pop-up shop.",
   "lat": 49.2682189,
-  "lng": -123.1506231
+  "lng": -123.1506231,
+  "links": [
+   {
+    "url": "https://ryanyip.fashion/malcolm-and-andrea-the-silver-studded-masterminds-behind-bloodline-design/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kitsilano.ca/2022/12/06/bloodline-design-opens-jewelry-boutique-in-kitsilano/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kitsilano.ca/author/robert-lewis/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.shopwest4th.com/about",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Kitsilano Massage Therapy",

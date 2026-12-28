@@ -1746,6 +1746,21 @@
      "https://www.vancouvercoffeesnob.com/lists/the-10-best-new-coffee-shops-in-vancouver-2021/"
     ]
    }
+  },
+  {
+   "target": "Bloodline Design",
+   "target_address": "2005 West 4th Ave",
+   "fields": {
+    "note": "Bloodline Design opened its permanent jewellery boutique at 2005 West 4th Avenue in 2022 following a successful nearby pop-up shop.",
+    "start": 2022,
+    "approx": true,
+    "links": [
+     "https://ryanyip.fashion/malcolm-and-andrea-the-silver-studded-masterminds-behind-bloodline-design/",
+     "https://www.kitsilano.ca/2022/12/06/bloodline-design-opens-jewelry-boutique-in-kitsilano/",
+     "https://www.kitsilano.ca/author/robert-lewis/",
+     "https://www.shopwest4th.com/about"
+    ]
+   }
   }
  ]
 }
