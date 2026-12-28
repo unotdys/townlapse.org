@@ -12448,16 +12448,21 @@
  },
  {
   "name": "La La Island",
-  "address": "2951 Bayswater St",
-  "start": 2026,
+  "address": "2951 West Broadway",
+  "start": 2022,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2643268,
-  "lng": -123.17142
+  "lat": 49.26313,
+  "lng": -123.1098373,
+  "links": [
+   {
+    "url": "https://foodgressing.com/la-la-island-vancouver-bakery-cafe-west-broadway/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Café au Clay Pottery Studio",

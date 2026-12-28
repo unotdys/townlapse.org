@@ -3243,6 +3243,18 @@
      "https://www.fetchingforever.com/blog/best-dog-grooming-vancouver"
     ]
    }
+  },
+  {
+   "target": "La La Island",
+   "target_address": "2951 Bayswater St",
+   "fields": {
+    "address": "2951 West Broadway",
+    "start": 2022,
+    "approx": true,
+    "links": [
+     "https://foodgressing.com/la-la-island-vancouver-bakery-cafe-west-broadway/"
+    ]
+   }
   }
  ]
 }
