@@ -367,6 +367,17 @@
      "https://myvancity.ca/2020/01/09/vancouver-foodster-presents-the-vancouver-soup-festival/?utm_source=rss&utm_medium=rss&utm_campaign=vancouver-foodster-presents-the-vancouver-soup-festival"
     ]
    }
+  },
+  {
+   "target": "Met Home",
+   "target_address": "1626 West 2nd Ave",
+   "fields": {
+    "start": 2011,
+    "approx": true,
+    "links": [
+     "https://bcliving.ca/home/decor/bc-home-decor-guide-new-furniture-and-decor-stores-and-where-to-recycle-cfls/"
+    ]
+   }
   }
  ]
 }
