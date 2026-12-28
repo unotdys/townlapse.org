@@ -1842,6 +1842,18 @@
      "https://trueconfections.ca/restaurant-spotlight-the-west-end-journal/"
     ]
    }
+  },
+  {
+   "target": "Green Leaf Sushi",
+   "target_address": "3416 West Broadway",
+   "fields": {
+    "start": 2012,
+    "approx": true,
+    "links": [
+     "http://www.greenleafsushi.ca/",
+     "https://nomsmagazine.com/japanese-korean-fusion-restaurant-so-greenleaf/"
+    ]
+   }
   }
  ]
 }
