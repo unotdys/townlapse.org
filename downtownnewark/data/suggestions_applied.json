@@ -252,6 +252,19 @@
     "https://resources.finalsite.net/images/v1624153006/newarkunifiedorg/pfkbcjjgw5d0jpcltnho/2020-21NUSDParentandStudentHandbook1.pdf",
     "https://resources.finalsite.net/images/v1643677447/newarkunifiedorg/mp0i5uerdj5xbtfsozqu/2021_School_Accountability_Report_Card_Coyote_Hills_Elementary_School_.pdf"
    ]
+  },
+  {
+   "name": "August Schilling Elementary School",
+   "address": "36901 Spruce Street",
+   "note": "Newark Unified facilities summary lists Schilling Elem year built 1959; California Dept of Education profile lists August Schilling Elementary at 36901 Spruce St, Newark, with 2025-26 enrollment, so still operating (end null). Overlaps 1980s.",
+   "start": 1959,
+   "end": null,
+   "category": "civic",
+   "approx": true,
+   "links": [
+    "https://www.cde.ca.gov/sdprofile/details.aspx?cds=01612346001440",
+    "https://www.newarkunified.org/uploaded/Business_Dept/School_Consolidation_Advisory_Committee/2020.09.24_Newark_Facilities_Info_9-24-2020_Meeting.pdf"
+   ]
   }
  ],
  "corrections": [

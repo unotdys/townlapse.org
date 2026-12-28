@@ -438,6 +438,28 @@
   ]
  },
  {
+  "name": "August Schilling Elementary School",
+  "address": "36901 Spruce Street",
+  "start": 1959,
+  "end": null,
+  "category": "civic",
+  "approx": true,
+  "note": "Newark Unified facilities summary lists Schilling Elem year built 1959; California Dept of Education profile lists August Schilling Elementary at 36901 Spruce St, Newark, with 2025-26 enrollment, so still operating (end null). Overlaps 1980s.",
+  "lat": 37.5285685,
+  "lng": -122.047123,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.newarkunified.org/uploaded/Business_Dept/School_Consolidation_Advisory_Committee/2020.09.24_Newark_Facilities_Info_9-24-2020_Meeting.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.cde.ca.gov/sdprofile/details.aspx?cds=01612346001440",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Church of Christ",
   "address": "address not listed",
   "start": 2026,
