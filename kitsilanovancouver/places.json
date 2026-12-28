@@ -9655,15 +9655,24 @@
  {
   "name": "Temaki Sushi",
   "address": "2156 West Broadway",
-  "start": 2026,
+  "start": 2003,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2636687,
-  "lng": -123.1541802
+  "lng": -123.1541802,
+  "links": [
+   {
+    "url": "http://www.temakisushi.ca/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kitsilano.ca/2015/09/03/5-of-the-best-sushi-spots-in-kits/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Grapes and Soda",

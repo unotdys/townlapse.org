@@ -2548,6 +2548,18 @@
      "https://ubz.ca/listing/breakfast-table-south-granville"
     ]
    }
+  },
+  {
+   "target": "Temaki Sushi",
+   "target_address": "2156 West Broadway",
+   "fields": {
+    "start": 2003,
+    "approx": true,
+    "links": [
+     "http://www.temakisushi.ca/",
+     "https://www.kitsilano.ca/2015/09/03/5-of-the-best-sushi-spots-in-kits/"
+    ]
+   }
   }
  ]
 }
