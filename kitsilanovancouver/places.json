@@ -4768,15 +4768,28 @@
  {
   "name": "Vera's Burger Shack",
   "address": "1925 Cornwall Ave",
-  "start": 2026,
+  "start": 2001,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (fast food). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2726139,
-  "lng": -123.148291
+  "lng": -123.148291,
+  "links": [
+   {
+    "url": "https://connectedcity.com/vancouver/vancouver-westside/kitsilano/kits-beach/channel/food-dining",
+    "kind": "Article"
+   },
+   {
+    "url": "https://retail-insider.com/retail-insider/2024/01/bc-based-veras-burger-shack-expanding-into-alberta-market/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://verasburgershack.com/store-locations/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Panne Rizo",

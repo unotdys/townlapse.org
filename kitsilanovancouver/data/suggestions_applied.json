@@ -1789,6 +1789,19 @@
      "https://www.ourturf.com/pages/locations"
     ]
    }
+  },
+  {
+   "target": "Vera's Burger Shack",
+   "target_address": "1925 Cornwall Ave",
+   "fields": {
+    "start": 2001,
+    "approx": true,
+    "links": [
+     "https://connectedcity.com/vancouver/vancouver-westside/kitsilano/kits-beach/channel/food-dining",
+     "https://retail-insider.com/retail-insider/2024/01/bc-based-veras-burger-shack-expanding-into-alberta-market/",
+     "https://verasburgershack.com/store-locations/"
+    ]
+   }
   }
  ]
 }
