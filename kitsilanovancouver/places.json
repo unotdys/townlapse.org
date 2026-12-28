@@ -1380,6 +1380,28 @@
   ]
  },
  {
+  "name": "Mak N Ming",
+  "address": "1629 Yew Street",
+  "start": 2016,
+  "end": 2021,
+  "category": "food",
+  "approx": true,
+  "note": "Opened winter 2016 on Yew Street and closed summer 2021; address confirmed by Vancouver Magazine review.",
+  "lat": 49.2711973,
+  "lng": -123.1552278,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://scoutmagazine.ca/may-the-prettiest-restaurant-in-kitsilano-rest-in-peace/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vanmag.com/taste/restaurants/review-mak-n-ming-ambition-yew-street/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
