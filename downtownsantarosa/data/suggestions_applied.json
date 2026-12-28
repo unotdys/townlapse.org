@@ -1249,6 +1249,18 @@
     "https://www.mypacer.com/parks/204027/fremont-park-santa-rosa",
     "https://www.srcity.org/DocumentCenter/View/44181/5th-street-844"
    ]
+  },
+  {
+   "name": "Empire Theatre",
+   "address": "311 4th Street",
+   "note": "Empire Theatre opened at 311 4th Street on January 13, 1931 and closed in summer 1942.",
+   "start": 1931,
+   "end": 1942,
+   "category": "entertainment",
+   "approx": true,
+   "links": [
+    "https://cinematreasures.org/theaters/65665"
+   ]
   }
  ],
  "corrections": [

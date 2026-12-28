@@ -2166,6 +2166,24 @@
   ]
  },
  {
+  "name": "Empire Theatre",
+  "address": "311 4th Street",
+  "start": 1931,
+  "end": 1942,
+  "category": "entertainment",
+  "approx": true,
+  "note": "Empire Theatre opened at 311 4th Street on January 13, 1931 and closed in summer 1942.",
+  "lat": 38.4399332,
+  "lng": -122.7151754,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://cinematreasures.org/theaters/65665",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
