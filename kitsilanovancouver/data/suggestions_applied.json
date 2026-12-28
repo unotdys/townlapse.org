@@ -57,6 +57,17 @@
      "https://scoutmagazine.ca/meet-the-duo-behind-one-of-vancouvers-most-cutting-edge-veg-centric-restaurant-folke/"
     ]
    }
+  },
+  {
+   "target": "Thomas Haas Chocolates",
+   "target_address": "2539 West Broadway",
+   "fields": {
+    "start": 2009,
+    "approx": true,
+    "links": [
+     "https://scoutmagazine.ca/thomas-haas-chocolates-patisserie/"
+    ]
+   }
   }
  ]
 }
