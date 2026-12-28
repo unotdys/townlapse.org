@@ -1072,6 +1072,18 @@
      "https://www.wbn.digital/from-farewell-to-fresh-start-kitsilanos-culinary-shifts-in-full-view/"
     ]
    }
+  },
+  {
+   "target": "Reformation",
+   "target_address": "2262 West 4th Ave",
+   "fields": {
+    "start": 2025,
+    "approx": true,
+    "links": [
+     "https://retail-insider.com/retail-insider/2025/04/reformation-opens-its-first-store-in-vancouver-photos/",
+     "https://www.kitsilano.ca/2025/04/11/reformation-west-4th-avenue/"
+    ]
+   }
   }
  ]
 }
