@@ -6537,16 +6537,25 @@
  },
  {
   "name": "KitsilaNails",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "2065 West 4th Ave",
+  "start": 2009,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (beauty). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2682448,
-  "lng": -123.1519858
+  "lat": 49.26835,
+  "lng": -123.1519325,
+  "links": [
+   {
+    "url": "http://www.kitsilanails.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://thenaya.app/ca/s/kitsila-nails-vancouver-bc-far7",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Le Labo",

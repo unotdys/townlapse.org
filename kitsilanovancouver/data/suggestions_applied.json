@@ -1693,6 +1693,19 @@
      "https://www.kitsilano.ca/2026/02/04/how-luxury-resale-became-a-kitsilano-style-destination/"
     ]
    }
+  },
+  {
+   "target": "KitsilaNails",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "2065 West 4th Ave",
+    "start": 2009,
+    "approx": true,
+    "links": [
+     "http://www.kitsilanails.com/",
+     "https://thenaya.app/ca/s/kitsila-nails-vancouver-bc-far7"
+    ]
+   }
   }
  ]
 }
