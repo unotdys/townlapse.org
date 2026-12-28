@@ -5551,6 +5551,19 @@
      "https://www.wbn.digital/from-farewell-to-fresh-start-kitsilanos-culinary-shifts-in-full-view/"
     ]
    }
+  },
+  {
+   "target": "Brewing August",
+   "target_address": "1614 West 3rd Ave",
+   "fields": {
+    "start": 2022,
+    "approx": true,
+    "links": [
+     "http://brewingaugust.com/",
+     "https://dailyhive.com/vancouver/brewing-august",
+     "https://staging.bcaletrail.ca/the-breweries-of-kitsilano/"
+    ]
+   }
   }
  ]
 }
