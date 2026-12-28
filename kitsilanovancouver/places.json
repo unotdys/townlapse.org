@@ -18249,15 +18249,20 @@
  {
   "name": "TR Trades Reproduction",
   "address": "1744 West 4th Ave",
-  "start": 2026,
+  "start": 1976,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (copyshop). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2677736,
-  "lng": -123.1441348
+  "lng": -123.1441348,
+  "links": [
+   {
+    "url": "https://trtrades.com/about-us/our-history/",
+    "kind": "History"
+   }
+  ]
  },
  {
   "name": "Weissach Vancouver",
