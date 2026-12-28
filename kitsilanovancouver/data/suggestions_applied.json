@@ -1634,6 +1634,18 @@
      "https://vieamaggi.com/food/kagura-hand-roll-bar/"
     ]
    }
+  },
+  {
+   "target": "Westbeach",
+   "target_address": "2138 West 4th Ave",
+   "fields": {
+    "start": 2025,
+    "approx": true,
+    "links": [
+     "https://www.kitsilano.ca/2025/12/15/westbeach-returns-to-kitsilano-with-community-focused-west-4th-store/",
+     "https://www.westerninvestor.com/retail-manufacturing/back-to-the-future-billionaire-chip-wilson-relaunches-westbeach-11645301"
+    ]
+   }
   }
  ]
 }

@@ -6064,15 +6064,24 @@
  {
   "name": "Westbeach",
   "address": "2138 West 4th Ave",
-  "start": 2026,
+  "start": 2025,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2680152,
-  "lng": -123.153652
+  "lng": -123.153652,
+  "links": [
+   {
+    "url": "https://www.kitsilano.ca/2025/12/15/westbeach-returns-to-kitsilano-with-community-focused-west-4th-store/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.westerninvestor.com/retail-manufacturing/back-to-the-future-billionaire-chip-wilson-relaunches-westbeach-11645301",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Knix",
