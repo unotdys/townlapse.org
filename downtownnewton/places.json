@@ -694,6 +694,24 @@
   ]
  },
  {
+  "name": "Kerrigan Brothers Inc",
+  "address": "743 Beacon St",
+  "start": 1945,
+  "end": 1945,
+  "category": "retail",
+  "approx": true,
+  "note": "Listed as auto accessories at 743 Beacon St in the 1945 street guide.",
+  "lat": 42.3306931,
+  "lng": -71.191194,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://archive.org/stream/newtonmiddlesexc1945rlpo/newtonmiddlesexc1945rlpo_djvu.txt",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Newton Fire Department - Station 3",
   "address": "31 Willow St",
   "start": 2017,
