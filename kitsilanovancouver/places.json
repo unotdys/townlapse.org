@@ -11248,15 +11248,24 @@
  {
   "name": "New Fuji",
   "address": "1815 West 1st Ave",
-  "start": 2026,
+  "start": 2023,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2708294,
-  "lng": -123.1470434
+  "lng": -123.1470434,
+  "links": [
+   {
+    "url": "https://foodgressing.com/new-fuji-new-japanese-restaurant-in-kitsilano-vancouver-bc/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://purplechives.com/2023/08/11/new-fuji-vancouver-must-try-retro-japanese-izakaya-in-kitsilano/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Cheapskates",
