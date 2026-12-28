@@ -1154,6 +1154,24 @@
   ]
  },
  {
+  "name": "Yum Sweet Shop",
+  "address": "3128 West Broadway",
+  "start": 2023,
+  "end": 2025,
+  "category": "food",
+  "approx": true,
+  "note": "Candy/ice-cream Kitsilano outpost opened 2023 and closed Oct 1, 2025.",
+  "lat": 49.2638825,
+  "lng": -123.1559949,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://nomsmagazine.com/candy-and-ice-cream-spot-closes-west-broadway-yumsweetshop/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,

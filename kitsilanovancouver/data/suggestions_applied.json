@@ -686,6 +686,18 @@
    "links": [
     "https://nomsmagazine.com/dario-caffe-west-broadway-closure/"
    ]
+  },
+  {
+   "name": "Yum Sweet Shop",
+   "address": "3128 West Broadway",
+   "note": "Candy/ice-cream Kitsilano outpost opened 2023 and closed Oct 1, 2025.",
+   "start": 2023,
+   "end": 2025,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://nomsmagazine.com/candy-and-ice-cream-spot-closes-west-broadway-yumsweetshop/"
+   ]
   }
  ],
  "corrections": [
