@@ -2472,6 +2472,24 @@
   ]
  },
  {
+  "name": "Coltrin Grocery Store",
+  "address": "317 Mendocino Ave",
+  "start": 1915,
+  "end": 1915,
+  "category": "retail",
+  "approx": true,
+  "note": "Grocery store on Mendocino Avenue in downtown Santa Rosa, shown in a 1915 photograph of its interior.",
+  "lat": 38.4405934,
+  "lng": -122.7142228,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://edition.pagesuite.com/tribune/article_popover.aspx?guid=cd04e2d8-0f61-498d-aa71-a27733a33e68",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,

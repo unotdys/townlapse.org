@@ -1401,6 +1401,18 @@
     "https://historicalsocietysantarosa.org/wp-content/uploads/2017-Fall_small.pdf#page=9",
     "https://www.catholicconnect.io/parish/st-rose-santa-rosa-ca"
    ]
+  },
+  {
+   "name": "Coltrin Grocery Store",
+   "address": "317 Mendocino Ave",
+   "note": "Grocery store on Mendocino Avenue in downtown Santa Rosa, shown in a 1915 photograph of its interior.",
+   "start": 1915,
+   "end": 1915,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://edition.pagesuite.com/tribune/article_popover.aspx?guid=cd04e2d8-0f61-498d-aa71-a27733a33e68"
+   ]
   }
  ],
  "corrections": [
