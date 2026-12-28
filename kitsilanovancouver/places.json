@@ -17599,15 +17599,24 @@
  {
   "name": "Value Village",
   "address": "2354 Granville St",
-  "start": 2026,
+  "start": 2022,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (second hand). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2648511,
-  "lng": -123.1382107
+  "lng": -123.1382107,
+  "links": [
+   {
+    "url": "https://vitamagazine.com/wp-content/uploads/2022/12/VITA_December_2022-WEB.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://stores.savers.com/bc/vancouver/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "The Brick",

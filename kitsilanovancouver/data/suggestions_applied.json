@@ -4806,6 +4806,18 @@
      "https://www.guidedby.ca/businesses/ararat-oriental-rug"
     ]
    }
+  },
+  {
+   "target": "Value Village",
+   "target_address": "2354 Granville St",
+   "fields": {
+    "start": 2022,
+    "approx": true,
+    "links": [
+     "https://stores.savers.com/bc/vancouver/",
+     "https://vitamagazine.com/wp-content/uploads/2022/12/VITA_December_2022-WEB.pdf"
+    ]
+   }
   }
  ]
 }
