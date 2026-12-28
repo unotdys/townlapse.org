@@ -3383,15 +3383,20 @@
  {
   "name": "Hamuhk Hang Out Place",
   "address": "1652 Duranleau St",
-  "start": 2026,
+  "start": 1998,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (furniture). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2719415,
-  "lng": -123.1361069
+  "lng": -123.1361069,
+  "links": [
+   {
+    "url": "https://hamuhk.com/pages/history",
+    "kind": "History"
+   }
+  ]
  },
  {
   "name": "Make",

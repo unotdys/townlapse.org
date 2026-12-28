@@ -803,6 +803,17 @@
      "https://vanmag.com/city/real-estate/vancouver-cityguide-kitsilano/"
     ]
    }
+  },
+  {
+   "target": "Hamuhk Hang Out Place",
+   "target_address": "1652 Duranleau St",
+   "fields": {
+    "start": 1998,
+    "approx": true,
+    "links": [
+     "https://hamuhk.com/pages/history"
+    ]
+   }
   }
  ]
 }
