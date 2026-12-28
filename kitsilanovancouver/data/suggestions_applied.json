@@ -2939,6 +2939,18 @@
      "https://thatadventurer.co.uk/best-croissant-vancouver-bc/"
     ]
    }
+  },
+  {
+   "target": "Unchai Thai Restaurant",
+   "target_address": "2351 Burrard St",
+   "fields": {
+    "start": 2019,
+    "approx": true,
+    "links": [
+     "https://vancouver.foodiepulse.com/new-vancouver-restaurants-opened-in-winter-2018-2019/",
+     "https://vancouverfoodster.com/2019/12/20/best-new-vancouver-restaurants-in-2019/"
+    ]
+   }
   }
  ]
 }
