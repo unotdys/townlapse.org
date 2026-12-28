@@ -374,6 +374,19 @@
     "https://www.tripadvisor.ca/Restaurant_Review-g154943-d3600770-Reviews-or30-Kaisereck_Deli-Vancouver_British_Columbia.html",
     "https://www.wbn.digital/three-outdoor-beer-gardens-attract-a-european-style-escape-to-kitsilano/"
    ]
+  },
+  {
+   "name": "Chilliwack River Valley Natural Honey",
+   "address": "1689 Johnston St",
+   "note": "First-shown 2017: Montecristo (published 2017-10-12) reports owner behind his honey stall at Granville Island Public Market, a market staple for nearly three decades (exact stall opening year not stated); Granville Island directory lists it in the Public Market at 1689 Johnston St.",
+   "start": 1990,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "http://granvilleisland.com/directory/chilliwack-river-valley-natural-honey-ltd",
+    "https://montecristomagazine.com/food-and-drink/chilliwack-river-valley-natural-honey"
+   ]
   }
  ],
  "corrections": [

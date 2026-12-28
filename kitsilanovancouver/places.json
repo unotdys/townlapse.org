@@ -626,6 +626,28 @@
   ]
  },
  {
+  "name": "Chilliwack River Valley Natural Honey",
+  "address": "1689 Johnston St",
+  "start": 1990,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "First-shown 2017: Montecristo (published 2017-10-12) reports owner behind his honey stall at Granville Island Public Market, a market staple for nearly three decades (exact stall opening year not stated); Granville Island directory lists it in the Public Market at 1689 Johnston St.",
+  "lat": 49.2727362,
+  "lng": -123.1352818,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://granvilleisland.com/directory/chilliwack-river-valley-natural-honey-ltd",
+    "kind": "Article"
+   },
+   {
+    "url": "https://montecristomagazine.com/food-and-drink/chilliwack-river-valley-natural-honey",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
