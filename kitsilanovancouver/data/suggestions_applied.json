@@ -1371,6 +1371,18 @@
      "https://www.shopwest4th.com/neighbourhood"
     ]
    }
+  },
+  {
+   "target": "Casper",
+   "target_address": "2294 West 4th Ave",
+   "fields": {
+    "start": 2019,
+    "approx": true,
+    "links": [
+     "https://retail-insider.com/retail-insider/2019/05/brief-uniqlo-flagship-expands-casper-vancouver-expansion-kingsett-acquires-atrium-complex/",
+     "https://retail-insider.com/retail-insider/2019/07/brief-quebec-retailer-bankrupt-casper-enters-vancouver-market/"
+    ]
+   }
   }
  ]
 }
