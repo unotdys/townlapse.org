@@ -1409,6 +1409,17 @@
      "https://vanmag.com/taste/restaurants/8-new-vancouver-restaurants-to-try-this-fall/"
     ]
    }
+  },
+  {
+   "target": "Sephora",
+   "target_address": "2235 West 4th Ave",
+   "fields": {
+    "start": 2026,
+    "approx": true,
+    "links": [
+     "https://www.newswire.ca/news-releases/sephora-canada-opens-first-ever-small-store-in-kitsilano-introducing-a-new-neighbourhood-beauty-experience-806294219.html"
+    ]
+   }
   }
  ]
 }

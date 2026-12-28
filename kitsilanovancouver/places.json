@@ -4950,12 +4950,17 @@
   "start": 2026,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cosmetics). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2683431,
-  "lng": -123.1563365
+  "lng": -123.1563365,
+  "links": [
+   {
+    "url": "https://www.newswire.ca/news-releases/sephora-canada-opens-first-ever-small-store-in-kitsilano-introducing-a-new-neighbourhood-beauty-experience-806294219.html",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Kit + Ace",
