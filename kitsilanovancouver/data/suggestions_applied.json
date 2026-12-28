@@ -897,6 +897,17 @@
      "http://noahspetark.ca/"
     ]
    }
+  },
+  {
+   "target": "The Painted Ship",
+   "target_address": "2884 West Broadway",
+   "fields": {
+    "start": 2023,
+    "approx": true,
+    "links": [
+     "https://curiocity.com/new-restaurants-opening-vancouver-march-2023/"
+    ]
+   }
   }
  ]
 }
