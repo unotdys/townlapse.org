@@ -14580,15 +14580,20 @@
  {
   "name": "4Cats Arts Studio",
   "address": "3730 West 10th Ave",
-  "start": 2026,
+  "start": 2013,
   "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "category": "services",
+  "approx": true,
   "source": "osm",
   "note": "Open today (craft). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2633259,
-  "lng": -123.1865575
+  "lng": -123.1865575,
+  "links": [
+   {
+    "url": "https://www.kitsilano.ca/2013/10/09/family-halloween-events-in-kitsilano/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Skull Skates",

@@ -5143,6 +5143,18 @@
      "https://nomsmagazine.com/the-pie-hole-opens-new-location-in-vancouvers-greektown/"
     ]
    }
+  },
+  {
+   "target": "4Cats Arts Studio",
+   "target_address": "3730 West 10th Ave",
+   "fields": {
+    "start": 2013,
+    "category": "services",
+    "approx": true,
+    "links": [
+     "https://www.kitsilano.ca/2013/10/09/family-halloween-events-in-kitsilano/"
+    ]
+   }
   }
  ]
 }
