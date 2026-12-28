@@ -11,6 +11,18 @@
      "https://www.lordtennyson.ca/news-blog/bike-to-school-week-resources-to-get-you-rolling"
     ]
    }
+  },
+  {
+   "target": "The Granville Island Toy Company",
+   "target_address": "1496 Cartwright St",
+   "fields": {
+    "start": 1985,
+    "approx": true,
+    "links": [
+     "https://kidsmarket.ca/vendors/toys/",
+     "https://unilocal.net/canada/vancouver/the-granville-island-toy-company-80550"
+    ]
+   }
   }
  ]
 }

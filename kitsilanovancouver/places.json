@@ -20,15 +20,24 @@
  {
   "name": "The Granville Island Toy Company",
   "address": "1496 Cartwright St",
-  "start": 2026,
+  "start": 1985,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (toys). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2703582,
-  "lng": -123.1361717
+  "lng": -123.1361717,
+  "links": [
+   {
+    "url": "https://kidsmarket.ca/vendors/toys/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://unilocal.net/canada/vancouver/the-granville-island-toy-company-80550",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Starbucks",
