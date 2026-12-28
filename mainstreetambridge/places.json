@@ -576,6 +576,28 @@
   ]
  },
  {
+  "name": "Saint John the Baptist Uhro-Rusin Greek Catholic Church",
+  "address": "722 5th Street",
+  "start": 1923,
+  "end": 1956,
+  "category": "worship",
+  "approx": true,
+  "note": "Parish founded 1922; property purchased and church constructed on Fifth Street in 1923 at site now Saint John's Parish Center, 722 Fifth St. New church on Glenwood Drive consecrated 1956.",
+  "lat": 40.5859142,
+  "lng": -80.2233589,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://www.stgeorgebyzantinecatholicchurch.org/wp-content/uploads/2019/07/St.-George-bulletin-07.28.2019.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.orthodoxambridge.org/about-us/parish-history",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Saint Johns Church",
   "address": "address not listed",
   "start": 2026,
