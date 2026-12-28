@@ -3533,6 +3533,18 @@
      "https://nomsmagazine.com/killer-ice-cream-gulab-jamun-sundae/"
     ]
    }
+  },
+  {
+   "target": "Geeya's Beauty Salon & Spa",
+   "target_address": "3619 West 4th Ave",
+   "fields": {
+    "name": "Geeta's Beauty Salon & Spa",
+    "start": 2015,
+    "approx": true,
+    "links": [
+     "https://www.geetasbeautysalonspa.ca/about"
+    ]
+   }
   }
  ]
 }
