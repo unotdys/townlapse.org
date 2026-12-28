@@ -3856,6 +3856,17 @@
      "https://us4.campaign-archive.com/?u=270d9e0134115bd2792bd1a8f&id=abf4334644"
     ]
    }
+  },
+  {
+   "target": "Angus T",
+   "target_address": "1305 Davie St",
+   "fields": {
+    "start": 2026,
+    "approx": true,
+    "links": [
+     "https://nomsmagazine.com/new-angus-t-davie-west-end-open/"
+    ]
+   }
   }
  ]
 }
