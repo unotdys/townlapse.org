@@ -2963,15 +2963,32 @@
  {
   "name": "TCS Antiques",
   "address": "1662 West 2nd Ave",
-  "start": 2026,
+  "start": 2003,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (gift). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.269578,
-  "lng": -123.142234
+  "lng": -123.142234,
+  "links": [
+   {
+    "url": "http://www.threecenturiesshop.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://montecristomagazine.com/magazine/winter-2009/william-mackinnons-three-centuries-shop",
+    "kind": "Article"
+   },
+   {
+    "url": "https://threecenturiesshop.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.1stdibs.com/dealers/three-centuries-shop/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Sotheby's",

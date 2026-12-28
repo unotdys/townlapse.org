@@ -1009,6 +1009,20 @@
      "https://vieamaggi.com/food/cockney-kings/"
     ]
    }
+  },
+  {
+   "target": "TCS Antiques",
+   "target_address": "1662 West 2nd Ave",
+   "fields": {
+    "start": 2003,
+    "approx": true,
+    "links": [
+     "http://www.threecenturiesshop.com/",
+     "https://montecristomagazine.com/magazine/winter-2009/william-mackinnons-three-centuries-shop",
+     "https://threecenturiesshop.com/",
+     "https://www.1stdibs.com/dealers/three-centuries-shop/"
+    ]
+   }
   }
  ]
 }
