@@ -304,6 +304,19 @@
     "https://www.bournemouth.co.uk/listing/the-regent-centre",
     "https://www.yell.com/biz/the-regent-centre-christchurch-5805104/"
    ]
+  },
+  {
+   "name": "Arthur Romney Green Workshop",
+   "address": "3 Bridge Street",
+   "note": "Furniture workshop/showroom in a former grocer's shop; Green moved in August 1919 when it was 25 Bridge Street, renumbered 3 Bridge Street in the 1930s, and died in February 1945 while still based there.",
+   "start": 1919,
+   "end": 1945,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://bifmo.furniturehistorysociety.org/entry/green-arthur-romney-1872-1945",
+    "https://dorsetlife.co.uk/christchurchs-gentleman-craftsman/"
+   ]
   }
  ],
  "corrections": [

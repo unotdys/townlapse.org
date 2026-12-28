@@ -512,6 +512,28 @@
   ]
  },
  {
+  "name": "Arthur Romney Green Workshop",
+  "address": "3 Bridge Street",
+  "start": 1919,
+  "end": 1945,
+  "category": "retail",
+  "approx": true,
+  "note": "Furniture workshop/showroom in a former grocer's shop; Green moved in August 1919 when it was 25 Bridge Street, renumbered 3 Bridge Street in the 1930s, and died in February 1945 while still based there.",
+  "lat": 50.7343024,
+  "lng": -1.7729263,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://bifmo.furniturehistorysociety.org/entry/green-arthur-romney-1872-1945",
+    "kind": "History"
+   },
+   {
+    "url": "https://dorsetlife.co.uk/christchurchs-gentleman-craftsman/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Bailey Bridge",
   "address": "Bailey Dr",
   "start": 2026,
