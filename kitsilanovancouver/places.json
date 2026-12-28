@@ -14229,15 +14229,24 @@
  {
   "name": "Emme Hair",
   "address": "2028 Stephens St",
-  "start": 2026,
+  "start": 2018,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (hairdresser). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2680884,
-  "lng": -123.166198
+  "lng": -123.166198,
+  "links": [
+   {
+    "url": "https://www.emmehair.ca/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.emmehair.ca/pages/vancouver-hair-extensions",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Pallucci Furniture Vancouver",
