@@ -426,6 +426,19 @@
     "https://www.hillsdrygoods.com/pages/about",
     "https://www.hunterrealestate.ca/blog/christmas-shopping-west-4th-avenue-kitsilano/"
    ]
+  },
+  {
+   "name": "Tractor",
+   "address": "1903 West 4th Ave",
+   "note": "Healthy fast-food cafe serving salads, soups, sandwiches and stews in Kitsilano. The first Tractor opened on West Fourth in June 2013 and the Kitsilano location remains open.",
+   "start": 2013,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://goodlifevancouver.com/tractor-everyday-healthy-foods/?utm_source=rss&utm_medium=rss&utm_campaign=tractor-everyday-healthy-foods",
+    "https://montecristomagazine.com/food-and-drink/tractor-foods"
+   ]
   }
  ],
  "corrections": [
