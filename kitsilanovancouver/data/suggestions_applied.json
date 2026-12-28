@@ -588,6 +588,17 @@
      "https://www.leesdonuts.ca/home-1"
     ]
    }
+  },
+  {
+   "target": "Oyama Sausage",
+   "target_address": "1689 Johnston St",
+   "fields": {
+    "start": 2001,
+    "approx": true,
+    "links": [
+     "https://oyamasausage.ca/about-us/"
+    ]
+   }
   }
  ]
 }
