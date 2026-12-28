@@ -200,6 +200,24 @@
   ]
  },
  {
+  "name": "Left on Friday",
+  "address": "2127 West 4th Ave",
+  "start": 2026,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "Left On Friday opened its Vancouver flagship at 2127 West 4th Avenue in 2026.",
+  "lat": 49.2683672,
+  "lng": -123.1534796,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://do604.com/p/the-local-list-jessi-cruickshanks-favourite-spots-around-vancity",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -8932,19 +8950,6 @@
   "note": "Open today (florist). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2646331,
   "lng": -123.1389893
- },
- {
-  "name": "Left on Friday",
-  "address": "2127 West 4th Ave",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2682664,
-  "lng": -123.153483
  },
  {
   "name": "Lululemon",
