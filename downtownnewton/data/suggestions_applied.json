@@ -855,6 +855,20 @@
      "https://archive.org/download/andover-newtown-quarterly_1956-12_49_2/andover-newtown-quarterly_1956-12_49_2.pdf"
     ]
    }
+  },
+  {
+   "target": "Andover Newton Theological School",
+   "target_address": "210 Herrick Road, Newton, MA",
+   "fields": {
+    "start": 1965,
+    "end": 2017,
+    "approx": true,
+    "links": [
+     "https://andovernewton.yale.edu/about/history",
+     "https://slaanei.org/wp-content/uploads/spring_gathering_2017.pdf",
+     "https://www.ucc.org/andover_newton_yale_divinity_school_partnership/"
+    ]
+   }
   }
  ]
 }
