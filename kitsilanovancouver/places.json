@@ -5472,15 +5472,20 @@
  {
   "name": "Oakberry Açaí bowls",
   "address": "1834 West 4th Ave",
-  "start": 2026,
+  "start": 2024,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (fast food). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2678786,
-  "lng": -123.1465331
+  "lng": -123.1465331,
+  "links": [
+   {
+    "url": "https://myvancity.ca/2024/11/14/oakberry-opening-on-west-4th-avenue-november-16-2024/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Bombay Brow Bar",
