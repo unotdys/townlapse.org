@@ -450,6 +450,20 @@
     "https://newtonconservators.org/wp-content/uploads/2024/11/Newsletter-2025-Winter-History-of-Newton-Parks.pdf",
     "https://www.newtonma.gov/Home/Components/Calendar/Event/5937/280?npage=11&toggle=allupcoming"
    ]
+  },
+  {
+   "name": "Bradford Court",
+   "address": "21 Herrick Road",
+   "note": "Apartment hotel at 17-31 Institution Avenue (now Herrick Road) listed in 1912 Blue Book of Newton; still Bradford Court Apartments, 21 Herrick Road, in 1963 directory.",
+   "start": 1912,
+   "end": 1963,
+   "category": "hotel",
+   "approx": true,
+   "links": [
+    "https://archive.org/stream/bluebooknewton00unkngoog/bluebooknewton00unkngoog_djvu.txt",
+    "https://ldsgenealogy.com/MA/books/Newton-Middlesex-County-Mass-city-directory-1963-part-132.htm",
+    "https://ldsgenealogy.com/MA/books/Newton-Middlesex-County-Mass-city-directory-1963-part-3.htm"
+   ]
   }
  ],
  "corrections": [

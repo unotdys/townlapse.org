@@ -778,6 +778,32 @@
   ]
  },
  {
+  "name": "Bradford Court",
+  "address": "21 Herrick Road",
+  "start": 1912,
+  "end": 1963,
+  "category": "hotel",
+  "approx": true,
+  "note": "Apartment hotel at 17-31 Institution Avenue (now Herrick Road) listed in 1912 Blue Book of Newton; still Bradford Court Apartments, 21 Herrick Road, in 1963 directory.",
+  "lat": 42.3294341,
+  "lng": -71.193981,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://archive.org/stream/bluebooknewton00unkngoog/bluebooknewton00unkngoog_djvu.txt",
+    "kind": "Article"
+   },
+   {
+    "url": "https://ldsgenealogy.com/MA/books/Newton-Middlesex-County-Mass-city-directory-1963-part-132.htm",
+    "kind": "Article"
+   },
+   {
+    "url": "https://ldsgenealogy.com/MA/books/Newton-Middlesex-County-Mass-city-directory-1963-part-3.htm",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Newton Fire Department - Station 3",
   "address": "31 Willow St",
   "start": 2017,
