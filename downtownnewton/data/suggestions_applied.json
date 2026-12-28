@@ -479,6 +479,20 @@
     "https://thebostonpilot.com/bcd/web_parish.asp?ektronid=4678",
     "https://www.catholicconnect.io/parish/sacred-heart-newton-ma"
    ]
+  },
+  {
+   "name": "Robert Rodden, Florist",
+   "address": "34 Irving Street",
+   "note": "1909 Newton city directory lists Robert Rodden florist at 34 Irving, Newton Centre; 1912 Blue Book of Newton lists him under Florists at 34 Irving.",
+   "start": 1909,
+   "end": 1912,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://archive.org/stream/bluebooknewton00unkngoog/bluebooknewton00unkngoog_djvu.txt",
+    "https://archive.org/stream/newtonmassachuse1909samp/newtonmassachuse1909samp_djvu.txt",
+    "https://ldsgenealogy.com/MA/books/Newton-Massachusetts-city-directory-1909-part-16.htm"
+   ]
   }
  ],
  "corrections": [
