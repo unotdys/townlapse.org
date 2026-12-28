@@ -1706,6 +1706,21 @@
      "https://thenaya.app/ca/s/kitsila-nails-vancouver-bc-far7"
     ]
    }
+  },
+  {
+   "target": "La Routa Pizzeria",
+   "target_address": "2002 West 4th Ave",
+   "fields": {
+    "name": "La Ruota",
+    "start": 2020,
+    "approx": true,
+    "links": [
+     "https://dailyhive.com/vancouver/adopt-my-shop-la-ruota-pizza-takeout-delivery",
+     "https://dailyhive.com/vancouver/la-ruota-kitsilano",
+     "https://happeningnext.com/event/kids-pizza-party-at-la-ruota-kitsilano-eid3a0a8l90g2",
+     "https://opengovca.com/vancouver-business/24-149443"
+    ]
+   }
   }
  ]
 }
