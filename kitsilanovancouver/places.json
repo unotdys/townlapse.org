@@ -1135,15 +1135,24 @@
  {
   "name": "Dundarave Print Workshop + Gallery",
   "address": "1640 Johnston St",
-  "start": 2026,
+  "start": 1979,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (art). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2719988,
-  "lng": -123.135388
+  "lng": -123.135388,
+  "links": [
+   {
+    "url": "https://bcliving.ca/entertainment/arts/vancouver-artist-paula-grasdals-strange-tenacious-spore/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://montecristomagazine.com/arts/bc-oldest-continuous-printmaking-studio-lesser-known-legacy-artist-bertram-charles-binning",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Dajue Garden & Flowers",

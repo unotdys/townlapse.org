@@ -269,6 +269,18 @@
      "https://www.sgga.ca/sgga-members/heffel-fine-art-auction-house"
     ]
    }
+  },
+  {
+   "target": "Dundarave Print Workshop + Gallery",
+   "target_address": "1640 Johnston St",
+   "fields": {
+    "start": 1979,
+    "approx": true,
+    "links": [
+     "https://bcliving.ca/entertainment/arts/vancouver-artist-paula-grasdals-strange-tenacious-spore/",
+     "https://montecristomagazine.com/arts/bc-oldest-continuous-printmaking-studio-lesser-known-legacy-artist-bertram-charles-binning"
+    ]
+   }
   }
  ]
 }
