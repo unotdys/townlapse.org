@@ -2560,15 +2560,20 @@
  {
   "name": "Lee's Donuts",
   "address": "1689 Johnston St",
-  "start": 2026,
+  "start": 1979,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (fast food). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2722544,
-  "lng": -123.13525
+  "lng": -123.13525,
+  "links": [
+   {
+    "url": "https://www.leesdonuts.ca/home-1",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "The Milkman",
