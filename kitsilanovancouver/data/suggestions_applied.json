@@ -3705,6 +3705,18 @@
      "https://www.TripAdvisor.ca/Attraction_Review-g154943-d13374935-Reviews-Bioethique_Spa-Vancouver_British_Columbia.html"
     ]
    }
+  },
+  {
+   "target": "Aphrodite's",
+   "target_address": "3598 West 4th Ave",
+   "fields": {
+    "start": 2003,
+    "approx": true,
+    "links": [
+     "https://bcliving.ca/food-drink/local-food/vancouvers-top-10-pie-makers/",
+     "https://organiccafe.ca/pages/our-story"
+    ]
+   }
   }
  ]
 }

@@ -14439,15 +14439,24 @@
  {
   "name": "Aphrodite's",
   "address": "3598 West 4th Ave",
-  "start": 2026,
+  "start": 2003,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2684476,
-  "lng": -123.1834941
+  "lng": -123.1834941,
+  "links": [
+   {
+    "url": "https://bcliving.ca/food-drink/local-food/vancouvers-top-10-pie-makers/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://organiccafe.ca/pages/our-story",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "DurGa Interiors",
