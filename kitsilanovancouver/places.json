@@ -12118,15 +12118,32 @@
  {
   "name": "Pho Viet Lotus Restaurant",
   "address": "2680 West Broadway",
-  "start": 2026,
+  "start": 2025,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2639086,
-  "lng": -123.1657678
+  "lng": -123.1657678,
+  "links": [
+   {
+    "url": "https://nomsmagazine.com/vancouver-vietnamese-restaurant-quietly-closes-mrredcafe/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://opengovca.com/vancouver-business/26-122479",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vancouver.foodgressing.com/pho-viet-lotus-vancouver-vietnamese-food-in-kitsilano/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.destinationvancouver.com/inspirations/food-and-drink/12-kitsilano-restaurants-to-try-right-now",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Nat's New York Pizzaria",

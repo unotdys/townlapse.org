@@ -3143,6 +3143,20 @@
      "https://vanmag.com/taste/food-news/new-kitsilano-bulk-food-store-opens-with-hundreds-of-dry-goods-and-a-few-wet/"
     ]
    }
+  },
+  {
+   "target": "Pho Viet Lotus Restaurant",
+   "target_address": "2680 West Broadway",
+   "fields": {
+    "start": 2025,
+    "approx": true,
+    "links": [
+     "https://nomsmagazine.com/vancouver-vietnamese-restaurant-quietly-closes-mrredcafe/",
+     "https://opengovca.com/vancouver-business/26-122479",
+     "https://vancouver.foodgressing.com/pho-viet-lotus-vancouver-vietnamese-food-in-kitsilano/",
+     "https://www.destinationvancouver.com/inspirations/food-and-drink/12-kitsilano-restaurants-to-try-right-now"
+    ]
+   }
   }
  ]
 }
