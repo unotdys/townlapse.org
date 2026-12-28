@@ -3389,6 +3389,17 @@
      "https://foodgressing.com/nostos-taverna-vancouver-greek-restaurant-kitsilano/"
     ]
    }
+  },
+  {
+   "target": "Oakberry",
+   "target_address": "3139 West Broadway",
+   "fields": {
+    "start": 2023,
+    "approx": true,
+    "links": [
+     "https://myvancity.ca/2023/05/02/brazils-acai-phenomenon-oakberry-opening-five-locations-in-vancouver-in-2023/"
+    ]
+   }
   }
  ]
 }

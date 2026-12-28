@@ -13008,15 +13008,20 @@
  {
   "name": "Oakberry",
   "address": "3139 West Broadway",
-  "start": 2026,
+  "start": 2023,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (fast food). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.264348,
-  "lng": -123.1749523
+  "lng": -123.1749523,
+  "links": [
+   {
+    "url": "https://myvancity.ca/2023/05/02/brazils-acai-phenomenon-oakberry-opening-five-locations-in-vancouver-in-2023/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "HOB Too",
