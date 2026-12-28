@@ -2744,15 +2744,24 @@
  {
   "name": "The Blue Parrot Coffee",
   "address": "1689 Johnston St",
-  "start": 2026,
+  "start": 1979,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2729649,
-  "lng": -123.134873
+  "lng": -123.134873,
+  "links": [
+   {
+    "url": "https://granvilleisland.com/directory/blue-parrot",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.blueparrotcoffee.com/about",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "La Tortilleria",

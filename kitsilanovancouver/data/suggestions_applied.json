@@ -623,6 +623,18 @@
      "https://montecristomagazine.com/food-and-drink/petit-ami-coffee"
     ]
    }
+  },
+  {
+   "target": "The Blue Parrot Coffee",
+   "target_address": "1689 Johnston St",
+   "fields": {
+    "start": 1979,
+    "approx": true,
+    "links": [
+     "https://granvilleisland.com/directory/blue-parrot",
+     "https://www.blueparrotcoffee.com/about"
+    ]
+   }
   }
  ]
 }
