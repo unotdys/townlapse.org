@@ -75,6 +75,18 @@
    "links": [
     "https://retail-insider.com/retail-insider/2025/02/lisa-gozlan-jewellery-expands-with-new-stores-in-canada/"
    ]
+  },
+  {
+   "name": "Pizza Pzazz",
+   "address": "1689 Johnston St",
+   "note": "Pizza Pzazz has been open in the Granville Island Public Market since 1995.",
+   "start": 1995,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://canadatakeout.com/share-a-slice-at-these-ten-pizza-parlors-across-canada/"
+   ]
   }
  ],
  "corrections": [
