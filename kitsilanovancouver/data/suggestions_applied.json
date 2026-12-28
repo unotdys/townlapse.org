@@ -2463,6 +2463,19 @@
      "https://scoutmagazine.ca/diner-36-seat-lucky-taco-opens-softly-in-kitsilano-replacing-supermarine-on-yew-st/"
     ]
    }
+  },
+  {
+   "target": "ChouchHaus",
+   "target_address": "2421 Granville St",
+   "fields": {
+    "name": "CouchHaus",
+    "start": 2024,
+    "approx": true,
+    "links": [
+     "https://retail-insider.com/retail-insider/2024/04/innovative-direct-to-consumer-furniture-startup-couchhaus-opens-1st-physical-retail-space-in-vancouver-interview/",
+     "https://www.couchhaus.com/blogs/guides/couchhaus-new-showroom-in-south-granville"
+    ]
+   }
   }
  ]
 }

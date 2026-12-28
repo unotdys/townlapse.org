@@ -9260,17 +9260,26 @@
   "lng": -123.1662851
  },
  {
-  "name": "ChouchHaus",
+  "name": "CouchHaus",
   "address": "2421 Granville St",
-  "start": 2026,
+  "start": 2024,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (furniture). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2641806,
-  "lng": -123.1387481
+  "lng": -123.1387481,
+  "links": [
+   {
+    "url": "https://retail-insider.com/retail-insider/2024/04/innovative-direct-to-consumer-furniture-startup-couchhaus-opens-1st-physical-retail-space-in-vancouver-interview/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.couchhaus.com/blogs/guides/couchhaus-new-showroom-in-south-granville",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Marian Scott Gallery",
