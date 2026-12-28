@@ -8057,15 +8057,20 @@
  {
   "name": "Yuwa Japanese Cuisine",
   "address": "2775 West 16th Ave",
-  "start": 2026,
+  "start": 2017,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2579533,
-  "lng": -123.1678222
+  "lng": -123.1678222,
+  "links": [
+   {
+    "url": "https://myvancity.ca/2020/06/16/yuwa-reintroduces-limited-dine-in-service-beginning-tuesday-june-16/?utm_source=rss&utm_medium=rss&utm_campaign=yuwa-reintroduces-limited-dine-in-service-beginning-tuesday-june-16",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "La Glace",

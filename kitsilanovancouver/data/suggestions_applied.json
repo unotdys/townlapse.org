@@ -2141,6 +2141,17 @@
      "http://www.newasianrestaurantnews.com/service/431.html"
     ]
    }
+  },
+  {
+   "target": "Yuwa Japanese Cuisine",
+   "target_address": "2775 West 16th Ave",
+   "fields": {
+    "start": 2017,
+    "approx": true,
+    "links": [
+     "https://myvancity.ca/2020/06/16/yuwa-reintroduces-limited-dine-in-service-beginning-tuesday-june-16/?utm_source=rss&utm_medium=rss&utm_campaign=yuwa-reintroduces-limited-dine-in-service-beginning-tuesday-june-16"
+    ]
+   }
   }
  ]
 }
