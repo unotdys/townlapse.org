@@ -1466,6 +1466,18 @@
      "https://retail-insider.com/retail-insider/2023/05/edmonton-based-brand-poppy-barley-expands-into-vancouver-with-1st-store-interview-photos/"
     ]
    }
+  },
+  {
+   "target": "YYOGA",
+   "target_address": "1915 West 4th Ave",
+   "fields": {
+    "start": 2012,
+    "approx": true,
+    "links": [
+     "https://pagesarchive.blackpress.ca/BC/Processed/VAN/120614/VANN120614_A19.pdf",
+     "https://vancouver.page/business/yyoga-kitsilano/"
+    ]
+   }
   }
  ]
 }

@@ -6249,15 +6249,24 @@
  {
   "name": "YYOGA",
   "address": "1915 West 4th Ave",
-  "start": 2026,
+  "start": 2012,
   "end": null,
   "category": "fitness",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (fitness centre). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.268286,
-  "lng": -123.1485065
+  "lng": -123.1485065,
+  "links": [
+   {
+    "url": "https://pagesarchive.blackpress.ca/BC/Processed/VAN/120614/VANN120614_A19.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://vancouver.page/business/yyoga-kitsilano/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Stripped",
