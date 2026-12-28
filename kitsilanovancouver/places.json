@@ -16908,15 +16908,20 @@
  {
   "name": "Vancouver Lawn Tennis and Badminton Club",
   "address": "1630 West 15th Ave",
-  "start": 2026,
+  "start": 1914,
   "end": null,
   "category": "fitness",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (sports centre). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2576688,
-  "lng": -123.142443
+  "lng": -123.142443,
+  "links": [
+   {
+    "url": "https://vanlawn.clubhouseonline-e3.net/staging/Our_Club/About_History",
+    "kind": "History"
+   }
+  ]
  },
  {
   "name": "Vancouver Aquatic Centre",

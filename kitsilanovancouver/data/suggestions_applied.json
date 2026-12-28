@@ -4553,6 +4553,17 @@
      "https://www.thinkretail.ca/post/le-creuset-debuts-in-vancouver-with-its-largest-store-in-canada"
     ]
    }
+  },
+  {
+   "target": "Vancouver Lawn Tennis and Badminton Club",
+   "target_address": "1630 West 15th Ave",
+   "fields": {
+    "start": 1914,
+    "approx": true,
+    "links": [
+     "https://vanlawn.clubhouseonline-e3.net/staging/Our_Club/About_History"
+    ]
+   }
   }
  ]
 }
