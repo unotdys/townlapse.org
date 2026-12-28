@@ -320,6 +320,28 @@
   ]
  },
  {
+  "name": "Paper-Ya",
+  "address": "1666 Johnston St",
+  "start": 1986,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "Paper-Ya originally opened in 1986 in Granville Island's Net Loft at 1666 Johnston Street.",
+  "lat": 49.271934,
+  "lng": -123.135606,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://kleincommercial.ca/case-studies/the-sale-of-paper-ya-granville-island/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vancouvermix.com/posts/best-gift-shops-vancouver",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -11155,19 +11177,6 @@
     "kind": "Article"
    }
   ]
- },
- {
-  "name": "Paper-Ya",
-  "address": "1666 Johnston St",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (stationery). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2718177,
-  "lng": -123.135716
  },
  {
   "name": "Cherry Pick Vintage",
