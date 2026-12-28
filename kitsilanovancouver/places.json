@@ -17759,15 +17759,24 @@
  {
   "name": "Hastings Mill Park Museum",
   "address": "1575 Alma St",
-  "start": 2026,
+  "start": 1931,
   "end": null,
   "category": "community",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (museum). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2728158,
-  "lng": -123.1859708
+  "lng": -123.1859708,
+  "links": [
+   {
+    "url": "https://hastingsmillmuseum.ca/our-history",
+    "kind": "History"
+   },
+   {
+    "url": "https://vcn.bc.ca/hastmill/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Vancouver Maritime Museum",

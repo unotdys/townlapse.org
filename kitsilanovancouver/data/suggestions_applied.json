@@ -4735,6 +4735,18 @@
      "https://huntersgardencentre.com/about-us/our-history/"
     ]
    }
+  },
+  {
+   "target": "Hastings Mill Park Museum",
+   "target_address": "1575 Alma St",
+   "fields": {
+    "start": 1931,
+    "approx": true,
+    "links": [
+     "https://hastingsmillmuseum.ca/our-history",
+     "https://vcn.bc.ca/hastmill/"
+    ]
+   }
   }
  ]
 }
