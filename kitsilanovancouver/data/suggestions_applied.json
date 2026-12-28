@@ -3291,6 +3291,18 @@
      "https://vanmag.com/style/stores/neighbourhood-design-guide-the-best-home-design-stores-in-south-granville/"
     ]
    }
+  },
+  {
+   "target": "Namiya",
+   "target_address": "1333 West Broadway",
+   "fields": {
+    "start": 2024,
+    "approx": true,
+    "links": [
+     "https://www.restaurantji.com/bc/vancouver/namiya-sushi-house-/",
+     "https://www.smoochfood.com/2024/"
+    ]
+   }
   }
  ]
 }

@@ -12572,15 +12572,24 @@
  {
   "name": "Namiya",
   "address": "1333 West Broadway",
-  "start": 2026,
+  "start": 2024,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2637157,
-  "lng": -123.134421
+  "lng": -123.134421,
+  "links": [
+   {
+    "url": "https://www.restaurantji.com/bc/vancouver/namiya-sushi-house-/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.smoochfood.com/2024/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Handi Grill",
