@@ -298,6 +298,28 @@
   ]
  },
  {
+  "name": "The Church of Jesus Christ of Latter-day Saints",
+  "address": "36400 Haley Street",
+  "start": 1971,
+  "end": null,
+  "category": "worship",
+  "approx": true,
+  "note": "The church building at 36400 Haley Street in Newark was built in 1971 per county property records, and the church's official site lists an active congregation meeting there today.",
+  "lat": 37.5357574,
+  "lng": -122.0436145,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://local.churchofjesuschrist.org/en/us/ca/newark/36400-haley-street",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.propertyshark.com/mason/Property/38805992/36400-Haley-St-Newark-CA-94560/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Church of Christ",
   "address": "address not listed",
   "start": 2026,
