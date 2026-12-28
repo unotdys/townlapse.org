@@ -144,6 +144,20 @@
     "https://perkinswill.com/news/newark-civic-center-celebrates-grand-opening/",
     "https://www.newarkca.gov/departments/city-of-newark/new-civic-center"
    ]
+  },
+  {
+   "name": "Tasty Pot",
+   "address": "34909 Newark Boulevard",
+   "note": "Tasty Pot, a Taiwanese hot pot restaurant at 34909 Newark Boulevard in Newark, states it opened for business in early 2015; a current Restaurantji listing shows it still operating at the same address.",
+   "start": 2015,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://tricityvoice.com/archives/2019/TCV-190903.pdf#page=34",
+    "https://www.findglocal.com/US/Newark/873432372713923/Tasty-Pot---Newark",
+    "https://www.restaurantji.com/ca/newark/gluten-free/"
+   ]
   }
  ],
  "corrections": [

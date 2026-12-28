@@ -246,6 +246,32 @@
   ]
  },
  {
+  "name": "Tasty Pot",
+  "address": "34909 Newark Boulevard",
+  "start": 2015,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Tasty Pot, a Taiwanese hot pot restaurant at 34909 Newark Boulevard in Newark, states it opened for business in early 2015; a current Restaurantji listing shows it still operating at the same address.",
+  "lat": 37.5508735,
+  "lng": -122.0509244,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://tricityvoice.com/archives/2019/TCV-190903.pdf#page=34",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.findglocal.com/US/Newark/873432372713923/Tasty-Pot---Newark",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.restaurantji.com/ca/newark/gluten-free/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Church of Christ",
   "address": "address not listed",
   "start": 2026,
