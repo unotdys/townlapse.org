@@ -817,6 +817,18 @@
      "https://www.dorsetlifestyle.co.uk/info/starlight-indian-cuisine-christchurch"
     ]
    }
+  },
+  {
+   "target": "Waitrose",
+   "target_address": "33 Bargates",
+   "fields": {
+    "start": 2007,
+    "approx": true,
+    "links": [
+     "https://bcpcouncil.gov.uk/bins-waste-and-recycling/recycling-centres-and-banks/household-recycling-centres-and-recycling-banks/waitrose-recycling-bank",
+     "https://waitrosememorystore.org.uk/content/new-contributions/christchurch-opening"
+    ]
+   }
   }
  ]
 }
