@@ -7797,16 +7797,21 @@
  },
  {
   "name": "Harvest Delicatessen",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "2963 West Broadway",
+  "start": 2011,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2642636,
-  "lng": -123.1717479
+  "lat": 49.2647824,
+  "lng": -123.1918718,
+  "links": [
+   {
+    "url": "https://www.kitsilano.ca/2011/05/24/specialty-sandwich-trend-arrives-in-kits/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Tera V Burger",

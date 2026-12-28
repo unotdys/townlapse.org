@@ -2068,6 +2068,18 @@
      "https://www.littlespoonicecream.com/"
     ]
    }
+  },
+  {
+   "target": "Harvest Delicatessen",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "2963 West Broadway",
+    "start": 2011,
+    "approx": true,
+    "links": [
+     "https://www.kitsilano.ca/2011/05/24/specialty-sandwich-trend-arrives-in-kits/"
+    ]
+   }
   }
  ]
 }
