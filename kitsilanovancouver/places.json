@@ -921,15 +921,24 @@
  {
   "name": "Wicked Cafe",
   "address": "1399 West 7th Ave",
-  "start": 2026,
+  "start": 2004,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2654214,
-  "lng": -123.1358776
+  "lng": -123.1358776,
+  "links": [
+   {
+    "url": "https://opengovca.com/vancouver-business/11-136434",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.vancouvercoffee.ca/archives/2005/04/wicked_cafe_rev/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "The Local Farm Market",

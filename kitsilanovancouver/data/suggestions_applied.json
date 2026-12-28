@@ -222,6 +222,18 @@
      "https://www.yellowpages.ca/pl/great-spots-for-a-beer-on-vancouver-s-granville-island-P4377/"
     ]
    }
+  },
+  {
+   "target": "Wicked Cafe",
+   "target_address": "1399 West 7th Ave",
+   "fields": {
+    "start": 2004,
+    "approx": true,
+    "links": [
+     "https://opengovca.com/vancouver-business/11-136434",
+     "https://www.vancouvercoffee.ca/archives/2005/04/wicked_cafe_rev/"
+    ]
+   }
   }
  ]
 }
