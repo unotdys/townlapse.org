@@ -1949,6 +1949,18 @@
      "https://www.newswire.com/newsroom/en/blenz-coffee-opens-at-pulse-as-a-beacon-of-welcome-and-warmth-1265432"
     ]
    }
+  },
+  {
+   "target": "Greens Organic and Natural Market",
+   "target_address": "1978 West Broadway",
+   "fields": {
+    "start": 2010,
+    "approx": true,
+    "links": [
+     "https://greensmarket.ca/",
+     "https://pagesarchive.blackpress.ca/BC/Processed/VAN/100304/VANN100304_A13.pdf"
+    ]
+   }
   }
  ]
 }

@@ -7299,15 +7299,24 @@
  {
   "name": "Greens Organic and Natural Market",
   "address": "1978 West Broadway",
-  "start": 2026,
+  "start": 2010,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (supermarket). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.263616,
-  "lng": -123.1499525
+  "lng": -123.1499525,
+  "links": [
+   {
+    "url": "https://pagesarchive.blackpress.ca/BC/Processed/VAN/100304/VANN100304_A13.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://greensmarket.ca/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Better Bodies",
