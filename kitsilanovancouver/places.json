@@ -4416,15 +4416,28 @@
  {
   "name": "The Eatery",
   "address": "3431 West Broadway",
-  "start": 2026,
+  "start": 1983,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2644636,
-  "lng": -123.180771
+  "lng": -123.180771,
+  "links": [
+   {
+    "url": "https://gadling.com/2012/09/23/3-stand-out-sushi-restaurants-in-vancouver-canada/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://theeatery.ca/since1983/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://threebestrated.ca/sushi-in-vancouver-bc",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Icebreaker",

@@ -983,6 +983,19 @@
      "https://vanmag.com/taste/restaurants/top-stops-for-eating-your-way-down-yew-street/"
     ]
    }
+  },
+  {
+   "target": "The Eatery",
+   "target_address": "3431 West Broadway",
+   "fields": {
+    "start": 1983,
+    "approx": true,
+    "links": [
+     "https://gadling.com/2012/09/23/3-stand-out-sushi-restaurants-in-vancouver-canada/",
+     "https://theeatery.ca/since1983/",
+     "https://threebestrated.ca/sushi-in-vancouver-bc"
+    ]
+   }
   }
  ]
 }
