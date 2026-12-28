@@ -4181,6 +4181,19 @@
      "https://vpd.ca/community/community-policing-centres/kitsilano-fairview-cpc/"
     ]
    }
+  },
+  {
+   "target": "Sumire Sushi",
+   "target_address": "1640 West Broadway",
+   "fields": {
+    "start": 2021,
+    "approx": true,
+    "links": [
+     "https://www.airbnb.gy/things-to-do/places/377705",
+     "https://www.doordash.com/store/sumire-sushi-24129828/",
+     "https://www.smoochfood.com/2019/04/dinner-at-qq-sushi.html"
+    ]
+   }
   }
  ]
 }
