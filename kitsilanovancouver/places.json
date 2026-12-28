@@ -14523,15 +14523,20 @@
  {
   "name": "The Pie Hole",
   "address": "2959 West Broadway",
-  "start": 2026,
+  "start": 2024,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (bakery). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2642762,
-  "lng": -123.1715249
+  "lng": -123.1715249,
+  "links": [
+   {
+    "url": "https://nomsmagazine.com/the-pie-hole-opens-new-location-in-vancouvers-greektown/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Vancouver Pre-Owned",

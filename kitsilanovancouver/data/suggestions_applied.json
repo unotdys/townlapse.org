@@ -5132,6 +5132,17 @@
      "https://nomsmagazine.com/new-japanese-bento-cafe-opens-kits/"
     ]
    }
+  },
+  {
+   "target": "The Pie Hole",
+   "target_address": "2959 West Broadway",
+   "fields": {
+    "start": 2024,
+    "approx": true,
+    "links": [
+     "https://nomsmagazine.com/the-pie-hole-opens-new-location-in-vancouvers-greektown/"
+    ]
+   }
   }
  ]
 }
