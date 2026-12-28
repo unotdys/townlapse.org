@@ -3668,6 +3668,18 @@
      "https://www.newswire.ca/news-releases/dilawri-opens-new-state-of-the-art-multi-storey-jaguar-land-rover-vancouver-sales-facility-847348285.html"
     ]
    }
+  },
+  {
+   "target": "Hynes' Irish Pub",
+   "target_address": "3468 West Broadway",
+   "fields": {
+    "start": 2022,
+    "approx": true,
+    "links": [
+     "https://curiocity.com/new-restaurants-vancouver-december-2022/",
+     "https://curiocity.com/new-restaurants-vancouver-january-2023/"
+    ]
+   }
   }
  ]
 }
