@@ -7233,15 +7233,20 @@
  {
   "name": "Chewies Oyster Bar",
   "address": "2201 West 1st Ave",
-  "start": 2026,
+  "start": 2011,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (pub). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2709545,
-  "lng": -123.1552415
+  "lng": -123.1552415,
+  "links": [
+   {
+    "url": "https://nomsmagazine.com/best-oysters-in-vancouver/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "JJ Bean",

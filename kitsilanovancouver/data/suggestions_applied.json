@@ -1891,6 +1891,17 @@
      "https://vanmag.com/style/stores/destination-shopping-kitsilanos-rebecca-bree/"
     ]
    }
+  },
+  {
+   "target": "Chewies Oyster Bar",
+   "target_address": "2201 West 1st Ave",
+   "fields": {
+    "start": 2011,
+    "approx": true,
+    "links": [
+     "https://nomsmagazine.com/best-oysters-in-vancouver/"
+    ]
+   }
   }
  ]
 }
