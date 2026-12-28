@@ -2655,6 +2655,18 @@
      "https://sonomalibrary.org/sites/default/files/images/visit/adultliteracy/FINAL-Emailable-April-June-2025-Newsletter.pdf"
     ]
    }
+  },
+  {
+   "target": "First Church of Christ Scientist",
+   "target_address": "330 Hope St",
+   "fields": {
+    "start": 1956,
+    "approx": true,
+    "links": [
+     "https://sentinel.christianscience.com/shared/view/1iueeob4gzs",
+     "https://www.srcity.org/DocumentCenter/View/44227/hope-street-330"
+    ]
+   }
   }
  ]
 }
