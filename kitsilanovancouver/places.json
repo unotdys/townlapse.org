@@ -16486,15 +16486,24 @@
  {
   "name": "NuLife Spa",
   "address": "3270 West Broadway",
-  "start": 2026,
+  "start": 2024,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (beauty). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2640022,
-  "lng": -123.1771287
+  "lng": -123.1771287,
+  "links": [
+   {
+    "url": "https://us4.campaign-archive.com/?u=270d9e0134115bd2792bd1a8f&id=5998e9431c",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vieamaggi.com/lifestyle/nulife-beauty-health-spa/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Minit-Tune & Brake Auto Centres",
