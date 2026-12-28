@@ -2240,6 +2240,32 @@
   ]
  },
  {
+  "name": "Grace Bros. Brewery",
+  "address": "118 2nd Street",
+  "start": 1897,
+  "end": 1952,
+  "category": "food",
+  "approx": true,
+  "note": "Brewery at Second and Wilson streets, bought from the Metzger brewery in 1897. During Prohibition it made soft drinks, ice and ice cream, then resumed brewing in 1933.",
+  "lat": 38.4425415,
+  "lng": -122.7052594,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://pcad.lib.washington.edu/building/1496/",
+    "kind": "Photo"
+   },
+   {
+    "url": "https://www.taverntrove.com/grace-bros-brewery-of-santa-rosa-california-usa-br-8014.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.taverntrove.com/grace-bros-brewery-of-santa-rosa-california-usa-br-8014.html?pID=99435",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,

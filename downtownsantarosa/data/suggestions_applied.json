@@ -1286,6 +1286,20 @@
    "links": [
     "http://santarosahistory.com/wordpress/category/1909/page/17/"
    ]
+  },
+  {
+   "name": "Grace Bros. Brewery",
+   "address": "118 2nd Street",
+   "note": "Brewery at Second and Wilson streets, bought from the Metzger brewery in 1897. During Prohibition it made soft drinks, ice and ice cream, then resumed brewing in 1933.",
+   "start": 1897,
+   "end": 1952,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://pcad.lib.washington.edu/building/1496/",
+    "https://www.taverntrove.com/grace-bros-brewery-of-santa-rosa-california-usa-br-8014.html",
+    "https://www.taverntrove.com/grace-bros-brewery-of-santa-rosa-california-usa-br-8014.html?pID=99435"
+   ]
   }
  ],
  "corrections": [
