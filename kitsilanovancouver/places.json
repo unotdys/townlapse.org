@@ -2674,15 +2674,24 @@
  {
   "name": "V&J Plant Shop",
   "address": "1689 Johnston St",
-  "start": 2026,
+  "start": 1979,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (florist). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.272516,
-  "lng": -123.1355371
+  "lng": -123.1355371,
+  "links": [
+   {
+    "url": "https://granvilleisland.com/archive/the-public-markets-44th-anniversary",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vjplantshop.com/pages/our-story",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Terra Breads",

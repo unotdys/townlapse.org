@@ -599,6 +599,18 @@
      "https://oyamasausage.ca/about-us/"
     ]
    }
+  },
+  {
+   "target": "V&J Plant Shop",
+   "target_address": "1689 Johnston St",
+   "fields": {
+    "start": 1979,
+    "approx": true,
+    "links": [
+     "https://granvilleisland.com/archive/the-public-markets-44th-anniversary",
+     "https://vjplantshop.com/pages/our-story"
+    ]
+   }
   }
  ]
 }
