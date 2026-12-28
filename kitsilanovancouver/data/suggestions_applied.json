@@ -932,6 +932,18 @@
      "https://vanmag.com/style/beauty/vancouvers-best-spas/"
     ]
    }
+  },
+  {
+   "target": "iki Japanese Bistro",
+   "target_address": "2756 West Broadway",
+   "fields": {
+    "start": 2007,
+    "approx": true,
+    "links": [
+     "https://opengovca.com/vancouver-business/10-150344",
+     "https://www.shermansfoodadventures.com/2009/08/iki-japanese.html"
+    ]
+   }
   }
  ]
 }

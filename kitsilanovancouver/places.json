@@ -3951,15 +3951,24 @@
  {
   "name": "iki Japanese Bistro",
   "address": "2756 West Broadway",
-  "start": 2026,
+  "start": 2007,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2638812,
-  "lng": -123.1675733
+  "lng": -123.1675733,
+  "links": [
+   {
+    "url": "https://opengovca.com/vancouver-business/10-150344",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.shermansfoodadventures.com/2009/08/iki-japanese.html",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Sonse Home and Floral",
