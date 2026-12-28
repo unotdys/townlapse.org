@@ -815,6 +815,20 @@
      "https://www.figcitynews.com/2025/11/historic-bigelow-cleaners-neon-sign-to-be-removed-in-newton-centre-renovation/"
     ]
    }
+  },
+  {
+   "target": "Andover Newton Theological School",
+   "target_address": "141 Herrick Road, Newton, MA",
+   "fields": {
+    "address": "210 Herrick Road, Newton, MA",
+    "start": 1965,
+    "end": 2017,
+    "approx": true,
+    "links": [
+     "https://andovernewton.yale.edu/about/history",
+     "https://archive.org/download/andover-newtown-quarterly_1956-12_49_2/andover-newtown-quarterly_1956-12_49_2.pdf"
+    ]
+   }
   }
  ]
 }

@@ -507,16 +507,20 @@
  },
  {
   "name": "Andover Newton Theological School",
-  "address": "141 Herrick Road, Newton, MA",
+  "address": "210 Herrick Road, Newton, MA",
   "start": 1965,
   "end": 2017,
   "category": "worship",
   "approx": true,
   "note": "Theological school formed by the 1965 merger of Andover and Newton seminaries on the Newton Centre campus above Herrick Road. It formally affiliated with Yale Divinity School and relocated to New Haven in 2017.",
-  "lat": 42.3259777,
-  "lng": -71.1914459,
+  "lat": 42.3251487,
+  "lng": -71.1904511,
   "source": "suggestion",
   "links": [
+   {
+    "url": "https://archive.org/download/andover-newtown-quarterly_1956-12_49_2/andover-newtown-quarterly_1956-12_49_2.pdf",
+    "kind": "Ad / newspaper"
+   },
    {
     "url": "https://andovernewton.yale.edu/about/history",
     "kind": "History"
