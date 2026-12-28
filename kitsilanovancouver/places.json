@@ -5571,15 +5571,24 @@
  {
   "name": "Beverly's The Spa On 4th",
   "address": "2185 West 4th Ave",
-  "start": 2026,
+  "start": 1982,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (beauty). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.268309,
-  "lng": -123.1547454
+  "lng": -123.1547454,
+  "links": [
+   {
+    "url": "https://spaon4th.com/blog/page/2/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.todocanada.ca/10-of-the-best-couple-spas-in-vancouver/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Supplement World",

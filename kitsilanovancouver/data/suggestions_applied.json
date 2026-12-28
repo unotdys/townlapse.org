@@ -1250,6 +1250,18 @@
      "https://vancouver.cafe/49th-parallel-kitsilano/"
     ]
    }
+  },
+  {
+   "target": "Beverly's The Spa On 4th",
+   "target_address": "2185 West 4th Ave",
+   "fields": {
+    "start": 1982,
+    "approx": true,
+    "links": [
+     "https://spaon4th.com/blog/page/2/",
+     "https://www.todocanada.ca/10-of-the-best-couple-spas-in-vancouver/"
+    ]
+   }
   }
  ]
 }
