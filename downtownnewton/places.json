@@ -462,6 +462,28 @@
   ]
  },
  {
+  "name": "Cafe Sol Azteca",
+  "address": "75 Union Street",
+  "start": 1990,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Family-owned Mexican restaurant at 75 Union Street in Newton Centre, serving since 1990 and still listed with current hours.",
+  "lat": 42.3296819,
+  "lng": -71.1924732,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://restaurantjump.com/cafe-sol-azteca-02459/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.opentable.ca/r/sol-azteca-newton-center",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Newton Fire Department - Station 3",
   "address": "31 Willow St",
   "start": 2017,
