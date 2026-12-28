@@ -898,6 +898,18 @@
     "https://www.sonomamag.com/after-33-years-santa-rosas-beloved-gary-chus-closes/",
     "https://www.sonomamag.com/sonoma-county-chinese-restaurant/"
    ]
+  },
+  {
+   "name": "The Last Record Store",
+   "address": "739 4th Street",
+   "note": "Record store opened at 739 Fourth St. in 1983 and was a downtown focal point for two decades. It moved to Mendocino Avenue in 2003, so it operated on 4th Street through the 1990s.",
+   "start": 1983,
+   "end": 2003,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://bohemian.com/a-positive-spin-1/"
+   ]
   }
  ],
  "corrections": [

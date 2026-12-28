@@ -1550,6 +1550,24 @@
   ]
  },
  {
+  "name": "The Last Record Store",
+  "address": "739 4th Street",
+  "start": 1983,
+  "end": 2003,
+  "category": "retail",
+  "approx": true,
+  "note": "Record store opened at 739 Fourth St. in 1983 and was a downtown focal point for two decades. It moved to Mendocino Avenue in 2003, so it operated on 4th Street through the 1990s.",
+  "lat": 38.4418852,
+  "lng": -122.7112218,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://bohemian.com/a-positive-spin-1/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
