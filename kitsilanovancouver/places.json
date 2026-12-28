@@ -16240,15 +16240,24 @@
  {
   "name": "Skoah",
   "address": "2910 West Broadway",
-  "start": 2026,
+  "start": 2021,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (beauty). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2639629,
-  "lng": -123.1704378
+  "lng": -123.1704378,
+  "links": [
+   {
+    "url": "https://mcusercontent.com/270d9e0134115bd2792bd1a8f/files/4898f43c-deae-1e07-3a65-6e168d14afe6/WBBIA_Annual_Report_2021_sv.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.skoah.com/pages/skoah-broadway",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Mei Mei Florist",
