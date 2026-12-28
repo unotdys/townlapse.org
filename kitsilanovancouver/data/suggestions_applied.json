@@ -646,6 +646,18 @@
      "https://vancouver.furniture/wow-interiors-vancouver/"
     ]
    }
+  },
+  {
+   "target": "The Farmers Apprentice",
+   "target_address": "1535 West 6th Ave",
+   "fields": {
+    "start": 2013,
+    "approx": true,
+    "links": [
+     "https://myvancity.ca/2017/01/26/farm-fresh-new-year-brings-new-beginning-dining-experience-renewed-sense-purpose-farmers-apprentice/",
+     "https://myvancity.ca/2017/01/26/farm-fresh-new-year-brings-new-beginning-dining-experience-renewed-sense-purpose-farmers-apprentice/?utm_source=rss&utm_medium=rss&utm_campaign=farm-fresh-new-year-brings-new-beginning-dining-experience-renewed-sense-purpose-farmers-apprentice"
+    ]
+   }
   }
  ]
 }
