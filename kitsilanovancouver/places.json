@@ -16037,15 +16037,24 @@
  {
   "name": "Mei Mei Florist",
   "address": "2823 West Broadway",
-  "start": 2026,
+  "start": 2024,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (florist). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2642526,
-  "lng": -123.169035
+  "lng": -123.169035,
+  "links": [
+   {
+    "url": "https://www.dtvan.ca/wp-content/uploads/2024/04/2024-04-22-Letter-on-Distribution-of-Property-Tax-Shifts_1-merged.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.thebestvancouver.com/best-fruit-baskets-vancouver/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Inspired Cannabis Kitsilano",
