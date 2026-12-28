@@ -1632,8 +1632,8 @@
  {
   "name": "Days Inn Santa Rosa",
   "address": "175 Railroad Street",
-  "start": 1997,
-  "end": 1998,
+  "start": 1989,
+  "end": 1996,
   "category": "hotel",
   "approx": true,
   "note": "A 1991 California PUC resolution lists Santa Rosa Day's Inn at 175 Railroad as an airporter stop. It was still operating as host hotel for a March 1998 Santa Rosa event, at Third and Railroad Streets.",
@@ -1651,6 +1651,18 @@
    },
    {
     "url": "https://www.srfsc.org/compete/xtalin98/xt98appl",
+    "kind": "Article"
+   },
+   {
+    "url": "https://edms.srcity.org/WebLink/DocView.aspx?id=1213744&dbid=0&repo=LaserficheInternal",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.buildzoom.com/contractor/days-inn-ca",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.tripening.com/hotels/us-ca-santa-rosa/2070805-courtyard-by-marriott-santa-rosa",
     "kind": "Article"
    }
   ]
