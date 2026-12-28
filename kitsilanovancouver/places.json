@@ -414,15 +414,20 @@
  {
   "name": "fiore famiglia",
   "address": "2603 West 16th Ave",
-  "start": 2026,
+  "start": 2018,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2578148,
-  "lng": -123.1650598
+  "lng": -123.1650598,
+  "links": [
+   {
+    "url": "https://scoutmagazine.ca/fiore-famiglia-seeks-sous-chef-full-time-line-cook/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Hip Baby",
