@@ -13726,15 +13726,24 @@
  {
   "name": "Whole Foods Market",
   "address": "2285 West 4th Ave",
-  "start": 2026,
+  "start": 2007,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (supermarket). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2683752,
-  "lng": -123.1570989
+  "lng": -123.1570989,
+  "links": [
+   {
+    "url": "https://www.kitsilano.ca/2011/04/11/west-4th-avenue-food-crawl/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kitsilano.ca/2015/01/29/10-businesses-in-kits-that-are-older-than-10/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Niche Eyewear Boutique",
