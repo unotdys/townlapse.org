@@ -151,6 +151,17 @@
      "https://www.develop.bc.ca/wp-content/uploads/2017/08/2016_04-STAR-Newsletter-Spring-2016-Digital.pdf?ver=1789058671"
     ]
    }
+  },
+  {
+   "target": "Earls",
+   "target_address": "1601 West Broadway",
+   "fields": {
+    "start": 2008,
+    "approx": true,
+    "links": [
+     "https://www.dineouthere.com/restaurants/category/restaurant/page/40"
+    ]
+   }
   }
  ]
 }
