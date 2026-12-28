@@ -478,6 +478,28 @@
   ]
  },
  {
+  "name": "The Nut Merchant",
+  "address": "1689 Johnston St",
+  "start": 2016,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Specialty nut stall in Granville Island Public Market at 1689 Johnston St. The business started in 2009 and moved into its permanent Public Market location seven years later, in 2016.",
+  "lat": 49.2727362,
+  "lng": -123.1352818,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://vancouver.page/business/the-nut-merchant/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://Www.Tripadvisor.ca/Attraction_Review-g154943-d13520069-Reviews-The_Nut_Merchant-Vancouver_British_Columbia.html",
+    "kind": "Listing"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -15014,19 +15036,6 @@
   "note": "Open today (fast food). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2723649,
   "lng": -123.1350263
- },
- {
-  "name": "The Nut Merchant",
-  "address": "1689 Johnston St",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (nuts). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2724843,
-  "lng": -123.1350729
  },
  {
   "name": "La Bise Canelés",
