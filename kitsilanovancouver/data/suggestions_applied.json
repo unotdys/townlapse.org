@@ -5277,6 +5277,19 @@
      "https://retail-insider.com/retail-insider/2025/04/reformation-opens-its-first-store-in-vancouver-photos/"
     ]
    }
+  },
+  {
+   "target": "cowdog",
+   "target_address": "1927 West 4th Ave",
+   "fields": {
+    "name": "Cowdog",
+    "start": 2025,
+    "approx": true,
+    "links": [
+     "https://nomsmagazine.com/vancouvers-cafe-cowdog-soft-opening-kitsilano/",
+     "https://www.kitsilano.ca/2025/04/15/cowdog-brings-cult-cafe-cool-to-kitsilano/"
+    ]
+   }
   }
  ]
 }
