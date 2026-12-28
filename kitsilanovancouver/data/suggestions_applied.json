@@ -1036,6 +1036,19 @@
      "https://us4.campaign-archive.com/?u=270d9e0134115bd2792bd1a8f&id=abf4334644"
     ]
    }
+  },
+  {
+   "target": "Chronic Ink",
+   "target_address": "1804 West 4th Ave",
+   "fields": {
+    "start": 2019,
+    "approx": true,
+    "links": [
+     "https://chronicinktattoo.com/pages/locations-kitsilano",
+     "https://www.pellvetica.com/projects/kitsbloom-mural",
+     "https://www.pellvetica.com/projects/tag/2019"
+    ]
+   }
   }
  ]
 }

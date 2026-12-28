@@ -4511,15 +4511,28 @@
  {
   "name": "Chronic Ink",
   "address": "1804 West 4th Ave",
-  "start": 2026,
+  "start": 2019,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (tattoo). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2678718,
-  "lng": -123.1458838
+  "lng": -123.1458838,
+  "links": [
+   {
+    "url": "https://chronicinktattoo.com/pages/locations-kitsilano",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.pellvetica.com/projects/kitsbloom-mural",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.pellvetica.com/projects/tag/2019",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "The Kitchen Dada Sushi Bar & Grill",
