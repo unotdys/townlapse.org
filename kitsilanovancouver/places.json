@@ -9930,15 +9930,24 @@
  {
   "name": "Just Another",
   "address": "3040 West Broadway",
-  "start": 2026,
+  "start": 2022,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2640134,
-  "lng": -123.172947
+  "lng": -123.172947,
+  "links": [
+   {
+    "url": "https://nomsmagazine.com/vancouver-cafe-wine-bar-expands-mount-pleasant-justanother/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.eventective.com/vancouver-bc/just-another-758749.html",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Shoppers Drug Mart",

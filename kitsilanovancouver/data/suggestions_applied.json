@@ -2620,6 +2620,18 @@
      "https://www.stormcitycoffee.com/coffee-teas"
     ]
    }
+  },
+  {
+   "target": "Just Another",
+   "target_address": "3040 West Broadway",
+   "fields": {
+    "start": 2022,
+    "approx": true,
+    "links": [
+     "https://nomsmagazine.com/vancouver-cafe-wine-bar-expands-mount-pleasant-justanother/",
+     "https://www.eventective.com/vancouver-bc/just-another-758749.html"
+    ]
+   }
   }
  ]
 }
