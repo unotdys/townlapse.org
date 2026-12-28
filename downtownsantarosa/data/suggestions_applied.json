@@ -1192,6 +1192,21 @@
     "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?Search=1&DistrictID=0635810&ID=063581006117",
     "https://www.srcity.org/DocumentCenter/View/44194/a-street-s-203"
    ]
+  },
+  {
+   "name": "Santa Rosa General Hospital",
+   "address": "465 A Street",
+   "note": "Hospital at A and Seventh opened January 1920, expanded during the 1940s, closed 1984; city historic report lists building at 465 A Street.",
+   "start": 1920,
+   "end": 1984,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "http://santarosahistory.com/wordpress/2020/01/",
+    "https://comstockhousehistory.blogspot.com/search/label/1920",
+    "https://www.SRCity.org/DocumentCenter/View/26429/Caritas-Village---Appendiz-F---Historical_Resources_Report",
+    "https://www.srcity.org/DocumentCenter/View/26429/Caritas-Village---Appendiz-F---Historical_Resources_Report#page=21"
+   ]
   }
  ],
  "corrections": [
