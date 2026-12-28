@@ -5503,15 +5503,24 @@
  {
   "name": "Jackson's Resto Butcher",
   "address": "2214 West 4th Ave",
-  "start": 2026,
+  "start": 1911,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (deli). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2680196,
-  "lng": -123.1557733
+  "lng": -123.1557733,
+  "links": [
+   {
+    "url": "https://purplechives.com/2023/09/20/fries-on-fourth-a-celebration-of-french-fries-on-west-4th-in-vancouver/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kitsilano.ca/2015/01/29/10-businesses-in-kits-that-are-older-than-10/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Maria's Taverna",

@@ -1431,6 +1431,18 @@
      "https://myvancity.ca/2024/11/14/oakberry-opening-on-west-4th-avenue-november-16-2024/"
     ]
    }
+  },
+  {
+   "target": "Jackson's Resto Butcher",
+   "target_address": "2214 West 4th Ave",
+   "fields": {
+    "start": 1911,
+    "approx": true,
+    "links": [
+     "https://purplechives.com/2023/09/20/fries-on-fourth-a-celebration-of-french-fries-on-west-4th-in-vancouver/",
+     "https://www.kitsilano.ca/2015/01/29/10-businesses-in-kits-that-are-older-than-10/"
+    ]
+   }
   }
  ]
 }
