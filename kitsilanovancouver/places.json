@@ -596,6 +596,36 @@
   ]
  },
  {
+  "name": "Kaisereck Delicatessen",
+  "address": "1689 Johnston St",
+  "start": 1994,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "First-shown 2017: dated July/August 2017 reviews of Kaisereck Deli at Granville Island market, listing address 114-1689 Johnston St; second source describes Kaisereck Delicatessen in Granville Island Public Market. Exact opening year not found.",
+  "lat": 49.2727362,
+  "lng": -123.1352818,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.findglocal.com/CA/Vancouver/113079678740722/Kaisereck-Delicatessen",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.suziethefoodie.com/anniversary-granville-island/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.wbn.digital/three-outdoor-beer-gardens-attract-a-european-style-escape-to-kitsilano/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.tripadvisor.ca/Restaurant_Review-g154943-d3600770-Reviews-or30-Kaisereck_Deli-Vancouver_British_Columbia.html",
+    "kind": "Listing"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -15165,19 +15195,6 @@
   "note": "Open today (fast food). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2723649,
   "lng": -123.1350263
- },
- {
-  "name": "Kaisereck Delicatessen",
-  "address": "1689 Johnston St",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (deli). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2727015,
-  "lng": -123.1355392
  },
  {
   "name": "Hobbs Pickles Tasting Bar",
