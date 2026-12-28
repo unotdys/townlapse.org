@@ -17799,15 +17799,20 @@
  {
   "name": "Second Church of Christ, Scientist",
   "address": "1900 West 12th Ave",
-  "start": 2026,
+  "start": 1926,
   "end": null,
   "category": "worship",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (place of worship). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2606465,
-  "lng": -123.14859
+  "lng": -123.14859,
+  "links": [
+   {
+    "url": "https://www.heritagesitefinder.ca/location/1900-w-12th-ave-vancouver-bc",
+    "kind": "History"
+   }
+  ]
  },
  {
   "name": "Be Fresh Market",

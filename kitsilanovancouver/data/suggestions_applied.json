@@ -4758,6 +4758,17 @@
      "https://heritagevancouver.org/top10-watch-list/2019-top10-watch-list/3-vancouver-maritime-museum-1959-1966/"
     ]
    }
+  },
+  {
+   "target": "Second Church of Christ, Scientist",
+   "target_address": "1900 West 12th Ave",
+   "fields": {
+    "start": 1926,
+    "approx": true,
+    "links": [
+     "https://www.heritagesitefinder.ca/location/1900-w-12th-ave-vancouver-bc"
+    ]
+   }
   }
  ]
 }
