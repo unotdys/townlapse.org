@@ -2144,6 +2144,28 @@
   ]
  },
  {
+  "name": "Fremont Park",
+  "address": "844 5th Street",
+  "start": 1929,
+  "end": null,
+  "category": "community",
+  "approx": true,
+  "note": "City historic record dates Fremont Park to 1929, conversion continuing through 1930s, current listing gives 844 5th Street address and hours.",
+  "lat": 38.4432424,
+  "lng": -122.7089158,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.mypacer.com/parks/204027/fremont-park-santa-rosa",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.srcity.org/DocumentCenter/View/44181/5th-street-844",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,

@@ -1236,6 +1236,19 @@
     "https://conventionforce.com/app/tourmap.cfm?userid=29&screenwidth=1024&bidid=615&tourid=643",
     "https://strosecatholicschool.org/about-us/history"
    ]
+  },
+  {
+   "name": "Fremont Park",
+   "address": "844 5th Street",
+   "note": "City historic record dates Fremont Park to 1929, conversion continuing through 1930s, current listing gives 844 5th Street address and hours.",
+   "start": 1929,
+   "end": null,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "https://www.mypacer.com/parks/204027/fremont-park-santa-rosa",
+    "https://www.srcity.org/DocumentCenter/View/44181/5th-street-844"
+   ]
   }
  ],
  "corrections": [
