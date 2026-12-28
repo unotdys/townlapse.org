@@ -16851,15 +16851,24 @@
  {
   "name": "Le Creuset",
   "address": "2997 Granville St",
-  "start": 2026,
+  "start": 2016,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (houseware). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2590299,
-  "lng": -123.1389481
+  "lng": -123.1389481,
+  "links": [
+   {
+    "url": "https://retail-insider.com/retail-insider/2018/09/brief-helen-siwak-october-1-2018/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.thinkretail.ca/post/le-creuset-debuts-in-vancouver-with-its-largest-store-in-canada",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Spring Breeze Hair & Nail Salon",
