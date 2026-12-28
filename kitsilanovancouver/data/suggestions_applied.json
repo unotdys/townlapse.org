@@ -4589,6 +4589,18 @@
      "https://www.veterans.gc.ca/en/remembrance/memorials/canada/kitsilano-war-memorial-community-centre"
     ]
    }
+  },
+  {
+   "target": "Kids Market",
+   "target_address": "1496 Cartwright St",
+   "fields": {
+    "start": 1984,
+    "approx": true,
+    "links": [
+     "https://granvilleisland.com/history-and-architecture",
+     "https://kidpaths.com/vancouver/kids-market-granville-island-vancouver"
+    ]
+   }
   }
  ]
 }

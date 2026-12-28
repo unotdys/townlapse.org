@@ -17022,15 +17022,24 @@
  {
   "name": "Kids Market",
   "address": "1496 Cartwright St",
-  "start": 2026,
+  "start": 1984,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (mall). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2703015,
-  "lng": -123.1359968
+  "lng": -123.1359968,
+  "links": [
+   {
+    "url": "https://granvilleisland.com/history-and-architecture",
+    "kind": "History"
+   },
+   {
+    "url": "https://kidpaths.com/vancouver/kids-market-granville-island-vancouver",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Tap & Barrel Bridges",
