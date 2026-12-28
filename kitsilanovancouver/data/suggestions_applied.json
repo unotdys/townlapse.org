@@ -3267,6 +3267,18 @@
      "https://www.mazahobbies.com/blog/cafe-au-clay-vancouver-pottery-studio-story"
     ]
    }
+  },
+  {
+   "target": "Brewing August",
+   "target_address": "1614 West 3rd Ave",
+   "fields": {
+    "start": 2022,
+    "approx": true,
+    "links": [
+     "https://curiocity.com/new-restaurants-vancouver-september/",
+     "https://www.libertywinemerchants.com/product-attribute/producer/brewing-august/?lwm_points=90"
+    ]
+   }
   }
  ]
 }

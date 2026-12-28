@@ -12515,15 +12515,24 @@
  {
   "name": "Brewing August",
   "address": "1614 West 3rd Ave",
-  "start": 2026,
+  "start": 2022,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (bar). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2686874,
-  "lng": -123.1413581
+  "lng": -123.1413581,
+  "links": [
+   {
+    "url": "https://curiocity.com/new-restaurants-vancouver-september/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.libertywinemerchants.com/product-attribute/producer/brewing-august/?lwm_points=90",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Small Victory",
