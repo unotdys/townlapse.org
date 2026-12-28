@@ -1829,6 +1829,19 @@
      "https://www.kitsilano.ca/2011/12/04/the-miracle-on-west-4th-streetwide-holiday-shopping-event-is-this-week/"
     ]
    }
+  },
+  {
+   "target": "True Confections",
+   "target_address": "3498 West Broadway",
+   "fields": {
+    "start": 2020,
+    "approx": true,
+    "links": [
+     "https://doodles.mountainmath.ca/blog/2023/02/06/a-brief-history-of-vancouver-planning-development-regimes/",
+     "https://doodles.mountainmath.ca/posts/2023-02-06-a-brief-history-of-vancouver-planning-development-regimes/",
+     "https://trueconfections.ca/restaurant-spotlight-the-west-end-journal/"
+    ]
+   }
   }
  ]
 }

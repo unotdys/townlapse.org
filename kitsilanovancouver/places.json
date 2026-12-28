@@ -7054,15 +7054,28 @@
  {
   "name": "True Confections",
   "address": "3498 West Broadway",
-  "start": 2026,
+  "start": 2020,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (bakery). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2641324,
-  "lng": -123.18167
+  "lng": -123.18167,
+  "links": [
+   {
+    "url": "https://doodles.mountainmath.ca/blog/2023/02/06/a-brief-history-of-vancouver-planning-development-regimes/",
+    "kind": "History"
+   },
+   {
+    "url": "https://doodles.mountainmath.ca/posts/2023-02-06-a-brief-history-of-vancouver-planning-development-regimes/",
+    "kind": "History"
+   },
+   {
+    "url": "https://trueconfections.ca/restaurant-spotlight-the-west-end-journal/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Beem Credit Union",
