@@ -6816,15 +6816,24 @@
  {
   "name": "RunAsYouAre",
   "address": "2033 West 4th Ave",
-  "start": 2026,
+  "start": 2023,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (shoes). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2682333,
-  "lng": -123.151221
+  "lng": -123.151221,
+  "links": [
+   {
+    "url": "https://www.flinque.com/creators/instagram/vanrunco/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kitsilano.ca/2024/01/01/vancouver-running-co-rebrands-as-runasyouare-and-moves-to-west-4th-avenue/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "TurF",
