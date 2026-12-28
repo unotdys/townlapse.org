@@ -944,6 +944,18 @@
      "https://www.shermansfoodadventures.com/2009/08/iki-japanese.html"
     ]
    }
+  },
+  {
+   "target": "La Quercia",
+   "target_address": "3689 West 4th Ave",
+   "fields": {
+    "start": 2008,
+    "approx": true,
+    "links": [
+     "https://montecristomagazine.com/magazine/winter-2012/la-quercia",
+     "https://myvancity.ca/2017/12/15/la-quercia-warms-room-refreshes-menu/"
+    ]
+   }
   }
  ]
 }
