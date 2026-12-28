@@ -1387,6 +1387,20 @@
     "https://tile.loc.gov/storage-services/master/pnp/habshaer/ca/ca0900/ca0993/data/ca0993data.pdf",
     "https://www.downtownsantarosa.org/go/luther-burbank-home-and-gardens"
    ]
+  },
+  {
+   "name": "St. Rose Church",
+   "address": "549 B Street",
+   "note": "Gothic Revival stone Catholic church built 1900-1901 and dedicated July 21, 1901 on B Street; parish remains active.",
+   "start": 1901,
+   "end": 1992,
+   "category": "worship",
+   "approx": true,
+   "links": [
+    "https://conventionforce.com/app/tourmap.cfm?userid=29&screenwidth=1024&bidid=615&tourid=643",
+    "https://historicalsocietysantarosa.org/wp-content/uploads/2017-Fall_small.pdf#page=9",
+    "https://www.catholicconnect.io/parish/st-rose-santa-rosa-ca"
+   ]
   }
  ],
  "corrections": [

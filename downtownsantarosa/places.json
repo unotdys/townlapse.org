@@ -2446,6 +2446,32 @@
   ]
  },
  {
+  "name": "St. Rose Church",
+  "address": "549 B Street",
+  "start": 1901,
+  "end": 1992,
+  "category": "worship",
+  "approx": true,
+  "note": "Gothic Revival stone Catholic church built 1900-1901 and dedicated July 21, 1901 on B Street; parish remains active.",
+  "lat": 38.4432575,
+  "lng": -122.7185299,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://historicalsocietysantarosa.org/wp-content/uploads/2017-Fall_small.pdf#page=9",
+    "kind": "History"
+   },
+   {
+    "url": "https://conventionforce.com/app/tourmap.cfm?userid=29&screenwidth=1024&bidid=615&tourid=643",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.catholicconnect.io/parish/st-rose-santa-rosa-ca",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
