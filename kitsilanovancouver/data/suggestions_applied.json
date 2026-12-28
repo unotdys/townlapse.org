@@ -2523,6 +2523,19 @@
      "https://gadgetory.github.io/Linus-Tech-Tips/Sleeping-with-the-enemy-uu7xmjs-dCA.html"
     ]
    }
+  },
+  {
+   "target": "The Patty Shop",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "4019 Macdonald St",
+    "start": 1979,
+    "approx": true,
+    "links": [
+     "https://scoutmagazine.ca/never-heard-of-it-on-the-patty-shop-home-of-the-citys-best-jamaican-patties/",
+     "https://vanmag.com/taste/restaurants/the-undeniable-greatness-of-the-patty-shop/"
+    ]
+   }
   }
  ]
 }

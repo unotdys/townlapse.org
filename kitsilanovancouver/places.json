@@ -9584,16 +9584,25 @@
  },
  {
   "name": "The Patty Shop",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "4019 Macdonald St",
+  "start": 1979,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (bakery). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.250751,
-  "lng": -123.1680029
+  "lat": 49.2245903,
+  "lng": -123.1687762,
+  "links": [
+   {
+    "url": "https://scoutmagazine.ca/never-heard-of-it-on-the-patty-shop-home-of-the-citys-best-jamaican-patties/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vanmag.com/taste/restaurants/the-undeniable-greatness-of-the-patty-shop/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Kestrel Books",
