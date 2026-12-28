@@ -14369,15 +14369,24 @@
  {
   "name": "The Only Vintage",
   "address": "1283 Davie St",
-  "start": 2026,
+  "start": 2023,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2826874,
-  "lng": -123.1344967
+  "lng": -123.1344967,
+  "links": [
+   {
+    "url": "https://canvasrebel.com/meet-jenni-lee/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vanmag.com/style/stores/6-new-vintage-clothing-stores-to-visit-in-vancouver/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Restore Human",

@@ -3680,6 +3680,18 @@
      "https://curiocity.com/new-restaurants-vancouver-january-2023/"
     ]
    }
+  },
+  {
+   "target": "The Only Vintage",
+   "target_address": "1283 Davie St",
+   "fields": {
+    "start": 2023,
+    "approx": true,
+    "links": [
+     "https://canvasrebel.com/meet-jenni-lee/",
+     "https://vanmag.com/style/stores/6-new-vintage-clothing-stores-to-visit-in-vancouver/"
+    ]
+   }
   }
  ]
 }
