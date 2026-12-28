@@ -2208,6 +2208,19 @@
      "https://www.newswire.ca/news-releases/dark-table-brings-blind-dining-to-vancouver-510679521.html"
     ]
    }
+  },
+  {
+   "target": "Novo Pizzeria & Winery",
+   "target_address": "2118 Burrard St",
+   "fields": {
+    "name": "Novo Pizzeria & Wine Bar",
+    "start": 2011,
+    "approx": true,
+    "links": [
+     "https://blog.doordash.com/en-us/post/best-italian-restaurants-vancouver-canada",
+     "https://scoutmagazine.ca/novo-set-to-bring-neapolitan-pizza-to-kitsilano-this-august/"
+    ]
+   }
   }
  ]
 }

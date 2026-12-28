@@ -8349,17 +8349,26 @@
   "lng": -123.1453865
  },
  {
-  "name": "Novo Pizzeria & Winery",
+  "name": "Novo Pizzeria & Wine Bar",
   "address": "2118 Burrard St",
-  "start": 2026,
+  "start": 2011,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2666232,
-  "lng": -123.1454087
+  "lng": -123.1454087,
+  "links": [
+   {
+    "url": "https://blog.doordash.com/en-us/post/best-italian-restaurants-vancouver-canada",
+    "kind": "Article"
+   },
+   {
+    "url": "https://scoutmagazine.ca/novo-set-to-bring-neapolitan-pizza-to-kitsilano-this-august/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Pallet Coffee Roasters",
