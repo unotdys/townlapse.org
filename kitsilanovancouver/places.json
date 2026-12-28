@@ -18200,16 +18200,25 @@
  },
  {
   "name": "Canadian Memorial United Church",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "1806 West 15th Ave",
+  "start": 1928,
   "end": null,
   "category": "worship",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (place of worship). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2578329,
-  "lng": -123.1463078
+  "lat": 49.257839,
+  "lng": -123.1463403,
+  "links": [
+   {
+    "url": "https://www.heritagesitefinder.ca/location/1806-w-15th-ave-vancouver-bc",
+    "kind": "History"
+   },
+   {
+    "url": "http://www.veterans.gc.ca/en/remembrance/memorials/canada/canadian-memorial-united-church",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Firehall No. 12",

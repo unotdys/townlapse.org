@@ -4880,6 +4880,19 @@
      "https://montecristomagazine.com/food-and-drink/go-fish-ocean-emporium"
     ]
    }
+  },
+  {
+   "target": "Canadian Memorial United Church",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "1806 West 15th Ave",
+    "start": 1928,
+    "approx": true,
+    "links": [
+     "http://www.veterans.gc.ca/en/remembrance/memorials/canada/canadian-memorial-united-church",
+     "https://www.heritagesitefinder.ca/location/1806-w-15th-ave-vancouver-bc"
+    ]
+   }
   }
  ]
 }
