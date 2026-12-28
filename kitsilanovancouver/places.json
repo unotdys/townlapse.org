@@ -11996,15 +11996,20 @@
  {
   "name": "The Source Bulk Foods",
   "address": "2699 West Broadway",
-  "start": 2026,
+  "start": 2021,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (supermarket). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2641842,
-  "lng": -123.166285
+  "lng": -123.166285,
+  "links": [
+   {
+    "url": "https://vanmag.com/taste/food-news/new-kitsilano-bulk-food-store-opens-with-hundreds-of-dry-goods-and-a-few-wet/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Ah Long Sushi",

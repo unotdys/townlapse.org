@@ -3132,6 +3132,17 @@
      "https://www.westsidesports.ca/shadow-130-mv-gw-2026.html"
     ]
    }
+  },
+  {
+   "target": "The Source Bulk Foods",
+   "target_address": "2699 West Broadway",
+   "fields": {
+    "start": 2021,
+    "approx": true,
+    "links": [
+     "https://vanmag.com/taste/food-news/new-kitsilano-bulk-food-store-opens-with-hundreds-of-dry-goods-and-a-few-wet/"
+    ]
+   }
   }
  ]
 }
