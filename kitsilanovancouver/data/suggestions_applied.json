@@ -3867,6 +3867,18 @@
      "https://nomsmagazine.com/new-angus-t-davie-west-end-open/"
     ]
    }
+  },
+  {
+   "target": "Sip of Life",
+   "target_address": "2213 West Broadway",
+   "fields": {
+    "start": 2025,
+    "approx": true,
+    "links": [
+     "https://opengovca.com/vancouver-business/20-155482",
+     "https://sipoflife.ca/about/"
+    ]
+   }
   }
  ]
 }
