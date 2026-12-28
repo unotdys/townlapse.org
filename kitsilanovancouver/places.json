@@ -8172,15 +8172,20 @@
  {
   "name": "Elysian Coffee Roasters",
   "address": "1778 West 5th Ave",
-  "start": 2026,
+  "start": 2004,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2670223,
-  "lng": -123.1451203
+  "lng": -123.1451203,
+  "links": [
+   {
+    "url": "https://elysiancoffee.com/pages/about-us",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Sunshine Classic Diner",

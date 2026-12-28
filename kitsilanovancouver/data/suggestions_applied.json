@@ -2186,6 +2186,17 @@
      "https://mapliv.com/ca/address/4288-dunbar-street-vancouver-bc-v6s-2e9"
     ]
    }
+  },
+  {
+   "target": "Elysian Coffee Roasters",
+   "target_address": "1778 West 5th Ave",
+   "fields": {
+    "start": 2004,
+    "approx": true,
+    "links": [
+     "https://elysiancoffee.com/pages/about-us"
+    ]
+   }
   }
  ]
 }
