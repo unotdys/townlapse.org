@@ -9839,15 +9839,28 @@
  {
   "name": "Storm City Coffee",
   "address": "3403 West Broadway",
-  "start": 2026,
+  "start": 2018,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2644212,
-  "lng": -123.1801414
+  "lng": -123.1801414,
+  "links": [
+   {
+    "url": "https://noshandnibble.blog/storm-city-coffee-vancouver-overview/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://tryhiddengems.com/posts/a-cortado-to-brave-a-vancouver-storm/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.stormcitycoffee.com/coffee-teas",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Simply Sushi Bar",

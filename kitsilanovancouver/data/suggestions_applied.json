@@ -2607,6 +2607,19 @@
      "https://vanfoodies.com/2019/09/25/baroness-vancouver/"
     ]
    }
+  },
+  {
+   "target": "Storm City Coffee",
+   "target_address": "3403 West Broadway",
+   "fields": {
+    "start": 2018,
+    "approx": true,
+    "links": [
+     "https://noshandnibble.blog/storm-city-coffee-vancouver-overview/",
+     "https://tryhiddengems.com/posts/a-cortado-to-brave-a-vancouver-storm/",
+     "https://www.stormcitycoffee.com/coffee-teas"
+    ]
+   }
   }
  ]
 }
