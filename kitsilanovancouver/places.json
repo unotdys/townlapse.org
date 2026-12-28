@@ -12053,15 +12053,24 @@
  {
   "name": "Gaia Garden Herbal Dispensary",
   "address": "2672 West Broadway",
-  "start": 2026,
+  "start": 1993,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (herbalist). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2639023,
-  "lng": -123.1655612
+  "lng": -123.1655612,
+  "links": [
+   {
+    "url": "https://friendsofthetrees.net/herb-stores-in-the-pacific-northwest-directory",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.gaiagarden.com/pages/about-us-1",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Amiens Salon",
