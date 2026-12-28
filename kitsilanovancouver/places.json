@@ -17255,15 +17255,20 @@
  {
   "name": "Joyride",
   "address": "1758 West 4th Ave",
-  "start": 2026,
+  "start": 2015,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (beauty). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.267838,
-  "lng": -123.144581
+  "lng": -123.144581,
+  "links": [
+   {
+    "url": "https://dewyskinbar.com/pages/about",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Comor Sports Outlet Store",
