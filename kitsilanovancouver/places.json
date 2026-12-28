@@ -8834,15 +8834,24 @@
  {
   "name": "Comor Sports",
   "address": "1787 West 4th Ave",
-  "start": 2026,
+  "start": 2018,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (sports). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2682093,
-  "lng": -123.1452716
+  "lng": -123.1452716,
+  "links": [
+   {
+    "url": "https://comorsports.com/pages/about-us",
+    "kind": "Article"
+   },
+   {
+    "url": "https://retail-insider.com/retail-insider/2018/02/comor-sports-goes-big-in-kitsilano/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Ron Zalko Fitness & Yoga",

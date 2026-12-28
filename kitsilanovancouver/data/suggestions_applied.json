@@ -2308,6 +2308,18 @@
      "https://opengovca.com/vancouver-business/26-122002"
     ]
    }
+  },
+  {
+   "target": "Comor Sports",
+   "target_address": "1787 West 4th Ave",
+   "fields": {
+    "start": 2018,
+    "approx": true,
+    "links": [
+     "https://comorsports.com/pages/about-us",
+     "https://retail-insider.com/retail-insider/2018/02/comor-sports-goes-big-in-kitsilano/"
+    ]
+   }
   }
  ]
 }
