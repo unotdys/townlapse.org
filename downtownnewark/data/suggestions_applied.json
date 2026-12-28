@@ -130,6 +130,20 @@
     "https://cities-index.com/newark/2023-12-14-city-council/agenda-packet.html",
     "https://www.menupix.com/oakland/restaurants/map/5508980/Jade-Palace-Newark-CA/"
    ]
+  },
+  {
+   "name": "Newark Civic Center",
+   "address": "37101 Newark Boulevard",
+   "note": "The Newark Civic Center, home to David W. Smith City Hall, Alan L. Nagy Library and the police station, had its grand opening May 14, 2022. City pages list current facility hours at 37101 Newark Blvd.",
+   "start": 2022,
+   "end": null,
+   "category": "civic",
+   "approx": true,
+   "links": [
+    "https://history.newarkca.gov/places/newark-library",
+    "https://perkinswill.com/news/newark-civic-center-celebrates-grand-opening/",
+    "https://www.newarkca.gov/departments/city-of-newark/new-civic-center"
+   ]
   }
  ],
  "corrections": [

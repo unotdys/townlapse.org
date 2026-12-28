@@ -220,6 +220,32 @@
   ]
  },
  {
+  "name": "Newark Civic Center",
+  "address": "37101 Newark Boulevard",
+  "start": 2022,
+  "end": null,
+  "category": "civic",
+  "approx": true,
+  "note": "The Newark Civic Center, home to David W. Smith City Hall, Alan L. Nagy Library and the police station, had its grand opening May 14, 2022. City pages list current facility hours at 37101 Newark Blvd.",
+  "lat": 37.5353463,
+  "lng": -122.0303427,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://history.newarkca.gov/places/newark-library",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.newarkca.gov/departments/city-of-newark/new-civic-center",
+    "kind": "History"
+   },
+   {
+    "url": "https://perkinswill.com/news/newark-civic-center-celebrates-grand-opening/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Church of Christ",
   "address": "address not listed",
   "start": 2026,
