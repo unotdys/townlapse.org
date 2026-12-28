@@ -3010,6 +3010,17 @@
      "https://vanmag.com/style/stores/6-new-vintage-clothing-stores-to-visit-in-vancouver/"
     ]
    }
+  },
+  {
+   "target": "The King's Head Public House",
+   "target_address": "1618 Yew St",
+   "fields": {
+    "start": 1973,
+    "approx": true,
+    "links": [
+     "https://www.kitsilano.ca/2013/01/29/an-inside-look-at-the-return-of-the-kings-head-on-yew/"
+    ]
+   }
   }
  ]
 }

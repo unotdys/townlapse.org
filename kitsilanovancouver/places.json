@@ -11230,15 +11230,20 @@
  {
   "name": "The King's Head Public House",
   "address": "1618 Yew St",
-  "start": 2026,
+  "start": 1973,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2713039,
-  "lng": -123.1548459
+  "lng": -123.1548459,
+  "links": [
+   {
+    "url": "https://www.kitsilano.ca/2013/01/29/an-inside-look-at-the-return-of-the-kings-head-on-yew/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "New Fuji",
