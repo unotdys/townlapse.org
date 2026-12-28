@@ -1961,6 +1961,18 @@
      "https://pagesarchive.blackpress.ca/BC/Processed/VAN/100304/VANN100304_A13.pdf"
     ]
    }
+  },
+  {
+   "target": "Yagoto Sushi Dining",
+   "target_address": "2180 West Broadway",
+   "fields": {
+    "start": 2014,
+    "approx": true,
+    "links": [
+     "http://www.raymondsushi.com/2015/05/",
+     "http://yagotosushi.com/"
+    ]
+   }
   }
  ]
 }
