@@ -3460,6 +3460,18 @@
      "https://kitsonbroadway.com/wp-content/uploads/2019/09/Annual-Report-2019-V2-xsv.pdf"
     ]
    }
+  },
+  {
+   "target": "Plenty",
+   "target_address": "2803 West Broadway",
+   "fields": {
+    "start": 1989,
+    "approx": true,
+    "links": [
+     "https://pagesarchive.blackpress.ca/BC/Processed/VAN/120524/VANN120524_A19.pdf",
+     "https://www.getplenty.com/blogs/journal/meet-the-creator-introduction"
+    ]
+   }
   }
  ]
 }

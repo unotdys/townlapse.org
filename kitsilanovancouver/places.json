@@ -13210,15 +13210,24 @@
  {
   "name": "Plenty",
   "address": "2803 West Broadway",
-  "start": 2026,
+  "start": 1989,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2642313,
-  "lng": -123.1684707
+  "lng": -123.1684707,
+  "links": [
+   {
+    "url": "https://pagesarchive.blackpress.ca/BC/Processed/VAN/120524/VANN120524_A19.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.getplenty.com/blogs/journal/meet-the-creator-introduction",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Broadway Shoe Salon",
