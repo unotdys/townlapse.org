@@ -11097,15 +11097,20 @@
  {
   "name": "Beach Ave Bar & Grill",
   "address": "1012 Beach Ave",
-  "start": 2026,
+  "start": 2020,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2755438,
-  "lng": -123.135539
+  "lng": -123.135539,
+  "links": [
+   {
+    "url": "https://foodgressing.com/beach-avenue-bar-and-grill-vancouver/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "X Ten Salon",

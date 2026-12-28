@@ -2951,6 +2951,17 @@
      "https://vancouverfoodster.com/2019/12/20/best-new-vancouver-restaurants-in-2019/"
     ]
    }
+  },
+  {
+   "target": "Beach Ave Bar & Grill",
+   "target_address": "1012 Beach Ave",
+   "fields": {
+    "start": 2020,
+    "approx": true,
+    "links": [
+     "https://foodgressing.com/beach-avenue-bar-and-grill-vancouver/"
+    ]
+   }
   }
  ]
 }
