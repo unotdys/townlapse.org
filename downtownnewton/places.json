@@ -584,6 +584,24 @@
   ]
  },
  {
+  "name": "Medi Mart",
+  "address": "22 Langley Road",
+  "start": 1974,
+  "end": 1988,
+  "category": "retail",
+  "approx": true,
+  "note": "Stop & Shop-owned Medi-Mart pharmacy opened at 22 Langley Road in Newton Centre in 1974. It operated until about the late 1980s, when the building became a Walgreens.",
+  "lat": 42.3310032,
+  "lng": -71.1934587,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.marketreportblog.com/2026/08/special-report-newton-asian-mart-newton.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Newton Fire Department - Station 3",
   "address": "31 Willow St",
   "start": 2017,

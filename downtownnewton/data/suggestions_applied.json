@@ -334,6 +334,18 @@
     "https://archive.org/stream/NewtonGraphicDec_1977/1977-12-Dec_djvu.txt",
     "https://fraser.stlouisfed.org/files/docs/historical/fdic/releases/fdic_9485_19921113.pdf?utm_source=direct_download"
    ]
+  },
+  {
+   "name": "Medi Mart",
+   "address": "22 Langley Road",
+   "note": "Stop & Shop-owned Medi-Mart pharmacy opened at 22 Langley Road in Newton Centre in 1974. It operated until about the late 1980s, when the building became a Walgreens.",
+   "start": 1974,
+   "end": 1988,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://www.marketreportblog.com/2026/08/special-report-newton-asian-mart-newton.html"
+   ]
   }
  ],
  "corrections": [
