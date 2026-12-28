@@ -2221,6 +2221,18 @@
      "https://scoutmagazine.ca/novo-set-to-bring-neapolitan-pizza-to-kitsilano-this-august/"
     ]
    }
+  },
+  {
+   "target": "Pallet Coffee Roasters",
+   "target_address": "2002 West Broadway",
+   "fields": {
+    "start": 2017,
+    "approx": true,
+    "links": [
+     "https://scoutmagazine.ca/opening-soon-a-look-inside-the-new-west-broadway-location-of-pallet-coffee-roasters/",
+     "https://vancouver.cafe/pallet-coffee-west-broadway-kitsilano/"
+    ]
+   }
   }
  ]
 }
