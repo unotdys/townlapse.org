@@ -1330,6 +1330,28 @@
   ]
  },
  {
+  "name": "St. Rose of Lima Catholic Church",
+  "address": "398 10th Street",
+  "start": 1901,
+  "end": null,
+  "category": "worship",
+  "approx": true,
+  "note": "The Gothic stone church on the B Street site was dedicated July 21, 1901, and the parish still lists weekly Masses. A city resolution gives the old church property as 549 B Street.",
+  "lat": 38.4436766,
+  "lng": -122.7190201,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://edms.srcity.org/WebLink/DocView.aspx?id=3523234&page=1&dbid=0&repo=LaserficheInternal",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.catholicconnect.io/parish/st-rose-santa-rosa-ca",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
@@ -4098,19 +4120,6 @@
     "kind": "Article"
    }
   ]
- },
- {
-  "name": "St Rose Catholic Church",
-  "address": "348 10th St",
-  "start": 2026,
-  "end": null,
-  "category": "worship",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (place of worship). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4432811,
-  "lng": -122.7188715
  },
  {
   "name": "Midas",

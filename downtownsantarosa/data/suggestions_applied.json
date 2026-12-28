@@ -770,6 +770,19 @@
     "https://www.sonomamag.com/rossis-change-johnny-garlics-closed-new-tenant-at-brasa/",
     "https://www.sonomamag.com/whats-new-on-the-santa-rosa-dining-scene/"
    ]
+  },
+  {
+   "name": "St. Rose of Lima Catholic Church",
+   "address": "398 10th Street",
+   "note": "The Gothic stone church on the B Street site was dedicated July 21, 1901, and the parish still lists weekly Masses. A city resolution gives the old church property as 549 B Street.",
+   "start": 1901,
+   "end": null,
+   "category": "worship",
+   "approx": true,
+   "links": [
+    "https://edms.srcity.org/WebLink/DocView.aspx?id=3523234&page=1&dbid=0&repo=LaserficheInternal",
+    "https://www.catholicconnect.io/parish/st-rose-santa-rosa-ca"
+   ]
   }
  ],
  "corrections": [
