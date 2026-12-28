@@ -10900,15 +10900,20 @@
  {
   "name": "Inkary",
   "address": "1664 Duranleau St",
-  "start": 2026,
+  "start": 2006,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (gift). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2721343,
-  "lng": -123.136289
+  "lng": -123.136289,
+  "links": [
+   {
+    "url": "https://www.inkarycanada.com/pages/our-story",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Steveston Hardware",

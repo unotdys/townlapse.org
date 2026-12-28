@@ -2904,6 +2904,17 @@
      "https://www.vipfitnessvancouver.com/team-vip"
     ]
    }
+  },
+  {
+   "target": "Inkary",
+   "target_address": "1664 Duranleau St",
+   "fields": {
+    "start": 2006,
+    "approx": true,
+    "links": [
+     "https://www.inkarycanada.com/pages/our-story"
+    ]
+   }
   }
  ]
 }
