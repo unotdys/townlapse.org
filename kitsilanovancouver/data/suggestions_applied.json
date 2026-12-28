@@ -2175,6 +2175,17 @@
      "https://www.undergrounddonuttour.com/guides/best-bakeries-vancouver"
     ]
    }
+  },
+  {
+   "target": "Wild Sushi",
+   "target_address": "4288 Dunbar St",
+   "fields": {
+    "start": 2010,
+    "approx": true,
+    "links": [
+     "https://mapliv.com/ca/address/4288-dunbar-street-vancouver-bc-v6s-2e9"
+    ]
+   }
   }
  ]
 }
