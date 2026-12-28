@@ -982,6 +982,19 @@
      "https://www.christchurchlifestyle.co.uk/info/the-thomas-tripp-christchurch"
     ]
    }
+  },
+  {
+   "target": "The Kings Arms Hotel",
+   "target_address": "18 Castle St",
+   "fields": {
+    "address": "18 Castle Street",
+    "start": 1900,
+    "approx": true,
+    "links": [
+     "https://historicengland.org.uk/listing/the-list/list-entry/1110129",
+     "https://thekingsarmschristchurch.co.uk/"
+    ]
+   }
   }
  ]
 }

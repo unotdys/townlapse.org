@@ -3250,16 +3250,25 @@
  },
  {
   "name": "The Kings Arms Hotel",
-  "address": "18 Castle St",
-  "start": 2026,
+  "address": "18 Castle Street",
+  "start": 1900,
   "end": null,
   "category": "hotel",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (hotel). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 50.7340739,
-  "lng": -1.7746146
+  "lat": 50.7340693,
+  "lng": -1.7746187,
+  "links": [
+   {
+    "url": "https://historicengland.org.uk/listing/the-list/list-entry/1110129",
+    "kind": "History"
+   },
+   {
+    "url": "https://thekingsarmschristchurch.co.uk/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Druid House",
