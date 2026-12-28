@@ -13087,15 +13087,24 @@
  {
   "name": "Koko Monk",
   "address": "2883 West Broadway",
-  "start": 2026,
+  "start": 2018,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (chocolate). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2642405,
-  "lng": -123.1699374
+  "lng": -123.1699374,
+  "links": [
+   {
+    "url": "https://myvancity.ca/2018/11/24/koko-monk-chocolates-opens-second-vancouver-location/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://scoutmagazine.ca/koko-monk-opens-new-west-broadway-location-with-16-seat-hot-chocolate-lounge/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Expedia Cruises",
