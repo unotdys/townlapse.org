@@ -2563,6 +2563,18 @@
      "https://www.tripening.com/hotels/us-ca-santa-rosa/2070805-courtyard-by-marriott-santa-rosa"
     ]
    }
+  },
+  {
+   "target": "Treehorn Books",
+   "target_address": "625 4th St",
+   "fields": {
+    "start": 1979,
+    "approx": true,
+    "links": [
+     "https://bohemian.com/page-turner-1/",
+     "https://demos.copperbaytech.com/b/treehorn-books/"
+    ]
+   }
   }
  ]
 }
