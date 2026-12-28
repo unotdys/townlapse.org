@@ -10066,15 +10066,20 @@
  {
   "name": "Ferrari Maserati Vancouver",
   "address": "1860 Burrard St",
-  "start": 2026,
+  "start": 2010,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (car). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.269154,
-  "lng": -123.145329
+  "lng": -123.145329,
+  "links": [
+   {
+    "url": "https://www.newswire.ca/news-releases/dilawri-group-of-companies-partners-with-brian-ross-in-ferrari-maserati-of-vancouver-810654842.html",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Midam Cafe",

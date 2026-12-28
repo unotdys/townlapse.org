@@ -2807,6 +2807,17 @@
      "https://nomsmagazine.com/vancouver-kokoro-mazesoba-kerrisdale-franchise-terminated/"
     ]
    }
+  },
+  {
+   "target": "Ferrari Maserati Vancouver",
+   "target_address": "1860 Burrard St",
+   "fields": {
+    "start": 2010,
+    "approx": true,
+    "links": [
+     "https://www.newswire.ca/news-releases/dilawri-group-of-companies-partners-with-brian-ross-in-ferrari-maserati-of-vancouver-810654842.html"
+    ]
+   }
   }
  ]
 }
