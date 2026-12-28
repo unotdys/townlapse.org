@@ -616,6 +616,24 @@
   ]
  },
  {
+  "name": "John Vlasic Groceries",
+  "address": "338 Maplewood Ave",
+  "start": 1912,
+  "end": 1931,
+  "category": "retail",
+  "approx": true,
+  "note": "Grocery, poultry and bakery store shown at this address around 1912, with the family living above the shop. The business later moved to a new Duss Avenue building around 1930-1931.",
+  "lat": 40.5824938,
+  "lng": -80.2252983,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://ambridgememories.blogspot.com/2015/05/john-vlasic-groceries.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Saint Johns Church",
   "address": "address not listed",
   "start": 2026,
