@@ -5082,6 +5082,17 @@
      "https://www.wbn.digital/kitsilano-showboat-turns-90-lets-celebrate/"
     ]
    }
+  },
+  {
+   "target": "DH Garden Centre",
+   "target_address": "3742 West 10th Ave",
+   "fields": {
+    "start": 2025,
+    "approx": true,
+    "links": [
+     "https://dhgardencentre.com/about-us/"
+    ]
+   }
   }
  ]
 }

@@ -14549,15 +14549,20 @@
  {
   "name": "DH Garden Centre",
   "address": "3742 West 10th Ave",
-  "start": 2026,
+  "start": 2025,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (garden centre). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2633279,
-  "lng": -123.1867072
+  "lng": -123.1867072,
+  "links": [
+   {
+    "url": "https://dhgardencentre.com/about-us/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "CM Chicken",
