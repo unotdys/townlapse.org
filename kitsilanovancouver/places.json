@@ -456,6 +456,28 @@
   ]
  },
  {
+  "name": "Sen Pad Thai",
+  "address": "1689 Johnston St",
+  "start": 2018,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Sen Pad Thai moved from Granville Island's Net Loft to the Public Market at the end of July 2018 and is now listed at 1689 Johnston St.",
+  "lat": 49.2727362,
+  "lng": -123.1352818,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://scoutmagazine.ca/chef-angus-ans-sen-pad-thai-to-move-locations-on-granville-island/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vanmag.com/restaurant-awards/2025/restaurant-awards-2025-chef-of-the-year-angus-an/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -14922,19 +14944,6 @@
   "note": "Open today (bakery). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2726174,
   "lng": -123.1355597
- },
- {
-  "name": "Sen Pad Thai",
-  "address": "1689 Johnston St",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (fast food). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2727815,
-  "lng": -123.135114
  },
  {
   "name": "Local Public Eatery",
