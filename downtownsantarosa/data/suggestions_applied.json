@@ -2957,6 +2957,18 @@
      "https://www.northbaybiz.com/2022/11/15/baking-a-legacy/"
     ]
    }
+  },
+  {
+   "target": "Franco American Bakery",
+   "target_address": "202 W. 7th Street",
+   "fields": {
+    "start": 1900,
+    "approx": true,
+    "links": [
+     "https://online.flippingbook.com/view/375509087/38/",
+     "https://www.northbaybiz.com/2022/11/15/baking-a-legacy/"
+    ]
+   }
   }
  ]
 }
