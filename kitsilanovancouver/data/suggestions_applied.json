@@ -1179,6 +1179,17 @@
      "https://myvancity.ca/2017/03/10/exclusive-six-course-feast-melds-mcgees-classic-french-bistro-fare-alvarezs-signature-progressive-latin-cuisine-includes-wine-cocktail-pairings/"
     ]
    }
+  },
+  {
+   "target": "Karma Indian Bistro",
+   "target_address": "2741 West 4th Ave",
+   "fields": {
+    "start": 2022,
+    "approx": true,
+    "links": [
+     "https://karmaindianbistro.ca/about-us/"
+    ]
+   }
   }
  ]
 }

@@ -4824,15 +4824,20 @@
  {
   "name": "Karma Indian Bistro",
   "address": "2741 West 4th Ave",
-  "start": 2026,
+  "start": 2022,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2684763,
-  "lng": -123.1671204
+  "lng": -123.1671204,
+  "links": [
+   {
+    "url": "https://karmaindianbistro.ca/about-us/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Sweet Barrel Creamery",
