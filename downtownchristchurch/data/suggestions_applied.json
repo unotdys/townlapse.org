@@ -278,6 +278,19 @@
     "https://www.fid.bcpcouncil.gov.uk/family-information-directory/directory/activities/arts-crafts-and-media/place-mill",
     "https://www.visit-christchurch.co.uk/listing/place-mill/328855301/"
    ]
+  },
+  {
+   "name": "Mathews Shoes",
+   "address": "19 High Street, Christchurch",
+   "note": "Family shoe shop that moved to Christchurch High Street in 1971 as Mathews Shoe Centre and opened a children's footwear shop in 1986. A December 2026 guide lists it at 19 High Street, open seven days a week.",
+   "start": 1971,
+   "end": null,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://www.christchurchlifestyle.co.uk/info/mathews-shoes-christchurch-high-street",
+    "https://www.mathewsshoes.com/about.html"
+   ]
   }
  ],
  "corrections": [

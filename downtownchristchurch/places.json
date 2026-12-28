@@ -460,6 +460,28 @@
   ]
  },
  {
+  "name": "Mathews Shoes",
+  "address": "19 High Street, Christchurch",
+  "start": 1971,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "Family shoe shop that moved to Christchurch High Street in 1971 as Mathews Shoe Centre and opened a children's footwear shop in 1986. A December 2026 guide lists it at 19 High Street, open seven days a week.",
+  "lat": 50.7347898,
+  "lng": -1.7779975,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.christchurchlifestyle.co.uk/info/mathews-shoes-christchurch-high-street",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.mathewsshoes.com/about.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Bailey Bridge",
   "address": "Bailey Dr",
   "start": 2026,
@@ -822,19 +844,6 @@
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 50.7349686,
   "lng": -1.7782623
- },
- {
-  "name": "Mathews",
-  "address": "19 High St",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (shoes). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 50.7347898,
-  "lng": -1.7779975
  },
  {
   "name": "M&S Simply Food",
