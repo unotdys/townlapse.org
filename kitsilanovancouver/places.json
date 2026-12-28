@@ -938,6 +938,28 @@
   ]
  },
  {
+  "name": "Charim Korean Restaurant",
+  "address": "1944 West 4th Ave",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Korean restaurant soft opened in early November 2026 at 1944 West 4th Avenue.",
+  "lat": 49.2678697,
+  "lng": -123.1490165,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://nomsmagazine.com/new-charim-kitsilano-korean-open/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.shadesofyvr.ca/charim-korean-restaurant-kitsilano/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -16882,19 +16904,6 @@
   "note": "Open today (beauty). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2622904,
   "lng": -123.1532391
- },
- {
-  "name": "Charim Korean Restaurant",
-  "address": "1944 West 4th Ave",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2679416,
-  "lng": -123.1490113
  },
  {
   "name": "Vancouver Lawn Tennis and Badminton Club",

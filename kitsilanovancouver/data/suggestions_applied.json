@@ -557,6 +557,19 @@
     "https://positivelypositive.ca/hiv-aids-news/AccolAIDS_2003_Program.pdf",
     "https://www.tripadvisor.ca/Restaurant_Review-g154943-d2239904-Reviews-Gourmet_Wok-Vancouver_British_Columbia.html"
    ]
+  },
+  {
+   "name": "Charim Korean Restaurant",
+   "address": "1944 West 4th Ave",
+   "note": "Korean restaurant soft opened in early November 2026 at 1944 West 4th Avenue.",
+   "start": 2026,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://nomsmagazine.com/new-charim-kitsilano-korean-open/",
+    "https://www.shadesofyvr.ca/charim-korean-restaurant-kitsilano/"
+   ]
   }
  ],
  "corrections": [
