@@ -7698,15 +7698,24 @@
  {
   "name": "Serano Greek Pastry",
   "address": "3141 West Broadway",
-  "start": 2026,
+  "start": 2023,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (bakery). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2643371,
-  "lng": -123.1750155
+  "lng": -123.1750155,
+  "links": [
+   {
+    "url": "https://nomsmagazine.com/crepe-spot-greektown-vancouver/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.foodserviceandhospitality.com/the-crepe-spot-prepares-to-open-first-brick-and-mortar-location/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Angry Otter Liquor",

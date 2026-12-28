@@ -2043,6 +2043,18 @@
      "https://www.kuipra.ca/blog/breka-24-hour-bakery-teardown/"
     ]
    }
+  },
+  {
+   "target": "Serano Greek Pastry",
+   "target_address": "3141 West Broadway",
+   "fields": {
+    "start": 2023,
+    "approx": true,
+    "links": [
+     "https://nomsmagazine.com/crepe-spot-greektown-vancouver/",
+     "https://www.foodserviceandhospitality.com/the-crepe-spot-prepares-to-open-first-brick-and-mortar-location/"
+    ]
+   }
   }
  ]
 }
