@@ -1124,6 +1124,21 @@
     "https://researchworks.oclc.org/archivegrid/archiveComponent/921898798",
     "https://www.carnegie-libraries.org/california/regions/northcoast/santarosa.html"
    ]
+  },
+  {
+   "name": "Native Sons Hall",
+   "address": "404 Mendocino Avenue",
+   "note": "Lodge hall for the Native Sons of the Golden West, opened in February 1909 with a large ballroom and banquet facilities used for dances and community events. It was still hosting events in 1947 and church services in 1951.",
+   "start": 1909,
+   "end": 1951,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "http://santarosahistory.com/wordpress/2012/12/last-from-a-lost-era/",
+    "https://billwallchess.blogspot.com/2020/11/george-koltanowski-1903-2000.html",
+    "https://www.srcity.org/DocumentCenter/View/30645/Jesse-Love_FINAL-for-publishing",
+    "https://www.srcity.org/DocumentCenter/View/44239/mendocino-avenue-404"
+   ]
   }
  ],
  "corrections": [

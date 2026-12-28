@@ -1932,6 +1932,36 @@
   ]
  },
  {
+  "name": "Native Sons Hall",
+  "address": "404 Mendocino Avenue",
+  "start": 1909,
+  "end": 1951,
+  "category": "community",
+  "approx": true,
+  "note": "Lodge hall for the Native Sons of the Golden West, opened in February 1909 with a large ballroom and banquet facilities used for dances and community events. It was still hosting events in 1947 and church services in 1951.",
+  "lat": 38.4415241,
+  "lng": -122.7145186,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://santarosahistory.com/wordpress/2012/12/last-from-a-lost-era/",
+    "kind": "History"
+   },
+   {
+    "url": "https://billwallchess.blogspot.com/2020/11/george-koltanowski-1903-2000.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.srcity.org/DocumentCenter/View/30645/Jesse-Love_FINAL-for-publishing",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.srcity.org/DocumentCenter/View/44239/mendocino-avenue-404",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
