@@ -4123,6 +4123,18 @@
      "https://www.bodyenergyclub.com/pages/cities/vancouver"
     ]
    }
+  },
+  {
+   "target": "Renue Med Spa",
+   "target_address": "2225 West Broadway",
+   "fields": {
+    "start": 2025,
+    "approx": true,
+    "links": [
+     "https://www.clevercanadian.ca/top-lip-filler-clinics-vancouver/",
+     "https://www.waterviewvancouver.com/best-medical-spas-vancouver/"
+    ]
+   }
   }
  ]
 }

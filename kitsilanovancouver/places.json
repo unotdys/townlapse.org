@@ -15847,15 +15847,24 @@
  {
   "name": "Renue Med Spa",
   "address": "2225 West Broadway",
-  "start": 2026,
+  "start": 2025,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (beauty). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2640486,
-  "lng": -123.1562501
+  "lng": -123.1562501,
+  "links": [
+   {
+    "url": "https://www.clevercanadian.ca/top-lip-filler-clinics-vancouver/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.waterviewvancouver.com/best-medical-spas-vancouver/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "KFC",
