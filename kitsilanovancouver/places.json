@@ -812,15 +812,24 @@
  {
   "name": "The Vancouver Fish Company",
   "address": "1517 Anderson St",
-  "start": 2026,
+  "start": 2014,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2706361,
-  "lng": -123.1366509
+  "lng": -123.1366509,
+  "links": [
+   {
+    "url": "https://vanfish.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.yellowpages.ca/pl/great-spots-for-a-beer-on-vancouver-s-granville-island-P4377/",
+    "kind": "Listing"
+   }
+  ]
  },
  {
   "name": "Tony's Fish and Oyster Café",

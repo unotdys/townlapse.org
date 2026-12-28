@@ -198,6 +198,18 @@
      "https://www.opentable.com/the-keg-steakhouse-and-bar-granville-island?originId=ccf1e181-05af-43a5-91be-04cad1b4dc13&corrid=ccf1e181-05af-43a5-91be-04cad1b4dc13&avt=eyJ2IjoyLCJtIjoxLCJwIjowLCJzIjowLCJuIjowfQ"
     ]
    }
+  },
+  {
+   "target": "The Vancouver Fish Company",
+   "target_address": "1517 Anderson St",
+   "fields": {
+    "start": 2014,
+    "approx": true,
+    "links": [
+     "https://vanfish.com/",
+     "https://www.yellowpages.ca/pl/great-spots-for-a-beer-on-vancouver-s-granville-island-P4377/"
+    ]
+   }
   }
  ]
 }
