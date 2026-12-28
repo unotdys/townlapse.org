@@ -2831,6 +2831,18 @@
      "https://www.corkscrewclub.org/wp-content/uploads/QW-2020-august.pdf"
     ]
    }
+  },
+  {
+   "target": "Petite Bao",
+   "target_address": "2825 West Broadway",
+   "fields": {
+    "start": 2022,
+    "approx": true,
+    "links": [
+     "https://petitebao.ca/",
+     "https://www.youngpostclub.com/yp/learn/learning-resources/english-exercises/article/3217414/study-buddy-explorer-how-hong-kong-couple-opened-casual-asian-bao-burger-restaurant-vancouver"
+    ]
+   }
   }
  ]
 }

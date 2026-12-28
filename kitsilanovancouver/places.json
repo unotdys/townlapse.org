@@ -10564,15 +10564,24 @@
  {
   "name": "Petite Bao",
   "address": "2825 West Broadway",
-  "start": 2026,
+  "start": 2022,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2642236,
-  "lng": -123.169086
+  "lng": -123.169086,
+  "links": [
+   {
+    "url": "https://petitebao.ca/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.youngpostclub.com/yp/learn/learning-resources/english-exercises/article/3217414/study-buddy-explorer-how-hong-kong-couple-opened-casual-asian-bao-burger-restaurant-vancouver",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Rice and Noodle",
