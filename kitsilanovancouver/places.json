@@ -142,6 +142,28 @@
   ]
  },
  {
+  "name": "Blenz Coffee",
+  "address": "3698 West 4th Ave",
+  "start": 2011,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Blenz Coffee opened its Alma and West 4th Avenue store at 3698 West 4th Avenue in July 2011.",
+  "lat": 49.268719,
+  "lng": -123.1898204,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.franchising.com/amp/news/20110727_blenz_coffee_opens_a_trendy_new_store_on_alma_and_.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kitsilano.ca/2017/01/13/four-cafes-coffee-shops-for-a-study-spot-in-kits/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
