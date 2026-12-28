@@ -1561,6 +1561,18 @@
      "https://www.sololisa.com/2016/03/review-pure-barre-vancouver-kitsilano.html"
     ]
    }
+  },
+  {
+   "target": "Goldie's Donuts & Bakery",
+   "target_address": "2017 West 4th Ave",
+   "fields": {
+    "start": 2026,
+    "approx": true,
+    "links": [
+     "https://nomsmagazine.com/korean-donut-kitsilano-goldies-open/",
+     "https://www.goldiesdonuts.ca/"
+    ]
+   }
   }
  ]
 }
