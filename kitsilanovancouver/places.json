@@ -17682,15 +17682,28 @@
  {
   "name": "National Bank",
   "address": "3190 West Broadway",
-  "start": 2026,
+  "start": 2025,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (bank). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2640001,
-  "lng": -123.1755751
+  "lng": -123.1755751,
+  "links": [
+   {
+    "url": "https://pagesarchive.blackpress.ca/BC/Processed/VAN/120802/VANN120802_A08.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://canadacompares.ca/banking/transit-numbers/national-bank/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://welcome.nbc.ca/content/bienvenue/en/accueil/personal.html",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Big O Tires",
