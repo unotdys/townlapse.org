@@ -2106,6 +2106,18 @@
      "https://nomsmagazine.com/vancouver-brunch-cafe-closure-aphroditescafe/"
     ]
    }
+  },
+  {
+   "target": "NHV Natural Pet",
+   "target_address": "1574 West 6th Ave",
+   "fields": {
+    "start": 2023,
+    "approx": true,
+    "links": [
+     "https://nhvpethealth.com/blog/nhvs-new-flagship-boutique-in-vancouver/",
+     "https://www.openpr.com/news/3332799/nhv-natural-pet-products-opens-new-boutique-in-vancouver-canada"
+    ]
+   }
   }
  ]
 }
