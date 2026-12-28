@@ -432,6 +432,28 @@
   ]
  },
  {
+  "name": "SS. Peter and Paul Ukrainian Catholic Church",
+  "address": "404 6th Street",
+  "start": 1907,
+  "end": null,
+  "category": "worship",
+  "approx": true,
+  "note": "Ukrainian Catholic parish founded in 1907; that year it bought lots and a brick church on the present site, with a new sanctuary blessed in 1917. A current parish listing gives 404 6th Street and weekly liturgies, so it remains open.",
+  "lat": 40.586896,
+  "lng": -80.2262371,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.bcpahistory.org/beavercounty/BeaverCountyTopical/Churches/ChurchesbyDenomination/Catholic/CatholicAmbridgeMSU84.html",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.catholicconnect.io/parish/sts-peter-and-paul-ukrainian-ambridge-pa",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Saint Johns Church",
   "address": "address not listed",
   "start": 2026,

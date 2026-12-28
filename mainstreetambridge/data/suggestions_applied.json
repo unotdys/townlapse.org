@@ -237,6 +237,19 @@
     "https://gahfusa.org/german-american-heritage-museums-us/",
     "https://paheritage.wpenginepowered.com/article/old-economy-village-centennial-first-site-pennsylvania-trails-history/"
    ]
+  },
+  {
+   "name": "SS. Peter and Paul Ukrainian Catholic Church",
+   "address": "404 6th Street",
+   "note": "Ukrainian Catholic parish founded in 1907; that year it bought lots and a brick church on the present site, with a new sanctuary blessed in 1917. A current parish listing gives 404 6th Street and weekly liturgies, so it remains open.",
+   "start": 1907,
+   "end": null,
+   "category": "worship",
+   "approx": true,
+   "links": [
+    "https://www.bcpahistory.org/beavercounty/BeaverCountyTopical/Churches/ChurchesbyDenomination/Catholic/CatholicAmbridgeMSU84.html",
+    "https://www.catholicconnect.io/parish/sts-peter-and-paul-ukrainian-ambridge-pa"
+   ]
   }
  ],
  "corrections": [
