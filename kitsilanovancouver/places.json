@@ -5927,12 +5927,21 @@
   "start": 2026,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2679451,
-  "lng": -123.1494499
+  "lng": -123.1494499,
+  "links": [
+   {
+    "url": "https://nomsmagazine.com/new-cafe-lokal-sekondo-west-4th-open/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.shopwest4th.com/neighbourhood",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Doner Kebab",
