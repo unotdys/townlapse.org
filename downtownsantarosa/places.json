@@ -1028,7 +1028,7 @@
  {
   "name": "Central Santa Rosa Library",
   "address": "211 E Street",
-  "start": 1966,
+  "start": 1967,
   "end": null,
   "category": "civic",
   "approx": true,
@@ -1042,12 +1042,20 @@
     "kind": "Ad / newspaper"
    },
    {
+    "url": "https://sonomalibrary.org/sites/default/files/images/visit/adultliteracy/FINAL-Emailable-April-June-2025-Newsletter.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
     "url": "https://sonomalibrary.org/locations/central-santa-rosa-library",
     "kind": "History"
    },
    {
     "url": "https://www.santarosametrochamber.com/directory/central-santa-rosa-library/",
     "kind": "History"
+   },
+   {
+    "url": "https://oac.cdlib.org/findaid/ark:/13030/c8j96dd6/",
+    "kind": "Article"
    }
   ]
  },

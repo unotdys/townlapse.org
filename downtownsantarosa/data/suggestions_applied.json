@@ -2589,6 +2589,18 @@
      "https://demos.copperbaytech.com/b/treehorn-books/"
     ]
    }
+  },
+  {
+   "target": "Central Santa Rosa Library",
+   "target_address": "211 E Street",
+   "fields": {
+    "start": 1967,
+    "approx": true,
+    "links": [
+     "https://oac.cdlib.org/findaid/ark:/13030/c8j96dd6/",
+     "https://sonomalibrary.org/sites/default/files/images/visit/adultliteracy/FINAL-Emailable-April-June-2025-Newsletter.pdf"
+    ]
+   }
   }
  ]
 }
