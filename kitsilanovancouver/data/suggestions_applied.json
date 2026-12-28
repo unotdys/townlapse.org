@@ -480,6 +480,18 @@
     "https://maenam.ca/about",
     "https://scoutmagazine.ca/tbt-its-been-8-years-this-week-since-the-launch-of-w-4ths-award-winning-maenam/"
    ]
+  },
+  {
+   "name": "RedBeef Noodle Kitchen",
+   "address": "1947 West 4th Ave",
+   "note": "Original Kitsilano flagship at 1947 W 4th Avenue; official site says the journey began there in spring 2018.",
+   "start": 2018,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://redbeef.ca/our-locations/"
+   ]
   }
  ],
  "corrections": [
