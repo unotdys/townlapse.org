@@ -922,6 +922,19 @@
    "links": [
     "https://www.northbaybiz.com/2022/11/15/baking-a-legacy/"
    ]
+  },
+  {
+   "name": "Santa Rosa Beauty College",
+   "address": "615 Healdsburg Avenue",
+   "note": "Fred and Jean Moore operated Santa Rosa Beauty College from 1954 to 1991 on the Healdsburg Avenue at 10th Street site later redeveloped as the Moore Building at 615 Healdsburg Avenue.",
+   "start": 1954,
+   "end": 1991,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://edms.srcity.org/WebLink/DocView.aspx?id=1253440&dbid=0&repo=LaserficheInternal",
+    "https://www.greenbelt.org/blog/mixed-use-stumbles-without-the-mix/"
+   ]
   }
  ],
  "corrections": [
