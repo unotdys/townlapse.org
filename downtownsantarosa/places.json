@@ -2032,6 +2032,28 @@
   ]
  },
  {
+  "name": "Luther Burbank Elementary School",
+  "address": "203 A Street",
+  "start": 1940,
+  "end": null,
+  "category": "civic",
+  "approx": true,
+  "note": "Public elementary school constructed in 1940 with New Deal PWA funding; NCES lists it open at 203 A St for 2025-2026.",
+  "lat": 38.4412303,
+  "lng": -122.7189525,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?Search=1&DistrictID=0635810&ID=063581006117",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.srcity.org/DocumentCenter/View/44194/a-street-s-203",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,

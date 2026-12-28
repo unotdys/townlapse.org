@@ -1179,6 +1179,19 @@
     "https://historicalsocietysantarosa.org/wp-content/uploads/2017-Fall_small.pdf#page=9",
     "https://www.catholicconnect.io/parish/st-rose-santa-rosa-ca"
    ]
+  },
+  {
+   "name": "Luther Burbank Elementary School",
+   "address": "203 A Street",
+   "note": "Public elementary school constructed in 1940 with New Deal PWA funding; NCES lists it open at 203 A St for 2025-2026.",
+   "start": 1940,
+   "end": null,
+   "category": "civic",
+   "approx": true,
+   "links": [
+    "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?Search=1&DistrictID=0635810&ID=063581006117",
+    "https://www.srcity.org/DocumentCenter/View/44194/a-street-s-203"
+   ]
   }
  ],
  "corrections": [
