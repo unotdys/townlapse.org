@@ -2655,6 +2655,21 @@
      "https://girlwhowouldbeking.com/2020/06/"
     ]
    }
+  },
+  {
+   "target": "Point Grey",
+   "target_address": "address not listed",
+   "fields": {
+    "name": "Point Grey Private Hospital",
+    "address": "2423 Cornwall Ave",
+    "start": 1979,
+    "category": "community",
+    "approx": true,
+    "links": [
+     "https://goodcaring.ca/point-grey-private-hospital-vancouver/",
+     "https://tcgcare.com/point-grey"
+    ]
+   }
   }
  ]
 }

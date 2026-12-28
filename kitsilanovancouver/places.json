@@ -10146,17 +10146,26 @@
   "lng": -123.1563359
  },
  {
-  "name": "Point Grey",
-  "address": "address not listed",
-  "start": 2026,
+  "name": "Point Grey Private Hospital",
+  "address": "2423 Cornwall Ave",
+  "start": 1979,
   "end": null,
-  "category": "civic",
-  "approx": false,
-  "start_unknown": true,
+  "category": "community",
+  "approx": true,
   "source": "osm",
   "note": "Open today (post office). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2638286,
-  "lng": -123.185672
+  "lat": 49.2729265,
+  "lng": -123.1604043,
+  "links": [
+   {
+    "url": "https://goodcaring.ca/point-grey-private-hospital-vancouver/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://tcgcare.com/point-grey",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Jersey Mike's Subs",
