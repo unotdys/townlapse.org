@@ -258,6 +258,28 @@
   ]
  },
  {
+  "name": "Tutto Belle Il Gelato",
+  "address": "2151 West 4th Ave",
+  "start": 2024,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Tutto Belle Il Gelato soft-opened March 15, 2024 at 2151 West 4th Ave.",
+  "lat": 49.2682772,
+  "lng": -123.1539631,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://nomsmagazine.com/kitsilanos-tutto-belle-il-gelato-so/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.shopwest4th.com/neighbourhood",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -10415,19 +10437,6 @@
     "kind": "Article"
    }
   ]
- },
- {
-  "name": "Tuttu Belle Il Gelato",
-  "address": "2151 West 4th Ave",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (ice cream). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2682772,
-  "lng": -123.1539631
  },
  {
   "name": "Heal",
