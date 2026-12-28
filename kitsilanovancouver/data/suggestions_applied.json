@@ -1914,6 +1914,18 @@
      "https://www.todocanada.ca/new-vancouver-restaurants-to-eat-out-this-holiday-season/"
     ]
    }
+  },
+  {
+   "target": "Casereccio Foods",
+   "target_address": "2480 Vine St",
+   "fields": {
+    "start": 2020,
+    "approx": true,
+    "links": [
+     "https://foodgressing.com/best-italian-restaurants-in-vancouver/",
+     "https://montecristomagazine.com/food-and-drink/italian-founders-vancouvers-casereccio-want-teach-make-pasta-right"
+    ]
+   }
   }
  ]
 }

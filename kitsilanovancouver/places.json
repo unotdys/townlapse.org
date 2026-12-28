@@ -7351,15 +7351,24 @@
  {
   "name": "Casereccio Foods",
   "address": "2480 Vine St",
-  "start": 2026,
+  "start": 2020,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2641802,
-  "lng": -123.15747
+  "lng": -123.15747,
+  "links": [
+   {
+    "url": "https://foodgressing.com/best-italian-restaurants-in-vancouver/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://montecristomagazine.com/food-and-drink/italian-founders-vancouvers-casereccio-want-teach-make-pasta-right",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "The Regal Beagle",
