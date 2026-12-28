@@ -1318,6 +1318,32 @@
   ]
  },
  {
+  "name": "Mister Ice Cream Bar",
+  "address": "1835 West 1st Avenue, Vancouver, BC",
+  "start": 2022,
+  "end": 2025,
+  "category": "food",
+  "approx": true,
+  "note": "Scout says Mister's Kitsilano location opened in 2022 at 1835 West 1st Avenue; Noms reported its last day of service was October 18, 2025 (2025/10 image path and closure report), so end is 2025 not still open.",
+  "lat": 49.2708166,
+  "lng": -123.1473277,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://nomsmagazine.com/mister-ice-cream-closes-kits-shop/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://scoutmagazine.ca/misters-second-location-mister-ice-cream-bar-now-open-in-kitsilano/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://scoutmagazine.ca/where-to-get-the-best-ice-cream-in-vancouver-summer-2025/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
