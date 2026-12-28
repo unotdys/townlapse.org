@@ -3354,6 +3354,17 @@
      "https://www.thecyclecollective.com/ourstudio"
     ]
    }
+  },
+  {
+   "target": "Le Coq Frit",
+   "target_address": "1888 West Broadway",
+   "fields": {
+    "start": 2021,
+    "approx": true,
+    "links": [
+     "https://www.thebestvancouver.com/top-fried-chicken-restaurants-vancouver/"
+    ]
+   }
   }
  ]
 }
