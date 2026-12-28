@@ -484,6 +484,24 @@
   ]
  },
  {
+  "name": "Beth Samuel Synagogue",
+  "address": "463 Maplewood Avenue",
+  "start": 1941,
+  "end": 1963,
+  "category": "worship",
+  "approx": true,
+  "note": "Beth Samuel congregation dedicated its first permanent synagogue at 463 Maplewood Avenue in 1941; it left in 1963 when the new Beth Samuel Synagogue and Community Center was dedicated near Latimer Avenue and Eighth Street.",
+  "lat": 40.5841565,
+  "lng": -80.2267949,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://bethsamuel.org/history",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Saint Johns Church",
   "address": "address not listed",
   "start": 2026,
