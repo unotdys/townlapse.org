@@ -814,6 +814,20 @@
      "https://hamuhk.com/pages/history"
     ]
    }
+  },
+  {
+   "target": "Mawlana",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "1670 Duranleau St",
+    "start": 2020,
+    "approx": true,
+    "links": [
+     "https://foundationofhope.net/mawlana-giving-back-to-the-cause-for-safe-migration/",
+     "https://mailchi.mp/d437cb3d81a7/new-current-granville-island-tenant-announcements-4316816",
+     "https://www.yellowpages.ca/search/si/1/Boutiques/Kitsilano%2BVancouver%2BBC"
+    ]
+   }
   }
  ]
 }

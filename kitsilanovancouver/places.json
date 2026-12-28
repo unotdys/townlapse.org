@@ -3491,16 +3491,29 @@
  },
  {
   "name": "Mawlana",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "1670 Duranleau St",
+  "start": 2020,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2721196,
-  "lng": -123.1366497
+  "lat": 49.2706287,
+  "lng": -123.1361162,
+  "links": [
+   {
+    "url": "https://foundationofhope.net/mawlana-giving-back-to-the-cause-for-safe-migration/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://mailchi.mp/d437cb3d81a7/new-current-granville-island-tenant-announcements-4316816",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.yellowpages.ca/search/si/1/Boutiques/Kitsilano%2BVancouver%2BBC",
+    "kind": "Listing"
+   }
+  ]
  },
  {
   "name": "Starbucks",
