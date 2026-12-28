@@ -4172,16 +4172,29 @@
  },
  {
   "name": "Alma Beach Manor",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "2814 W 3rd Ave",
+  "start": 2013,
   "end": null,
   "category": "hotel",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (guest house). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2693075,
-  "lng": -123.1688233
+  "lat": 49.2689951,
+  "lng": -123.168649,
+  "links": [
+   {
+    "url": "https://almabeachsuites.com/about-alma-beach-suites/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://celebratelifesadventures.com/stay-in-vancouver-first-time-visitors/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.tripadvisor.co.nz/ShowUserReviews-g154943-d1484274-r171100321-Alma_Beach_Suites-Vancouver_British_Columbia.html",
+    "kind": "Listing"
+   }
+  ]
  },
  {
   "name": "Davie Art Shop",

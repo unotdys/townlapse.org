@@ -956,6 +956,20 @@
      "https://myvancity.ca/2017/12/15/la-quercia-warms-room-refreshes-menu/"
     ]
    }
+  },
+  {
+   "target": "Alma Beach Manor",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "2814 W 3rd Ave",
+    "start": 2013,
+    "approx": true,
+    "links": [
+     "https://almabeachsuites.com/about-alma-beach-suites/",
+     "https://celebratelifesadventures.com/stay-in-vancouver-first-time-visitors/",
+     "https://www.tripadvisor.co.nz/ShowUserReviews-g154943-d1484274-r171100321-Alma_Beach_Suites-Vancouver_British_Columbia.html"
+    ]
+   }
   }
  ]
 }
