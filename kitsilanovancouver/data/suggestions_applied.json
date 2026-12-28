@@ -4927,6 +4927,19 @@
      "https://www.astonmartinvancouver.ca/en/news/view/aston-martin-vancouver-grand-opening/65600"
     ]
    }
+  },
+  {
+   "target": "Audi Downtown Vancouver",
+   "target_address": "1788 West 2nd Ave",
+   "fields": {
+    "start": 2014,
+    "approx": true,
+    "links": [
+     "https://canadianautodealer.ca/2014/06/outside-the-box/",
+     "https://montecristomagazine.com/transportation/audi-on-track",
+     "https://reviews.birdeye.com/audi-downtown-vancouver-167591637886908"
+    ]
+   }
   }
  ]
 }
