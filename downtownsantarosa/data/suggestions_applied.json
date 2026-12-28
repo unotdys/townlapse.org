@@ -820,6 +820,19 @@
    "links": [
     "https://estudio.us/about/"
    ]
+  },
+  {
+   "name": "Orchard Spotlight",
+   "address": "515 Orchard Street",
+   "note": "Acoustic performance space in a historic church at 515 Orchard Street, shown hosting concerts in December 2008 and forced by the city to cancel upcoming concerts in April 2009 over residential zoning.",
+   "start": 2008,
+   "end": 2009,
+   "category": "entertainment",
+   "approx": true,
+   "links": [
+    "https://bohemian.com/live-review-joni-davis-this-is-christmas-at-the-orchard-spotlight/",
+    "https://bohemian.com/orchard-spotlight-goes-dim/"
+   ]
   }
  ],
  "corrections": [
