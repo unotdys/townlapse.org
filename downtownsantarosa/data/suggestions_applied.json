@@ -885,6 +885,19 @@
     "https://bohemian.com/bohemian-best-of-food-drink-2008-writers-picks-1/",
     "https://www.sonomamag.com/cafe-saint-rose-2/"
    ]
+  },
+  {
+   "name": "Gary Chu's Gourmet Chinese Cuisine",
+   "address": "611 5th Street",
+   "note": "Opened as China Palace in 1983 and revamped in 1991 into Gary Chu's Gourmet Chinese Cuisine, a California-inspired Chinese restaurant. It closed permanently in May 2017 after 33 years in business.",
+   "start": 1991,
+   "end": 2017,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.sonomamag.com/after-33-years-santa-rosas-beloved-gary-chus-closes/",
+    "https://www.sonomamag.com/sonoma-county-chinese-restaurant/"
+   ]
   }
  ],
  "corrections": [

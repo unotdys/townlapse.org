@@ -1528,6 +1528,28 @@
   ]
  },
  {
+  "name": "Gary Chu's Gourmet Chinese Cuisine",
+  "address": "611 5th Street",
+  "start": 1991,
+  "end": 2017,
+  "category": "food",
+  "approx": true,
+  "note": "Opened as China Palace in 1983 and revamped in 1991 into Gary Chu's Gourmet Chinese Cuisine, a California-inspired Chinese restaurant. It closed permanently in May 2017 after 33 years in business.",
+  "lat": 38.4414047,
+  "lng": -122.7141162,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.sonomamag.com/after-33-years-santa-rosas-beloved-gary-chus-closes/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/sonoma-county-chinese-restaurant/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
