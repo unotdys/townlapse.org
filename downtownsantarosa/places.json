@@ -1212,6 +1212,28 @@
   ]
  },
  {
+  "name": "My Big Art Project",
+  "address": "339 Carrillo Street",
+  "start": 2018,
+  "end": null,
+  "category": "hotel",
+  "approx": true,
+  "note": "Two-room art-themed bed and breakfast at 339 Carrillo Street; earliest sourced guest stay was July 2018, with further 2019 stays. A current booking page still lists its rooms.",
+  "lat": 38.4470303,
+  "lng": -122.7210371,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://ae.trip.com/hotels/santa-rosa-hotel-detail-45749200/my-big-art-project/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.TripAdvisor.ca/ShowUserReviews-g33055-d17453706-r969805471-My_Big_Art_Project-Santa_Rosa_Sonoma_County_California.html",
+    "kind": "Listing"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
