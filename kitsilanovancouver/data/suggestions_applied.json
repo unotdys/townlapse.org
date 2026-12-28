@@ -3328,6 +3328,19 @@
      "https://www.chopsbook.com/en/blogs/vancouver-specialty-coffee-cafe-hopping-guide"
     ]
    }
+  },
+  {
+   "target": "The Cycle Collective",
+   "target_address": "2020 Arbutus St",
+   "fields": {
+    "start": 2022,
+    "approx": true,
+    "links": [
+     "https://www.linkedin.com/company/the-cycle-collective",
+     "https://www.thecyclecollective.com/",
+     "https://www.thecyclecollective.com/ourstudio"
+    ]
+   }
   }
  ]
 }
