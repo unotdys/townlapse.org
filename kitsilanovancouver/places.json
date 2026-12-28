@@ -690,15 +690,24 @@
  {
   "name": "Camelot Kids",
   "address": "1496 Cartwright St",
-  "start": 2026,
+  "start": 1995,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (toys). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2701602,
-  "lng": -123.1358057
+  "lng": -123.1358057,
+  "links": [
+   {
+    "url": "https://camelotkids.com/pages/about-us",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.familyfuncanada.com/vancouver/independent-toy-shops/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Bubbles",
