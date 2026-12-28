@@ -8395,15 +8395,32 @@
  {
   "name": "Plaisir Sucré",
   "address": "2668 Arbutus St",
-  "start": 2026,
+  "start": 2009,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (bakery). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.262258,
-  "lng": -123.1528048
+  "lng": -123.1528048,
+  "links": [
+   {
+    "url": "https://dessertadvisor.com/listing/plaisir-sucre/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://plaisir-sucre.com/about/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.van.city/blog/6-arbutus-station-brings-cafes-and-groceries-close/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.vancouvermom.ca/eats/sweet-pleasures-at-vancouver-restaurant-plaisir-sucre/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Lunch Club",

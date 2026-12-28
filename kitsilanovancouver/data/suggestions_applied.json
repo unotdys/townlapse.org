@@ -2233,6 +2233,20 @@
      "https://vancouver.cafe/pallet-coffee-west-broadway-kitsilano/"
     ]
    }
+  },
+  {
+   "target": "Plaisir Sucr\u00e9",
+   "target_address": "2668 Arbutus St",
+   "fields": {
+    "start": 2009,
+    "approx": true,
+    "links": [
+     "https://dessertadvisor.com/listing/plaisir-sucre/",
+     "https://plaisir-sucre.com/about/",
+     "https://www.van.city/blog/6-arbutus-station-brings-cafes-and-groceries-close/",
+     "https://www.vancouvermom.ca/eats/sweet-pleasures-at-vancouver-restaurant-plaisir-sucre/"
+    ]
+   }
   }
  ]
 }
