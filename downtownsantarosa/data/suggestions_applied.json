@@ -2769,6 +2769,18 @@
      "https://www.recreation.gov/camping/poi/231807"
     ]
    }
+  },
+  {
+   "target": "Fosters Freeze",
+   "target_address": "1400 4th Street",
+   "fields": {
+    "note": "Fosters Freeze opened at 1400 Fourth St. in Santa Rosa in 1949 and was still operating there in 2024.",
+    "start": 1949,
+    "approx": true,
+    "links": [
+     "https://www.sonomamag.com/california-restaurant-chains-that-became-an-instant-hit-in-sonoma-county/"
+    ]
+   }
   }
  ]
 }
