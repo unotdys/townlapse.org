@@ -2572,6 +2572,17 @@
      "https://vanmag.com/taste/food-news/grapes-and-soda-the-middle-child-in-the-farmers-apprentice-family/"
     ]
    }
+  },
+  {
+   "target": "Mavyan Carpets",
+   "target_address": "2310 Granville St",
+   "fields": {
+    "start": 2021,
+    "approx": true,
+    "links": [
+     "https://mavyan.com/news-updates/"
+    ]
+   }
   }
  ]
 }
