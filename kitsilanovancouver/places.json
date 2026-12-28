@@ -15882,15 +15882,20 @@
  {
   "name": "Sort",
   "address": "2550 Stephens St",
-  "start": 2026,
+  "start": 2017,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (stationery). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2637564,
-  "lng": -123.1662094
+  "lng": -123.1662094,
+  "links": [
+   {
+    "url": "https://sortdays.com/blogs/journal/japanese-korean-italian-stationery-vancouver",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Westside Smokes n Vapes",
