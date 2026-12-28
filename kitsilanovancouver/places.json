@@ -14598,15 +14598,28 @@
  {
   "name": "Skull Skates",
   "address": "3734 West 10th Ave",
-  "start": 2026,
+  "start": 2011,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (skate). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2633269,
-  "lng": -123.1866323
+  "lng": -123.1866323,
+  "links": [
+   {
+    "url": "https://scoutmagazine.ca/scout-list-our-eclectic-agenda-for-discerning-vancouverites-20/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://skullskates.com/blogs/news/blueprint-for-success",
+    "kind": "Article"
+   },
+   {
+    "url": "https://skullskates.com/pages/p-d-s-hot-shop",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "DH Garden Centre",
