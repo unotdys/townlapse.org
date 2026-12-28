@@ -106,6 +106,24 @@
   ]
  },
  {
+  "name": "Lisa Gozlan",
+  "address": "2194 West 4th Ave",
+  "start": 2024,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "Lisa Gozlan opened its Kitsilano jewellery store at 2194 West 4th Avenue in late November 2024.",
+  "lat": 49.2691052,
+  "lng": -123.2145004,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://retail-insider.com/retail-insider/2025/02/lisa-gozlan-jewellery-expands-with-new-stores-in-canada/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,

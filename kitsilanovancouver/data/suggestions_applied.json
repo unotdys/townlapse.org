@@ -63,6 +63,18 @@
     "https://www.lifestorybeauty.com/location",
     "https://www.lifestorybeauty.com/medicalteam"
    ]
+  },
+  {
+   "name": "Lisa Gozlan",
+   "address": "2194 West 4th Ave",
+   "note": "Lisa Gozlan opened its Kitsilano jewellery store at 2194 West 4th Avenue in late November 2024.",
+   "start": 2024,
+   "end": null,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://retail-insider.com/retail-insider/2025/02/lisa-gozlan-jewellery-expands-with-new-stores-in-canada/"
+   ]
   }
  ],
  "corrections": [
