@@ -427,6 +427,17 @@
      "https://vancouver.foodgressing.com/chipotle-opens-new-location-on-west-4th-in-vancouver/"
     ]
    }
+  },
+  {
+   "target": "Parthenon Market",
+   "target_address": "3089 West Broadway",
+   "fields": {
+    "start": 2019,
+    "approx": true,
+    "links": [
+     "https://vancouvermix.com/posts/best-european-food-shops-metro-vancouver"
+    ]
+   }
   }
  ]
 }
