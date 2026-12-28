@@ -14461,15 +14461,24 @@
  {
   "name": "DurGa Interiors",
   "address": "3566 West 4th Ave",
-  "start": 2026,
+  "start": 2007,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (houseware). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2684416,
-  "lng": -123.182995
+  "lng": -123.182995,
+  "links": [
+   {
+    "url": "https://pagesarchive.blackpress.ca/BC/Processed/VAN/070705/VANN070705_A09.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://durgainteriors.com/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Toyokan Bowl",
