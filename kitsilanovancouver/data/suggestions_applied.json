@@ -3157,6 +3157,19 @@
      "https://www.destinationvancouver.com/inspirations/food-and-drink/12-kitsilano-restaurants-to-try-right-now"
     ]
    }
+  },
+  {
+   "target": "Nat's New York Pizzaria",
+   "target_address": "2684 West Broadway",
+   "fields": {
+    "name": "Nat's New York Pizzeria",
+    "start": 1992,
+    "approx": true,
+    "links": [
+     "https://www.natspizza.com/about",
+     "https://www.pmq.com/nats-new-york-pizza-in-vancouver/"
+    ]
+   }
   }
  ]
 }

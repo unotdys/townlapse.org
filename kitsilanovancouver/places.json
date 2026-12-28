@@ -12146,17 +12146,26 @@
   ]
  },
  {
-  "name": "Nat's New York Pizzaria",
+  "name": "Nat's New York Pizzeria",
   "address": "2684 West Broadway",
-  "start": 2026,
+  "start": 1992,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (fast food). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2639141,
-  "lng": -123.1659273
+  "lng": -123.1659273,
+  "links": [
+   {
+    "url": "https://www.natspizza.com/about",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.pmq.com/nats-new-york-pizza-in-vancouver/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Foot Solutions",
