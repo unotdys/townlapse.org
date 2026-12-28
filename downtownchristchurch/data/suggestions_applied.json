@@ -970,6 +970,18 @@
      "https://ratings.food.gov.uk/business/1351884/the-railway-hotel-christchurch"
     ]
    }
+  },
+  {
+   "target": "Thomas Tripp",
+   "target_address": "10 Wick Lane",
+   "fields": {
+    "start": 1900,
+    "approx": true,
+    "links": [
+     "https://ratings.food.gov.uk/business/1351886/thomas-tripp-christchurch/online-ratings",
+     "https://www.christchurchlifestyle.co.uk/info/the-thomas-tripp-christchurch"
+    ]
+   }
   }
  ]
 }

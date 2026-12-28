@@ -3619,15 +3619,24 @@
  {
   "name": "Thomas Tripp",
   "address": "10 Wick Lane",
-  "start": 2026,
+  "start": 1900,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (pub). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 50.7331561,
-  "lng": -1.7765036
+  "lng": -1.7765036,
+  "links": [
+   {
+    "url": "https://ratings.food.gov.uk/business/1351886/thomas-tripp-christchurch/online-ratings",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.christchurchlifestyle.co.uk/info/the-thomas-tripp-christchurch",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Asda Express",
