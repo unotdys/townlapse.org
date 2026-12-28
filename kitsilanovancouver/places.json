@@ -6336,15 +6336,24 @@
  {
   "name": "Gerdene",
   "address": "2003 West 4th Ave",
-  "start": 2026,
+  "start": 2025,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2682236,
-  "lng": -123.1505623
+  "lng": -123.1505623,
+  "links": [
+   {
+    "url": "https://vanmag.com/style/fashion/gerdene-mongolian-cashmere-opens-its-first-north-american-location-in-kitsilano/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.gerdene.ca/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Goldie's Donuts & Bakery",
