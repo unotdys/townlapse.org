@@ -3081,6 +3081,20 @@
      "https://www.destinationvancouver.com/vancouver-restaurants/listings/the-naam-restaurant"
     ]
    }
+  },
+  {
+   "target": "Duer",
+   "target_address": "1757 West 4th Ave",
+   "fields": {
+    "start": 2022,
+    "approx": true,
+    "links": [
+     "https://curiocity.com/duer-flagship-kitsilano-vancouver/",
+     "https://dailyhive.com/vancouver/duer-denim-new-vancouver-flagship-store-kitsilano",
+     "https://retail-insider.com/retail-insider/2021/02/brief-j-crew-exits-canada-duer-relocating-flagship-from-downtown-eastside-to-w-4th/",
+     "https://www.apparelnews.net/news/2021/sep/02/inside-industry/"
+    ]
+   }
   }
  ]
 }

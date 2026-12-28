@@ -11822,15 +11822,32 @@
  {
   "name": "Duer",
   "address": "1757 West 4th Ave",
-  "start": 2026,
+  "start": 2022,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2681627,
-  "lng": -123.1446054
+  "lng": -123.1446054,
+  "links": [
+   {
+    "url": "https://curiocity.com/duer-flagship-kitsilano-vancouver/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://dailyhive.com/vancouver/duer-denim-new-vancouver-flagship-store-kitsilano",
+    "kind": "Article"
+   },
+   {
+    "url": "https://retail-insider.com/retail-insider/2021/02/brief-j-crew-exits-canada-duer-relocating-flagship-from-downtown-eastside-to-w-4th/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.apparelnews.net/news/2021/sep/02/inside-industry/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Boarder Labs & Cal Streets",
