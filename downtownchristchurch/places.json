@@ -542,6 +542,24 @@
   ]
  },
  {
+  "name": "J. Wright Family Butcher",
+  "address": "62 Bargates",
+  "start": 1927,
+  "end": 1927,
+  "category": "food",
+  "approx": true,
+  "note": "Family butcher at 62 Bargates advertising English beef, mutton, pork and veal, plus homemade sausages, in the August 1927 Hants and Dorset timetable. 1927 is the year a source shows it operating.",
+  "lat": 50.7383293,
+  "lng": -1.7817935,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://www.bob-mockford.co.uk/museum/hdwd/times/2708a/",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Bailey Bridge",
   "address": "Bailey Dr",
   "start": 2026,

@@ -317,6 +317,18 @@
     "https://bifmo.furniturehistorysociety.org/entry/green-arthur-romney-1872-1945",
     "https://dorsetlife.co.uk/christchurchs-gentleman-craftsman/"
    ]
+  },
+  {
+   "name": "J. Wright Family Butcher",
+   "address": "62 Bargates",
+   "note": "Family butcher at 62 Bargates advertising English beef, mutton, pork and veal, plus homemade sausages, in the August 1927 Hants and Dorset timetable. 1927 is the year a source shows it operating.",
+   "start": 1927,
+   "end": 1927,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "http://www.bob-mockford.co.uk/museum/hdwd/times/2708a/"
+   ]
   }
  ],
  "corrections": [
