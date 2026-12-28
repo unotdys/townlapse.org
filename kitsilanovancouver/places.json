@@ -7329,15 +7329,24 @@
  {
   "name": "Ryu Katsu and Ramen bar",
   "address": "2120 West Broadway",
-  "start": 2026,
+  "start": 2024,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2636452,
-  "lng": -123.1534206
+  "lng": -123.1534206,
+  "links": [
+   {
+    "url": "https://nomsmagazine.com/new-katsu-ramen-bar-opens-vancouver-ryu/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.todocanada.ca/new-vancouver-restaurants-to-eat-out-this-holiday-season/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Casereccio Foods",

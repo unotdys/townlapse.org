@@ -1902,6 +1902,18 @@
      "https://nomsmagazine.com/best-oysters-in-vancouver/"
     ]
    }
+  },
+  {
+   "target": "Ryu Katsu and Ramen bar",
+   "target_address": "2120 West Broadway",
+   "fields": {
+    "start": 2024,
+    "approx": true,
+    "links": [
+     "https://nomsmagazine.com/new-katsu-ramen-bar-opens-vancouver-ryu/",
+     "https://www.todocanada.ca/new-vancouver-restaurants-to-eat-out-this-holiday-season/"
+    ]
+   }
   }
  ]
 }
