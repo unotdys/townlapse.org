@@ -15456,15 +15456,24 @@
  {
   "name": "Black Goat Cashmere",
   "address": "2818 Granville St",
-  "start": 2026,
+  "start": 2011,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2603846,
-  "lng": -123.1384927
+  "lng": -123.1384927,
+  "links": [
+   {
+    "url": "https://retail-insider.com/retail-insider/2017/11/black-goat-cashmere/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://retail-insider.com/retail-insider/2018/10/black-goat-cashmere-opens-1st-shopping-centre-retail-space/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "ALOT Living",
