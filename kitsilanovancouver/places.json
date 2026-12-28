@@ -11374,15 +11374,20 @@
  {
   "name": "Della Optique",
   "address": "2589 West Broadway",
-  "start": 2026,
+  "start": 2001,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (optician). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2641637,
-  "lng": -123.164528
+  "lng": -123.164528,
+  "links": [
+   {
+    "url": "https://www.dellaoptique.com/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Dunbar Barber Shop",
