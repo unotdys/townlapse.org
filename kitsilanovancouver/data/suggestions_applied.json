@@ -79,6 +79,18 @@
      "https://food96.com/place/platform-7"
     ]
    }
+  },
+  {
+   "target": "Leopold's Tavern",
+   "target_address": "1619 West Broadway",
+   "fields": {
+    "start": 2023,
+    "approx": true,
+    "links": [
+     "https://curiocity.com/leopolds-tavern-vancouver-opening-2023/amp/",
+     "https://vieamaggi.com/food/leopolds-tavern/"
+    ]
+   }
   }
  ]
 }
