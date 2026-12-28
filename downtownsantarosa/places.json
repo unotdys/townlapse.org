@@ -1914,7 +1914,7 @@
   ]
  },
  {
-  "name": "Santa Rosa Free Public Library",
+  "name": "Santa Rosa Free Public Library (Carnegie Library)",
   "address": "211 E Street",
   "start": 1904,
   "end": 1960,
@@ -1930,11 +1930,23 @@
     "kind": "Ad / newspaper"
    },
    {
+    "url": "https://sonomalibrary.org/sites/default/files/attachments/facilities/FacilitiesMasterPlan.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
     "url": "https://www.carnegie-libraries.org/california/regions/northcoast/santarosa.html",
     "kind": "History"
    },
    {
+    "url": "https://sonomalibrary.org/node/231",
+    "kind": "History"
+   },
+   {
     "url": "https://researchworks.oclc.org/archivegrid/archiveComponent/921898798",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.srcity.org/DocumentCenter/View/33234/Dec3020_DSASP_WebCompiled?bidId=#page=106",
     "kind": "Article"
    }
   ]

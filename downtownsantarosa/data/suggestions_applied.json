@@ -3097,6 +3097,23 @@
      "https://journals.shareok.org/theatreorgan/ojs/theatreorgan/article/download/2990/2969/2965"
     ]
    }
+  },
+  {
+   "target": "Santa Rosa Free Public Library",
+   "target_address": "211 E Street",
+   "fields": {
+    "name": "Santa Rosa Free Public Library (Carnegie Library)",
+    "start": 1904,
+    "end": 1960,
+    "approx": true,
+    "links": [
+     "https://historicalsocietysantarosa.org/wp-content/uploads/Summer-2026.pdf",
+     "https://sonomalibrary.org/node/231",
+     "https://sonomalibrary.org/sites/default/files/attachments/facilities/FacilitiesMasterPlan.pdf",
+     "https://www.carnegie-libraries.org/california/regions/northcoast/santarosa.html",
+     "https://www.srcity.org/DocumentCenter/View/33234/Dec3020_DSASP_WebCompiled?bidId=#page=106"
+    ]
+   }
   }
  ]
 }
