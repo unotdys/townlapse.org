@@ -11072,15 +11072,24 @@
  {
   "name": "Mangia's Sandwiches",
   "address": "2690 Granville St",
-  "start": 2026,
+  "start": 2023,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (fast food). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2619889,
-  "lng": -123.1383833
+  "lng": -123.1383833,
+  "links": [
+   {
+    "url": "https://www.mangiassandwiches.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.yovancouver.com/en/news/article/article-auto-8e96a260225f4b4d01ee6b4868f68e3f",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Aveda",

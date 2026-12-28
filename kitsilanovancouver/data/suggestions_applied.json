@@ -3044,6 +3044,18 @@
      "https://www.dellaoptique.com/"
     ]
    }
+  },
+  {
+   "target": "Mangia's Sandwiches",
+   "target_address": "2690 Granville St",
+   "fields": {
+    "start": 2023,
+    "approx": true,
+    "links": [
+     "https://www.mangiassandwiches.com/",
+     "https://www.yovancouver.com/en/news/article/article-auto-8e96a260225f4b4d01ee6b4868f68e3f"
+    ]
+   }
   }
  ]
 }
