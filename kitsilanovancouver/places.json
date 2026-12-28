@@ -16926,15 +16926,28 @@
  {
   "name": "Vancouver Aquatic Centre",
   "address": "1050 Beach Ave",
-  "start": 2026,
-  "end": null,
+  "start": 1974,
+  "end": 2026,
   "category": "fitness",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (sports centre). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2768542,
-  "lng": -123.1354454
+  "lng": -123.1354454,
+  "links": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Vancouver_Aquatic_Centre",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.bccourts.ca/jdb-txt/sc/26/12/2026BCSC1285.htm",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.ctvnews.ca/vancouver/article/vancouver-aquatic-centre-closing-its-doors-on-june-28/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "False Creek Community Centre",

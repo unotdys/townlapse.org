@@ -4564,6 +4564,20 @@
      "https://vanlawn.clubhouseonline-e3.net/staging/Our_Club/About_History"
     ]
    }
+  },
+  {
+   "target": "Vancouver Aquatic Centre",
+   "target_address": "1050 Beach Ave",
+   "fields": {
+    "start": 1974,
+    "end": 2026,
+    "approx": true,
+    "links": [
+     "https://en.wikipedia.org/wiki/Vancouver_Aquatic_Centre",
+     "https://www.bccourts.ca/jdb-txt/sc/26/12/2026BCSC1285.htm",
+     "https://www.ctvnews.ca/vancouver/article/vancouver-aquatic-centre-closing-its-doors-on-june-28/"
+    ]
+   }
   }
  ]
 }
