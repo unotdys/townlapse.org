@@ -3279,6 +3279,18 @@
      "https://www.libertywinemerchants.com/product-attribute/producer/brewing-august/?lwm_points=90"
     ]
    }
+  },
+  {
+   "target": "King Living",
+   "target_address": "3097 Granville St",
+   "fields": {
+    "start": 2019,
+    "approx": true,
+    "links": [
+     "https://retailnews.asia/king-living-launches-showroom-in-canada",
+     "https://vanmag.com/style/stores/neighbourhood-design-guide-the-best-home-design-stores-in-south-granville/"
+    ]
+   }
   }
  ]
 }

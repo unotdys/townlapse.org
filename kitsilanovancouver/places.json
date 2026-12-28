@@ -12550,15 +12550,24 @@
  {
   "name": "King Living",
   "address": "3097 Granville St",
-  "start": 2026,
+  "start": 2019,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (furniture). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2581587,
-  "lng": -123.1389752
+  "lng": -123.1389752,
+  "links": [
+   {
+    "url": "https://retailnews.asia/king-living-launches-showroom-in-canada",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vanmag.com/style/stores/neighbourhood-design-guide-the-best-home-design-stores-in-south-granville/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Namiya",
