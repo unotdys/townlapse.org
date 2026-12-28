@@ -3120,6 +3120,18 @@
      "https://www.polestarvancouver.com/en/about-us"
     ]
    }
+  },
+  {
+   "target": "Westside ski bike board",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "1855 West 4th Ave",
+    "start": 2006,
+    "approx": true,
+    "links": [
+     "https://www.westsidesports.ca/shadow-130-mv-gw-2026.html"
+    ]
+   }
   }
  ]
 }
