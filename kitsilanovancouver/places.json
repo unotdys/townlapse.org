@@ -14753,15 +14753,24 @@
  {
   "name": "Sugar Nails & Lashes",
   "address": "2868 West Broadway",
-  "start": 2026,
+  "start": 2024,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (beauty). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2639423,
-  "lng": -123.1693829
+  "lng": -123.1693829,
+  "links": [
+   {
+    "url": "https://business.google.com/v/sugar-nails-and-lashes-kitsilano/03434306705671104024/4414/_",
+    "kind": "Article"
+   },
+   {
+    "url": "https://us4.campaign-archive.com/?u=270d9e0134115bd2792bd1a8f&id=abf4334644",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Elena's Medi Spa",
