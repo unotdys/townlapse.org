@@ -14843,15 +14843,24 @@
  {
   "name": "Kozy Kermodes",
   "address": "1496 Cartwright St",
-  "start": 2026,
+  "start": 2024,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2702221,
-  "lng": -123.1359663
+  "lng": -123.1359663,
+  "links": [
+   {
+    "url": "http://604now.com/toy-stores-metro-vancouver/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://miniluxetravelers.com/exploring-granville-island-public-market-a-kid-friendly-adventure/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Clownin' Around Magic",

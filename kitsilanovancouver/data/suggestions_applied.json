@@ -3769,6 +3769,18 @@
      "https://www.thebestvancouver.com/best-new-restaurants-vancouver/"
     ]
    }
+  },
+  {
+   "target": "Kozy Kermodes",
+   "target_address": "1496 Cartwright St",
+   "fields": {
+    "start": 2024,
+    "approx": true,
+    "links": [
+     "http://604now.com/toy-stores-metro-vancouver/",
+     "https://miniluxetravelers.com/exploring-granville-island-public-market-a-kid-friendly-adventure/"
+    ]
+   }
   }
  ]
 }
