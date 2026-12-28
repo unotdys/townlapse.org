@@ -18298,15 +18298,24 @@
  {
   "name": "Aston Martin Vancouver",
   "address": "1770 Burrard St",
-  "start": 2026,
+  "start": 2015,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (car). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2701231,
-  "lng": -123.1451156
+  "lng": -123.1451156,
+  "links": [
+   {
+    "url": "https://montecristomagazine.com/transportation/aston-martin-vancouver",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.astonmartinvancouver.ca/en/news/view/aston-martin-vancouver-grand-opening/65600",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Audi Downtown Vancouver",

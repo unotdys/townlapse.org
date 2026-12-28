@@ -4915,6 +4915,18 @@
      "https://www.weissach.com/blog/weissach-announces-the-official-launch-of-weissach-ineos-grenadier-the-brands-first-location-serving-western-canada/"
     ]
    }
+  },
+  {
+   "target": "Aston Martin Vancouver",
+   "target_address": "1770 Burrard St",
+   "fields": {
+    "start": 2015,
+    "approx": true,
+    "links": [
+     "https://montecristomagazine.com/transportation/aston-martin-vancouver",
+     "https://www.astonmartinvancouver.ca/en/news/view/aston-martin-vancouver-grand-opening/65600"
+    ]
+   }
   }
  ]
 }
