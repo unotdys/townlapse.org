@@ -515,6 +515,18 @@
      "https://www.thebestvancouver.com/best-greek-restaurants-vancouver/"
     ]
    }
+  },
+  {
+   "target": "Dianes Lingerie",
+   "target_address": "2950 Granville St",
+   "fields": {
+    "start": 1983,
+    "approx": true,
+    "links": [
+     "https://dianeslingerie.com/dianes-lingerie-is-making-a-splash/",
+     "https://montecristomagazine.com/magazine/winter-2013/dianes-lingerie"
+    ]
+   }
   }
  ]
 }

@@ -2142,15 +2142,24 @@
  {
   "name": "Dianes Lingerie",
   "address": "2950 Granville St",
-  "start": 2026,
+  "start": 1983,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2592733,
-  "lng": -123.1384403
+  "lng": -123.1384403,
+  "links": [
+   {
+    "url": "https://dianeslingerie.com/dianes-lingerie-is-making-a-splash/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://montecristomagazine.com/magazine/winter-2013/dianes-lingerie",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Bau-Xi Gallery",
