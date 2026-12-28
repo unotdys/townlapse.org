@@ -792,6 +792,17 @@
      "https://dailycoffeenews.com/2026/04/06/nomad-bringing-no-waste-mission-to-more-vancouver-area-cafes/"
     ]
    }
+  },
+  {
+   "target": "LivingSpace",
+   "target_address": "1706 West 1st Ave",
+   "fields": {
+    "start": 2011,
+    "approx": true,
+    "links": [
+     "https://vanmag.com/city/real-estate/vancouver-cityguide-kitsilano/"
+    ]
+   }
   }
  ]
 }
