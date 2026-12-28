@@ -607,6 +607,20 @@
     "https://nomsmagazine.com/darbys-kits-building-vancouver-demolished/",
     "https://vancouver.page/business/darbys-liquor-store/"
    ]
+  },
+  {
+   "name": "Rajio Shokudo",
+   "address": "3763 West 10th Avenue, Vancouver, BC",
+   "note": "Rajio ended its kushikatsu concept Nov 25, 2025, closed Nov 26-Dec 4 to reopen as Rajio Shokudo; current listing shows it operating daily at this address in Kitsilano.",
+   "start": 2025,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://nomsmagazine.com/vancouver-izakaya-ending-kushikatsu-era-rajio/",
+    "https://www.opentable.ca/r/rajio-vancouver",
+    "https://www.opentable.com/r/rajio-vancouver?corrid=a95a93b5-0cdf-44f8-840e-645d907116b5"
+   ]
   }
  ],
  "corrections": [

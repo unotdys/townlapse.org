@@ -1018,6 +1018,32 @@
   ]
  },
  {
+  "name": "Rajio Shokudo",
+  "address": "3763 West 10th Avenue, Vancouver, BC",
+  "start": 2025,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Rajio ended its kushikatsu concept Nov 25, 2025, closed Nov 26-Dec 4 to reopen as Rajio Shokudo; current listing shows it operating daily at this address in Kitsilano.",
+  "lat": 49.2636447,
+  "lng": -123.1870973,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://nomsmagazine.com/vancouver-izakaya-ending-kushikatsu-era-rajio/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.opentable.ca/r/rajio-vancouver",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.opentable.com/r/rajio-vancouver?corrid=a95a93b5-0cdf-44f8-840e-645d907116b5",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
