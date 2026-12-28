@@ -2360,6 +2360,36 @@
   ]
  },
  {
+  "name": "Santa Rosa Post Office",
+  "address": "405 5th Street",
+  "start": 1910,
+  "end": 1965,
+  "category": "civic",
+  "approx": true,
+  "note": "Santa Rosa's first federal building opened as its post office at Fifth and A streets in March 1910. Postal services later moved to Second Street and the old building was sold to the county in 1967.",
+  "lat": 38.4394052,
+  "lng": -122.7182852,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://santarosahistory.com/wordpress/category/architects/page/4/",
+    "kind": "History"
+   },
+   {
+    "url": "https://museumsc.org/about-post-office/",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.srcity.org/DocumentCenter/View/3054/Design-Guidelines-47-Historic-Districts-PDF#page=8",
+    "kind": "History"
+   },
+   {
+    "url": "https://sonoma-county.granicus.com/MetaViewer.php?clip_id=85&meta_id=23901&view_id=2#page=2",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
