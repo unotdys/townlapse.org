@@ -729,6 +729,19 @@
     "https://bohemian.com/local-knowledge-1/",
     "https://www.sonomamag.com/sonoma-county-restaurant-week-2017/"
    ]
+  },
+  {
+   "name": "King's Nursery",
+   "address": "1212 13th Street",
+   "note": "Flower nursery and garden center established in 1896, listed at 1212 13th Street in the 2017 Sonoma County Gardeners Resource Guide and still open daily at that address on its current site.",
+   "start": 1896,
+   "end": null,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://kingsflowernursery.com/rose-list/",
+    "https://online.flipbuilder.com/opcf/jzpi/files/basic-html/page15.html"
+   ]
   }
  ],
  "corrections": [

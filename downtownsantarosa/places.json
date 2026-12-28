@@ -1256,6 +1256,28 @@
   ]
  },
  {
+  "name": "King's Nursery",
+  "address": "1212 13th Street",
+  "start": 1896,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "Flower nursery and garden center established in 1896, listed at 1212 13th Street in the 2017 Sonoma County Gardeners Resource Guide and still open daily at that address on its current site.",
+  "lat": 38.447048,
+  "lng": -122.7062786,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://kingsflowernursery.com/rose-list/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://online.flipbuilder.com/opcf/jzpi/files/basic-html/page15.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
