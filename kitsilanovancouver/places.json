@@ -13620,12 +13620,25 @@
   "start": 2026,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2641585,
-  "lng": -123.1643061
+  "lng": -123.1643061,
+  "links": [
+   {
+    "url": "https://lappartementvancouver.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://lappartementvancouver.com/policies/privacy-policy",
+    "kind": "Article"
+   },
+   {
+    "url": "https://nuvomagazine.com/daily-edit/welcome-to-lappartement",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Best Rugs Gallery",

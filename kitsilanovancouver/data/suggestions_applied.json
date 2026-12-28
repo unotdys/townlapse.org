@@ -3582,6 +3582,19 @@
      "https://thelasource.com/columns/2012/11/19/vancouver-olive-oil-company/"
     ]
    }
+  },
+  {
+   "target": "L\u2019Appartement",
+   "target_address": "2581 West Broadway",
+   "fields": {
+    "start": 2026,
+    "approx": true,
+    "links": [
+     "https://lappartementvancouver.com/",
+     "https://lappartementvancouver.com/policies/privacy-policy",
+     "https://nuvomagazine.com/daily-edit/welcome-to-lappartement"
+    ]
+   }
   }
  ]
 }
