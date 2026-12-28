@@ -1214,6 +1214,19 @@
      "https://www.o5tea.com/pages/media"
     ]
    }
+  },
+  {
+   "target": "Raisu",
+   "target_address": "2340 West 4th Ave",
+   "fields": {
+    "note": "Raisu opened in July 2016 at 2340 West 4th Avenue in Kitsilano.",
+    "start": 2016,
+    "approx": true,
+    "links": [
+     "https://mayumiizumi.com/2021/08/21/local-restaurant-feature-raisu-authentic-japanese-cuisine/?utm_source=rss&utm_medium=rss&utm_campaign=local-restaurant-feature-raisu-authentic-japanese-cuisine",
+     "https://vancouver.foodiepulse.com/new-vancouver-restaurants-opened-july-2016/"
+    ]
+   }
   }
  ]
 }
