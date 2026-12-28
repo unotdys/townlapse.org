@@ -18503,15 +18503,32 @@
  {
   "name": "Grounds For Coffee",
   "address": "2565 Alma St",
-  "start": 2026,
+  "start": 1993,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2638113,
-  "lng": -123.1861392
+  "lng": -123.1861392,
+  "links": [
+   {
+    "url": "https://groundsforcoffee.ca/about/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://hummingbird604.com/2010/04/05/grounds-for-coffee-broadway-and-alma/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://nomsmagazine.com/neighbourhood/kitsilano/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://scoutmagazine.ca/grounds-for-coffee-is-celebrating-30-years-this-week-may-10th/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Kitsilano Showboat",

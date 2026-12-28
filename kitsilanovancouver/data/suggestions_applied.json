@@ -5042,6 +5042,20 @@
      "https://www.vancouver-local.ca/biz/1253/regency-lexus-sales"
     ]
    }
+  },
+  {
+   "target": "Grounds For Coffee",
+   "target_address": "2565 Alma St",
+   "fields": {
+    "start": 1993,
+    "approx": true,
+    "links": [
+     "https://groundsforcoffee.ca/about/",
+     "https://hummingbird604.com/2010/04/05/grounds-for-coffee-broadway-and-alma/",
+     "https://nomsmagazine.com/neighbourhood/kitsilano/",
+     "https://scoutmagazine.ca/grounds-for-coffee-is-celebrating-30-years-this-week-may-10th/"
+    ]
+   }
   }
  ]
 }
