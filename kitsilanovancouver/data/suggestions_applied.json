@@ -3231,6 +3231,18 @@
      "https://storeys.com/vancouver-french-cultural-centre-redevelopment/"
     ]
    }
+  },
+  {
+   "target": "Woof Dog Shoppe",
+   "target_address": "1905 West 1st Ave",
+   "fields": {
+    "start": 2008,
+    "approx": true,
+    "links": [
+     "https://woofdogshoppe.com/grooming/",
+     "https://www.fetchingforever.com/blog/best-dog-grooming-vancouver"
+    ]
+   }
   }
  ]
 }
