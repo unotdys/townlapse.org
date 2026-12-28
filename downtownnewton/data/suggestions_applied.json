@@ -424,6 +424,19 @@
     "https://archive.org/stream/newtonmiddlesexc1945rlpo/newtonmiddlesexc1945rlpo_djvu.txt",
     "https://archive.org/stream/newtonmiddlesexc1951rlpo/newtonmiddlesexc1951rlpo_djvu.txt"
    ]
+  },
+  {
+   "name": "Sacred Heart School",
+   "address": "80 Crescent Avenue",
+   "note": "Parish school in Newton Centre listed at 80 Crescent Avenue in the 1940 Newton city directory. Its building was later described as the former Sacred Heart Catholic School building when a Montessori school moved in during 2006.",
+   "start": 1940,
+   "end": 1940,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "https://ldsgenealogy.com/MA/books/Newton-Middlesex-County-Mass-city-directory-1940-part-101.htm",
+    "https://www.wellan.org/school-history"
+   ]
   }
  ],
  "corrections": [
