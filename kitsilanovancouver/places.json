@@ -15378,15 +15378,28 @@
  {
   "name": "MJ Jewellers",
   "address": "2832 Granville St",
-  "start": 2026,
+  "start": 1987,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (jewelry). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2601883,
-  "lng": -123.1385024
+  "lng": -123.1385024,
+  "links": [
+   {
+    "url": "https://retail-insider.com/retail-insider/2018/6/helen-siwak-brief-june-25-2018/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.reminetwork.com/articles/simple-elegance/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.weddingwire.ca/wedding-jewellery/mj-jewellers--e11452",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "1% Skin Lab",

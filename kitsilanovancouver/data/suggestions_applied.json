@@ -4073,6 +4073,19 @@
      "https://westcoastfood.ca/around-the-world-in-metro-vancouver/"
     ]
    }
+  },
+  {
+   "target": "MJ Jewellers",
+   "target_address": "2832 Granville St",
+   "fields": {
+    "start": 1987,
+    "approx": true,
+    "links": [
+     "https://retail-insider.com/retail-insider/2018/6/helen-siwak-brief-june-25-2018/",
+     "https://www.reminetwork.com/articles/simple-elegance/",
+     "https://www.weddingwire.ca/wedding-jewellery/mj-jewellers--e11452"
+    ]
+   }
   }
  ]
 }
