@@ -37,6 +37,18 @@
     "https://SouthChinaSeas.ca/pages/about",
     "https://www.granvilleislandspiceco.com/pages/about"
    ]
+  },
+  {
+   "name": "Granville Island Tea Company",
+   "address": "1689 Johnston St",
+   "note": "Loose-leaf tea shop located in Granville Island Public Market since 1999.",
+   "start": 1999,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.vancouvermom.ca/eats/vancouver-restaurant-enjoy-a-cuppa-at-granville-island-tea-company/"
+   ]
   }
  ],
  "corrections": [

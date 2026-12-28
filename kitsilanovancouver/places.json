@@ -62,6 +62,24 @@
   ]
  },
  {
+  "name": "Granville Island Tea Company",
+  "address": "1689 Johnston St",
+  "start": 1999,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Loose-leaf tea shop located in Granville Island Public Market since 1999.",
+  "lat": 49.2727362,
+  "lng": -123.1352818,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.vancouvermom.ca/eats/vancouver-restaurant-enjoy-a-cuppa-at-granville-island-tea-company/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
