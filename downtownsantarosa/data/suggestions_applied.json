@@ -1261,6 +1261,19 @@
    "links": [
     "https://cinematreasures.org/theaters/65665"
    ]
+  },
+  {
+   "name": "Rosenberg's Department Store",
+   "address": "700 4th Street",
+   "note": "Rosenberg's Department Store opened in its new 700 4th Street building on October 27, 1937 and closed in 1988.",
+   "start": 1937,
+   "end": 1988,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://noehill.com/sonoma/nat1994001497.asp",
+    "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/94001497_text"
+   ]
   }
  ],
  "corrections": [

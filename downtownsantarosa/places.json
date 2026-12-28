@@ -2184,6 +2184,28 @@
   ]
  },
  {
+  "name": "Rosenberg's Department Store",
+  "address": "700 4th Street",
+  "start": 1937,
+  "end": 1988,
+  "category": "retail",
+  "approx": true,
+  "note": "Rosenberg's Department Store opened in its new 700 4th Street building on October 27, 1937 and closed in 1988.",
+  "lat": 38.4411218,
+  "lng": -122.7119042,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/94001497_text",
+    "kind": "History"
+   },
+   {
+    "url": "https://noehill.com/sonoma/nat1994001497.asp",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
