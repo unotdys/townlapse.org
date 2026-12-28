@@ -12101,15 +12101,28 @@
  {
   "name": "Club Pilates",
   "address": "2682 West Broadway",
-  "start": 2026,
+  "start": 2018,
   "end": null,
   "category": "fitness",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (fitness centre). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2639109,
-  "lng": -123.1658524
+  "lng": -123.1658524,
+  "links": [
+   {
+    "url": "https://www.americanspa.com/press-releases/club-pilates-debuts-canadian-market-announces-first-international-studios",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.clubpilates.com/location/kitsilano",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.prnewswire.com/news-releases/club-pilates-debuts-in-canadian-market-announces-first-international-studios-300691845.html",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Beautiful Minds Wellness Center",
