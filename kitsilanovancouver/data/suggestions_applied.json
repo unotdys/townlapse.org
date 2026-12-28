@@ -3448,6 +3448,18 @@
      "https://www.bbb.org/ca/bc/vancouver/profile/beauty-salon/image-west-hair-design-0037-2403181"
     ]
    }
+  },
+  {
+   "target": "Kaboodles",
+   "target_address": "2901 West Broadway",
+   "fields": {
+    "start": 2019,
+    "approx": true,
+    "links": [
+     "https://kaboodlestoystore.com/pages/kaboodles-toy-store-locations",
+     "https://kitsonbroadway.com/wp-content/uploads/2019/09/Annual-Report-2019-V2-xsv.pdf"
+    ]
+   }
   }
  ]
 }

@@ -13188,15 +13188,24 @@
  {
   "name": "Kaboodles",
   "address": "2901 West Broadway",
-  "start": 2026,
+  "start": 2019,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (toys). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2642478,
-  "lng": -123.1704269
+  "lng": -123.1704269,
+  "links": [
+   {
+    "url": "https://kitsonbroadway.com/wp-content/uploads/2019/09/Annual-Report-2019-V2-xsv.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://kaboodlestoystore.com/pages/kaboodles-toy-store-locations",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Plenty",
