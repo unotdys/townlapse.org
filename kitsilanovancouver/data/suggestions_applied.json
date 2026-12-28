@@ -234,6 +234,18 @@
      "https://www.vancouvercoffee.ca/archives/2005/04/wicked_cafe_rev/"
     ]
    }
+  },
+  {
+   "target": "The Improv Centre",
+   "target_address": "1502 Duranleau St",
+   "fields": {
+    "start": 2011,
+    "approx": true,
+    "links": [
+     "https://improvarchive.org/companies/the-improv-centre",
+     "https://theimprovcentre.ca/support/"
+    ]
+   }
   }
  ]
 }

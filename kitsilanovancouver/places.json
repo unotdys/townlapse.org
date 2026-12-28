@@ -969,15 +969,24 @@
  {
   "name": "The Improv Centre",
   "address": "1502 Duranleau St",
-  "start": 2026,
+  "start": 2011,
   "end": null,
   "category": "entertainment",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (theatre). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2707965,
-  "lng": -123.1362969
+  "lng": -123.1362969,
+  "links": [
+   {
+    "url": "https://improvarchive.org/companies/the-improv-centre",
+    "kind": "Article"
+   },
+   {
+    "url": "https://theimprovcentre.ca/support/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Fullhouse",
