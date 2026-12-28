@@ -2818,6 +2818,19 @@
      "https://www.newswire.ca/news-releases/dilawri-group-of-companies-partners-with-brian-ross-in-ferrari-maserati-of-vancouver-810654842.html"
     ]
    }
+  },
+  {
+   "target": "Corkscrew Inn",
+   "target_address": "2735 West 2nd Ave",
+   "fields": {
+    "start": 2003,
+    "end": 2020,
+    "approx": true,
+    "links": [
+     "https://evelazarus.com/vancouvers-top-five-heritage-inns/",
+     "https://www.corkscrewclub.org/wp-content/uploads/QW-2020-august.pdf"
+    ]
+   }
   }
  ]
 }

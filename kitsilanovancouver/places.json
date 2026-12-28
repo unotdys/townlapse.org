@@ -10110,15 +10110,24 @@
  {
   "name": "Corkscrew Inn",
   "address": "2735 West 2nd Ave",
-  "start": 2026,
-  "end": null,
+  "start": 2003,
+  "end": 2020,
   "category": "hotel",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (guest house). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2703225,
-  "lng": -123.1672065
+  "lng": -123.1672065,
+  "links": [
+   {
+    "url": "https://www.corkscrewclub.org/wp-content/uploads/QW-2020-august.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://evelazarus.com/vancouvers-top-five-heritage-inns/",
+    "kind": "History"
+   }
+  ]
  },
  {
   "name": "Maple Beach Bed and Breakfast",
