@@ -1097,6 +1097,19 @@
     "https://historicalsocietysantarosa.org/wp-content/uploads/fall-2014-news-small.pdf",
     "https://strosecatholicschool.org/about-us/history"
    ]
+  },
+  {
+   "name": "Rosenberg's Department Store",
+   "address": "700 Fourth St",
+   "note": "Department store at 700 Fourth St opened October 27, 1937 and closed in 1988.",
+   "start": 1937,
+   "end": 1988,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://noehill.com/sonoma/nat1994001497.asp",
+    "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/94001497_text"
+   ]
   }
  ],
  "corrections": [
