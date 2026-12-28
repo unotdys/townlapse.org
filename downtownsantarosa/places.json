@@ -2222,6 +2222,24 @@
   ]
  },
  {
+  "name": "I.O.O.F. Lodge No. 53",
+  "address": "426 Mendocino Avenue",
+  "start": 1920,
+  "end": 1955,
+  "category": "community",
+  "approx": true,
+  "note": "Opened page: Riley house at 426 Mendocino Avenue; Odd Fellows Lodge no. 53 bought building in 1920 and remained until 1955.",
+  "lat": 38.4423844,
+  "lng": -122.7153048,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://santarosahistory.com/wordpress/category/1909/page/17/",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
