@@ -518,6 +518,19 @@
     "https://www.opentable.com/restaurant/profile/96958",
     "https://www.tripadvisor.ca/Restaurant_Review-g154943-d26999169-Reviews-Lavidas-Vancouver_British_Columbia.html"
    ]
+  },
+  {
+   "name": "Las Margaritas",
+   "address": "1999 West 4th Ave",
+   "note": "Mexican restaurant at 1999 W 4th Ave; official site says its doors opened in 1994.",
+   "start": 1994,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://lasmargaritas.com",
+    "https://lasmargaritas.com/"
+   ]
   }
  ],
  "corrections": [
