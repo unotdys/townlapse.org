@@ -17817,15 +17817,32 @@
  {
   "name": "Be Fresh Market",
   "address": "1900 West 1st Ave",
-  "start": 2026,
+  "start": 2015,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.270511,
-  "lng": -123.1481041
+  "lng": -123.1481041,
+  "links": [
+   {
+    "url": "https://looselipsmag.com/essays-columns/the-june-marquee/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://nomsmagazine.com/kitsilano-market-new-shop-befresh/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.befresh.ca/cypress/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.newswire.ca/news-releases/spud-ca-launching-the-first-fresh-food-digital-marketplace-in-canada-with-consolidated-delivery-for-local-and-independent-food-brands-looking-to-sell-online-837240552.html",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Shoppers Drug Mart",

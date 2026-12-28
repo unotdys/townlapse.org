@@ -4769,6 +4769,20 @@
      "https://www.heritagesitefinder.ca/location/1900-w-12th-ave-vancouver-bc"
     ]
    }
+  },
+  {
+   "target": "Be Fresh Market",
+   "target_address": "1900 West 1st Ave",
+   "fields": {
+    "start": 2015,
+    "approx": true,
+    "links": [
+     "https://looselipsmag.com/essays-columns/the-june-marquee/",
+     "https://nomsmagazine.com/kitsilano-market-new-shop-befresh/",
+     "https://www.befresh.ca/cypress/",
+     "https://www.newswire.ca/news-releases/spud-ca-launching-the-first-fresh-food-digital-marketplace-in-canada-with-consolidated-delivery-for-local-and-independent-food-brands-looking-to-sell-online-837240552.html"
+    ]
+   }
   }
  ]
 }
