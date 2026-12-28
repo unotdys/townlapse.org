@@ -4158,6 +4158,17 @@
      "https://s23.q4cdn.com/206565141/files/doc_news/2013/07/1/Crombie-REIT-Announces-$990MM-Acquisition-Public-Offering-of-$225MM-of-Subs.pdf"
     ]
    }
+  },
+  {
+   "target": "Fairview Baptist Church",
+   "target_address": "1708 West 16th Ave",
+   "fields": {
+    "start": 1951,
+    "approx": true,
+    "links": [
+     "https://www.fairviewbaptistvancouver.ca/about/our-history"
+    ]
+   }
   }
  ]
 }

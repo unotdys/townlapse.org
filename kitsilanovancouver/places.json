@@ -15935,15 +15935,20 @@
  {
   "name": "Fairview Baptist Church",
   "address": "1708 West 16th Ave",
-  "start": 2026,
+  "start": 1951,
   "end": null,
   "category": "worship",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (place of worship). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2568465,
-  "lng": -123.1442882
+  "lng": -123.1442882,
+  "links": [
+   {
+    "url": "https://www.fairviewbaptistvancouver.ca/about/our-history",
+    "kind": "History"
+   }
+  ]
  },
  {
   "name": "Fresh is Best on Broadway",
