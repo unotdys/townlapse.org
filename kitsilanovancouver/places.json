@@ -1066,6 +1066,32 @@
   ]
  },
  {
+  "name": "The Stock Market",
+  "address": "1689 Johnston St",
+  "start": 1986,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Soup/stock stall in Granville Island Public Market since 1986.",
+  "lat": 49.2727362,
+  "lng": -123.1352818,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.flavournetwork.ca/article/best-granville-island-public-market-stands/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.travelawaits.com/2704724/vancouver-granville-island-best-foods-to-try/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.waterviewvancouver.com/best-soups-vancouver/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -14651,32 +14677,6 @@
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2711973,
   "lng": -123.1552278
- },
- {
-  "name": "The Stock Market",
-  "address": "1689 Johnston St",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (deli). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2724183,
-  "lng": -123.1347442
- },
- {
-  "name": "The Market Grill",
-  "address": "1689 Johnston St",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (fast food). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2725176,
-  "lng": -123.1347908
  },
  {
   "name": "Parade",

@@ -634,6 +634,20 @@
     "https://nomsmagazine.com/new-japanese-bento-cafe-opens-kits/",
     "https://nomsmagazine.com/vancouver-cafe-closes-kahve/"
    ]
+  },
+  {
+   "name": "The Stock Market",
+   "address": "1689 Johnston St",
+   "note": "Soup/stock stall in Granville Island Public Market since 1986.",
+   "start": 1986,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.flavournetwork.ca/article/best-granville-island-public-market-stands/",
+    "https://www.travelawaits.com/2704724/vancouver-granville-island-best-foods-to-try/",
+    "https://www.waterviewvancouver.com/best-soups-vancouver/"
+   ]
   }
  ],
  "corrections": [
