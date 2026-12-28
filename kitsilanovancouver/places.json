@@ -574,6 +574,28 @@
   ]
  },
  {
+  "name": "L’Epicerie Rotisserie & Gourmet Shop",
+  "address": "1689 Johnston St",
+  "start": 2012,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Company profile: L'Epicerie Gourmande Canada established in 2012, with its Granville Island shop; second source lists L'Epicerie Gourmande, Granville Island Public Market, 1689 Johnston Street.",
+  "lat": 49.2727362,
+  "lng": -123.1352818,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://granvilleisland.com/directory/lepicerie-rotisserie-gourmet-shop",
+    "kind": "Article"
+   },
+   {
+    "url": "https://myvancity.ca/tag/lepicerie-gourmande/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -3217,28 +3239,6 @@
   "note": "Open today (seafood). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2724451,
   "lng": -123.135356
- },
- {
-  "name": "V&J Plant Shop",
-  "address": "1689 Johnston St",
-  "start": 1979,
-  "end": null,
-  "category": "retail",
-  "approx": true,
-  "source": "osm",
-  "note": "Open today (florist). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.272516,
-  "lng": -123.1355371,
-  "links": [
-   {
-    "url": "https://granvilleisland.com/archive/the-public-markets-44th-anniversary",
-    "kind": "Article"
-   },
-   {
-    "url": "https://vjplantshop.com/pages/our-story",
-    "kind": "Article"
-   }
-  ]
  },
  {
   "name": "Terra Breads",
@@ -15167,19 +15167,6 @@
   "lng": -123.1350263
  },
  {
-  "name": "L’Epicerie Gourmande",
-  "address": "1689 Johnston St",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2725221,
-  "lng": -123.135214
- },
- {
   "name": "Kaisereck Delicatessen",
   "address": "1689 Johnston St",
   "start": 2026,
@@ -16253,19 +16240,6 @@
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2728382,
   "lng": -123.1352869
- },
- {
-  "name": "Gourmet Wok",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (fast food). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2728005,
-  "lng": -123.1353564
  },
  {
   "name": "Kira Kira Nail Spa",
