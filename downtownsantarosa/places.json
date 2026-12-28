@@ -2490,6 +2490,36 @@
   ]
  },
  {
+  "name": "The Senate",
+  "address": "103 Santa Rosa Avenue",
+  "start": 1901,
+  "end": 1922,
+  "category": "food",
+  "approx": true,
+  "note": "Saloon at 103 Main Street (now Santa Rosa Avenue) at Second Street, opened January 26, 1901 and known for its free lunch counter. It operated until 1922 as an unofficial political gathering place near the courthouse.",
+  "lat": 38.4381224,
+  "lng": -122.712581,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://historicalsocietysantarosa.org/wp-content/uploads/2017-Spring-newsletter_Small.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "http://santarosahistory.com/wordpress/2009/04/",
+    "kind": "History"
+   },
+   {
+    "url": "http://santarosahistory.com/wordpress/2017/01/",
+    "kind": "History"
+   },
+   {
+    "url": "https://comstockhousehistory.blogspot.com/search/label/children",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
