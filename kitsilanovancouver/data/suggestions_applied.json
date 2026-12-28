@@ -1023,6 +1023,19 @@
      "https://www.1stdibs.com/dealers/three-centuries-shop/"
     ]
    }
+  },
+  {
+   "target": "The Shoe Box",
+   "target_address": "2996 West Broadway",
+   "fields": {
+    "start": 2025,
+    "approx": true,
+    "links": [
+     "https://opengovca.com/vancouver-business/10-142440",
+     "https://shoeboxca.com/pages/about-us",
+     "https://us4.campaign-archive.com/?u=270d9e0134115bd2792bd1a8f&id=abf4334644"
+    ]
+   }
   }
  ]
 }
