@@ -11922,15 +11922,32 @@
  {
   "name": "Polestar Vancouver",
   "address": "2211 Burrard St",
-  "start": 2026,
+  "start": 2023,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (car). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2660471,
-  "lng": -123.1458676
+  "lng": -123.1458676,
+  "links": [
+   {
+    "url": "https://vancouver.cdncompanies.com/car-dealer/london-motorcars-1994-ltd-vancouver/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.automotiveworld.com/news/polestar-3-makes-canadian-debut-at-new-retail-space-in-vancouver-and-fully-charged-show/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.guideautoweb.com/en/articles/71746/polestar-3-makes-canadian-debut-in-vancouver/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.polestarvancouver.com/en/about-us",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Atlas Appliance Repair",

@@ -3106,6 +3106,20 @@
      "https://www.bigleaguesportsexcellence.ca/pages/about-us"
     ]
    }
+  },
+  {
+   "target": "Polestar Vancouver",
+   "target_address": "2211 Burrard St",
+   "fields": {
+    "start": 2023,
+    "approx": true,
+    "links": [
+     "https://vancouver.cdncompanies.com/car-dealer/london-motorcars-1994-ltd-vancouver/",
+     "https://www.automotiveworld.com/news/polestar-3-makes-canadian-debut-at-new-retail-space-in-vancouver-and-fully-charged-show/",
+     "https://www.guideautoweb.com/en/articles/71746/polestar-3-makes-canadian-debut-in-vancouver/",
+     "https://www.polestarvancouver.com/en/about-us"
+    ]
+   }
   }
  ]
 }
