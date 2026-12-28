@@ -1867,6 +1867,19 @@
      "https://www.linkedin.com/pulse/first-ten-years-robert-smith-tt1tc"
     ]
    }
+  },
+  {
+   "target": "Country Beads",
+   "target_address": "2015 West 4th Ave",
+   "fields": {
+    "start": 1994,
+    "approx": true,
+    "links": [
+     "http://www.countrybeads.com/",
+     "https://countrybeadsvancouver.blogspot.com/2013/06/welcome.html",
+     "https://crafter.org/beading/shopping/Vancouver.html"
+    ]
+   }
   }
  ]
 }

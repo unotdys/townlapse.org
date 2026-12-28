@@ -6764,15 +6764,28 @@
  {
   "name": "Country Beads",
   "address": "2015 West 4th Ave",
-  "start": 2026,
+  "start": 1994,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (craft). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2682189,
-  "lng": -123.1508038
+  "lng": -123.1508038,
+  "links": [
+   {
+    "url": "http://www.countrybeads.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://countrybeadsvancouver.blogspot.com/2013/06/welcome.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://crafter.org/beading/shopping/Vancouver.html",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Blue Sky",
