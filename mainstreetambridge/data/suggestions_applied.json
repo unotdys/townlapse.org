@@ -302,6 +302,19 @@
    "links": [
     "http://ambridgememories.blogspot.com/2016/03/j-c-penney-1929.html"
    ]
+  },
+  {
+   "name": "Saint Mary Byzantine Catholic Church",
+   "address": "640 Park Road",
+   "note": "Parish first Divine Liturgy 3 Nov 1940; Pittsburgh Catholic July 1941 reported dedication of St Mary's Church at 640 Park Road Ambridge 27 July 1941. New church complex dedicated 1963 (current 624 Park Road), so 1963 ends original 640 Park Road church.",
+   "start": 1940,
+   "end": 1963,
+   "category": "worship",
+   "approx": true,
+   "links": [
+    "http://digital.library.duq.edu/digital/api/collection/pc4/id/12151/download",
+    "https://archpitt.org/place/ambridgepa-2/"
+   ]
   }
  ],
  "corrections": [
