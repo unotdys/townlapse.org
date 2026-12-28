@@ -1685,15 +1685,28 @@
  {
   "name": "Provisions Kitsilano",
   "address": "2296 West 4th Ave",
-  "start": 2026,
+  "start": 2025,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2680441,
-  "lng": -123.1573309
+  "lng": -123.1573309,
+  "links": [
+   {
+    "url": "https://provisionscafe.com/discover-the-new-provisions-in-kitsilano/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vancouverguardian.com/provisions-whistler-cafe-opens-kitsilano-outpost/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kitsilano.ca/2025/06/03/provisions-kitsilano-brings-craft-and-comfort-to-the-heart-of-west-4th/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Kitsilano Wine Cellar",
