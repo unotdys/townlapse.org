@@ -2348,17 +2348,30 @@
   "lng": -123.135278
  },
  {
-  "name": "Apollinia",
+  "name": "Apollonia Greek Restaurant",
   "address": "1830 Fir St",
-  "start": 2026,
+  "start": 2002,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2693793,
-  "lng": -123.1406248
+  "lng": -123.1406248,
+  "links": [
+   {
+    "url": "https://www.menupix.com/vancouver/restaurants/1111025/Apollonia-Greek-Restaurant-Vancouver-BC",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.ourfoodfix.com/blog/best-greek-food-vancouver-souvlaki-guide",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.thebestvancouver.com/best-greek-restaurants-vancouver/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "JJ Bean",

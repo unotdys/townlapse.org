@@ -501,6 +501,20 @@
      "https://www.sedarplus.ca/csa-party/records/document.html?id=c87dfe22f5239562a3f6801b7b1db59839a7168755929c5013387bcb677ea22f"
     ]
    }
+  },
+  {
+   "target": "Apollinia",
+   "target_address": "1830 Fir St",
+   "fields": {
+    "name": "Apollonia Greek Restaurant",
+    "start": 2002,
+    "approx": true,
+    "links": [
+     "https://www.menupix.com/vancouver/restaurants/1111025/Apollonia-Greek-Restaurant-Vancouver-BC",
+     "https://www.ourfoodfix.com/blog/best-greek-food-vancouver-souvlaki-guide",
+     "https://www.thebestvancouver.com/best-greek-restaurants-vancouver/"
+    ]
+   }
   }
  ]
 }
