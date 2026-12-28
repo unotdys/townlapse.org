@@ -7373,15 +7373,20 @@
  {
   "name": "The Regal Beagle",
   "address": "2283 West Broadway",
-  "start": 2026,
+  "start": 1997,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (pub). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2640449,
-  "lng": -123.1567706
+  "lng": -123.1567706,
+  "links": [
+   {
+    "url": "https://storeys.com/2245-2283-broadway-kitsilano-rezoning-dayhu/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "IGA",
