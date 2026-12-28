@@ -859,6 +859,19 @@
     "http://santarosahistory.com/wordpress/category/industry/",
     "https://northbaydigital.sonoma.edu/digital/collection/Lebaron/id/114/rec/70"
    ]
+  },
+  {
+   "name": "Church of One Tree",
+   "address": "492 Sonoma Avenue",
+   "note": "The 1874 Gothic Revival church, built from a single redwood tree, was moved to 492 Sonoma Avenue fronting Juilliard Park in 1957 and is a designated Santa Rosa Historic Landmark. The city still lists it at Juilliard Park, though not currently available for reservations.",
+   "start": 1957,
+   "end": null,
+   "category": "landmark",
+   "approx": true,
+   "links": [
+    "https://www.SRCity.org/DocumentCenter/View/39111/01-Juilliard-Park-Potential-Historic-District-072922",
+    "https://www.srcity.org/facilities/facility/details/Juilliard-Park-81"
+   ]
   }
  ],
  "corrections": [
