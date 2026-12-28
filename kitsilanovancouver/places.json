@@ -8075,15 +8075,20 @@
  {
   "name": "La Glace",
   "address": "2785 West 16th Ave",
-  "start": 2026,
+  "start": 2017,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (ice cream). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2579705,
-  "lng": -123.1679754
+  "lng": -123.1679754,
+  "links": [
+   {
+    "url": "https://myvancity.ca/2017/07/20/hearts-melt-vancouvers-newest-ice-cream-parlour/?utm_source=rss&utm_medium=rss&utm_campaign=hearts-melt-vancouvers-newest-ice-cream-parlour",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Sweet Obsession",
