@@ -531,6 +531,19 @@
      "https://www.pahouse.com/Matzie/InTheNews/NewsRelease/?id=122991"
     ]
    }
+  },
+  {
+   "target": "Saints Peter and Paul Ukrainian Catholic Church",
+   "target_address": "404 6th Street",
+   "fields": {
+    "start": 1907,
+    "approx": true,
+    "links": [
+     "https://sspeter-paul.com/",
+     "https://www.bcpahistory.org/beavercounty/BeaverCountyTopical/Churches/ChurchesbyDenomination/Catholic/CatholicAmbridgeMSU84.html",
+     "https://www.catholicconnect.io/parish/sts-peter-and-paul-ukrainian-ambridge-pa"
+    ]
+   }
   }
  ]
 }
