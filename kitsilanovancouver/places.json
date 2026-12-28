@@ -1301,15 +1301,24 @@
  {
   "name": "The Right Shoe",
   "address": "1601 West 4th Ave",
-  "start": 2026,
+  "start": 1991,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (shoes). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2681006,
-  "lng": -123.1410372
+  "lng": -123.1410372,
+  "links": [
+   {
+    "url": "https://www.therightshoe.ca/pages/about-us",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.therightshoe.ca/pages/faq",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Subway",
