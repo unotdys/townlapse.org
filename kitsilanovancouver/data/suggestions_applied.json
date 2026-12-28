@@ -769,6 +769,18 @@
      "https://www.panefromheaven.com/our-story"
     ]
    }
+  },
+  {
+   "target": "Chocolate Arts",
+   "target_address": "1620 West 3rd Ave",
+   "fields": {
+    "start": 2012,
+    "approx": true,
+    "links": [
+     "https://modernmixvancouver.com/2013/02/07/celebrating-20-years-of-chocolate-arts-and-sweet-delights/",
+     "https://scoutmagazine.ca/chocolate-arts/"
+    ]
+   }
   }
  ]
 }
