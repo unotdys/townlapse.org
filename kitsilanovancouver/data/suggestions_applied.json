@@ -710,6 +710,18 @@
    "links": [
     "https://vancouver.page/business/helly-hansen-vancouver-west-4th/"
    ]
+  },
+  {
+   "name": "Purebread",
+   "address": "1864 West 4th Avenue",
+   "note": "Bakery and cafe opened June 1, 2024 on West 4th and closed March 29, 2026.",
+   "start": 2024,
+   "end": 2026,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://nomsmagazine.com/kitsilano-purebread-west-4th-closure/"
+   ]
   }
  ],
  "corrections": [
