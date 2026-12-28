@@ -13257,16 +13257,33 @@
  },
  {
   "name": "Dona Lucia",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "2813 West Broadway",
+  "start": 2008,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (beauty). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2642329,
-  "lng": -123.1688224
+  "note": "Dona Lucia Esthetics Salon was founded in 2008 and operates at 2813 West Broadway in Kitsilano.",
+  "lat": 49.2643218,
+  "lng": -123.1687413,
+  "links": [
+   {
+    "url": "https://vancouver.page/business/dona-lucia-esthetics-salon/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.bbb.org/ca/bc/vancouver/profile/beauty-salon/dona-lucia-esthetics-salon-0037-1265009",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.donaluciaesthetics.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.donaluciaesthetics.com/contact/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Unveil Coffee Roasters",

@@ -3472,6 +3472,22 @@
      "https://www.getplenty.com/blogs/journal/meet-the-creator-introduction"
     ]
    }
+  },
+  {
+   "target": "Dona Lucia",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "2813 West Broadway",
+    "note": "Dona Lucia Esthetics Salon was founded in 2008 and operates at 2813 West Broadway in Kitsilano.",
+    "start": 2008,
+    "approx": true,
+    "links": [
+     "https://vancouver.page/business/dona-lucia-esthetics-salon/",
+     "https://www.bbb.org/ca/bc/vancouver/profile/beauty-salon/dona-lucia-esthetics-salon-0037-1265009",
+     "https://www.donaluciaesthetics.com/",
+     "https://www.donaluciaesthetics.com/contact/"
+    ]
+   }
   }
  ]
 }
