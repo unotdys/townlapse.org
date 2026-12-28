@@ -11181,15 +11181,20 @@
  {
   "name": "Cherry Pick Vintage",
   "address": "2754 West Broadway",
-  "start": 2026,
+  "start": 2023,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2638818,
-  "lng": -123.1674309
+  "lng": -123.1674309,
+  "links": [
+   {
+    "url": "https://vanmag.com/style/stores/6-new-vintage-clothing-stores-to-visit-in-vancouver/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Aritzia",

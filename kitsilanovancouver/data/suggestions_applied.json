@@ -2987,6 +2987,17 @@
      "https://retail-insider.com/retail-insider/2026/12/vancouver-luxury-resale-pioneer-turnabout-expands-after-48-years-in-business/"
     ]
    }
+  },
+  {
+   "target": "Cherry Pick Vintage",
+   "target_address": "2754 West Broadway",
+   "fields": {
+    "start": 2023,
+    "approx": true,
+    "links": [
+     "https://vanmag.com/style/stores/6-new-vintage-clothing-stores-to-visit-in-vancouver/"
+    ]
+   }
   }
  ]
 }
