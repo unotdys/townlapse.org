@@ -3056,6 +3056,19 @@
      "https://www.yovancouver.com/en/news/article/article-auto-8e96a260225f4b4d01ee6b4868f68e3f"
     ]
    }
+  },
+  {
+   "target": "Aveda",
+   "target_address": "2714 Granville St",
+   "fields": {
+    "start": 2004,
+    "category": "services",
+    "approx": true,
+    "links": [
+     "https://www.beautynailhairsalons.com/CA/Vancouver/291754996763/Civello-Vancouver",
+     "https://www.morebespokebeauty.ca/"
+    ]
+   }
   }
  ]
 }
