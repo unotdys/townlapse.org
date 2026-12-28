@@ -12235,15 +12235,24 @@
  {
   "name": "Hollywood Theatre",
   "address": "3123 West Broadway",
-  "start": 2026,
+  "start": 1935,
   "end": null,
   "category": "entertainment",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (theatre). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2643349,
-  "lng": -123.1745647
+  "lng": -123.1745647,
+  "links": [
+   {
+    "url": "https://vancouver.ca/docs/council/vher20180409ag.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.heritagesitefinder.ca/location/3123-w-broadway-vancouver-bc",
+    "kind": "History"
+   }
+  ]
  },
  {
   "name": "Canada Computers",

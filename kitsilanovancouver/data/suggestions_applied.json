@@ -3170,6 +3170,18 @@
      "https://www.pmq.com/nats-new-york-pizza-in-vancouver/"
     ]
    }
+  },
+  {
+   "target": "Hollywood Theatre",
+   "target_address": "3123 West Broadway",
+   "fields": {
+    "start": 1935,
+    "approx": true,
+    "links": [
+     "https://vancouver.ca/docs/council/vher20180409ag.pdf",
+     "https://www.heritagesitefinder.ca/location/3123-w-broadway-vancouver-bc"
+    ]
+   }
   }
  ]
 }
