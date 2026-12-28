@@ -3303,6 +3303,20 @@
      "https://www.smoochfood.com/2024/"
     ]
    }
+  },
+  {
+   "target": "Vesperia Manga & Comics",
+   "target_address": "1935 West Broadway",
+   "fields": {
+    "start": 2024,
+    "approx": true,
+    "links": [
+     "https://bsky.app/profile/vesperiacomics.com/post/3n4lf36jqwk2f",
+     "https://vesperiacomics.com/about",
+     "https://www.bookworldcanada.com/article/768834758-vesperia-manga-comics-celebrates-its-grand-opening-on-west-broadway",
+     "https://www.einpresswire.com/article/768834758/vesperia-manga-comics-celebrates-its-grand-opening-on-west-broadway"
+    ]
+   }
   }
  ]
 }
