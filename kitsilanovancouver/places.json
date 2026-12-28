@@ -4885,15 +4885,24 @@
  {
   "name": "Kitsilano Barbers",
   "address": "2387 West 4th Ave",
-  "start": 2026,
+  "start": 1946,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (hairdresser). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2683595,
-  "lng": -123.1593381
+  "lng": -123.1593381,
+  "links": [
+   {
+    "url": "http://kitsilanobarbers.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.vancitylookout.com/p/vancouver-chinatown-changes-downtown",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Luxury Motor",
