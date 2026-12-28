@@ -10319,15 +10319,24 @@
  {
   "name": "KITS Cafe & Eyewear",
   "address": "1500 Yew St",
-  "start": 2026,
+  "start": 2021,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2724795,
-  "lng": -123.154817
+  "lng": -123.154817,
+  "links": [
+   {
+    "url": "https://ir.kits.com/news/news-details/2025/KITS-Eyecare-Expands-Retail-Footprint-with-Toronto-Store-Opening-in-Q1-2026/default.aspx",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.travelmag.com/coffee-shops-kitsilano/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Contrast Lash Studio",

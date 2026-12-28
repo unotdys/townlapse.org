@@ -2718,6 +2718,18 @@
      "https://www.vancouvercoffeesnob.com/news/vancouver-coffee-shops-coming-in-2020/"
     ]
    }
+  },
+  {
+   "target": "KITS Cafe & Eyewear",
+   "target_address": "1500 Yew St",
+   "fields": {
+    "start": 2021,
+    "approx": true,
+    "links": [
+     "https://ir.kits.com/news/news-details/2025/KITS-Eyecare-Expands-Retail-Footprint-with-Toronto-Store-Opening-in-Q1-2026/default.aspx",
+     "https://www.travelmag.com/coffee-shops-kitsilano/"
+    ]
+   }
   }
  ]
 }
