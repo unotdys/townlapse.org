@@ -265,6 +265,19 @@
     "https://www.topwok.com/",
     "https://www.tripadvisor.in/ShowUserReviews-g190800-d752257-r115500094-Top_Wok-Christchurch_Bournemouth_Christchurch_and_Poole_Dorset_England.html"
    ]
+  },
+  {
+   "name": "Place Mill",
+   "address": "2 Quay Road, Christchurch, Dorset BH23 1BU",
+   "note": "Historic watermill on Christchurch Quay taken back by the council in 1980 for restoration and to be made open to the public. It now hosts mill displays and free artist/maker exhibitions.",
+   "start": 1980,
+   "end": null,
+   "category": "landmark",
+   "approx": true,
+   "links": [
+    "https://www.fid.bcpcouncil.gov.uk/family-information-directory/directory/activities/arts-crafts-and-media/place-mill",
+    "https://www.visit-christchurch.co.uk/listing/place-mill/328855301/"
+   ]
   }
  ],
  "corrections": [
