@@ -4993,6 +4993,20 @@
      "https://www.notablelife.com/vancouver-weekender-july-19-through-21-2013/"
     ]
    }
+  },
+  {
+   "target": "Museum of Vancouver",
+   "target_address": "1100 Chestnut St",
+   "fields": {
+    "start": 1968,
+    "category": "civic",
+    "approx": true,
+    "links": [
+     "https://museumofvancouver.ca/about-us",
+     "https://museumofvancouver.ca/directions-to-mov",
+     "https://museumofvancouver.ca/history"
+    ]
+   }
   }
  ]
 }

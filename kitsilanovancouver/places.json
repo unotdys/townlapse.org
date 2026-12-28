@@ -18532,14 +18532,27 @@
  {
   "name": "Museum of Vancouver",
   "address": "1100 Chestnut St",
-  "start": 2026,
+  "start": 1968,
   "end": null,
-  "category": "community",
-  "approx": false,
-  "start_unknown": true,
+  "category": "civic",
+  "approx": true,
   "source": "osm",
   "note": "Open today (museum). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2763555,
-  "lng": -123.1444446
+  "lng": -123.1444446,
+  "links": [
+   {
+    "url": "https://museumofvancouver.ca/about-us",
+    "kind": "History"
+   },
+   {
+    "url": "https://museumofvancouver.ca/directions-to-mov",
+    "kind": "History"
+   },
+   {
+    "url": "https://museumofvancouver.ca/history",
+    "kind": "History"
+   }
+  ]
  }
 ]
