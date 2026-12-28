@@ -329,6 +329,19 @@
    "links": [
     "http://www.bob-mockford.co.uk/museum/hdwd/times/2708a/"
    ]
+  },
+  {
+   "name": "Romney Green Workshop",
+   "address": "3 Bridge Street",
+   "note": "A furniture workshop and direct-sales shop occupied a former grocer shop on Bridge Street from August 1919. The street was renumbered in the 1930s, making the workshop address 3 Bridge Street, and it remained there until 1945.",
+   "start": 1919,
+   "end": 1945,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://dorsetlife.co.uk/christchurchs-gentleman-craftsman/",
+    "https://heritage.dorsetcouncil.gov.uk/Monument/MDO15684"
+   ]
   }
  ],
  "corrections": [

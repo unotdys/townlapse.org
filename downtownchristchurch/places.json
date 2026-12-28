@@ -560,6 +560,28 @@
   ]
  },
  {
+  "name": "Romney Green Workshop",
+  "address": "3 Bridge Street",
+  "start": 1919,
+  "end": 1945,
+  "category": "retail",
+  "approx": true,
+  "note": "A furniture workshop and direct-sales shop occupied a former grocer shop on Bridge Street from August 1919. The street was renumbered in the 1930s, making the workshop address 3 Bridge Street, and it remained there until 1945.",
+  "lat": 50.7343024,
+  "lng": -1.7729263,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://heritage.dorsetcouncil.gov.uk/Monument/MDO15684",
+    "kind": "History"
+   },
+   {
+    "url": "https://dorsetlife.co.uk/christchurchs-gentleman-craftsman/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Bailey Bridge",
   "address": "Bailey Dr",
   "start": 2026,
