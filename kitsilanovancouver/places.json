@@ -16832,12 +16832,21 @@
   "start": 2026,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (houseware). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2591086,
-  "lng": -123.1389461
+  "lng": -123.1389461,
+  "links": [
+   {
+    "url": "http://www.daydreamfactory.ca/locations",
+    "kind": "Article"
+   },
+   {
+    "url": "https://opengovca.com/vancouver-business/09-138836",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Le Creuset",

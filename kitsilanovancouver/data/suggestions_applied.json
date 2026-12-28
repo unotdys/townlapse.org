@@ -4516,6 +4516,18 @@
      "https://nomsmagazine.com/new-befresh-market-kitsilano-open/"
     ]
    }
+  },
+  {
+   "target": "Daydream Factory",
+   "target_address": "2987 Granville St",
+   "fields": {
+    "start": 2026,
+    "approx": true,
+    "links": [
+     "http://www.daydreamfactory.ca/locations",
+     "https://opengovca.com/vancouver-business/09-138836"
+    ]
+   }
   }
  ]
 }
