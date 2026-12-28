@@ -464,6 +464,21 @@
     "https://ldsgenealogy.com/MA/books/Newton-Middlesex-County-Mass-city-directory-1963-part-132.htm",
     "https://ldsgenealogy.com/MA/books/Newton-Middlesex-County-Mass-city-directory-1963-part-3.htm"
    ]
+  },
+  {
+   "name": "Sacred Heart Church",
+   "address": "1317 Centre Street",
+   "note": "Catholic church on Centre Street in Newton Centre, solemnly dedicated October 1, 1899; current parish page lists the church at 1317 Centre Street with current Mass times.",
+   "start": 1899,
+   "end": null,
+   "category": "worship",
+   "approx": true,
+   "links": [
+    "https://buildingsofnewengland.com/2024/02/08/sacred-heart-church-newton-1899/",
+    "https://ldsgenealogy.com/MA/books/Newton-Garden-City-of-the-Commonwealth-part-14.htm",
+    "https://thebostonpilot.com/bcd/web_parish.asp?ektronid=4678",
+    "https://www.catholicconnect.io/parish/sacred-heart-newton-ma"
+   ]
   }
  ],
  "corrections": [

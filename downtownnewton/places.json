@@ -808,6 +808,36 @@
   ]
  },
  {
+  "name": "Sacred Heart Church",
+  "address": "1317 Centre Street",
+  "start": 1899,
+  "end": null,
+  "category": "worship",
+  "approx": true,
+  "note": "Catholic church on Centre Street in Newton Centre, solemnly dedicated October 1, 1899; current parish page lists the church at 1317 Centre Street with current Mass times.",
+  "lat": 42.3289899,
+  "lng": -71.1961059,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://buildingsofnewengland.com/2024/02/08/sacred-heart-church-newton-1899/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://ldsgenealogy.com/MA/books/Newton-Garden-City-of-the-Commonwealth-part-14.htm",
+    "kind": "Article"
+   },
+   {
+    "url": "https://thebostonpilot.com/bcd/web_parish.asp?ektronid=4678",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.catholicconnect.io/parish/sacred-heart-newton-ma",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Newton Fire Department - Station 3",
   "address": "31 Willow St",
   "start": 2017,
