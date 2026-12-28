@@ -12,6 +12,18 @@
     "https://granvilleisland.com/archive/the-public-markets-44th-anniversary",
     "https://www.flavournetwork.ca/article/best-granville-island-public-market-stands/"
    ]
+  },
+  {
+   "name": "Zara's",
+   "address": "1689 Johnston St",
+   "note": "Family-owned Italian deli in Granville Island Public Market since 1987, selling fresh pasta and Italian ingredients.",
+   "start": 1987,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.flavournetwork.ca/article/best-granville-island-public-market-stands/"
+   ]
   }
  ],
  "corrections": [

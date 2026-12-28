@@ -22,6 +22,24 @@
   ]
  },
  {
+  "name": "Zara's",
+  "address": "1689 Johnston St",
+  "start": 1987,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Family-owned Italian deli in Granville Island Public Market since 1987, selling fresh pasta and Italian ingredients.",
+  "lat": 49.2727362,
+  "lng": -123.1352818,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.flavournetwork.ca/article/best-granville-island-public-market-stands/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -2754,19 +2772,6 @@
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2724188,
   "lng": -123.134633
- },
- {
-  "name": "Zara's",
-  "address": "1689 Johnston St",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (deli). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2723629,
-  "lng": -123.134879
  },
  {
   "name": "Granville Island Tea Company",
