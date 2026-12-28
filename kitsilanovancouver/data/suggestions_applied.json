@@ -5599,6 +5599,19 @@
      "https://vancouver.foodiepulse.com/newly-opened-vancouver-restaurants-spring-edition-2022/"
     ]
    }
+  },
+  {
+   "target": "Jo's Italian Deli",
+   "target_address": "2505 Alma St",
+   "fields": {
+    "start": 2021,
+    "approx": true,
+    "links": [
+     "https://curiocity.com/15-new-restaurants-around-vancouver-you-need-to-try-this-spring/amp/",
+     "https://nomsmagazine.com/pasta-spot-expanding-mount-pleasant-jositaliandeli/",
+     "https://www.jositaliandeli.com/copy-of-about-new"
+    ]
+   }
   }
  ]
 }
