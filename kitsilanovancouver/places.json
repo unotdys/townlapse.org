@@ -1114,6 +1114,28 @@
   ]
  },
  {
+  "name": "SATOE",
+  "address": "2688 West Broadway",
+  "start": 2025,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Indonesian restaurant opened in Kitsilano in 2025; confirmed open Dec 2026.",
+  "lat": 49.2639053,
+  "lng": -123.1661346,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://vancouvermix.com/posts/best-indonesian-restaurants-metro-vancouver",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vancouvermix.com/posts/best-malaysian-singaporean-restaurants-vancouver",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,

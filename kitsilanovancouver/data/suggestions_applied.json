@@ -661,6 +661,19 @@
     "https://nomsmagazine.com/heartbreak-kitsilano-the-ellis-closing/",
     "https://www.shermansfoodadventures.com/2017/11/the-ellis.html"
    ]
+  },
+  {
+   "name": "SATOE",
+   "address": "2688 West Broadway",
+   "note": "Indonesian restaurant opened in Kitsilano in 2025; confirmed open Dec 2026.",
+   "start": 2025,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://vancouvermix.com/posts/best-indonesian-restaurants-metro-vancouver",
+    "https://vancouvermix.com/posts/best-malaysian-singaporean-restaurants-vancouver"
+   ]
   }
  ],
  "corrections": [
