@@ -694,6 +694,18 @@
      "https://www.arbutuscoffee.ca/arbutus-bumble-bees/"
     ]
    }
+  },
+  {
+   "target": "Caf\u00e9 Prado",
+   "target_address": "1809 Fir St",
+   "fields": {
+    "start": 2017,
+    "approx": true,
+    "links": [
+     "https://scoutmagazine.ca/anticipated-openings/",
+     "https://scoutmagazine.ca/opening-soon-new-prado-opens-tomorrow-just-around-the-corner-from-granville-island/"
+    ]
+   }
   }
  ]
 }
