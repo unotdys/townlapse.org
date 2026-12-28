@@ -434,6 +434,28 @@
   ]
  },
  {
+  "name": "Benton Brothers Fine Cheese",
+  "address": "1689 Johnston St",
+  "start": 2011,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "First shown at this address in 2012, when a Best of the City guide listed Benton Brothers at 1689 Johnston; a 2017 profile says they had moved into the Granville Island Public Market about six years earlier.",
+  "lat": 49.2727362,
+  "lng": -123.1352818,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://pagesarchive.blackpress.ca/BC/Processed/VAN/120315/VANN120315_B19.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://montecristomagazine.com/food-and-drink/benton-brothers-fine-cheese",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -14019,19 +14041,6 @@
   "lng": -123.1347442
  },
  {
-  "name": "Laurelle's Fine Foods",
-  "address": "1689 Johnston St",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (deli). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2724582,
-  "lng": -123.1348564
- },
- {
   "name": "The Market Grill",
   "address": "1689 Johnston St",
   "start": 2026,
@@ -14900,19 +14909,6 @@
   "note": "Open today (fitness centre). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2693216,
   "lng": -123.1343029
- },
- {
-  "name": "Benton Brothers Fine Cheese",
-  "address": "1689 Johnston St",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (cheese). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2725652,
-  "lng": -123.1355169
  },
  {
   "name": "The Lemon Square",
