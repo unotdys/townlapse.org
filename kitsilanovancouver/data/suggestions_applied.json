@@ -4783,6 +4783,17 @@
      "https://www.newswire.ca/news-releases/spud-ca-launching-the-first-fresh-food-digital-marketplace-in-canada-with-consolidated-delivery-for-local-and-independent-food-brands-looking-to-sell-online-837240552.html"
     ]
    }
+  },
+  {
+   "target": "Crafthouse",
+   "target_address": "1386 Cartwright St",
+   "fields": {
+    "start": 1986,
+    "approx": true,
+    "links": [
+     "https://craftcouncilbc.ca/about/history/"
+    ]
+   }
   }
  ]
 }

@@ -17546,15 +17546,20 @@
  {
   "name": "Crafthouse",
   "address": "1386 Cartwright St",
-  "start": 2026,
+  "start": 1986,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (art). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2697953,
-  "lng": -123.1348505
+  "lng": -123.1348505,
+  "links": [
+   {
+    "url": "https://craftcouncilbc.ca/about/history/",
+    "kind": "History"
+   }
+  ]
  },
  {
   "name": "Ararat Carpets",
