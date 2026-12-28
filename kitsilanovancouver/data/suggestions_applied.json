@@ -476,6 +476,18 @@
      "https://boboli.ca/pages/about"
     ]
    }
+  },
+  {
+   "target": "Sophies Cosmic Cafe",
+   "target_address": "2095 West 4th Ave",
+   "fields": {
+    "start": 1988,
+    "approx": true,
+    "links": [
+     "https://scoutmagazine.ca/sophies-cosmic-cafe/",
+     "https://www.hunterrealestate.ca/blog/best-brunch-spots-kitsilano-vancouver/"
+    ]
+   }
   }
  ]
 }

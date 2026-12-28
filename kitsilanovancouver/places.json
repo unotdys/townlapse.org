@@ -2276,15 +2276,24 @@
  {
   "name": "Sophies Cosmic Cafe",
   "address": "2095 West 4th Ave",
-  "start": 2026,
+  "start": 1988,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2682468,
-  "lng": -123.1525549
+  "lng": -123.1525549,
+  "links": [
+   {
+    "url": "https://scoutmagazine.ca/sophies-cosmic-cafe/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hunterrealestate.ca/blog/best-brunch-spots-kitsilano-vancouver/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Mint",
