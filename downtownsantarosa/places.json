@@ -2006,6 +2006,32 @@
   ]
  },
  {
+  "name": "St. Rose Catholic Church",
+  "address": "398 10th Street",
+  "start": 1901,
+  "end": null,
+  "category": "worship",
+  "approx": true,
+  "note": "Gothic stone church dedicated July 21, 1901 and photographed at 545 B Street in 1941; parish still offers daily and weekend Masses.",
+  "lat": 38.4436766,
+  "lng": -122.7190201,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://digital.sonomalibrary.org/documents/detail/82094",
+    "kind": "History"
+   },
+   {
+    "url": "https://historicalsocietysantarosa.org/wp-content/uploads/2017-Fall_small.pdf#page=9",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.catholicconnect.io/parish/st-rose-santa-rosa-ca",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
