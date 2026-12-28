@@ -2932,15 +2932,20 @@
  {
   "name": "Bradford Decorative Hardware Studio",
   "address": "1880 Fir St",
-  "start": 2026,
+  "start": 2019,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (interior decoration). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2691419,
-  "lng": -123.1405767
+  "lng": -123.1405767,
+  "links": [
+   {
+    "url": "https://bradfordhardware.com/our-story/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Casa",

@@ -733,6 +733,17 @@
      "https://www.yellowpages.ca/pl/shop-the-neighbourhood-highlights-in-vancouver-P2721"
     ]
    }
+  },
+  {
+   "target": "Bradford Decorative Hardware Studio",
+   "target_address": "1880 Fir St",
+   "fields": {
+    "start": 2019,
+    "approx": true,
+    "links": [
+     "https://bradfordhardware.com/our-story/"
+    ]
+   }
   }
  ]
 }
