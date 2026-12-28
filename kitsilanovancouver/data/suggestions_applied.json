@@ -863,6 +863,18 @@
      "https://turnabout.com/pages/locations"
     ]
    }
+  },
+  {
+   "target": "Nuba",
+   "target_address": "3116 West Broadway",
+   "fields": {
+    "start": 2012,
+    "approx": true,
+    "links": [
+     "https://montecristomagazine.com/magazine/winter-2012/architect-scott-cohen",
+     "https://scoutmagazine.ca/goods-nuba-opens-new-taverna-in-kits-sets-launch-party-for-tuesday-may-29th/"
+    ]
+   }
   }
  ]
 }
