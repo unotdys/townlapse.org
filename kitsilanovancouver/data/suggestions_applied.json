@@ -2428,6 +2428,18 @@
      "https://north.ink/the-road-to-our-business-license/"
     ]
    }
+  },
+  {
+   "target": "Wet Coast Wool",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "2923 West 4th Ave",
+    "start": 2012,
+    "approx": true,
+    "links": [
+     "https://bcliving.ca/shopping-style/shopping/start-knitting-stores-classes-bc/"
+    ]
+   }
   }
  ]
 }
