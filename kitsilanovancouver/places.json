@@ -432,15 +432,24 @@
  {
   "name": "Hip Baby",
   "address": "2110 West 4th Ave",
-  "start": 2026,
+  "start": 1995,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
-  "note": "Open today (baby goods). Listed in OpenStreetMap; the year it opened isn't known yet.",
+  "note": "Baby and children's store at 2110 West 4th Avenue originally opened in 1995; changed hands and was revamped in February 2009.",
   "lat": 49.2679982,
-  "lng": -123.153081
+  "lng": -123.153081,
+  "links": [
+   {
+    "url": "https://www.hipbaby.com/service/privacy-policy/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.vancouvermom.ca/for-kids/gear/hip-baby-review/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Loblaws",

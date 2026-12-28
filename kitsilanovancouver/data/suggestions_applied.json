@@ -114,6 +114,19 @@
      "https://scoutmagazine.ca/fiore-famiglia-seeks-sous-chef-full-time-line-cook/"
     ]
    }
+  },
+  {
+   "target": "Hip Baby",
+   "target_address": "2110 West 4th Ave",
+   "fields": {
+    "note": "Baby and children's store at 2110 West 4th Avenue originally opened in 1995; changed hands and was revamped in February 2009.",
+    "start": 1995,
+    "approx": true,
+    "links": [
+     "https://www.hipbaby.com/service/privacy-policy/",
+     "https://www.vancouvermom.ca/for-kids/gear/hip-baby-review/"
+    ]
+   }
   }
  ]
 }
