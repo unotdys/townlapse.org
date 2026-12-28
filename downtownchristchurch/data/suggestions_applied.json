@@ -907,6 +907,18 @@
      "https://www.dorsetlifestyle.co.uk/info/events-at-the-regent-centre"
     ]
    }
+  },
+  {
+   "target": "The Railway Hotel",
+   "target_address": "2 Stour Road",
+   "fields": {
+    "start": 1927,
+    "approx": true,
+    "links": [
+     "https://pubwiki.co.uk/Hampshire/Hampshire1927/Hampshire1927QR.shtml",
+     "https://ratings.food.gov.uk/business/1351884/the-railway-hotel-christchurch"
+    ]
+   }
   }
  ]
 }

@@ -286,7 +286,7 @@
  {
   "name": "The Railway Hotel",
   "address": "2 Stour Road",
-  "start": 1911,
+  "start": 1927,
   "end": null,
   "category": "food",
   "approx": true,
@@ -301,6 +301,14 @@
    },
    {
     "url": "https://ratings.food.gov.uk/business/1351884",
+    "kind": "Article"
+   },
+   {
+    "url": "https://pubwiki.co.uk/Hampshire/Hampshire1927/Hampshire1927QR.shtml",
+    "kind": "Article"
+   },
+   {
+    "url": "https://ratings.food.gov.uk/business/1351884/the-railway-hotel-christchurch",
     "kind": "Article"
    }
   ]
