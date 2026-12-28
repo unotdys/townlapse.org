@@ -164,6 +164,24 @@
   ]
  },
  {
+  "name": "Reigning Champ",
+  "address": "2119 West 4th Ave",
+  "start": 2015,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "Reigning Champ's independent flagship at 2119 West 4th Avenue had just recently opened when reported in October 2015.",
+  "lat": 49.2683636,
+  "lng": -123.1532683,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://montecristomagazine.com/style/reigning-champ-vancouver-flagship",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -8896,19 +8914,6 @@
   "note": "Open today (florist). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2646331,
   "lng": -123.1389893
- },
- {
-  "name": "Reigning Champ",
-  "address": "2119 West 4th Ave",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2682629,
-  "lng": -123.153274
  },
  {
   "name": "PeakPerformance",

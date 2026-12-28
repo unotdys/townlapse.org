@@ -100,6 +100,18 @@
     "https://www.franchising.com/amp/news/20110727_blenz_coffee_opens_a_trendy_new_store_on_alma_and_.html",
     "https://www.kitsilano.ca/2017/01/13/four-cafes-coffee-shops-for-a-study-spot-in-kits/"
    ]
+  },
+  {
+   "name": "Reigning Champ",
+   "address": "2119 West 4th Ave",
+   "note": "Reigning Champ's independent flagship at 2119 West 4th Avenue had just recently opened when reported in October 2015.",
+   "start": 2015,
+   "end": null,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://montecristomagazine.com/style/reigning-champ-vancouver-flagship"
+   ]
   }
  ],
  "corrections": [
