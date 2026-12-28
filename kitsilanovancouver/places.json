@@ -10205,15 +10205,20 @@
  {
   "name": "Forerunners",
   "address": "3502 West 4th Ave",
-  "start": 2026,
+  "start": 1986,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (sports). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2684286,
-  "lng": -123.1819196
+  "lng": -123.1819196,
+  "links": [
+   {
+    "url": "https://forerunners.ca/story/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Dean's Food Store",
