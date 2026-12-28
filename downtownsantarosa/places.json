@@ -1656,6 +1656,28 @@
   ]
  },
  {
+  "name": "Santa Rosa Players at Lincoln Arts Center",
+  "address": "709 Davis Street",
+  "start": 1977,
+  "end": 2001,
+  "category": "entertainment",
+  "approx": true,
+  "note": "Community theatre company moved into the Lincoln Arts Center at Seventh and Davis Streets in 1977, converting its gymnasium/auditorium into a 250-seat theatre. It occupied and managed the theatre until Kid Street Learning Center took possession of the building in 2001.",
+  "lat": 38.4410351,
+  "lng": -122.7220962,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://6thstreetplayhouse.com/company-information/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://bohemian.com/west-side-story-1/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
