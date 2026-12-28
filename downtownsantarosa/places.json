@@ -1382,6 +1382,24 @@
   ]
  },
  {
+  "name": "Body Central",
+  "address": "545 Ross Street",
+  "start": 1997,
+  "end": 2007,
+  "category": "fitness",
+  "approx": true,
+  "note": "Women-only fitness club at 545 Ross Street opened in 1997 and closed on January 8, 2007 after litigation over its women-only policy.",
+  "lat": 38.4418527,
+  "lng": -122.7162475,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://lostwomynsspace.blogspot.com/2011/05/body-central.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,

@@ -796,6 +796,18 @@
     "https://bohemian.com/a-street-gallery-1/",
     "https://bohemian.com/becoming-independent-takes-over-the-a-street-gallery-1/"
    ]
+  },
+  {
+   "name": "Body Central",
+   "address": "545 Ross Street",
+   "note": "Women-only fitness club at 545 Ross Street opened in 1997 and closed on January 8, 2007 after litigation over its women-only policy.",
+   "start": 1997,
+   "end": 2007,
+   "category": "fitness",
+   "approx": true,
+   "links": [
+    "https://lostwomynsspace.blogspot.com/2011/05/body-central.html"
+   ]
   }
  ],
  "corrections": [
