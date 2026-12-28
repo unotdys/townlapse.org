@@ -8954,15 +8954,20 @@
  {
   "name": "Lululemon",
   "address": "2101 West 4th Ave",
-  "start": 2026,
+  "start": 2000,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2682892,
-  "lng": -123.1529769
+  "lng": -123.1529769,
+  "links": [
+   {
+    "url": "https://retail-insider.com/retail-insider/2017/08/lululemon-first-store-vancouver-expanded-renovated/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "The Boardroom",
