@@ -18175,15 +18175,36 @@
  {
   "name": "Nook",
   "address": "1525 Yew St",
-  "start": 2026,
+  "start": 2013,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2722244,
-  "lng": -123.1553459
+  "lng": -123.1553459,
+  "links": [
+   {
+    "url": "https://greedyguts.wordpress.com/2013/08/30/nook-kitsilano/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://nookrestaurants.com/kitsilano/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://viewthevibe.com/best-new-restaurants-to-open-in-2013-in-yvr/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kitsilano.ca/2013/07/17/nook-restaurant-to-take-over-rossinis-beach-front-spot-at-1525-yew-street/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.notablelife.com/vancouver-weekender-july-19-through-21-2013/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Vancouver Station D",

@@ -4978,6 +4978,21 @@
      "https://www.catholicconnect.io/parish/st-augustine-vancouver-vancouver-bc"
     ]
    }
+  },
+  {
+   "target": "Nook",
+   "target_address": "1525 Yew St",
+   "fields": {
+    "start": 2013,
+    "approx": true,
+    "links": [
+     "https://greedyguts.wordpress.com/2013/08/30/nook-kitsilano/",
+     "https://nookrestaurants.com/kitsilano/",
+     "https://viewthevibe.com/best-new-restaurants-to-open-in-2013-in-yvr/",
+     "https://www.kitsilano.ca/2013/07/17/nook-restaurant-to-take-over-rossinis-beach-front-spot-at-1525-yew-street/",
+     "https://www.notablelife.com/vancouver-weekender-july-19-through-21-2013/"
+    ]
+   }
   }
  ]
 }
