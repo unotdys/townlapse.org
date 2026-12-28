@@ -2291,6 +2291,18 @@
      "https://www.santarosametrochamber.com/blog/hyatt-regency-sonoma-wine-country-reveals-its-complete-rebrand-and-redesign-offering-an-effortlessly-chic-retreat-new-brasserie/"
     ]
    }
+  },
+  {
+   "target": "Wild Birds Unlimited",
+   "target_address": "71 Brookwood Ave",
+   "fields": {
+    "start": 1994,
+    "approx": true,
+    "links": [
+     "https://franchise.wbu.com/nature-blog/new-owners-of-santa-rosa-ca/",
+     "https://santarosa.wbu.com/"
+    ]
+   }
   }
  ]
 }
