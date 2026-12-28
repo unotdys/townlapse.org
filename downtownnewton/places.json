@@ -712,6 +712,28 @@
   ]
  },
  {
+  "name": "Brockington, Eliz. F. Mrs.",
+  "address": "17 Herrick Road",
+  "start": 1945,
+  "end": 1951,
+  "category": "retail",
+  "approx": true,
+  "note": "Ladies' furnishings/ready-to-wear retailer listed in 1945 Polk Newton directory at 17 Institution Avenue (now Herrick Road), Newton Centre; same business/number as 17 Herrick Road in 1951 directory.",
+  "lat": 42.3294341,
+  "lng": -71.193981,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://archive.org/stream/newtonmiddlesexc1945rlpo/newtonmiddlesexc1945rlpo_djvu.txt",
+    "kind": "Article"
+   },
+   {
+    "url": "https://archive.org/stream/newtonmiddlesexc1951rlpo/newtonmiddlesexc1951rlpo_djvu.txt",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Newton Fire Department - Station 3",
   "address": "31 Willow St",
   "start": 2017,
