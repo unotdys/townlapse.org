@@ -5575,6 +5575,18 @@
      "https://karmaindianbistro.ca/about-us/"
     ]
    }
+  },
+  {
+   "target": "Charcuterie Vancouver",
+   "target_address": "2766 West 4th Ave",
+   "fields": {
+    "start": 2022,
+    "approx": true,
+    "links": [
+     "https://charcuterievancouver.com/",
+     "https://vancouver.foodiepulse.com/newly-opened-vancouver-restaurants-spring-edition-2022/"
+    ]
+   }
   }
  ]
 }
