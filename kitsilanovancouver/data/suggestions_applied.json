@@ -3400,6 +3400,18 @@
      "https://myvancity.ca/2023/05/02/brazils-acai-phenomenon-oakberry-opening-five-locations-in-vancouver-in-2023/"
     ]
    }
+  },
+  {
+   "target": "Virtue Natural Bakery",
+   "target_address": "2245 West Broadway",
+   "fields": {
+    "start": 2023,
+    "approx": true,
+    "links": [
+     "https://vanmag.com/taste/restaurants/guide-to-gluten-free-vancouver/",
+     "https://www.virtuenaturalbakery.ca/story"
+    ]
+   }
   }
  ]
 }

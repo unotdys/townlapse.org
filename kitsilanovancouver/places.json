@@ -13065,15 +13065,24 @@
  {
   "name": "Virtue Natural Bakery",
   "address": "2245 West Broadway",
-  "start": 2026,
+  "start": 2023,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2640479,
-  "lng": -123.1563532
+  "lng": -123.1563532,
+  "links": [
+   {
+    "url": "https://vanmag.com/taste/restaurants/guide-to-gluten-free-vancouver/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.virtuenaturalbakery.ca/story",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Koko Monk",
