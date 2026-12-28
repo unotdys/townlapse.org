@@ -2769,6 +2769,19 @@
      "https://www.elbaronbarbershop.ca/"
     ]
    }
+  },
+  {
+   "target": "Good Co",
+   "target_address": "3255 West Broadway",
+   "fields": {
+    "start": 2022,
+    "approx": true,
+    "links": [
+     "https://kitsonbroadway.com/2021/06/01/cheerstopatios/",
+     "https://www.hellovancity.com/food/colony-bars-rebrands-to-good-co-bars-and-opens-new-location-in-steveston/",
+     "https://www.restobiz.ca/colony-northwoods-opens-north-vancouver/"
+    ]
+   }
   }
  ]
 }

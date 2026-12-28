@@ -9948,15 +9948,28 @@
  {
   "name": "Good Co",
   "address": "3255 West Broadway",
-  "start": 2026,
+  "start": 2022,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (bar). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.264355,
-  "lng": -123.176937
+  "lng": -123.176937,
+  "links": [
+   {
+    "url": "https://kitsonbroadway.com/2021/06/01/cheerstopatios/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hellovancity.com/food/colony-bars-rebrands-to-good-co-bars-and-opens-new-location-in-steveston/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.restobiz.ca/colony-northwoods-opens-north-vancouver/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Starbucks",
