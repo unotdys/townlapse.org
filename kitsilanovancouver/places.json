@@ -8469,15 +8469,32 @@
  {
   "name": "Village Bloomery",
   "address": "1540 West 2nd Ave",
-  "start": 2026,
+  "start": 2015,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cannabis). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2693576,
-  "lng": -123.1400834
+  "lng": -123.1400834,
+  "links": [
+   {
+    "url": "https://theounce.ca/features/pot-in-the-pandemic/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://us19.campaign-archive.com/?u=acaaee596bdd55630e5e07443&id=98c5ca4d70",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vancouver.ca/doing-business/cannabis-retail-dealer-business-licence.aspx",
+    "kind": "Article"
+   },
+   {
+    "url": "https://villagebloomery.com/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Sparkle & Junebug",

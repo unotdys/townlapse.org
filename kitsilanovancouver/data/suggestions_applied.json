@@ -2258,6 +2258,21 @@
      "https://nomsmagazine.com/new-bento-cafe-kerrisdale-spotted/"
     ]
    }
+  },
+  {
+   "target": "Village Bloomery",
+   "target_address": "1540 West 2nd Ave",
+   "fields": {
+    "start": 2015,
+    "approx": true,
+    "links": [
+     "https://ca.linkedin.com/company/the-village-bloomery",
+     "https://theounce.ca/features/pot-in-the-pandemic/",
+     "https://us19.campaign-archive.com/?u=acaaee596bdd55630e5e07443&id=98c5ca4d70",
+     "https://vancouver.ca/doing-business/cannabis-retail-dealer-business-licence.aspx",
+     "https://villagebloomery.com/"
+    ]
+   }
   }
  ]
 }
