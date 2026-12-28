@@ -18036,15 +18036,24 @@
  {
   "name": "Home Hardware",
   "address": "3322 Dunbar St",
-  "start": 2026,
+  "start": 1947,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (hardware). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2571168,
-  "lng": -123.1847673
+  "lng": -123.1847673,
+  "links": [
+   {
+    "url": "https://www.accessify.com/amp/b/blightshomehardware.com",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.homehardware.ca/en/store/55013",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Coe Lumber & Building Supply",
