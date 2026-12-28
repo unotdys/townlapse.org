@@ -1373,6 +1373,20 @@
    "links": [
     "http://santarosahistory.com/wordpress/category/companeros/"
    ]
+  },
+  {
+   "name": "Luther Burbank Home & Gardens",
+   "address": "200 Santa Rosa Avenue",
+   "note": "Experimental gardens and home on the 200 block of Santa Rosa Avenue, operating through the 1910s after purchase in 1884; now a public park and museum with gardens open daily. Start shown as 1910 for the assignment decade.",
+   "start": 1884,
+   "end": null,
+   "category": "landmark",
+   "approx": true,
+   "links": [
+    "http://www.lutherburbank.org/",
+    "https://tile.loc.gov/storage-services/master/pnp/habshaer/ca/ca0900/ca0993/data/ca0993data.pdf",
+    "https://www.downtownsantarosa.org/go/luther-burbank-home-and-gardens"
+   ]
   }
  ],
  "corrections": [

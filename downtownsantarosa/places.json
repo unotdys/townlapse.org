@@ -2408,6 +2408,32 @@
   ]
  },
  {
+  "name": "Luther Burbank Home & Gardens",
+  "address": "200 Santa Rosa Avenue",
+  "start": 1884,
+  "end": null,
+  "category": "landmark",
+  "approx": true,
+  "note": "Experimental gardens and home on the 200 block of Santa Rosa Avenue, operating through the 1910s after purchase in 1884; now a public park and museum with gardens open daily. Start shown as 1910 for the assignment decade.",
+  "lat": 38.4361561,
+  "lng": -122.7118128,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/ca/ca0900/ca0993/data/ca0993data.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "http://www.lutherburbank.org/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.downtownsantarosa.org/go/luther-burbank-home-and-gardens",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
