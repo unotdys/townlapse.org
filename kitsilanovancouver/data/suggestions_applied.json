@@ -2795,6 +2795,18 @@
      "https://www.restobiz.ca/colony-northwoods-opens-north-vancouver/"
     ]
    }
+  },
+  {
+   "target": "The Hungry Duck Grill Kitchen",
+   "target_address": "1835 West 4th Ave",
+   "fields": {
+    "start": 2026,
+    "approx": true,
+    "links": [
+     "https://nomsmagazine.com/japanese-grilled-donburi-hungry-duck-kitsilano-open/",
+     "https://nomsmagazine.com/vancouver-kokoro-mazesoba-kerrisdale-franchise-terminated/"
+    ]
+   }
   }
  ]
 }

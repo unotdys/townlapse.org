@@ -10047,12 +10047,21 @@
   "start": 2026,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2681729,
-  "lng": -123.146494
+  "lng": -123.146494,
+  "links": [
+   {
+    "url": "https://nomsmagazine.com/japanese-grilled-donburi-hungry-duck-kitsilano-open/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://nomsmagazine.com/vancouver-kokoro-mazesoba-kerrisdale-franchise-terminated/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Ferrari Maserati Vancouver",
