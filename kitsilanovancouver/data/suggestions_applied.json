@@ -3545,6 +3545,18 @@
      "https://www.geetasbeautysalonspa.ca/about"
     ]
    }
+  },
+  {
+   "target": "Ocean Goose",
+   "target_address": "1850 West 4th Ave",
+   "fields": {
+    "start": 2024,
+    "approx": true,
+    "links": [
+     "https://nomsmagazine.com/new-japanese-restaurant-kitsilano-ocean-goose/",
+     "https://www.shopwest4th.com/neighbourhood"
+    ]
+   }
   }
  ]
 }

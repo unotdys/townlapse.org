@@ -13551,15 +13551,24 @@
  {
   "name": "Ocean Goose",
   "address": "1850 West 4th Ave",
-  "start": 2026,
+  "start": 2024,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2679102,
-  "lng": -123.146698
+  "lng": -123.146698,
+  "links": [
+   {
+    "url": "https://nomsmagazine.com/new-japanese-restaurant-kitsilano-ocean-goose/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.shopwest4th.com/neighbourhood",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Kidsbooks",
