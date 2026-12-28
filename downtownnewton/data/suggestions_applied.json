@@ -374,6 +374,19 @@
     "https://ldsgenealogy.com/MA/books/Newton-Middlesex-County-Mass-city-directory-1963-part-2.htm",
     "https://www.bostonvolvocars.com/boston-volvo-dealership-history.htm"
    ]
+  },
+  {
+   "name": "E.W. Pratt Company",
+   "address": "101 Union Street",
+   "note": "",
+   "start": 1949,
+   "end": null,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://archive.org/stream/newtonmiddlesexc1949rlpo/newtonmiddlesexc1949rlpo_djvu.txt",
+    "https://archive.org/stream/newtonmiddlesexc1951rlpo/newtonmiddlesexc1951rlpo_djvu.txt"
+   ]
   }
  ],
  "corrections": [

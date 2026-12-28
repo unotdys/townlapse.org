@@ -654,6 +654,28 @@
   ]
  },
  {
+  "name": "E.W. Pratt Company",
+  "address": "101 Union Street",
+  "start": 1949,
+  "end": null,
+  "category": "services",
+  "approx": true,
+  "note": "",
+  "lat": 42.3296819,
+  "lng": -71.1924732,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://archive.org/stream/newtonmiddlesexc1949rlpo/newtonmiddlesexc1949rlpo_djvu.txt",
+    "kind": "Article"
+   },
+   {
+    "url": "https://archive.org/stream/newtonmiddlesexc1951rlpo/newtonmiddlesexc1951rlpo_djvu.txt",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Newton Fire Department - Station 3",
   "address": "31 Willow St",
   "start": 2017,
