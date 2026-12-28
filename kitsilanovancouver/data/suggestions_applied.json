@@ -492,6 +492,18 @@
    "links": [
     "https://redbeef.ca/our-locations/"
    ]
+  },
+  {
+   "name": "The Kitchen Corner",
+   "address": "1955 West 4th Ave",
+   "note": "First-shown in 2006: an October 2006 blog describes visiting the Kitchen Corner Superstore at 1955 West 4th Avenue; opening year itself was not found.",
+   "start": 2006,
+   "end": null,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://blog.rachaelashe.com/2006/10/page/2/"
+   ]
   }
  ],
  "corrections": [
