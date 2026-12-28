@@ -4750,15 +4750,24 @@
  {
   "name": "Kits Beach Coffee",
   "address": "1945 Cornwall Ave",
-  "start": 2026,
+  "start": 2022,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2726334,
-  "lng": -123.148822
+  "lng": -123.148822,
+  "links": [
+   {
+    "url": "https://www.vancouvercoffeesnob.com/lists/the-10-best-new-coffee-shops-in-vancouver-2022/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.wbn.digital/from-farewell-to-fresh-start-kitsilanos-culinary-shifts-in-full-view/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Al Basha",

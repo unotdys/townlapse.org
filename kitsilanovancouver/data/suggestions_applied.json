@@ -1060,6 +1060,18 @@
      "https://www.enprimeurclub.com/restaurants/moltan-vancouver-restaurant"
     ]
    }
+  },
+  {
+   "target": "Kits Beach Coffee",
+   "target_address": "1945 Cornwall Ave",
+   "fields": {
+    "start": 2022,
+    "approx": true,
+    "links": [
+     "https://www.vancouvercoffeesnob.com/lists/the-10-best-new-coffee-shops-in-vancouver-2022/",
+     "https://www.wbn.digital/from-farewell-to-fresh-start-kitsilanos-culinary-shifts-in-full-view/"
+    ]
+   }
   }
  ]
 }
