@@ -1506,6 +1506,28 @@
   ]
  },
  {
+  "name": "Cafe Saint Rose",
+  "address": "465 Sebastopol Avenue",
+  "start": 2006,
+  "end": 2008,
+  "category": "food",
+  "approx": true,
+  "note": "Chef Mark Malicki's small downtown Santa Rosa restaurant opened in mid-September 2006 at 465 Sebastopol Avenue. It closed there on March 30, 2008 and moved west of Sebastopol after a large rent increase.",
+  "lat": 38.4333423,
+  "lng": -122.7140603,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://bohemian.com/bohemian-best-of-food-drink-2008-writers-picks-1/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/cafe-saint-rose-2/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,

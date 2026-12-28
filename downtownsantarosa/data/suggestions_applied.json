@@ -872,6 +872,19 @@
     "https://www.SRCity.org/DocumentCenter/View/39111/01-Juilliard-Park-Potential-Historic-District-072922",
     "https://www.srcity.org/facilities/facility/details/Juilliard-Park-81"
    ]
+  },
+  {
+   "name": "Cafe Saint Rose",
+   "address": "465 Sebastopol Avenue",
+   "note": "Chef Mark Malicki's small downtown Santa Rosa restaurant opened in mid-September 2006 at 465 Sebastopol Avenue. It closed there on March 30, 2008 and moved west of Sebastopol after a large rent increase.",
+   "start": 2006,
+   "end": 2008,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://bohemian.com/bohemian-best-of-food-drink-2008-writers-picks-1/",
+    "https://www.sonomamag.com/cafe-saint-rose-2/"
+   ]
   }
  ],
  "corrections": [
