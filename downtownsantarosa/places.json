@@ -1630,6 +1630,32 @@
   ]
  },
  {
+  "name": "Days Inn Santa Rosa",
+  "address": "175 Railroad Street",
+  "start": 1997,
+  "end": 1998,
+  "category": "hotel",
+  "approx": true,
+  "note": "A 1991 California PUC resolution lists Santa Rosa Day's Inn at 175 Railroad as an airporter stop. It was still operating as host hotel for a March 1998 Santa Rosa event, at Third and Railroad Streets.",
+  "lat": 38.4354854,
+  "lng": -122.7206874,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://files.cpuc.ca.gov/LegacyCPUCDecisionsAndResolutions/Resolutions/TL18449_19911023_.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/FR-1997-08-01/pdf/97-20033.pdf#page=28",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.srfsc.org/compete/xtalin98/xt98appl",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
