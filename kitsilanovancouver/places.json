@@ -5825,15 +5825,28 @@
  {
   "name": "Fjällräven",
   "address": "1976 West 4th Ave",
-  "start": 2026,
+  "start": 2016,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (outdoor). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2679408,
-  "lng": -123.1497186
+  "lng": -123.1497186,
+  "links": [
+   {
+    "url": "https://retail-insider.com/retail-insider/2018/04/fjallraven-queen-street-west-toronto/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vanmag.com/style/fashion/where-to-buy-rain-jackets-in-vancouver/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.fjallraven.com/ca/en-ca/store-locator/vancouver-kitsilano/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Lokal Sekondo",

@@ -1346,6 +1346,19 @@
      "https://retail-insider.com/retail-insider/2013/09/clearly-contacts-canadian-expansion/"
     ]
    }
+  },
+  {
+   "target": "Fj\u00e4llr\u00e4ven",
+   "target_address": "1976 West 4th Ave",
+   "fields": {
+    "start": 2016,
+    "approx": true,
+    "links": [
+     "https://retail-insider.com/retail-insider/2018/04/fjallraven-queen-street-west-toronto/",
+     "https://vanmag.com/style/fashion/where-to-buy-rain-jackets-in-vancouver/",
+     "https://www.fjallraven.com/ca/en-ca/store-locator/vancouver-kitsilano/"
+    ]
+   }
   }
  ]
 }
