@@ -3435,6 +3435,19 @@
      "https://www.newswire.ca/news-releases/100th-studio-makes-orangetheory-fitness-canada-s-fastest-growing-fitness-brand-823614949.html"
     ]
    }
+  },
+  {
+   "target": "Image West Hair Salon",
+   "target_address": "2885 West Broadway",
+   "fields": {
+    "name": "Image West Hair Design",
+    "start": 1997,
+    "approx": true,
+    "links": [
+     "https://imagewesthair.com/about/",
+     "https://www.bbb.org/ca/bc/vancouver/profile/beauty-salon/image-west-hair-design-0037-2403181"
+    ]
+   }
   }
  ]
 }

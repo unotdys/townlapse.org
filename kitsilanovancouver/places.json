@@ -13125,17 +13125,26 @@
   "lng": -123.1698518
  },
  {
-  "name": "Image West Hair Salon",
+  "name": "Image West Hair Design",
   "address": "2885 West Broadway",
-  "start": 2026,
+  "start": 1997,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (hairdresser). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2642444,
-  "lng": -123.1700101
+  "lng": -123.1700101,
+  "links": [
+   {
+    "url": "https://imagewesthair.com/about/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.bbb.org/ca/bc/vancouver/profile/beauty-salon/image-west-hair-design-0037-2403181",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Salon Haze",
