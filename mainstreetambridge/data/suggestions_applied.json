@@ -250,6 +250,18 @@
     "https://www.bcpahistory.org/beavercounty/BeaverCountyTopical/Churches/ChurchesbyDenomination/Catholic/CatholicAmbridgeMSU84.html",
     "https://www.catholicconnect.io/parish/sts-peter-and-paul-ukrainian-ambridge-pa"
    ]
+  },
+  {
+   "name": "Sears, Roebuck and Co.",
+   "address": "653 Merchant Street",
+   "note": "Sears moved into the Eagles Temple building at 653-655 Merchant Street in 1937 and remained in Ambridge until mid-October 1963, when it relocated to Northern Lights.",
+   "start": 1937,
+   "end": 1963,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://ambridgememories.blogspot.com/2019/06/ambridges-sears-roebuck-and-co.html"
+   ]
   }
  ],
  "corrections": [
