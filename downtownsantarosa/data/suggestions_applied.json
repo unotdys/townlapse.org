@@ -910,6 +910,18 @@
    "links": [
     "https://bohemian.com/a-positive-spin-1/"
    ]
+  },
+  {
+   "name": "Franco American Bakery",
+   "address": "202 W. 7th Street",
+   "note": "Bakery founded in 1900 at its current 202 W. Seventh St. location and run by the Bastoni family since 1938. A 2022 profile describes its retail store still open.",
+   "start": 1900,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.northbaybiz.com/2022/11/15/baking-a-legacy/"
+   ]
   }
  ],
  "corrections": [

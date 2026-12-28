@@ -1568,6 +1568,24 @@
   ]
  },
  {
+  "name": "Franco American Bakery",
+  "address": "202 W. 7th Street",
+  "start": 1900,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Bakery founded in 1900 at its current 202 W. Seventh St. location and run by the Bastoni family since 1938. A 2022 profile describes its retail store still open.",
+  "lat": 38.4376568,
+  "lng": -122.7258967,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.northbaybiz.com/2022/11/15/baking-a-legacy/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
