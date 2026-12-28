@@ -2854,6 +2854,19 @@
      "https://foodgressing.com/rice-noodle-kitsilano-west-broadway/"
     ]
    }
+  },
+  {
+   "target": "Jo's Italian Deli",
+   "target_address": "2505 Alma St",
+   "fields": {
+    "start": 2021,
+    "approx": true,
+    "links": [
+     "https://curiocity.com/15-new-restaurants-around-vancouver-you-need-to-try-this-spring/",
+     "https://nomsmagazine.com/pasta-spot-expanding-mount-pleasant-jositaliandeli/",
+     "https://www.kitsilano.ca/2021/02/05/jos-italian-deli-kitsilano/"
+    ]
+   }
   }
  ]
 }

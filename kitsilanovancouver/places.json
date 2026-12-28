@@ -10630,15 +10630,28 @@
  {
   "name": "Jo's Italian Deli",
   "address": "2505 Alma St",
-  "start": 2026,
+  "start": 2021,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2642225,
-  "lng": -123.1861201
+  "lng": -123.1861201,
+  "links": [
+   {
+    "url": "https://curiocity.com/15-new-restaurants-around-vancouver-you-need-to-try-this-spring/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://nomsmagazine.com/pasta-spot-expanding-mount-pleasant-jositaliandeli/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kitsilano.ca/2021/02/05/jos-italian-deli-kitsilano/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Mayhew Sherwood Produce and Flowers",
