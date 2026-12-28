@@ -342,6 +342,19 @@
     "https://dorsetlife.co.uk/christchurchs-gentleman-craftsman/",
     "https://heritage.dorsetcouncil.gov.uk/Monument/MDO15684"
    ]
+  },
+  {
+   "name": "The Kings Arms",
+   "address": "18 Castle Street",
+   "note": "Georgian hotel on Castle Street opened in 1802 (shown from 1900, the map start) and still a hotel today.",
+   "start": 1900,
+   "end": null,
+   "category": "hotel",
+   "approx": true,
+   "links": [
+    "https://www.historychristchurch.org.uk/walks/1(v)-castle-street",
+    "https://www.worldhotels.com/en-us/book/hotel/84400"
+   ]
   }
  ],
  "corrections": [

@@ -582,6 +582,28 @@
   ]
  },
  {
+  "name": "The Kings Arms",
+  "address": "18 Castle Street",
+  "start": 1900,
+  "end": null,
+  "category": "hotel",
+  "approx": true,
+  "note": "Georgian hotel on Castle Street opened in 1802 (shown from 1900, the map start) and still a hotel today.",
+  "lat": 50.7340693,
+  "lng": -1.7746187,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.historychristchurch.org.uk/walks/1(v)-castle-street",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.worldhotels.com/en-us/book/hotel/84400",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Bailey Bridge",
   "address": "Bailey Dr",
   "start": 2026,
