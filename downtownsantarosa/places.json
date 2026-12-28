@@ -1962,6 +1962,32 @@
   ]
  },
  {
+  "name": "California Theatre",
+  "address": "434 B Street",
+  "start": 1923,
+  "end": 1977,
+  "category": "entertainment",
+  "approx": true,
+  "note": "Built in 1923 as the G&S Theater, later the California Theatre; demolished in 1977 for Santa Rosa Plaza.",
+  "lat": 38.4410443,
+  "lng": -122.7165108,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://santarosahistory.com/wordpress/author/jeff-elliott/page/18/",
+    "kind": "History"
+   },
+   {
+    "url": "https://cinematreasures.org/theaters/28446",
+    "kind": "Article"
+   },
+   {
+    "url": "https://theava.com/archives/125762",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,

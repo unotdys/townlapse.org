@@ -1139,6 +1139,20 @@
     "https://www.srcity.org/DocumentCenter/View/30645/Jesse-Love_FINAL-for-publishing",
     "https://www.srcity.org/DocumentCenter/View/44239/mendocino-avenue-404"
    ]
+  },
+  {
+   "name": "California Theatre",
+   "address": "434 B Street",
+   "note": "Built in 1923 as the G&S Theater, later the California Theatre; demolished in 1977 for Santa Rosa Plaza.",
+   "start": 1923,
+   "end": 1977,
+   "category": "entertainment",
+   "approx": true,
+   "links": [
+    "http://santarosahistory.com/wordpress/author/jeff-elliott/page/18/",
+    "https://cinematreasures.org/theaters/28446",
+    "https://theava.com/archives/125762"
+   ]
   }
  ],
  "corrections": [
