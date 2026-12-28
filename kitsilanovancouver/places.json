@@ -14402,17 +14402,26 @@
   "lng": -123.1831376
  },
  {
-  "name": "Bioéthique Provence",
+  "name": "Bioéthique Spa",
   "address": "3578 West 4th Ave",
-  "start": 2026,
+  "start": 2018,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (beauty). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2684442,
-  "lng": -123.1832089
+  "lng": -123.1832089,
+  "links": [
+   {
+    "url": "https://girllovesgloss.com/2019/01/bioethique-certified-organic-spa-review-vancouver-kitsilano.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.TripAdvisor.ca/Attraction_Review-g154943-d13374935-Reviews-Bioethique_Spa-Vancouver_British_Columbia.html",
+    "kind": "Listing"
+   }
+  ]
  },
  {
   "name": "Red",
