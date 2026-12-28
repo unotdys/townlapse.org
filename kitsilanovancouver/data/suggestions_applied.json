@@ -4747,6 +4747,17 @@
      "https://vcn.bc.ca/hastmill/"
     ]
    }
+  },
+  {
+   "target": "Vancouver Maritime Museum",
+   "target_address": "1905 Ogden Ave",
+   "fields": {
+    "start": 1959,
+    "approx": true,
+    "links": [
+     "https://heritagevancouver.org/top10-watch-list/2019-top10-watch-list/3-vancouver-maritime-museum-1959-1966/"
+    ]
+   }
   }
  ]
 }

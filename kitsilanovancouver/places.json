@@ -17781,15 +17781,20 @@
  {
   "name": "Vancouver Maritime Museum",
   "address": "1905 Ogden Ave",
-  "start": 2026,
+  "start": 1959,
   "end": null,
   "category": "community",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (museum). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2774917,
-  "lng": -123.1475655
+  "lng": -123.1475655,
+  "links": [
+   {
+    "url": "https://heritagevancouver.org/top10-watch-list/2019-top10-watch-list/3-vancouver-maritime-museum-1959-1966/",
+    "kind": "History"
+   }
+  ]
  },
  {
   "name": "Second Church of Christ, Scientist",
