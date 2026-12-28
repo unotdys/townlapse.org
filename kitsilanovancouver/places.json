@@ -8867,17 +8867,22 @@
   "lng": -123.1466717
  },
  {
-  "name": "Annalena",
+  "name": "AnnaLena",
   "address": "1809 West 1st Ave",
-  "start": 2026,
+  "start": 2015,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2708255,
-  "lng": -123.1467646
+  "lng": -123.1467646,
+  "links": [
+   {
+    "url": "https://vanmag.com/restaurant-awards/2024/restaurant-awards-2024-restaurant-of-the-year-annalena/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Granville Island Forist",

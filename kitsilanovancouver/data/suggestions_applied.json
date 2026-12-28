@@ -2320,6 +2320,18 @@
      "https://retail-insider.com/retail-insider/2018/02/comor-sports-goes-big-in-kitsilano/"
     ]
    }
+  },
+  {
+   "target": "Annalena",
+   "target_address": "1809 West 1st Ave",
+   "fields": {
+    "name": "AnnaLena",
+    "start": 2015,
+    "approx": true,
+    "links": [
+     "https://vanmag.com/restaurant-awards/2024/restaurant-awards-2024-restaurant-of-the-year-annalena/"
+    ]
+   }
   }
  ]
 }
