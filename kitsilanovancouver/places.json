@@ -1183,15 +1183,24 @@
  {
   "name": "Pottery Barn",
   "address": "2600 Granville St",
-  "start": 2026,
+  "start": 2003,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (furniture). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2624835,
-  "lng": -123.138349
+  "lng": -123.138349,
+  "links": [
+   {
+    "url": "https://stocklight.com/stocks/us/nyse-wsm/williams-sonoma/annual-reports/nyse-wsm-2004-10K-04736534.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://vanmag.com/style/general/south-granville-2/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Jak's",

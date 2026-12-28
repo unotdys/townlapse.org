@@ -281,6 +281,19 @@
      "https://montecristomagazine.com/arts/bc-oldest-continuous-printmaking-studio-lesser-known-legacy-artist-bertram-charles-binning"
     ]
    }
+  },
+  {
+   "target": "Pottery Barn",
+   "target_address": "2600 Granville St",
+   "fields": {
+    "start": 2003,
+    "approx": true,
+    "links": [
+     "https://sec.gov/Archives/edgar/data/719955/000095014904000792/f97543e10vk.htm",
+     "https://stocklight.com/stocks/us/nyse-wsm/williams-sonoma/annual-reports/nyse-wsm-2004-10K-04736534.pdf",
+     "https://vanmag.com/style/general/south-granville-2/"
+    ]
+   }
   }
  ]
 }
