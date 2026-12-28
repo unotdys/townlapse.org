@@ -486,6 +486,28 @@
   ]
  },
  {
+  "name": "Newark Garage",
+  "address": "7609 Thornton Avenue",
+  "start": 1919,
+  "end": 1952,
+  "category": "services",
+  "approx": true,
+  "note": "Newark's first gas station/auto business, opened around 1919 on Thornton Avenue; sold in 1952 and relettered Roche Bros. Ranch & Feed Sales on July 1, 1952.",
+  "lat": 37.5293401,
+  "lng": -122.0412508,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://museumoflocalhistory.org/wp-content/uploads/2022/09/Newark-Walking-Tour.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://history.newarkca.gov/places/newark-garage",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Church of Christ",
   "address": "address not listed",
   "start": 2026,

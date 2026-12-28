@@ -279,6 +279,19 @@
     "https://www.countyoffice.org/e-l-musick-elementary-newark-ca-c3f/",
     "https://www.publicschoolreview.com/e-l-musick-elementary-school-profile"
    ]
+  },
+  {
+   "name": "Newark Garage",
+   "address": "7609 Thornton Avenue",
+   "note": "Newark's first gas station/auto business, opened around 1919 on Thornton Avenue; sold in 1952 and relettered Roche Bros. Ranch & Feed Sales on July 1, 1952.",
+   "start": 1919,
+   "end": 1952,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://history.newarkca.gov/places/newark-garage",
+    "https://museumoflocalhistory.org/wp-content/uploads/2022/09/Newark-Walking-Tour.pdf"
+   ]
   }
  ],
  "corrections": [
