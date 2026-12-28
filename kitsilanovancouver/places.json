@@ -655,15 +655,24 @@
  {
   "name": "Cafe Lokal",
   "address": "2610 West 4th Ave",
-  "start": 2026,
+  "start": 2016,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2681926,
-  "lng": -123.1647247
+  "lng": -123.1647247,
+  "links": [
+   {
+    "url": "https://nomsmagazine.com/new-cafe-lokal-sekondo-west-4th-open/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vancouver.cafe/best-cafes-kitsilano/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "TD",

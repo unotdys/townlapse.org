@@ -162,6 +162,18 @@
      "https://www.dineouthere.com/restaurants/category/restaurant/page/40"
     ]
    }
+  },
+  {
+   "target": "Cafe Lokal",
+   "target_address": "2610 West 4th Ave",
+   "fields": {
+    "start": 2016,
+    "approx": true,
+    "links": [
+     "https://nomsmagazine.com/new-cafe-lokal-sekondo-west-4th-open/",
+     "https://vancouver.cafe/best-cafes-kitsilano/"
+    ]
+   }
   }
  ]
 }
