@@ -378,6 +378,18 @@
      "https://bcliving.ca/home/decor/bc-home-decor-guide-new-furniture-and-decor-stores-and-where-to-recycle-cfls/"
     ]
    }
+  },
+  {
+   "target": "Geza Burghardt Luthiery",
+   "target_address": "1645 Duranleau St",
+   "fields": {
+    "start": 1996,
+    "category": "services",
+    "approx": true,
+    "links": [
+     "https://jedistar.com/geza-burghardt-canada/"
+    ]
+   }
   }
  ]
 }
