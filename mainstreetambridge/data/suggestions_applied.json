@@ -712,6 +712,18 @@
      "https://www.catholicconnect.io/parish/sts-peter-and-paul-ukrainian-ambridge-pa"
     ]
    }
+  },
+  {
+   "target": "Sears, Roebuck and Co.",
+   "target_address": "653 Merchant Street",
+   "fields": {
+    "start": 1937,
+    "end": 1963,
+    "approx": true,
+    "links": [
+     "https://ambridgememories.blogspot.com/2019/06/ambridges-sears-roebuck-and-co.html"
+    ]
+   }
   }
  ]
 }
