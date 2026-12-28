@@ -488,6 +488,19 @@
      "https://www.hunterrealestate.ca/blog/best-brunch-spots-kitsilano-vancouver/"
     ]
    }
+  },
+  {
+   "target": "Brougham Interiors",
+   "target_address": "1855 Fir St",
+   "fields": {
+    "start": 2011,
+    "approx": true,
+    "links": [
+     "https://bcliving.ca/shopping-style/shopping/armoury-district-vancouver/",
+     "https://montecristomagazine.com/magazine/spring-2014/baker-at-brougham-interiors",
+     "https://www.sedarplus.ca/csa-party/records/document.html?id=c87dfe22f5239562a3f6801b7b1db59839a7168755929c5013387bcb677ea22f"
+    ]
+   }
   }
  ]
 }

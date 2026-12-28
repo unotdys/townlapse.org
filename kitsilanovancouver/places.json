@@ -2311,15 +2311,28 @@
  {
   "name": "Brougham Interiors",
   "address": "1855 Fir St",
-  "start": 2026,
+  "start": 2011,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (furniture). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2689678,
-  "lng": -123.141048
+  "lng": -123.141048,
+  "links": [
+   {
+    "url": "https://bcliving.ca/shopping-style/shopping/armoury-district-vancouver/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://montecristomagazine.com/magazine/spring-2014/baker-at-brougham-interiors",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sedarplus.ca/csa-party/records/document.html?id=c87dfe22f5239562a3f6801b7b1db59839a7168755929c5013387bcb677ea22f",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Carousel Theatre",
