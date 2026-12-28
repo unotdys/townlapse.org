@@ -338,7 +338,7 @@
  {
   "name": "Police Station Pizza",
   "address": "1007 Merchant Street",
-  "start": 1951,
+  "start": 1950,
   "end": null,
   "category": "food",
   "approx": true,
@@ -348,11 +348,23 @@
   "source": "suggestion",
   "links": [
    {
+    "url": "https://nextpittsburgh.com/features/a-day-trip-from-pittsburgh-for-food-lovers-and-history-buffs-try-ambridge/",
+    "kind": "History"
+   },
+   {
     "url": "https://takemetotn.com/11-pizzerias-in-pennsylvania-where-a-hot-slice-makes-holiday-shopping-even-better/",
     "kind": "Article"
    },
    {
     "url": "https://www.pittsburghmagazine.com/the-boom-in-new-business-is-fueling-a-comeback-in-ambridge/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://familydestinationsguide.com/pepperoni-roll-joint-pennsylvania/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://pghcitypaper.com/food-drink/in-an-era-of-chain-store-pizzas-the-pizza-house-in-ambridge-keeps-its-idiosyncrasies-1632577",
     "kind": "Article"
    }
   ]

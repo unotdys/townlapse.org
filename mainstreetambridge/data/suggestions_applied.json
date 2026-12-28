@@ -619,6 +619,19 @@
      "https://www.nearfaith.com/church/ambridge/holy-ghost-orthodox-church"
     ]
    }
+  },
+  {
+   "target": "Police Station Pizza",
+   "target_address": "1007 Merchant Street",
+   "fields": {
+    "start": 1950,
+    "approx": true,
+    "links": [
+     "https://familydestinationsguide.com/pepperoni-roll-joint-pennsylvania/",
+     "https://nextpittsburgh.com/features/a-day-trip-from-pittsburgh-for-food-lovers-and-history-buffs-try-ambridge/",
+     "https://pghcitypaper.com/food-drink/in-an-era-of-chain-store-pizzas-the-pizza-house-in-ambridge-keeps-its-idiosyncrasies-1632577"
+    ]
+   }
   }
  ]
 }
