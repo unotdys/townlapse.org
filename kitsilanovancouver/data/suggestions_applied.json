@@ -4844,6 +4844,17 @@
      "https://welcome.nbc.ca/content/bienvenue/en/accueil/personal.html"
     ]
    }
+  },
+  {
+   "target": "Structube",
+   "target_address": "2401 Granville St",
+   "fields": {
+    "start": 2016,
+    "approx": true,
+    "links": [
+     "https://retail-insider.com/retail-insider/2016/07/structube-2/"
+    ]
+   }
   }
  ]
 }
