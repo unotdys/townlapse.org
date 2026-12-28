@@ -5029,6 +5029,19 @@
      "https://www.carterhonda.com/blog/every-hybrid-honda-and-honda-ev-you-can-buy-in-canada/"
     ]
    }
+  },
+  {
+   "target": "Regency Lexus",
+   "target_address": "2288 Burrard St",
+   "fields": {
+    "start": 2014,
+    "approx": true,
+    "links": [
+     "https://media.lexus.ca/en/releases/2014/regency-lexus-in-vancouver-celebrates-grand-opening-of-luxurious-new-showroom.html",
+     "https://www.einpresswire.com/article/201650025/regency-lexus-in-vancouver-celebrates-grand-opening-of-luxurious-new-showroom",
+     "https://www.vancouver-local.ca/biz/1253/regency-lexus-sales"
+    ]
+   }
   }
  ]
 }

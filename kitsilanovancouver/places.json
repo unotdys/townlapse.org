@@ -18477,15 +18477,28 @@
  {
   "name": "Regency Lexus",
   "address": "2288 Burrard St",
-  "start": 2026,
+  "start": 2014,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (car). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2660055,
-  "lng": -123.1453152
+  "lng": -123.1453152,
+  "links": [
+   {
+    "url": "https://media.lexus.ca/en/releases/2014/regency-lexus-in-vancouver-celebrates-grand-opening-of-luxurious-new-showroom.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.einpresswire.com/article/201650025/regency-lexus-in-vancouver-celebrates-grand-opening-of-luxurious-new-showroom",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.vancouver-local.ca/biz/1253/regency-lexus-sales",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Grounds For Coffee",
