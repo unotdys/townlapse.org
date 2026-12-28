@@ -2928,6 +2928,17 @@
      "https://www.pocomarine.com/steveston-marines-closures-and-the-best-local-alternative/"
     ]
    }
+  },
+  {
+   "target": "Ca Croustille",
+   "target_address": "3273 West Broadway",
+   "fields": {
+    "start": 2023,
+    "approx": true,
+    "links": [
+     "https://thatadventurer.co.uk/best-croissant-vancouver-bc/"
+    ]
+   }
   }
  ]
 }
