@@ -68,6 +68,17 @@
      "https://scoutmagazine.ca/thomas-haas-chocolates-patisserie/"
     ]
    }
+  },
+  {
+   "target": "Platform 7",
+   "target_address": "2300 West Broadway",
+   "fields": {
+    "start": 2015,
+    "approx": true,
+    "links": [
+     "https://food96.com/place/platform-7"
+    ]
+   }
   }
  ]
 }
