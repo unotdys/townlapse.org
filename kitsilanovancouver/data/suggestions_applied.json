@@ -4578,6 +4578,17 @@
      "https://www.ctvnews.ca/vancouver/article/vancouver-aquatic-centre-closing-its-doors-on-june-28/"
     ]
    }
+  },
+  {
+   "target": "Kitsilano War Memorial Community Centre",
+   "target_address": "2690 Larch St",
+   "fields": {
+    "start": 1950,
+    "approx": true,
+    "links": [
+     "https://www.veterans.gc.ca/en/remembrance/memorials/canada/kitsilano-war-memorial-community-centre"
+    ]
+   }
   }
  ]
 }

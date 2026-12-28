@@ -16965,15 +16965,20 @@
  {
   "name": "Kitsilano War Memorial Community Centre",
   "address": "2690 Larch St",
-  "start": 2026,
+  "start": 1950,
   "end": null,
   "category": "community",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (community centre). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2615678,
-  "lng": -123.1620092
+  "lng": -123.1620092,
+  "links": [
+   {
+    "url": "https://www.veterans.gc.ca/en/remembrance/memorials/canada/kitsilano-war-memorial-community-centre",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Kal Tire",
