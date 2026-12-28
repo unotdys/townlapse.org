@@ -1,0 +1,185 @@
+{
+  "title": "Kitsilano Vancouver",
+  "description": "Slide through time to see which shops, restaurants and theaters stood in Kitsilano Vancouver from 1885 to today.",
+  "startYear": 1885,
+  "geocodeSuffix": "Vancouver, British Columbia",
+  "area": {
+    "polygon": [
+      [
+        49.248064,
+        -123.189242
+      ],
+      [
+        49.248064,
+        -123.134178
+      ],
+      [
+        49.283996,
+        -123.134178
+      ],
+      [
+        49.283996,
+        -123.189242
+      ]
+    ]
+  },
+  "map": {
+    "bearing": 0,
+    "bottom": {
+      "name": "",
+      "point": [
+        49.248064,
+        -123.16171
+      ]
+    },
+    "top": {
+      "name": "",
+      "point": [
+        49.283996,
+        -123.16171
+      ]
+    },
+    "mainStreet": {
+      "name": "West King Edward Avenue",
+      "point": [
+        49.26603,
+        -123.16171
+      ]
+    },
+    "streetLabels": [
+      [
+        "West King Edward Avenue",
+        49.24994,
+        -123.16129
+      ],
+      [
+        "Arbutus Street",
+        49.25844,
+        -123.15298
+      ],
+      [
+        "West 16th Avenue",
+        49.25761,
+        -123.16768
+      ],
+      [
+        "Cypress Street",
+        49.26367,
+        -123.14816
+      ],
+      [
+        "West Broadway",
+        49.26379,
+        -123.14861
+      ],
+      [
+        "Burrard Street",
+        49.26642,
+        -123.14556
+      ],
+      [
+        "Macdonald Street",
+        49.26151,
+        -123.16826
+      ],
+      [
+        "West 12th Avenue",
+        49.26105,
+        -123.15353
+      ],
+      [
+        "West 4th Avenue",
+        49.26798,
+        -123.15425
+      ],
+      [
+        "West 10th Avenue",
+        49.26307,
+        -123.16317
+      ]
+    ]
+  },
+  "imagery": {
+    "_note": "Satellite/aerial tiles. Check the provider's terms for your use; swap in another XYZ tile URL if needed.",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+    "attribution": "Imagery &copy; Esri, Maxar, Earthstar Geographics",
+    "maxNativeZoom": 19
+  },
+  "api": {
+    "url": "https://api.townlapse.org/api/dpa",
+    "contact": false
+  },
+  "github": {
+    "repo": "unotdys/townlapse.org"
+  },
+  "hub": {
+    "name": "Townlapse",
+    "url": "https://townlapse.org/",
+    "slug": "kitsilanovancouver"
+  },
+  "streets": [
+    "West King Edward Avenue",
+    "Arbutus Street",
+    "West 16th Avenue",
+    "Cypress Street",
+    "West Broadway",
+    "Burrard Street",
+    "Macdonald Street",
+    "West 12th Avenue",
+    "West 4th Avenue",
+    "West 10th Avenue",
+    "Fir Street",
+    "Yew Street",
+    "Maple Street",
+    "West 6th Avenue",
+    "Anderson Street",
+    "Alma Street",
+    "Hemlock Street",
+    "Trafalgar Street",
+    "West 8th Avenue",
+    "Dunbar Street",
+    "West 5th Avenue",
+    "Blenheim Street",
+    "West 15th Avenue",
+    "West 1st Avenue",
+    "Point Grey Road",
+    "West 3rd Avenue",
+    "Puget Drive",
+    "West 14th Avenue",
+    "West 7th Avenue",
+    "Cornwall Avenue",
+    "West 11th Avenue",
+    "Quesnel Drive",
+    "Balaclava Street",
+    "Highbury Street",
+    "Marpole Avenue",
+    "West 13th Avenue",
+    "Vine Street",
+    "Collingwood Street",
+    "Chestnut Street",
+    "Larch Street",
+    "York Avenue",
+    "West 2nd Avenue",
+    "West 23rd Avenue",
+    "Balsam Street",
+    "Valley Drive",
+    "West 19th Avenue",
+    "Kitsilano Diversion",
+    "West 18th Avenue",
+    "Pine Street",
+    "Pine Crescent",
+    "Cedar Crescent",
+    "Angus Drive",
+    "Jervis Street",
+    "Carnarvon Street",
+    "Musqueamview Street",
+    "West 17th Avenue",
+    "West 20th Avenue",
+    "Waterloo Street",
+    "Oliver Crescent",
+    "Alamein Avenue"
+  ],
+  "city": "Vancouver",
+  "region": "British Columbia",
+  "country": "Canada"
+}
