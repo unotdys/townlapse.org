@@ -10917,16 +10917,25 @@
  },
  {
   "name": "Steveston Hardware",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "1667 West 5th Ave",
+  "start": 1986,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (hardware). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2672384,
-  "lng": -123.142651
+  "lat": 49.2672527,
+  "lng": -123.1425736,
+  "links": [
+   {
+    "url": "https://www.bbb.org/ca/bc/vancouver/profile/marine-equipment/steveston-marine-hardware-0037-1235864",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.pocomarine.com/steveston-marines-closures-and-the-best-local-alternative/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Superior Dollar Store",

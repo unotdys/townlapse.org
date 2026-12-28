@@ -2915,6 +2915,19 @@
      "https://www.inkarycanada.com/pages/our-story"
     ]
    }
+  },
+  {
+   "target": "Steveston Hardware",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "1667 West 5th Ave",
+    "start": 1986,
+    "approx": true,
+    "links": [
+     "https://www.bbb.org/ca/bc/vancouver/profile/marine-equipment/steveston-marine-hardware-0037-1235864",
+     "https://www.pocomarine.com/steveston-marines-closures-and-the-best-local-alternative/"
+    ]
+   }
   }
  ]
 }
