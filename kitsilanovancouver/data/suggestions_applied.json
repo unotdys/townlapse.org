@@ -1512,6 +1512,18 @@
      "https://benniandco.com/pages/about-us"
     ]
    }
+  },
+  {
+   "target": "GlassHouse",
+   "target_address": "1935 West 4th Ave",
+   "fields": {
+    "start": 2025,
+    "approx": true,
+    "links": [
+     "https://nomsmagazine.com/vancouvers-former-plant-based-hotspot-just-changed-names-glasshouse",
+     "https://www.opentable.co.uk/r/glasshouse-vancouver"
+    ]
+   }
   }
  ]
 }
