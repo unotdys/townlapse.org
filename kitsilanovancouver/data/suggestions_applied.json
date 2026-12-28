@@ -46,6 +46,17 @@
      "https://www.broadwaybeerwine.ca/about.html"
     ]
    }
+  },
+  {
+   "target": "Folke",
+   "target_address": "2585 West Broadway",
+   "fields": {
+    "start": 2022,
+    "approx": true,
+    "links": [
+     "https://scoutmagazine.ca/meet-the-duo-behind-one-of-vancouvers-most-cutting-edge-veg-centric-restaurant-folke/"
+    ]
+   }
   }
  ]
 }
