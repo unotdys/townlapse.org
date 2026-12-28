@@ -5219,6 +5219,17 @@
      "https://www.poppyhairsalonvancouver.ca/about"
     ]
    }
+  },
+  {
+   "target": "Synergy Massage Therapy Centre",
+   "target_address": "2035 Stephens St",
+   "fields": {
+    "start": 2004,
+    "approx": true,
+    "links": [
+     "https://collegeofmassage.com/jobs/registered-massage-therapist-rmt-146/"
+    ]
+   }
   }
  ]
 }
