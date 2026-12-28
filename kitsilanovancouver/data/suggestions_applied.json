@@ -400,6 +400,19 @@
     "https://opengovca.com/vancouver-business/17-141121",
     "https://vieamaggi.com/drink/granvino-south-granville-wine-walk/"
    ]
+  },
+  {
+   "name": "Aesop",
+   "address": "2072 West 4th Ave",
+   "note": "Australian skin-care brand's second Vancouver signature store in Kitsilano. A temporary store was already operating at this address in January 2016 ahead of the permanent store opening later that year, and it remains open.",
+   "start": 2016,
+   "end": null,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://retail-insider.com/retail-insider/2016/01/aesop-kitsilano/",
+    "https://www.aesop.ca/en/stores/ca/bc/vancouver/16005.html"
+   ]
   }
  ],
  "corrections": [
