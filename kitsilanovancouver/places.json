@@ -16599,15 +16599,24 @@
  {
   "name": "Salon Kanako",
   "address": "3343 West Broadway",
-  "start": 2026,
+  "start": 2023,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (hairdresser). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2644124,
-  "lng": -123.1787256
+  "lng": -123.1787256,
+  "links": [
+   {
+    "url": "https://salonkanako.ca/genre/salon/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.thebestvancouver.com/japanese-hair-salons-vancouver/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "F45 Training",

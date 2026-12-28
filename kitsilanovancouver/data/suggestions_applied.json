@@ -4652,6 +4652,18 @@
      "https://www.localgymsandfitness.com/CA/Unknown/213403225373021/Collective-Fitness-Kitsilano"
     ]
    }
+  },
+  {
+   "target": "Salon Kanako",
+   "target_address": "3343 West Broadway",
+   "fields": {
+    "start": 2023,
+    "approx": true,
+    "links": [
+     "https://salonkanako.ca/genre/salon/",
+     "https://www.thebestvancouver.com/japanese-hair-salons-vancouver/"
+    ]
+   }
   }
  ]
 }
