@@ -562,6 +562,28 @@
   ]
  },
  {
+  "name": "Guaranty-First Trust",
+  "address": "780 Beacon Street",
+  "start": 1978,
+  "end": 1992,
+  "category": "services",
+  "approx": true,
+  "note": "Waltham-based Guaranty-First Trust built a full-service Newton Centre branch at 780 Beacon Street, planned to open in June or July 1978. The bank was closed on November 13, 1992, with deposits assumed by Fleet Bank.",
+  "lat": 42.3301046,
+  "lng": -71.1928337,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://fraser.stlouisfed.org/files/docs/historical/fdic/releases/fdic_9485_19921113.pdf?utm_source=direct_download",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://archive.org/stream/NewtonGraphicDec_1977/1977-12-Dec_djvu.txt",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Newton Fire Department - Station 3",
   "address": "31 Willow St",
   "start": 2017,

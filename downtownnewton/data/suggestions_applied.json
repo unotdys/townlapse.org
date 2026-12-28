@@ -321,6 +321,19 @@
     "https://newtonconservators.org/property/crystal-lake/",
     "https://www.friendsofcrystallake.org/crystal-lake-history-1"
    ]
+  },
+  {
+   "name": "Guaranty-First Trust",
+   "address": "780 Beacon Street",
+   "note": "Waltham-based Guaranty-First Trust built a full-service Newton Centre branch at 780 Beacon Street, planned to open in June or July 1978. The bank was closed on November 13, 1992, with deposits assumed by Fleet Bank.",
+   "start": 1978,
+   "end": 1992,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://archive.org/stream/NewtonGraphicDec_1977/1977-12-Dec_djvu.txt",
+    "https://fraser.stlouisfed.org/files/docs/historical/fdic/releases/fdic_9485_19921113.pdf?utm_source=direct_download"
+   ]
   }
  ],
  "corrections": [
