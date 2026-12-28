@@ -1136,6 +1136,24 @@
   ]
  },
  {
+  "name": "Dario Caffe",
+  "address": "2790 West Broadway",
+  "start": 2025,
+  "end": 2026,
+  "category": "food",
+  "approx": true,
+  "note": "Italian cafe/gelato opened Dec 2025; quietly closed late summer 2026.",
+  "lat": 49.2639357,
+  "lng": -123.1679165,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://nomsmagazine.com/dario-caffe-west-broadway-closure/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,

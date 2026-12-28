@@ -674,6 +674,18 @@
     "https://vancouvermix.com/posts/best-indonesian-restaurants-metro-vancouver",
     "https://vancouvermix.com/posts/best-malaysian-singaporean-restaurants-vancouver"
    ]
+  },
+  {
+   "name": "Dario Caffe",
+   "address": "2790 West Broadway",
+   "note": "Italian cafe/gelato opened Dec 2025; quietly closed late summer 2026.",
+   "start": 2025,
+   "end": 2026,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://nomsmagazine.com/dario-caffe-west-broadway-closure/"
+   ]
   }
  ],
  "corrections": [
