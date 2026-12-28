@@ -1754,6 +1754,24 @@
   ]
  },
  {
+  "name": "Anthony's Music Box",
+  "address": "53 Montgomery Drive",
+  "start": 1995,
+  "end": 2002,
+  "category": "food",
+  "approx": true,
+  "note": "Anthony's Music Box was a licensed public eating place at 53 Montgomery Drive, with its on-sale license issued March 22, 1995. The Department of Alcoholic Beverage Control ordered the license revoked in its December 12, 2002 decision.",
+  "lat": 38.4420733,
+  "lng": -122.7035258,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://abcab.ca.gov/decisions/ab-8000-to-8999/pdf/ab-8069-issued-decision.pdf",
+    "kind": "Ad / newspaper"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,

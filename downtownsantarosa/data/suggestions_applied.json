@@ -1003,6 +1003,18 @@
     "https://www.retroroadmap.com/listing/the-astro-motel-mid-century-for-the-modern-traveler/",
     "https://www.sonomamag.com/2-local-motels-named-among-best-in-california-by-national-geographic/"
    ]
+  },
+  {
+   "name": "Anthony's Music Box",
+   "address": "53 Montgomery Drive",
+   "note": "Anthony's Music Box was a licensed public eating place at 53 Montgomery Drive, with its on-sale license issued March 22, 1995. The Department of Alcoholic Beverage Control ordered the license revoked in its December 12, 2002 decision.",
+   "start": 1995,
+   "end": 2002,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://abcab.ca.gov/decisions/ab-8000-to-8999/pdf/ab-8069-issued-decision.pdf"
+   ]
   }
  ],
  "corrections": [
