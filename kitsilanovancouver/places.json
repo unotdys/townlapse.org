@@ -7540,15 +7540,20 @@
  {
   "name": "Yak & Yeti Bistro",
   "address": "2958 West 4th Ave",
-  "start": 2026,
+  "start": 2013,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (fast food). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2683055,
-  "lng": -123.1723907
+  "lng": -123.1723907,
+  "links": [
+   {
+    "url": "https://foodietours.ca/blog/the-night-i-ate-yak/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "The Cove Pub",
