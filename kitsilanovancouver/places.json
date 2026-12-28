@@ -17143,15 +17143,28 @@
  {
   "name": "Noodle Box",
   "address": "1867 West 4th Ave",
-  "start": 2026,
+  "start": 2015,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (fast food). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2682778,
-  "lng": -123.1471305
+  "lng": -123.1471305,
+  "links": [
+   {
+    "url": "https://pagesarchive.blackpress.ca/BC/Processed/BES/070305/BESN070305_A12.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://opengovca.com/vancouver-business/26-163834",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.shopwest4th.com/neighbourhood",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Fab Outlet",
