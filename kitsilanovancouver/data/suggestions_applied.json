@@ -1359,6 +1359,18 @@
      "https://www.fjallraven.com/ca/en-ca/store-locator/vancouver-kitsilano/"
     ]
    }
+  },
+  {
+   "target": "OOHLALA Donuts",
+   "target_address": "1818 West 4th Ave",
+   "fields": {
+    "start": 2024,
+    "approx": true,
+    "links": [
+     "https://www.shopwest4th.com/eventscampaigns/erasgiveaway",
+     "https://www.shopwest4th.com/neighbourhood"
+    ]
+   }
   }
  ]
 }
