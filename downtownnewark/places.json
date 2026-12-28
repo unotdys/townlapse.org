@@ -416,6 +416,28 @@
   ]
  },
  {
+  "name": "James A. Graham Elementary School",
+  "address": "36270 Cherry Street",
+  "start": 1960,
+  "end": 2021,
+  "category": "civic",
+  "approx": true,
+  "note": "School at 36270 Cherry Street constructed 1960, formerly Graham Elementary, became Coyote Hills Elementary after 2020-2021 school year.",
+  "lat": 37.5392048,
+  "lng": -122.0414342,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://resources.finalsite.net/images/v1624153006/newarkunifiedorg/pfkbcjjgw5d0jpcltnho/2020-21NUSDParentandStudentHandbook1.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://resources.finalsite.net/images/v1643677447/newarkunifiedorg/mp0i5uerdj5xbtfsozqu/2021_School_Accountability_Report_Card_Coyote_Hills_Elementary_School_.pdf",
+    "kind": "Ad / newspaper"
+   }
+  ]
+ },
+ {
   "name": "Church of Christ",
   "address": "address not listed",
   "start": 2026,

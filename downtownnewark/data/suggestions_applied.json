@@ -239,6 +239,19 @@
     "https://ohlonehumanesociety.org/wp-content/uploads/2025/04/Our-Organization-OHSWRC-Job-Role.pdf",
     "https://tricityvoice.com/wildlife-center-invites-public/"
    ]
+  },
+  {
+   "name": "James A. Graham Elementary School",
+   "address": "36270 Cherry Street",
+   "note": "School at 36270 Cherry Street constructed 1960, formerly Graham Elementary, became Coyote Hills Elementary after 2020-2021 school year.",
+   "start": 1960,
+   "end": 2021,
+   "category": "civic",
+   "approx": true,
+   "links": [
+    "https://resources.finalsite.net/images/v1624153006/newarkunifiedorg/pfkbcjjgw5d0jpcltnho/2020-21NUSDParentandStudentHandbook1.pdf",
+    "https://resources.finalsite.net/images/v1643677447/newarkunifiedorg/mp0i5uerdj5xbtfsozqu/2021_School_Accountability_Report_Card_Coyote_Hills_Elementary_School_.pdf"
+   ]
   }
  ],
  "corrections": [
