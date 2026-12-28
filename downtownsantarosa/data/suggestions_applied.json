@@ -1428,6 +1428,19 @@
     "https://comstockhousehistory.blogspot.com/search/label/children",
     "https://historicalsocietysantarosa.org/wp-content/uploads/2017-Spring-newsletter_Small.pdf"
    ]
+  },
+  {
+   "name": "Hotel Lebanon",
+   "address": "426 Mendocino Avenue",
+   "note": "A large Mendocino Avenue house converted into a thirty-room hotel after the 1906 earthquake and fire, shown in a circa-1908 entrance photo. Contemporary July 1909 reports said the Hotel Lebanon would close at the end of that month.",
+   "start": 1908,
+   "end": 1909,
+   "category": "hotel",
+   "approx": true,
+   "links": [
+    "http://santarosahistory.com/wordpress/category/1909/page/17/",
+    "https://comstockhousehistory.blogspot.com/2012/06/"
+   ]
   }
  ],
  "corrections": [

@@ -2520,6 +2520,28 @@
   ]
  },
  {
+  "name": "Hotel Lebanon",
+  "address": "426 Mendocino Avenue",
+  "start": 1908,
+  "end": 1909,
+  "category": "hotel",
+  "approx": true,
+  "note": "A large Mendocino Avenue house converted into a thirty-room hotel after the 1906 earthquake and fire, shown in a circa-1908 entrance photo. Contemporary July 1909 reports said the Hotel Lebanon would close at the end of that month.",
+  "lat": 38.4423844,
+  "lng": -122.7153048,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://santarosahistory.com/wordpress/category/1909/page/17/",
+    "kind": "History"
+   },
+   {
+    "url": "https://comstockhousehistory.blogspot.com/2012/06/",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
