@@ -10173,12 +10173,21 @@
   "start": 2026,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (fast food). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2678852,
-  "lng": -123.1471608
+  "lng": -123.1471608,
+  "links": [
+   {
+    "url": "https://nomsmagazine.com/new-jersey-mikes-kitsilano-west-4th-open/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kitsilano.ca/2026/11/29/jersey-mikes-vancouver-sub-shop-west-4th/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Fourth Avenue",

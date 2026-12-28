@@ -2670,6 +2670,18 @@
      "https://tcgcare.com/point-grey"
     ]
    }
+  },
+  {
+   "target": "Jersey Mike's Subs",
+   "target_address": "1864 West 4th Ave",
+   "fields": {
+    "start": 2026,
+    "approx": true,
+    "links": [
+     "https://nomsmagazine.com/new-jersey-mikes-kitsilano-west-4th-open/",
+     "https://www.kitsilano.ca/2026/11/29/jersey-mikes-vancouver-sub-shop-west-4th/"
+    ]
+   }
   }
  ]
 }
