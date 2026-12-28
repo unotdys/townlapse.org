@@ -306,6 +306,28 @@
   ]
  },
  {
+  "name": "Ohio Valley Lumber",
+  "address": "328 14th Street",
+  "start": 1945,
+  "end": 2014,
+  "category": "retail",
+  "approx": true,
+  "note": "Retail lumber and building-materials business at 328 14th Street, first shown in a 1945 Federal Register notice. Ambridge Connection's 2014 review lists Ohio Valley Lumber on 14th Street among businesses lost that year.",
+  "lat": 40.5965941,
+  "lng": -80.228694,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.govinfo.gov/content/pkg/FR-1945-09-20/pdf/FR-1945-09-20.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.ambridgeconnection.com/local-news/rewind-a-look-back-at-the-stories-of-2014",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Saint Johns Church",
   "address": "address not listed",
   "start": 2026,
