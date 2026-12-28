@@ -4818,6 +4818,19 @@
      "https://vitamagazine.com/wp-content/uploads/2022/12/VITA_December_2022-WEB.pdf"
     ]
    }
+  },
+  {
+   "target": "Audi Service Downtown Vancouver",
+   "target_address": "1675 West 3rd Ave",
+   "fields": {
+    "start": 2014,
+    "category": "services",
+    "approx": true,
+    "links": [
+     "https://canadianautodealer.ca/2014/06/outside-the-box/",
+     "https://reviews.birdeye.com/audi-service-parts-centre-167888583107288"
+    ]
+   }
   }
  ]
 }
