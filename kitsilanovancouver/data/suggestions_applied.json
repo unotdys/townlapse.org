@@ -4664,6 +4664,17 @@
      "https://www.thebestvancouver.com/japanese-hair-salons-vancouver/"
     ]
    }
+  },
+  {
+   "target": "Broadway Barbers",
+   "target_address": "3422 West Broadway",
+   "fields": {
+    "start": 2022,
+    "approx": true,
+    "links": [
+     "https://www.vancouvermom.ca/for-kids/best-of-vancouver-our-picks-for-best-kids-haircuts/"
+    ]
+   }
   }
  ]
 }
