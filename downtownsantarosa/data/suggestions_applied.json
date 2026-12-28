@@ -1331,6 +1331,21 @@
     "https://www.cde.ca.gov/sdprofile/details.aspx?cds=49709120113530",
     "https://www.northbaybiz.com/2018/05/31/the-first-100-years/"
    ]
+  },
+  {
+   "name": "German Methodist Episcopal Church",
+   "address": "610 Orchard Street",
+   "note": "Opened 1888 at Cherry and Orchard; 1926 Census of Religious Bodies still lists German Methodist in Santa Rosa, so 1926 is supported in-decade year, end last-shown not proven closure. City resolutions list historic property 610/612 Orchard & 801 Cherry.",
+   "start": 1888,
+   "end": 1926,
+   "category": "worship",
+   "approx": true,
+   "links": [
+    "https://edms.srcity.org/WebLink/DocView.aspx?id=3694281&dbid=0&repo=LaserficheInternal",
+    "https://edms.srcity.org/WebLink/DocView.aspx?id=3716258&dbid=0&repo=LaserficheInternal",
+    "https://ldsgenealogy.com/CA/Sonoma-County-Church-Records.htm",
+    "https://www.fumcsantarosa.org/our-history"
+   ]
   }
  ],
  "corrections": [

@@ -2330,6 +2330,36 @@
   ]
  },
  {
+  "name": "German Methodist Episcopal Church",
+  "address": "610 Orchard Street",
+  "start": 1888,
+  "end": 1926,
+  "category": "worship",
+  "approx": true,
+  "note": "Opened 1888 at Cherry and Orchard; 1926 Census of Religious Bodies still lists German Methodist in Santa Rosa, so 1926 is supported in-decade year, end last-shown not proven closure. City resolutions list historic property 610/612 Orchard & 801 Cherry.",
+  "lat": 38.4448878,
+  "lng": -122.7133817,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.fumcsantarosa.org/our-history",
+    "kind": "History"
+   },
+   {
+    "url": "https://edms.srcity.org/WebLink/DocView.aspx?id=3694281&dbid=0&repo=LaserficheInternal",
+    "kind": "Article"
+   },
+   {
+    "url": "https://edms.srcity.org/WebLink/DocView.aspx?id=3716258&dbid=0&repo=LaserficheInternal",
+    "kind": "Article"
+   },
+   {
+    "url": "https://ldsgenealogy.com/CA/Sonoma-County-Church-Records.htm",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
