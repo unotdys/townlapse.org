@@ -8721,15 +8721,24 @@
  {
   "name": "Puerto Mexico, Tacos and Mexican Products",
   "address": "2710 West 4th Ave",
-  "start": 2026,
+  "start": 2021,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2682229,
-  "lng": -123.1666416
+  "lng": -123.1666416,
+  "links": [
+   {
+    "url": "https://curiocity.com/mexican-restaurants-vancouver/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://opengovca.com/vancouver-business/26-122002",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Napoli Pastas and More",
