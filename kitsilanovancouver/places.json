@@ -5632,15 +5632,24 @@
  {
   "name": "Tacofino",
   "address": "1909 West 4th Ave",
-  "start": 2026,
+  "start": 2019,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2682048,
-  "lng": -123.1484433
+  "lng": -123.1484433,
+  "links": [
+   {
+    "url": "https://myvancity.ca/2019/10/07/tacofinos-newest-location-opens-at-1909-west-4th-avenue-in-kitsilano-on-october-8/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://myvancity.ca/2019/10/07/tacofinos-newest-location-opens-at-1909-west-4th-avenue-in-kitsilano-on-october-8/?utm_source=rss&utm_medium=rss&utm_campaign=tacofinos-newest-location-opens-at-1909-west-4th-avenue-in-kitsilano-on-october-8",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "TD",
