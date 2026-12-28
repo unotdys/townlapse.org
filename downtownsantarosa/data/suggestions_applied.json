@@ -1221,6 +1221,21 @@
     "https://northbaydigital.sonoma.edu/digital/collection/Lebaron/id/1160/rec/13",
     "https://sd.cde.ca.gov/schooldirectory/details?cdscode=49709120113530"
    ]
+  },
+  {
+   "name": "St. Rose School",
+   "address": "560 9th Street",
+   "note": "Catholic elementary school opened in 1931 beside St. Rose Church in downtown Santa Rosa. It relocated in 1985 because of earthquake safety standards.",
+   "start": 1931,
+   "end": 1985,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "http://santarosahistory.com/wordpress/category/1946/",
+    "https://calisphere-stage.cdlib.org/collections/27659/format/Reversal/?view_format=list",
+    "https://conventionforce.com/app/tourmap.cfm?userid=29&screenwidth=1024&bidid=615&tourid=643",
+    "https://strosecatholicschool.org/about-us/history"
+   ]
   }
  ],
  "corrections": [
