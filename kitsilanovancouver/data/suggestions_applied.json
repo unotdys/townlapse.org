@@ -2440,6 +2440,17 @@
      "https://bcliving.ca/shopping-style/shopping/start-knitting-stores-classes-bc/"
     ]
    }
+  },
+  {
+   "target": "Lucky Taco",
+   "target_address": "1685 Yew St",
+   "fields": {
+    "start": 2016,
+    "approx": true,
+    "links": [
+     "https://scoutmagazine.ca/diner-36-seat-lucky-taco-opens-softly-in-kitsilano-replacing-supermarine-on-yew-st/"
+    ]
+   }
   }
  ]
 }
