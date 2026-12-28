@@ -117,6 +117,19 @@
     "https://history.newarkca.gov/people/august-schilling",
     "https://www.waterboards.ca.gov/coloradoriver/board_decisions/adopted_orders/orders/1992/92_015.pdf"
    ]
+  },
+  {
+   "name": "Jade Palace",
+   "address": "36601 Newark Boulevard",
+   "note": "Family-run Chinese-American restaurant opened in 1970. It closed in November 2023 after 54 years, per Newark City Council commendation.",
+   "start": 1970,
+   "end": 2023,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://cities-index.com/newark/2023-12-14-city-council/agenda-packet.html",
+    "https://www.menupix.com/oakland/restaurants/map/5508980/Jade-Palace-Newark-CA/"
+   ]
   }
  ],
  "corrections": [

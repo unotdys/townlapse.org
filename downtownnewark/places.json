@@ -198,6 +198,28 @@
   ]
  },
  {
+  "name": "Jade Palace",
+  "address": "36601 Newark Boulevard",
+  "start": 1970,
+  "end": 2023,
+  "category": "food",
+  "approx": true,
+  "note": "Family-run Chinese-American restaurant opened in 1970. It closed in November 2023 after 54 years, per Newark City Council commendation.",
+  "lat": 37.5388628,
+  "lng": -122.034327,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://cities-index.com/newark/2023-12-14-city-council/agenda-packet.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.menupix.com/oakland/restaurants/map/5508980/Jade-Palace-Newark-CA/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Church of Christ",
   "address": "address not listed",
   "start": 2026,
