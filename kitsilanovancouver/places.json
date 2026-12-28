@@ -18428,15 +18428,20 @@
  {
   "name": "Rolls-Royce Motor Cars Vancouver",
   "address": "1809 West 5th Ave",
-  "start": 2026,
+  "start": 2018,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (car). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2674244,
-  "lng": -123.1459806
+  "lng": -123.1459806,
+  "links": [
+   {
+    "url": "https://blog.openroadautogroup.com/openroad-celebrates-10-years-of-rolls-royce-in-vancouver-with-diamonds-studded-event/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Downtown Kia",

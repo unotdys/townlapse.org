@@ -5007,6 +5007,17 @@
      "https://museumofvancouver.ca/history"
     ]
    }
+  },
+  {
+   "target": "Rolls-Royce Motor Cars Vancouver",
+   "target_address": "1809 West 5th Ave",
+   "fields": {
+    "start": 2018,
+    "approx": true,
+    "links": [
+     "https://blog.openroadautogroup.com/openroad-celebrates-10-years-of-rolls-royce-in-vancouver-with-diamonds-studded-event/"
+    ]
+   }
   }
  ]
 }
