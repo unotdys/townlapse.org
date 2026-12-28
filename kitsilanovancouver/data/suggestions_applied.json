@@ -4687,6 +4687,18 @@
      "https://www.vancouvermom.ca/for-kids/best-of-vancouver-our-picks-for-best-kids-haircuts/"
     ]
    }
+  },
+  {
+   "target": "Rummage Community Thrift",
+   "target_address": "1854 West 4th Ave",
+   "fields": {
+    "start": 2025,
+    "approx": true,
+    "links": [
+     "https://curiocity.com/best-places-to-thrift-clothing-vancouver/amp/",
+     "https://vancouver.page/business/rummage-community-thrift/"
+    ]
+   }
   }
  ]
 }
