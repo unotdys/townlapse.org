@@ -5462,6 +5462,18 @@
      "https://www.hanoioldquarter.ca/"
     ]
    }
+  },
+  {
+   "target": "Oid\u00e9 Coffee",
+   "target_address": "1548 West 2nd Ave",
+   "fields": {
+    "start": 2023,
+    "approx": true,
+    "links": [
+     "https://curiocity.com/vancouver-neighbourhood-coffee-shops-bakeries/",
+     "https://oideoide.com/pages/about"
+    ]
+   }
   }
  ]
 }
