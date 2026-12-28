@@ -4406,6 +4406,18 @@
      "https://www.creativecollectivesalon.com/stylists"
     ]
    }
+  },
+  {
+   "target": "ALOT Living",
+   "target_address": "2825 Granville St",
+   "fields": {
+    "start": 2026,
+    "approx": true,
+    "links": [
+     "https://opengovca.com/vancouver-business/12-145676",
+     "https://www.furniture1000.com/CA/Vancouver/116810841388637/ALOT-Living-Canada"
+    ]
+   }
   }
  ]
 }

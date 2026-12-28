@@ -15688,12 +15688,21 @@
   "start": 2026,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (furniture). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2604159,
-  "lng": -123.1389197
+  "lng": -123.1389197,
+  "links": [
+   {
+    "url": "https://opengovca.com/vancouver-business/12-145676",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.furniture1000.com/CA/Vancouver/116810841388637/ALOT-Living-Canada",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Caposhie",
