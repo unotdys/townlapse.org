@@ -1400,6 +1400,24 @@
   ]
  },
  {
+  "name": "E Studio Personal Training",
+  "address": "621 Humboldt Street",
+  "start": 2005,
+  "end": null,
+  "category": "fitness",
+  "approx": true,
+  "note": "Private by-appointment strength-training studio created in 2005 at 621 Humboldt Street in downtown Santa Rosa and still operating there.",
+  "lat": 38.445284,
+  "lng": -122.7150357,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://estudio.us/about/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,

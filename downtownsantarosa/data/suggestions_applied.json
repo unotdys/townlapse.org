@@ -808,6 +808,18 @@
    "links": [
     "https://lostwomynsspace.blogspot.com/2011/05/body-central.html"
    ]
+  },
+  {
+   "name": "E Studio Personal Training",
+   "address": "621 Humboldt Street",
+   "note": "Private by-appointment strength-training studio created in 2005 at 621 Humboldt Street in downtown Santa Rosa and still operating there.",
+   "start": 2005,
+   "end": null,
+   "category": "fitness",
+   "approx": true,
+   "links": [
+    "https://estudio.us/about/"
+   ]
   }
  ],
  "corrections": [
