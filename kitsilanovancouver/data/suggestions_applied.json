@@ -4036,6 +4036,18 @@
      "https://www.fitfirst.ca/pages/about-us"
     ]
    }
+  },
+  {
+   "target": "Turnabout",
+   "target_address": "3109 Granville St",
+   "fields": {
+    "start": 2007,
+    "approx": true,
+    "links": [
+     "https://pagesarchive.blackpress.ca/BC/Processed/PAN/070307/PANN070307_B27.pdf",
+     "https://turnabout.com/pages/locations"
+    ]
+   }
   }
  ]
 }

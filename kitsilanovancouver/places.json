@@ -15247,15 +15247,24 @@
  {
   "name": "Turnabout",
   "address": "3109 Granville St",
-  "start": 2026,
+  "start": 2007,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2577952,
-  "lng": -123.1390469
+  "lng": -123.1390469,
+  "links": [
+   {
+    "url": "https://pagesarchive.blackpress.ca/BC/Processed/PAN/070307/PANN070307_B27.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://turnabout.com/pages/locations",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Muse Cannabis",
