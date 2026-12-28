@@ -6621,15 +6621,24 @@
  {
   "name": "Lumine Coffee",
   "address": "1965 West 4th Ave",
-  "start": 2026,
+  "start": 2021,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2682179,
-  "lng": -123.1496578
+  "lng": -123.1496578,
+  "links": [
+   {
+    "url": "https://vancouver.foodiepulse.com/newly-opened-vancouver-restaurants-fall-winter-edition-2021-2022/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.vancouvercoffeesnob.com/lists/the-10-best-new-coffee-shops-in-vancouver-2021/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Sassy Nails",

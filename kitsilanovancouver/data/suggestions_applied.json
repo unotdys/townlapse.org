@@ -1734,6 +1734,18 @@
      "https://nomsmagazine.com/their-there-kitsilano-final-days/"
     ]
    }
+  },
+  {
+   "target": "Lumine Coffee",
+   "target_address": "1965 West 4th Ave",
+   "fields": {
+    "start": 2021,
+    "approx": true,
+    "links": [
+     "https://vancouver.foodiepulse.com/newly-opened-vancouver-restaurants-fall-winter-edition-2021-2022/",
+     "https://www.vancouvercoffeesnob.com/lists/the-10-best-new-coffee-shops-in-vancouver-2021/"
+    ]
+   }
   }
  ]
 }
