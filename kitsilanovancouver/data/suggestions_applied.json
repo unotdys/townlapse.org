@@ -4061,6 +4061,18 @@
      "https://turnabout.com/pages/locations"
     ]
    }
+  },
+  {
+   "target": "Saba Foods",
+   "target_address": "2881 Granville St",
+   "fields": {
+    "start": 2024,
+    "approx": true,
+    "links": [
+     "https://bernunit.substack.com/p/first-taste-of-yemeni-cuisine",
+     "https://westcoastfood.ca/around-the-world-in-metro-vancouver/"
+    ]
+   }
   }
  ]
 }

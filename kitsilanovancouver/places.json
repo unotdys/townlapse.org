@@ -15343,15 +15343,24 @@
  {
   "name": "Saba Foods",
   "address": "2881 Granville St",
-  "start": 2026,
+  "start": 2024,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2600258,
-  "lng": -123.138922
+  "lng": -123.138922,
+  "links": [
+   {
+    "url": "https://bernunit.substack.com/p/first-taste-of-yemeni-cuisine",
+    "kind": "Article"
+   },
+   {
+    "url": "https://westcoastfood.ca/around-the-world-in-metro-vancouver/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Artisan Avenue",
