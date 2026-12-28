@@ -295,6 +295,19 @@
     "https://andovernewton.yale.edu/about/history",
     "https://sah-archipedia.org/buildings/MA-01-NW7"
    ]
+  },
+  {
+   "name": "Bowen After School Care Program",
+   "address": "280 Cypress Street",
+   "note": "A private non-profit parent cooperative operating in Bowen School since September 1974. Its current site lists 280 Cypress Street and registration for the 2026-2027 school year.",
+   "start": 1974,
+   "end": null,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "http://bascp.org/wp-content/uploads/2013/08/Parent-Handbook-2015-2016.pdf",
+    "https://bascp.org"
+   ]
   }
  ],
  "corrections": [

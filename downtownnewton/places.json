@@ -532,6 +532,28 @@
   ]
  },
  {
+  "name": "Bowen After School Care Program",
+  "address": "280 Cypress Street",
+  "start": 1974,
+  "end": null,
+  "category": "community",
+  "approx": true,
+  "note": "A private non-profit parent cooperative operating in Bowen School since September 1974. Its current site lists 280 Cypress Street and registration for the 2026-2027 school year.",
+  "lat": 42.3218912,
+  "lng": -71.1864582,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://bascp.org/wp-content/uploads/2013/08/Parent-Handbook-2015-2016.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://bascp.org",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Newton Fire Department - Station 3",
   "address": "31 Willow St",
   "start": 2017,
