@@ -2969,6 +2969,21 @@
      "https://www.northbaybiz.com/2022/11/15/baking-a-legacy/"
     ]
    }
+  },
+  {
+   "target": "California Theatre",
+   "target_address": "434 B Street",
+   "fields": {
+    "address": "431 B Street",
+    "start": 1923,
+    "end": 1977,
+    "approx": true,
+    "links": [
+     "http://santarosahistory.com/wordpress/category/downtown/page/3/",
+     "https://journals.shareok.org/theatreorgan/article/download/2319/2298/2294",
+     "https://journals.shareok.org/theatreorgan/ojs/theatreorgan/article/download/2990/2969/2965"
+    ]
+   }
   }
  ]
 }

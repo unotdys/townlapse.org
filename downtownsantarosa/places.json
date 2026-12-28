@@ -1971,18 +1971,22 @@
  },
  {
   "name": "California Theatre",
-  "address": "434 B Street",
+  "address": "431 B Street",
   "start": 1923,
   "end": 1977,
   "category": "entertainment",
   "approx": true,
   "note": "Built in 1923 as the G&S Theater, later the California Theatre; demolished in 1977 for Santa Rosa Plaza.",
-  "lat": 38.4410443,
-  "lng": -122.7165108,
+  "lat": 38.4409985,
+  "lng": -122.7164768,
   "source": "suggestion",
   "links": [
    {
     "url": "http://santarosahistory.com/wordpress/author/jeff-elliott/page/18/",
+    "kind": "History"
+   },
+   {
+    "url": "http://santarosahistory.com/wordpress/category/downtown/page/3/",
     "kind": "History"
    },
    {
@@ -1991,6 +1995,14 @@
    },
    {
     "url": "https://theava.com/archives/125762",
+    "kind": "Article"
+   },
+   {
+    "url": "https://journals.shareok.org/theatreorgan/article/download/2319/2298/2294",
+    "kind": "Article"
+   },
+   {
+    "url": "https://journals.shareok.org/theatreorgan/ojs/theatreorgan/article/download/2990/2969/2965",
     "kind": "Article"
    }
   ]
