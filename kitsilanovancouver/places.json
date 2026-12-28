@@ -4972,15 +4972,24 @@
  {
   "name": "Gravity Pope",
   "address": "2205 West 4th Ave",
-  "start": 2026,
+  "start": 2004,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (shoes). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2683317,
-  "lng": -123.1556546
+  "lng": -123.1556546,
+  "links": [
+   {
+    "url": "https://retail-insider.com/retail-insider/2014/12/gravitypope-2/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://scoutmagazine.ca/goods-gravitypope-set-to-host-first-outlet-sale-of-2017-at-24-w-7th-ave-apr-27-to-may-1/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Lush",

@@ -1109,6 +1109,18 @@
      "https://www.westerninvestor.com/retail-manufacturing/why-bc-clothing-retailers-are-rapidly-opening-new-stores-11330902"
     ]
    }
+  },
+  {
+   "target": "Gravity Pope",
+   "target_address": "2205 West 4th Ave",
+   "fields": {
+    "start": 2004,
+    "approx": true,
+    "links": [
+     "https://retail-insider.com/retail-insider/2014/12/gravitypope-2/",
+     "https://scoutmagazine.ca/goods-gravitypope-set-to-host-first-outlet-sale-of-2017-at-24-w-7th-ave-apr-27-to-may-1/"
+    ]
+   }
   }
  ]
 }
