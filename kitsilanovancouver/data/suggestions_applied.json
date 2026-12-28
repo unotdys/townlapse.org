@@ -5524,6 +5524,19 @@
      "https://retail-insider.com/retail-insider/2026/05/vivobarefoot-opening-in-toronto/"
     ]
    }
+  },
+  {
+   "target": "Kits Beach Coffee",
+   "target_address": "1945 Cornwall Ave",
+   "fields": {
+    "start": 2022,
+    "approx": true,
+    "links": [
+     "https://www.kitsbeachcoffee.com/home",
+     "https://www.vancouvercoffeesnob.com/lists/the-10-best-new-coffee-shops-in-vancouver-2022/",
+     "https://www.wbn.digital/from-farewell-to-fresh-start-kitsilanos-culinary-shifts-in-full-view/"
+    ]
+   }
   }
  ]
 }
