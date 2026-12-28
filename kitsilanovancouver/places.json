@@ -2987,15 +2987,20 @@
  {
   "name": "Wow Interiors",
   "address": "1823 West 4th Ave",
-  "start": 2026,
+  "start": 2003,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (furniture). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2682015,
-  "lng": -123.146181
+  "lng": -123.146181,
+  "links": [
+   {
+    "url": "https://vancouver.furniture/wow-interiors-vancouver/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Atomic Bike Shop",
