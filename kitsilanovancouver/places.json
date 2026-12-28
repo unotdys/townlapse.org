@@ -6790,15 +6790,32 @@
  {
   "name": "TurF",
   "address": "2041 West 4th Ave",
-  "start": 2026,
+  "start": 2017,
   "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "category": "fitness",
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2682334,
-  "lng": -123.1515788
+  "lng": -123.1515788,
+  "links": [
+   {
+    "url": "https://nomsmagazine.com/fitness-cafe-hybrid-spot-turf-main-street/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vanmag.com/city/health-and-fitness/the-burn-id-probably-swipe-right-for-turf/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.dtvan.ca/people-of-downtown-deanne-and-delaney-schweitzer-of-turf/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.ourturf.com/pages/locations",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "vivid nails",
