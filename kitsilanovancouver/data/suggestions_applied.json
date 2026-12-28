@@ -3424,6 +3424,17 @@
      "https://scoutmagazine.ca/koko-monk-opens-new-west-broadway-location-with-16-seat-hot-chocolate-lounge/"
     ]
    }
+  },
+  {
+   "target": "Orangetheory Fitness",
+   "target_address": "3055 West Broadway",
+   "fields": {
+    "start": 2019,
+    "approx": true,
+    "links": [
+     "https://www.newswire.ca/news-releases/100th-studio-makes-orangetheory-fitness-canada-s-fastest-growing-fitness-brand-823614949.html"
+    ]
+   }
   }
  ]
 }

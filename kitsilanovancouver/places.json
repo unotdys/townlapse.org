@@ -12750,15 +12750,20 @@
  {
   "name": "Orangetheory Fitness",
   "address": "3055 West Broadway",
-  "start": 2026,
+  "start": 2019,
   "end": null,
   "category": "fitness",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (fitness centre). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.264307,
-  "lng": -123.1731005
+  "lng": -123.1731005,
+  "links": [
+   {
+    "url": "https://www.newswire.ca/news-releases/100th-studio-makes-orangetheory-fitness-canada-s-fastest-growing-fitness-brand-823614949.html",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Specsavers",
