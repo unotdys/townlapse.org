@@ -15795,15 +15795,24 @@
  {
   "name": "Queen Bee Flower Shop",
   "address": "2820 Granville St",
-  "start": 2026,
+  "start": 2021,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (florist). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.260349,
-  "lng": -123.1385016
+  "lng": -123.1385016,
+  "links": [
+   {
+    "url": "http://www.queenbeeflowershop.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vanmag.com/style/stores/the-ultimate-vancouver-neighbourhood-gift-guide-south-granville/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Rhinoceros Accessories",

@@ -4194,6 +4194,18 @@
      "https://www.smoochfood.com/2019/04/dinner-at-qq-sushi.html"
     ]
    }
+  },
+  {
+   "target": "Queen Bee Flower Shop",
+   "target_address": "2820 Granville St",
+   "fields": {
+    "start": 2021,
+    "approx": true,
+    "links": [
+     "http://www.queenbeeflowershop.com/",
+     "https://vanmag.com/style/stores/the-ultimate-vancouver-neighbourhood-gift-guide-south-granville/"
+    ]
+   }
   }
  ]
 }
