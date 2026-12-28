@@ -10082,15 +10082,20 @@
  {
   "name": "East India Carpets",
   "address": "1606 West 2nd Ave",
-  "start": 2026,
+  "start": 1962,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (carpet). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2690153,
-  "lng": -123.1405819
+  "lng": -123.1405819,
+  "links": [
+   {
+    "url": "https://www.eastindiacarpets.com/about",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "XJ Motors",

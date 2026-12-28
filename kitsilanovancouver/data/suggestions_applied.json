@@ -2632,6 +2632,17 @@
      "https://www.eventective.com/vancouver-bc/just-another-758749.html"
     ]
    }
+  },
+  {
+   "target": "East India Carpets",
+   "target_address": "1606 West 2nd Ave",
+   "fields": {
+    "start": 1962,
+    "approx": true,
+    "links": [
+     "https://www.eastindiacarpets.com/about"
+    ]
+   }
   }
  ]
 }
