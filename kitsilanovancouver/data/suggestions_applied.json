@@ -2643,6 +2643,18 @@
      "https://www.eastindiacarpets.com/about"
     ]
    }
+  },
+  {
+   "target": "The Cider House",
+   "target_address": "1602 Yew St",
+   "fields": {
+    "start": 2020,
+    "approx": true,
+    "links": [
+     "https://ciderhouserules.ca/",
+     "https://girlwhowouldbeking.com/2020/06/"
+    ]
+   }
   }
  ]
 }

@@ -10113,15 +10113,24 @@
  {
   "name": "The Cider House",
   "address": "1602 Yew St",
-  "start": 2026,
+  "start": 2020,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (bar). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2715608,
-  "lng": -123.154847
+  "lng": -123.154847,
+  "links": [
+   {
+    "url": "https://ciderhouserules.ca/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://girlwhowouldbeking.com/2020/06/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Connaught",
