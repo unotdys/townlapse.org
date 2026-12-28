@@ -482,6 +482,28 @@
   ]
  },
  {
+  "name": "The Regent Centre",
+  "address": "51 High Street, Christchurch",
+  "start": 1983,
+  "end": null,
+  "category": "entertainment",
+  "approx": true,
+  "note": "The 1931 Regent cinema became a bingo club in 1973, was bought by Christchurch Borough Council in 1982, and reopened in its present form as the Regent Centre on 11 June 1983. Current listing gives 51 High Street and describes it as Christchurch's cinema and theatre.",
+  "lat": 51.394706,
+  "lng": 0.1794239,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.bournemouth.co.uk/listing/the-regent-centre",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.yell.com/biz/the-regent-centre-christchurch-5805104/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Bailey Bridge",
   "address": "Bailey Dr",
   "start": 2026,
