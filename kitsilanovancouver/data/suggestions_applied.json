@@ -1611,6 +1611,17 @@
      "https://www.hunterrealestate.ca/blog/christmas-shopping-west-4th-avenue-kitsilano/"
     ]
    }
+  },
+  {
+   "target": "NUTTEA",
+   "target_address": "1958 West 4th Ave",
+   "fields": {
+    "start": 2022,
+    "approx": true,
+    "links": [
+     "https://curiocity.com/new-restaurants-vancouver-september/"
+    ]
+   }
   }
  ]
 }
