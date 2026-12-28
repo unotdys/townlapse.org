@@ -1218,15 +1218,24 @@
  {
   "name": "Pacific Theatre",
   "address": "1440 West 12th Ave",
-  "start": 2026,
-  "end": null,
+  "start": 1994,
+  "end": 2026,
   "category": "entertainment",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (theatre). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2606213,
-  "lng": -123.1365796
+  "lng": -123.1365796,
+  "links": [
+   {
+    "url": "https://do604.com/venues/pacific-theatre",
+    "kind": "Article"
+   },
+   {
+    "url": "https://pacifictheatre.org/our-story/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Reckless Bike Stores",

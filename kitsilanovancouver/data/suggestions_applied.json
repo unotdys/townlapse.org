@@ -294,6 +294,19 @@
      "https://vanmag.com/style/general/south-granville-2/"
     ]
    }
+  },
+  {
+   "target": "Pacific Theatre",
+   "target_address": "1440 West 12th Ave",
+   "fields": {
+    "start": 1994,
+    "end": 2026,
+    "approx": true,
+    "links": [
+     "https://do604.com/venues/pacific-theatre",
+     "https://pacifictheatre.org/our-story/"
+    ]
+   }
   }
  ]
 }
