@@ -1314,6 +1314,23 @@
     "https://srhsf.org/alumni-resources/history-traditions/",
     "https://www.cde.ca.gov/sdprofile/details.aspx?cds=49709120113530"
    ]
+  },
+  {
+   "name": "Santa Rosa Junior College",
+   "address": "756 Humboldt Street",
+   "note": "Founded 1918 as adjunct to Santa Rosa High School on Humboldt Street, so 1920 first year in decade; after 1921 fire classes held elsewhere. Same Humboldt/Benton site, now 756 Humboldt.",
+   "start": 1918,
+   "end": 1921,
+   "category": "civic",
+   "approx": true,
+   "links": [
+    "http://santarosahistory.com/wordpress/2014/03/santa-rosa-high-school-version-2-1/",
+    "http://santarosahistory.com/wordpress/2017/11/the-fall-and-rise-of-santa-rosa-high-pt-1/",
+    "https://marcom.santarosa.edu/srjc-history",
+    "https://srhsf.org/alumni-resources/history-traditions/",
+    "https://www.cde.ca.gov/sdprofile/details.aspx?cds=49709120113530",
+    "https://www.northbaybiz.com/2018/05/31/the-first-100-years/"
+   ]
   }
  ],
  "corrections": [
