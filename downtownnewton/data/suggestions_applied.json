@@ -243,6 +243,20 @@
     "https://www.figcitynews.com/2023/02/page/2/",
     "https://www.figcitynews.com/2026/08/what-opened-what-closed-and-whats-next-among-newtons-places-to-eat/"
    ]
+  },
+  {
+   "name": "Starbucks",
+   "address": "70 Union Street",
+   "note": "Starbucks occupied the Newton Centre station building at 70 Union Street from 1994, when it took over Coffee Connection, until closing in 2008.",
+   "start": 1994,
+   "end": 2008,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://en.wikipedia.org/wiki/Newton_Centre_station",
+    "https://mckenziehowarth.com/blog/where-to-eat-in-newton-centre-this-holiday-weekend-morning-to-midnight",
+    "https://structurae.net/en/structures/newton-center-station"
+   ]
   }
  ],
  "corrections": [
