@@ -2878,6 +2878,18 @@
      "https://www.sonomamag.com/california-restaurant-chains-that-became-an-instant-hit-in-sonoma-county/"
     ]
    }
+  },
+  {
+   "target": "Franco American Bakery",
+   "target_address": "202 W. 7th Street",
+   "fields": {
+    "start": 1900,
+    "approx": true,
+    "links": [
+     "https://srwestend.com/wp-content/uploads/2009/11/WENA09tourbrouchureFINALinsideB.pdf",
+     "https://www.northbaybiz.com/2022/11/15/baking-a-legacy/"
+    ]
+   }
   }
  ]
 }
