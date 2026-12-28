@@ -366,15 +366,24 @@
  {
   "name": "Banana Leaf",
   "address": "3005 West Broadway",
-  "start": 2026,
+  "start": 2005,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.26428,
-  "lng": -123.1722925
+  "lng": -123.1722925,
+  "links": [
+   {
+    "url": "https://www.kitsilano.ca/2016/01/23/dine-out-in-kits-7-restaurants-offering-three-course-meals-for-20/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.restaurantmenus.ca/restaurant-menu/banana-leaf-vancouver-kitsilano/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Canada Post",

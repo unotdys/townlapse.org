@@ -91,6 +91,18 @@
      "https://vieamaggi.com/food/leopolds-tavern/"
     ]
    }
+  },
+  {
+   "target": "Banana Leaf",
+   "target_address": "3005 West Broadway",
+   "fields": {
+    "start": 2005,
+    "approx": true,
+    "links": [
+     "https://www.kitsilano.ca/2016/01/23/dine-out-in-kits-7-restaurants-offering-three-course-meals-for-20/",
+     "https://www.restaurantmenus.ca/restaurant-menu/banana-leaf-vancouver-kitsilano/"
+    ]
+   }
   }
  ]
 }
