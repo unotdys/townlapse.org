@@ -2,15 +2,20 @@
  {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
-  "start": 2026,
+  "start": 1996,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (bicycle). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2640444,
-  "lng": -123.156573
+  "lng": -123.156573,
+  "links": [
+   {
+    "url": "https://www.lordtennyson.ca/news-blog/bike-to-school-week-resources-to-get-you-rolling",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "The Granville Island Toy Company",
