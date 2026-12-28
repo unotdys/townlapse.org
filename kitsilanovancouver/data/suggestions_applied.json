@@ -4395,6 +4395,17 @@
      "https://www.easttable.com/eat-out/ramen-danbo-yaletown-vancouver"
     ]
    }
+  },
+  {
+   "target": "Creative Collective Salon",
+   "target_address": "2202 Granville St",
+   "fields": {
+    "start": 2022,
+    "approx": true,
+    "links": [
+     "https://www.creativecollectivesalon.com/stylists"
+    ]
+   }
   }
  ]
 }
