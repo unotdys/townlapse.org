@@ -598,6 +598,24 @@
   ]
  },
  {
+  "name": "Briola Bros. Ice Co.",
+  "address": "421 10th Street",
+  "start": 1920,
+  "end": 1958,
+  "category": "services",
+  "approx": true,
+  "note": "Ice plant at 10th Street and Glenwood Avenue began selling ice in March 1920; building now uses 421 10th Street address (1958 photo captioned 1010 Glenwood Ave) and Briola Ice Co. was last shown in 1958, closure unknown.",
+  "lat": 40.5919231,
+  "lng": -80.2289336,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://ambridgememories.blogspot.com/2017/10/briola-bros-ice-co.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Saint Johns Church",
   "address": "address not listed",
   "start": 2026,

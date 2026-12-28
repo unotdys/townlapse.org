@@ -342,6 +342,18 @@
     "http://www.stgeorgebyzantinecatholicchurch.org/wp-content/uploads/2019/07/St.-George-bulletin-07.28.2019.pdf",
     "https://www.orthodoxambridge.org/about-us/parish-history"
    ]
+  },
+  {
+   "name": "Briola Bros. Ice Co.",
+   "address": "421 10th Street",
+   "note": "Ice plant at 10th Street and Glenwood Avenue began selling ice in March 1920; building now uses 421 10th Street address (1958 photo captioned 1010 Glenwood Ave) and Briola Ice Co. was last shown in 1958, closure unknown.",
+   "start": 1920,
+   "end": 1958,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "http://ambridgememories.blogspot.com/2017/10/briola-bros-ice-co.html"
+   ]
   }
  ],
  "corrections": [
