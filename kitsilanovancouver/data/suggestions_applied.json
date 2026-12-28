@@ -875,6 +875,17 @@
      "https://scoutmagazine.ca/goods-nuba-opens-new-taverna-in-kits-sets-launch-party-for-tuesday-may-29th/"
     ]
    }
+  },
+  {
+   "target": "Neverland Tea Salon",
+   "target_address": "3066 West Broadway",
+   "fields": {
+    "start": 2013,
+    "approx": true,
+    "links": [
+     "https://goodlifevancouver.com/staging/2138/neverland-tea-salon-opens-friday-september-20th-in-kits/"
+    ]
+   }
   }
  ]
 }
