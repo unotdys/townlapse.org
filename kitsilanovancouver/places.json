@@ -7667,15 +7667,20 @@
  {
   "name": "Hanoi Old Quarter Restaurant",
   "address": "3105 West Broadway",
-  "start": 2026,
+  "start": 2024,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2643226,
-  "lng": -123.174195
+  "lng": -123.174195,
+  "links": [
+   {
+    "url": "https://nomsmagazine.com/northern-vietnamese-restaurant-reopens-hanoi-old-quarters/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Pacific CoastCom",
