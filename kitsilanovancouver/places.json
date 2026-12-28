@@ -9677,15 +9677,24 @@
  {
   "name": "Grapes and Soda",
   "address": "1541 West 6th Ave",
-  "start": 2026,
+  "start": 2015,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (bar). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2663469,
-  "lng": -123.1396791
+  "lng": -123.1396791,
+  "links": [
+   {
+    "url": "https://scoutmagazine.ca/goods-farmers-apprentice-unveils-grapes-soda-vancouvers-first-natural-wine-bar/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vanmag.com/taste/food-news/grapes-and-soda-the-middle-child-in-the-farmers-apprentice-family/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Hill's Dry Goods",

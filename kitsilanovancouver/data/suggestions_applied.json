@@ -2560,6 +2560,18 @@
      "https://www.kitsilano.ca/2015/09/03/5-of-the-best-sushi-spots-in-kits/"
     ]
    }
+  },
+  {
+   "target": "Grapes and Soda",
+   "target_address": "1541 West 6th Ave",
+   "fields": {
+    "start": 2015,
+    "approx": true,
+    "links": [
+     "https://scoutmagazine.ca/goods-farmers-apprentice-unveils-grapes-soda-vancouvers-first-natural-wine-bar/",
+     "https://vanmag.com/taste/food-news/grapes-and-soda-the-middle-child-in-the-farmers-apprentice-family/"
+    ]
+   }
   }
  ]
 }
