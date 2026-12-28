@@ -355,6 +355,18 @@
      "https://vancouver.foodiepulse.com/bold-flavours-global-inspiration-bar-asra-opens-in-south-granville/"
     ]
    }
+  },
+  {
+   "target": "Mi Casa Mexicana",
+   "target_address": "2015 Burrard St",
+   "fields": {
+    "start": 2019,
+    "approx": true,
+    "links": [
+     "https://604now.com/new-metro-vancouver-restaurants-food-guide-december-2019/",
+     "https://myvancity.ca/2020/01/09/vancouver-foodster-presents-the-vancouver-soup-festival/?utm_source=rss&utm_medium=rss&utm_campaign=vancouver-foodster-presents-the-vancouver-soup-festival"
+    ]
+   }
   }
  ]
 }

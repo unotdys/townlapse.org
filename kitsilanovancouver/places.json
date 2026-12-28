@@ -1349,15 +1349,24 @@
  {
   "name": "Mi Casa Mexicana",
   "address": "2015 Burrard St",
-  "start": 2026,
+  "start": 2019,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2678006,
-  "lng": -123.1458856
+  "lng": -123.1458856,
+  "links": [
+   {
+    "url": "https://604now.com/new-metro-vancouver-restaurants-food-guide-december-2019/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://myvancity.ca/2020/01/09/vancouver-foodster-presents-the-vancouver-soup-festival/?utm_source=rss&utm_medium=rss&utm_campaign=vancouver-foodster-presents-the-vancouver-soup-festival",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Gallery Jones",
