@@ -15420,12 +15420,25 @@
   "start": 2026,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (optician). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2604328,
-  "lng": -123.1384946
+  "lng": -123.1384946,
+  "links": [
+   {
+    "url": "https://baileynelson.com/pages/optometrist-south-granville",
+    "kind": "Article"
+   },
+   {
+    "url": "https://retail-insider.com/daily-news/2026/06/daily-synopsis-jun-24-2026/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vieamaggi.com/drink/granvino-south-granville-wine-walk/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Zennkai",
