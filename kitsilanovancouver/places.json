@@ -552,6 +552,28 @@
   ]
  },
  {
+  "name": "Northern Bars",
+  "address": "1689 Johnston St",
+  "start": 2023,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "First-shown 2023: Stir (published 2023-05-30) reports Northern Bars has a booth at Granville Island Public Market; second source lists Northern Bars, Granville Island Public Market, 1689 Johnston Street (assignment address 1669 Johnston St).",
+  "lat": 49.2727362,
+  "lng": -123.1352818,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://vancouver.foodgressing.com/northern-bars-festive-nanaimo-bars-for-gifting/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.createastir.ca/articles/northern-bars",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -15143,19 +15165,6 @@
   "note": "Open today (fast food). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2723649,
   "lng": -123.1350263
- },
- {
-  "name": "Northern Bars",
-  "address": "1669 Johnston St",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (bakery). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.272707,
-  "lng": -123.1354024
  },
  {
   "name": "L’Epicerie Gourmande",

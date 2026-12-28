@@ -332,6 +332,19 @@
     "https://granvilleisland.com/directory?_sft_directory_categories=bakeries&_sft_directory_locations=public-market",
     "https://www.thebestvancouver.com/best-bakeries-in-vancouver/"
    ]
+  },
+  {
+   "name": "Northern Bars",
+   "address": "1689 Johnston St",
+   "note": "First-shown 2023: Stir (published 2023-05-30) reports Northern Bars has a booth at Granville Island Public Market; second source lists Northern Bars, Granville Island Public Market, 1689 Johnston Street (assignment address 1669 Johnston St).",
+   "start": 2023,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://vancouver.foodgressing.com/northern-bars-festive-nanaimo-bars-for-gifting/",
+    "https://www.createastir.ca/articles/northern-bars"
+   ]
   }
  ],
  "corrections": [
