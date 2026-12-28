@@ -452,6 +452,18 @@
      "https://vancity.me/articles/venues/bard-on-the-beach"
     ]
    }
+  },
+  {
+   "target": "The 7 Seas",
+   "target_address": "2328 West 4th Ave",
+   "fields": {
+    "start": 1966,
+    "approx": true,
+    "links": [
+     "https://7seasfishmarket.com/",
+     "https://alaskanfishfactory.com/about/"
+    ]
+   }
   }
  ]
 }
