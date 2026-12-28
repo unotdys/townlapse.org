@@ -1042,6 +1042,21 @@
     "https://cdnc.ucr.edu/?a=d&d=SRPD19510605.1.3&dliv=none&st=1",
     "https://digital.sonomalibrary.org/Documents/Detail/mendocino-avenue-santa-rosa-california-in-1936-showing-montgomery-ward-bobs-service-station-hancock-storage-e.-h.-lamb-lloyds-cafe-and-the-press-democrat-building/82323"
    ]
+  },
+  {
+   "name": "The Music Box",
+   "address": "53 Montgomery Drive",
+   "note": "The Fiori family sold its Occidental restaurant in 1969 and created The Music Box nightclub on Montgomery Drive, at the establishment now home to Rosso Pizzeria & Wine Bar at 53 Montgomery Drive. It closed in 1977.",
+   "start": 1969,
+   "end": 1977,
+   "category": "entertainment",
+   "approx": true,
+   "links": [
+    "https://edition.pagesuite.com/tribune/article_popover.aspx?guid=28d2f7d8-cee9-41e6-ab83-59d0f0043ce1",
+    "https://www.gayot.com/restaurants/rosso-pizzeria-wine-bar-santa-rosa-ca-95404_20wc070903.html",
+    "https://www.sonomamag.com/rosso-pizzeria/",
+    "https://www.sonomamag.com/santa-rosas-rosso-may-have-new-owners-but-the-food-is-just-as-good/"
+   ]
   }
  ],
  "corrections": [
