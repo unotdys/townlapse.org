@@ -569,6 +569,18 @@
      "https://www.catholicconnect.io/parish/sts-peter-and-paul-ukrainian-ambridge-pa"
     ]
    }
+  },
+  {
+   "target": "Holy Ghost Orthodox Church",
+   "target_address": "210 Maplewood Ave",
+   "fields": {
+    "start": 1907,
+    "approx": true,
+    "links": [
+     "https://www.holyghostoca.org/parishlife",
+     "https://www.nearfaith.com/church/ambridge/holy-ghost-orthodox-church"
+    ]
+   }
   }
  ]
 }
