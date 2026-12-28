@@ -212,6 +212,18 @@
     "https://daysout.com/attractions/old-economy-village-visitor-center",
     "https://pittsburghmuseums.org/southwestern-pennsylvania/old-economy-village"
    ]
+  },
+  {
+   "name": "Maple Restaurant",
+   "address": "463 Maplewood Ave",
+   "note": "Family restaurant founded August 19, 1963 at its current Maplewood Avenue location in Ambridge. Its own site lists 463 Maplewood Ave and describes the business as continuing under the third generation.",
+   "start": 1963,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.themaplerestaurant.net/about-us/"
+   ]
   }
  ],
  "corrections": [
