@@ -398,6 +398,28 @@
   ]
  },
  {
+  "name": "Old Economy Village",
+  "address": "1401 Church Street",
+  "start": 1921,
+  "end": null,
+  "category": "landmark",
+  "approx": true,
+  "note": "Old Economy Village, the preserved Harmony Society historic site, formally opened to the public on May 26, 1921. A current directory lists it at 1401 Church Street with 2026 visiting hours.",
+  "lat": 40.597072,
+  "lng": -80.232336,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://gahfusa.org/german-american-heritage-museums-us/",
+    "kind": "History"
+   },
+   {
+    "url": "https://paheritage.wpenginepowered.com/article/old-economy-village-centennial-first-site-pennsylvania-trails-history/",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Saint Johns Church",
   "address": "address not listed",
   "start": 2026,
