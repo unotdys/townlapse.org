@@ -851,6 +851,18 @@
      "https://opengovca.com/vancouver-business/17-145067"
     ]
    }
+  },
+  {
+   "target": "Turnabout",
+   "target_address": "3112 West Broadway",
+   "fields": {
+    "start": 1981,
+    "approx": true,
+    "links": [
+     "https://retail-insider.com/retail-insider/2026/12/vancouver-luxury-resale-pioneer-turnabout-expands-after-48-years-in-business/",
+     "https://turnabout.com/pages/locations"
+    ]
+   }
   }
  ]
 }

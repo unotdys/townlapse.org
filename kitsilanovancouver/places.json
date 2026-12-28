@@ -3701,15 +3701,24 @@
  {
   "name": "Turnabout",
   "address": "3112 West Broadway",
-  "start": 2026,
+  "start": 1981,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2640302,
-  "lng": -123.174361
+  "lng": -123.174361,
+  "links": [
+   {
+    "url": "https://retail-insider.com/retail-insider/2026/12/vancouver-luxury-resale-pioneer-turnabout-expands-after-48-years-in-business/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://turnabout.com/pages/locations",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Nuba",
