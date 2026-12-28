@@ -7202,15 +7202,20 @@
  {
   "name": "Rebecca Bree",
   "address": "3680 West 4th Ave",
-  "start": 2026,
+  "start": 2012,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2684683,
-  "lng": -123.1852062
+  "lng": -123.1852062,
+  "links": [
+   {
+    "url": "https://vanmag.com/style/stores/destination-shopping-kitsilanos-rebecca-bree/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Frosted Nail Studio",

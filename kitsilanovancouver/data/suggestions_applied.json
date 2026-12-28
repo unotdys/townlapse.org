@@ -1880,6 +1880,17 @@
      "https://crafter.org/beading/shopping/Vancouver.html"
     ]
    }
+  },
+  {
+   "target": "Rebecca Bree",
+   "target_address": "3680 West 4th Ave",
+   "fields": {
+    "start": 2012,
+    "approx": true,
+    "links": [
+     "https://vanmag.com/style/stores/destination-shopping-kitsilanos-rebecca-bree/"
+    ]
+   }
   }
  ]
 }
