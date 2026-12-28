@@ -5777,15 +5777,24 @@
  {
   "name": "Clearly",
   "address": "2152 West 4th Ave",
-  "start": 2026,
+  "start": 2013,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (optician). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2680237,
-  "lng": -123.154061
+  "lng": -123.154061,
+  "links": [
+   {
+    "url": "https://retail-insider.com/retail-insider/2013/06/clearly-contacts-to-open-stores-across/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://retail-insider.com/retail-insider/2013/09/clearly-contacts-canadian-expansion/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Purdy's",

@@ -1334,6 +1334,18 @@
      "https://retail-insider.com/retail-insider/2025/02/rains-opens-first-canadian-store-in-vancouver/"
     ]
    }
+  },
+  {
+   "target": "Clearly",
+   "target_address": "2152 West 4th Ave",
+   "fields": {
+    "start": 2013,
+    "approx": true,
+    "links": [
+     "https://retail-insider.com/retail-insider/2013/06/clearly-contacts-to-open-stores-across/",
+     "https://retail-insider.com/retail-insider/2013/09/clearly-contacts-canadian-expansion/"
+    ]
+   }
   }
  ]
 }
