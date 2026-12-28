@@ -328,6 +328,28 @@
   ]
  },
  {
+  "name": "Police Station Pizza",
+  "address": "1007 Merchant Street",
+  "start": 1951,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Ohio Valley-style pizza shop founded in 1951 as Pizza House at 1007 Merchant Street and still operating.",
+  "lat": 40.5918424,
+  "lng": -80.2302492,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://takemetotn.com/11-pizzerias-in-pennsylvania-where-a-hot-slice-makes-holiday-shopping-even-better/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.pittsburghmagazine.com/the-boom-in-new-business-is-fueling-a-comeback-in-ambridge/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Saint Johns Church",
   "address": "address not listed",
   "start": 2026,
