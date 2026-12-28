@@ -460,6 +460,32 @@
   ]
  },
  {
+  "name": "E. L. Musick Elementary School",
+  "address": "5735 Musick Avenue",
+  "start": 1956,
+  "end": 2024,
+  "category": "civic",
+  "approx": true,
+  "note": "Public elementary school on Musick Avenue. City of Newark history: in 1956 the board named the newest elementary school after Ephram Musick (start taken as 1956 naming year; school already finished then). CountyOffice lists it at 5735 Musick Avenue, K-6. Public School Review (NCES data) shows enrollment through the 1980s (416 in 1987, 494 in 1988, 498 in 1989) and titles the profile Closed 2024, s",
+  "lat": 37.542293,
+  "lng": -122.0317412,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://history.newarkca.gov/community/schools/lincoln-school",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.countyoffice.org/e-l-musick-elementary-newark-ca-c3f/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.publicschoolreview.com/e-l-musick-elementary-school-profile",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Church of Christ",
   "address": "address not listed",
   "start": 2026,

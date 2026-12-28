@@ -265,6 +265,20 @@
     "https://www.cde.ca.gov/sdprofile/details.aspx?cds=01612346001440",
     "https://www.newarkunified.org/uploaded/Business_Dept/School_Consolidation_Advisory_Committee/2020.09.24_Newark_Facilities_Info_9-24-2020_Meeting.pdf"
    ]
+  },
+  {
+   "name": "E. L. Musick Elementary School",
+   "address": "5735 Musick Avenue",
+   "note": "Public elementary school on Musick Avenue. City of Newark history: in 1956 the board named the newest elementary school after Ephram Musick (start taken as 1956 naming year; school already finished then). CountyOffice lists it at 5735 Musick Avenue, K-6. Public School Review (NCES data) shows enrollment through the 1980s (416 in 1987, 494 in 1988, 498 in 1989) and titles the profile Closed 2024, s",
+   "start": 1956,
+   "end": 2024,
+   "category": "civic",
+   "approx": true,
+   "links": [
+    "https://history.newarkca.gov/community/schools/lincoln-school",
+    "https://www.countyoffice.org/e-l-musick-elementary-newark-ca-c3f/",
+    "https://www.publicschoolreview.com/e-l-musick-elementary-school-profile"
+   ]
   }
  ],
  "corrections": [
