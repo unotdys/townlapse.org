@@ -4146,6 +4146,18 @@
      "https://sortdays.com/blogs/journal/japanese-korean-italian-stationery-vancouver"
     ]
    }
+  },
+  {
+   "target": "Safeway",
+   "target_address": "2733 West Broadway",
+   "fields": {
+    "start": 2013,
+    "approx": true,
+    "links": [
+     "https://canadiangrocer.com/sobeys-expands-rachelle-bery-ontario-and-bc",
+     "https://s23.q4cdn.com/206565141/files/doc_news/2013/07/1/Crombie-REIT-Announces-$990MM-Acquisition-Public-Offering-of-$225MM-of-Subs.pdf"
+    ]
+   }
   }
  ]
 }

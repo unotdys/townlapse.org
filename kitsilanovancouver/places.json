@@ -15913,15 +15913,24 @@
  {
   "name": "Safeway",
   "address": "2733 West Broadway",
-  "start": 2026,
+  "start": 2013,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (pharmacy). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2643668,
-  "lng": -123.1671665
+  "lng": -123.1671665,
+  "links": [
+   {
+    "url": "https://s23.q4cdn.com/206565141/files/doc_news/2013/07/1/Crombie-REIT-Announces-$990MM-Acquisition-Public-Offering-of-$225MM-of-Subs.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://canadiangrocer.com/sobeys-expands-rachelle-bery-ontario-and-bc",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Fairview Baptist Church",
