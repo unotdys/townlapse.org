@@ -13573,15 +13573,24 @@
  {
   "name": "Kidsbooks",
   "address": "2557 West Broadway",
-  "start": 2026,
+  "start": 2016,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (books). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2641551,
-  "lng": -123.1636295
+  "lng": -123.1636295,
+  "links": [
+   {
+    "url": "https://www.vancouvermom.ca/editorial/dads-vancouver-will-stroet/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.vancouvermom.ca/for-mom/profiles/todays-vancouver-mom-dr-vanessa-lapointe/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Vanvouver Olive Oil Company",

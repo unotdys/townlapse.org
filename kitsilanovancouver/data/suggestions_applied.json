@@ -3557,6 +3557,18 @@
      "https://www.shopwest4th.com/neighbourhood"
     ]
    }
+  },
+  {
+   "target": "Kidsbooks",
+   "target_address": "2557 West Broadway",
+   "fields": {
+    "start": 2016,
+    "approx": true,
+    "links": [
+     "https://www.vancouvermom.ca/editorial/dads-vancouver-will-stroet/",
+     "https://www.vancouvermom.ca/for-mom/profiles/todays-vancouver-mom-dr-vanessa-lapointe/"
+    ]
+   }
   }
  ]
 }
