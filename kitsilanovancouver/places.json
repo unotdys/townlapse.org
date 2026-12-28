@@ -5685,15 +5685,24 @@
  {
   "name": "Mejuri",
   "address": "2166 West 4th Ave",
-  "start": 2026,
+  "start": 2021,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (jewelry). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.268028,
-  "lng": -123.154335
+  "lng": -123.154335,
+  "links": [
+   {
+    "url": "https://retail-insider.com/retail-insider/2021/12/innovative-jewellery-brand-mejuri-opens-2nd-canadian-storefront-as-it-grows-its-direct-to-consumer-operations-interview/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vanmag.com/style/fashion/coming-soon-mejuri-set-to-open-on-west-4th/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Jam Café",
