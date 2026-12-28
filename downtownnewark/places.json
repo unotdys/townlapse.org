@@ -372,6 +372,28 @@
   ]
  },
  {
+  "name": "Courtyard Newark Silicon Valley",
+  "address": "34905 Newark Blvd",
+  "start": 2002,
+  "end": null,
+  "category": "hotel",
+  "approx": true,
+  "note": "Marriott announced the 181-room Courtyard by Marriott Newark/Silicon Valley at 34905 Newark Blvd would open in June 2002; the hotel is still operating today.",
+  "lat": 37.5500898,
+  "lng": -122.0525391,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.breakingtravelnews.com/news/article/btn50000442/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.trip.com/hotels/newark-2-hotel-detail-2193151/courtyard-newark-silicon-valley/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Church of Christ",
   "address": "address not listed",
   "start": 2026,
