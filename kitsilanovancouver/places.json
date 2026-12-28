@@ -17286,15 +17286,32 @@
  {
   "name": "McLaren Vancouver",
   "address": "1711 West 2nd Ave",
-  "start": 2026,
+  "start": 2014,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (car). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2699743,
-  "lng": -123.1436265
+  "lng": -123.1436265,
+  "links": [
+   {
+    "url": "https://www.autos1000.com/CA/Vancouver/1539934806230477/McLaren-Vancouver",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.globenewswire.com/news-release/2016/01/14/1135105/0/en/Pfaff-Appoints-De-Cubellis-of-Laval-to-Expand-McLaren-Into-Montreal-Market.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.mclarenvancouver.com/about-us.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.mclarenvancouver.com/new/motorcycles/McLaren.html",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Ramen Danbo",
