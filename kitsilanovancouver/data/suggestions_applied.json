@@ -318,6 +318,20 @@
     "https://granvilleisland.com/archive/the-public-markets-44th-anniversary",
     "https://www.bbb.org/ca/bc/vancouver/profile/chocolate/olde-world-fudge-0037-1213531/more-info"
    ]
+  },
+  {
+   "name": "La Bise Bakery",
+   "address": "1689 Johnston St",
+   "note": "First-shown 2022: Granville Island directory (updated 2022-12-06) lists La Bise Bakery in the Public Market; second source gives its address as 1689 Johnston St Kiosk 150. Earlier 2020 founding was not at this address.",
+   "start": 2023,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://admin.granvilleisland.com/wp-content/uploads/2023/07/Granville-Island-Newsletter-Issue-July-2023.pdf#page=14",
+    "https://granvilleisland.com/directory?_sft_directory_categories=bakeries&_sft_directory_locations=public-market",
+    "https://www.thebestvancouver.com/best-bakeries-in-vancouver/"
+   ]
   }
  ],
  "corrections": [

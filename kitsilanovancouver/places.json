@@ -526,6 +526,32 @@
   ]
  },
  {
+  "name": "La Bise Bakery",
+  "address": "1689 Johnston St",
+  "start": 2023,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "First-shown 2022: Granville Island directory (updated 2022-12-06) lists La Bise Bakery in the Public Market; second source gives its address as 1689 Johnston St Kiosk 150. Earlier 2020 founding was not at this address.",
+  "lat": 49.2727362,
+  "lng": -123.1352818,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://admin.granvilleisland.com/wp-content/uploads/2023/07/Granville-Island-Newsletter-Issue-July-2023.pdf#page=14",
+    "kind": "Article"
+   },
+   {
+    "url": "https://granvilleisland.com/directory?_sft_directory_categories=bakeries&_sft_directory_locations=public-market",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.thebestvancouver.com/best-bakeries-in-vancouver/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -15117,19 +15143,6 @@
   "note": "Open today (fast food). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2723649,
   "lng": -123.1350263
- },
- {
-  "name": "La Bise Canelés",
-  "address": "1689 Johnston St",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (bakery). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2724159,
-  "lng": -123.1350638
  },
  {
   "name": "Northern Bars",
