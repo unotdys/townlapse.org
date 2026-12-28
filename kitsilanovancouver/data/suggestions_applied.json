@@ -2583,6 +2583,18 @@
      "https://mavyan.com/news-updates/"
     ]
    }
+  },
+  {
+   "target": "Beem Credit Union",
+   "target_address": "2941 West Broadway",
+   "fields": {
+    "start": 2014,
+    "approx": true,
+    "links": [
+     "https://wowa.ca/credit-unions/beem-credit-union",
+     "https://www.kitsilano.ca/2014/11/04/g-commits-to-support-kits-community/"
+    ]
+   }
   }
  ]
 }

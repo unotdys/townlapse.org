@@ -9743,15 +9743,24 @@
  {
   "name": "Beem Credit Union",
   "address": "2941 West Broadway",
-  "start": 2026,
+  "start": 2014,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (bank). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2642771,
-  "lng": -123.170981
+  "lng": -123.170981,
+  "links": [
+   {
+    "url": "https://wowa.ca/credit-unions/beem-credit-union",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kitsilano.ca/2014/11/04/g-commits-to-support-kits-community/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Persia Foods",
