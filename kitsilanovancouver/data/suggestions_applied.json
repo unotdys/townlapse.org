@@ -5266,6 +5266,17 @@
      "https://www.kitsilano.ca/2025/05/18/aritzia-2199-west-4th-avenue/"
     ]
    }
+  },
+  {
+   "target": "Reformation",
+   "target_address": "2262 West 4th Ave",
+   "fields": {
+    "start": 2025,
+    "approx": true,
+    "links": [
+     "https://retail-insider.com/retail-insider/2025/04/reformation-opens-its-first-store-in-vancouver-photos/"
+    ]
+   }
   }
  ]
 }
