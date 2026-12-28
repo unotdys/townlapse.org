@@ -3219,6 +3219,18 @@
      "https://www.prnewswire.com/news-releases/club-pilates-debuts-in-canadian-market-announces-first-international-studios-300691845.html"
     ]
    }
+  },
+  {
+   "target": "Centre culturel francophone",
+   "target_address": "1551 West 7th Ave",
+   "fields": {
+    "start": 1990,
+    "approx": true,
+    "links": [
+     "https://heritagebc.ca/francophone-historic-place/la-maison-de-la-francophonie-vancouver/",
+     "https://storeys.com/vancouver-french-cultural-centre-redevelopment/"
+    ]
+   }
   }
  ]
 }

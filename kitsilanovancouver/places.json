@@ -12366,15 +12366,24 @@
  {
   "name": "Centre culturel francophone",
   "address": "1551 West 7th Ave",
-  "start": 2026,
+  "start": 1990,
   "end": null,
   "category": "community",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (arts centre). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.265488,
-  "lng": -123.1400055
+  "lng": -123.1400055,
+  "links": [
+   {
+    "url": "https://heritagebc.ca/francophone-historic-place/la-maison-de-la-francophonie-vancouver/",
+    "kind": "History"
+   },
+   {
+    "url": "https://storeys.com/vancouver-french-cultural-centre-redevelopment/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Woof Dog Shoppe",
