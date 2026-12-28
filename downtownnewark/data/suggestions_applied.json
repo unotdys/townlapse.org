@@ -185,6 +185,21 @@
     "https://local.churchofjesuschrist.org/en/us/ca/newark/36400-haley-street",
     "https://www.propertyshark.com/mason/Property/38805992/36400-Haley-St-Newark-CA-94560/"
    ]
+  },
+  {
+   "name": "ABC Companies",
+   "address": "7980 Enterprise Drive",
+   "note": "ABC Companies opened a new Newark parts and service center at 7980 Enterprise Drive in 2018, with service bays, collision/repair and a parts warehouse. ABC's current site still lists its Newark, California bus service center as operating.",
+   "start": 2018,
+   "end": null,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://abc-companies.com/support/service-centers",
+    "https://abc-companies.com/support/service-centers/newark",
+    "https://www.metro-magazine.com/news/abc-companies-unveils-norcal-facility-at-special-event",
+    "https://www.metro-magazine.com/news/abc-to-open-new-calif-parts-service-center"
+   ]
   }
  ],
  "corrections": [

@@ -320,6 +320,36 @@
   ]
  },
  {
+  "name": "ABC Companies",
+  "address": "7980 Enterprise Drive",
+  "start": 2018,
+  "end": null,
+  "category": "services",
+  "approx": true,
+  "note": "ABC Companies opened a new Newark parts and service center at 7980 Enterprise Drive in 2018, with service bays, collision/repair and a parts warehouse. ABC's current site still lists its Newark, California bus service center as operating.",
+  "lat": 37.5220159,
+  "lng": -122.0423648,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://abc-companies.com/support/service-centers",
+    "kind": "Article"
+   },
+   {
+    "url": "https://abc-companies.com/support/service-centers/newark",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.metro-magazine.com/news/abc-companies-unveils-norcal-facility-at-special-event",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.metro-magazine.com/news/abc-to-open-new-calif-parts-service-center",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Church of Christ",
   "address": "address not listed",
   "start": 2026,
