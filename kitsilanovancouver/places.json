@@ -7277,15 +7277,24 @@
  {
   "name": "Blenz Coffee",
   "address": "2502 Maple St",
-  "start": 2026,
+  "start": 2009,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2636205,
-  "lng": -123.1502875
+  "lng": -123.1502875,
+  "links": [
+   {
+    "url": "https://vancouver.cafe/blenz-coffee-locations-vancouver/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.newswire.com/newsroom/en/blenz-coffee-opens-at-pulse-as-a-beacon-of-welcome-and-warmth-1265432",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Greens Organic and Natural Market",

@@ -1937,6 +1937,18 @@
      "https://storeys.com/2245-2283-broadway-kitsilano-rezoning-dayhu/"
     ]
    }
+  },
+  {
+   "target": "Blenz Coffee",
+   "target_address": "2502 Maple St",
+   "fields": {
+    "start": 2009,
+    "approx": true,
+    "links": [
+     "https://vancouver.cafe/blenz-coffee-locations-vancouver/",
+     "https://www.newswire.com/newsroom/en/blenz-coffee-opens-at-pulse-as-a-beacon-of-welcome-and-warmth-1265432"
+    ]
+   }
   }
  ]
 }
