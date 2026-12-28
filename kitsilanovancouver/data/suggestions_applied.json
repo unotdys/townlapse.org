@@ -3807,6 +3807,18 @@
      "https://miniluxetravelers.com/exploring-granville-island-public-market-a-kid-friendly-adventure/"
     ]
    }
+  },
+  {
+   "target": "Local Public Eatery",
+   "target_address": "2210 Cornwall Ave",
+   "fields": {
+    "start": 2009,
+    "approx": true,
+    "links": [
+     "https://localpubliceatery.com/neighbourhoods/kitsilano/",
+     "https://www.kitsilano.ca/2009/11/20/local-public-eatery-opens-today/"
+    ]
+   }
   }
  ]
 }

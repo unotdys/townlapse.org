@@ -14948,15 +14948,24 @@
  {
   "name": "Local Public Eatery",
   "address": "2210 Cornwall Ave",
-  "start": 2026,
+  "start": 2009,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (pub). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2723514,
-  "lng": -123.1553972
+  "lng": -123.1553972,
+  "links": [
+   {
+    "url": "https://localpubliceatery.com/neighbourhoods/kitsilano/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kitsilano.ca/2009/11/20/local-public-eatery-opens-today/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Debut Aesthetics",
