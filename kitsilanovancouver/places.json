@@ -14483,15 +14483,24 @@
  {
   "name": "Toyokan Bowl",
   "address": "1896 West 1st Ave",
-  "start": 2026,
+  "start": 2024,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2705715,
-  "lng": -123.1476914
+  "lng": -123.1476914,
+  "links": [
+   {
+    "url": "https://nomsmagazine.com/bowling-themed-premium-sashimi-bowl-restaurant/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.thebestvancouver.com/best-new-restaurants-vancouver/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Dance Vancouver Studio",

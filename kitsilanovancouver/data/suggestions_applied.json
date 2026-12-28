@@ -3729,6 +3729,18 @@
      "https://pagesarchive.blackpress.ca/BC/Processed/VAN/070705/VANN070705_A09.pdf"
     ]
    }
+  },
+  {
+   "target": "Toyokan Bowl",
+   "target_address": "1896 West 1st Ave",
+   "fields": {
+    "start": 2024,
+    "approx": true,
+    "links": [
+     "https://nomsmagazine.com/bowling-themed-premium-sashimi-bowl-restaurant/",
+     "https://www.thebestvancouver.com/best-new-restaurants-vancouver/"
+    ]
+   }
   }
  ]
 }
