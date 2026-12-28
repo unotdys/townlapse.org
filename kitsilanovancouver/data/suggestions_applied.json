@@ -828,6 +828,17 @@
      "https://www.yellowpages.ca/search/si/1/Boutiques/Kitsilano%2BVancouver%2BBC"
     ]
    }
+  },
+  {
+   "target": "Mamalee",
+   "target_address": "3144 West Broadway",
+   "fields": {
+    "start": 2013,
+    "approx": true,
+    "links": [
+     "https://www.mamalee.ca/story"
+    ]
+   }
   }
  ]
 }
