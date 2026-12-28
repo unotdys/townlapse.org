@@ -2438,15 +2438,20 @@
  {
   "name": "JJ Bean",
   "address": "1689 Johnston St",
-  "start": 2026,
+  "start": 1996,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.272173,
-  "lng": -123.135145
+  "lng": -123.135145,
+  "links": [
+   {
+    "url": "https://jjbeancoffee.com/blogs/news/jj-at-30-honouring-people-through-amazing-coffee",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Granville Island Florist",

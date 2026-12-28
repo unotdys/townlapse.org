@@ -566,6 +566,17 @@
      "https://www.vancouverisawesome.com/courier-archive/general-archive/bau-xi-gallery-celebrates-50-years-of-fine-arts-2997979"
     ]
    }
+  },
+  {
+   "target": "JJ Bean",
+   "target_address": "1689 Johnston St",
+   "fields": {
+    "start": 1996,
+    "approx": true,
+    "links": [
+     "https://jjbeancoffee.com/blogs/news/jj-at-30-honouring-people-through-amazing-coffee"
+    ]
+   }
   }
  ]
 }
