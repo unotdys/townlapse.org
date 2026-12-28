@@ -350,6 +350,28 @@
   ]
  },
  {
+  "name": "Public Storage",
+  "address": "6800 Overlake Place",
+  "start": 2016,
+  "end": null,
+  "category": "services",
+  "approx": true,
+  "note": "Self-storage facility at 6800 Overlake Place in Newark; property records list the warehouse-self storage building as built in 2016, and Public Storage's current page shows the facility still operating.",
+  "lat": 37.5455966,
+  "lng": -122.0572283,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.propertyshark.com/mason/Property/38875030/6800-Overlake-Pl-Newark-CA-94560/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.publicstorage.com/self-storage-ca-newark/2567.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Church of Christ",
   "address": "address not listed",
   "start": 2026,

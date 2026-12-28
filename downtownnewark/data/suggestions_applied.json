@@ -200,6 +200,19 @@
     "https://www.metro-magazine.com/news/abc-companies-unveils-norcal-facility-at-special-event",
     "https://www.metro-magazine.com/news/abc-to-open-new-calif-parts-service-center"
    ]
+  },
+  {
+   "name": "Public Storage",
+   "address": "6800 Overlake Place",
+   "note": "Self-storage facility at 6800 Overlake Place in Newark; property records list the warehouse-self storage building as built in 2016, and Public Storage's current page shows the facility still operating.",
+   "start": 2016,
+   "end": null,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://www.propertyshark.com/mason/Property/38875030/6800-Overlake-Pl-Newark-CA-94560/",
+    "https://www.publicstorage.com/self-storage-ca-newark/2567.html"
+   ]
   }
  ],
  "corrections": [
