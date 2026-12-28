@@ -237,6 +237,20 @@
     "https://www.cqc.org.uk/location/1-203826740/reports",
     "https://www.medirate.org/cqc-report/42febb4a-63a2-4908-821d-913232f67873"
    ]
+  },
+  {
+   "name": "Christchurch Orthodontics",
+   "address": "67 Stour Road",
+   "note": "Specialist orthodontic practice founded in 1979, based at 67 Stour Road and still operating.",
+   "start": 1979,
+   "end": null,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://www.christchurchorthodontics.co.uk/about",
+    "https://www.cqc.org.uk/location/1-188252695/contact",
+    "https://www.linkedin.com/company/christchurchorthodontics"
+   ]
   }
  ],
  "corrections": [
