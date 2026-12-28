@@ -2329,6 +2329,18 @@
      "https://santarosa.wbu.com/"
     ]
    }
+  },
+  {
+   "target": "6th Street Playhouse",
+   "target_address": "52 West 6th Street",
+   "fields": {
+    "start": 2004,
+    "approx": true,
+    "links": [
+     "https://www.northbaybiz.com/2023/02/16/6th-street-playhouse-gets-on-with-the-show/amp/",
+     "https://www.santarosametrochamber.com/directory/6th-street-playhouse-arts-culture-events-and-entertainment/"
+    ]
+   }
   }
  ]
 }
