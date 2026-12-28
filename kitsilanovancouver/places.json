@@ -8017,15 +8017,24 @@
  {
   "name": "Charcuterie Vancouver",
   "address": "2766 West 4th Ave",
-  "start": 2026,
+  "start": 2022,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2682531,
-  "lng": -123.1677783
+  "lng": -123.1677783,
+  "links": [
+   {
+    "url": "https://www.1043thebreeze.ca/2022/03/04/iwd-2022-break-the-bias/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.createastir.ca/articles/bikeennale-walkennale-charcuterie-liber-stir-pairing",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Healthy Noodle House",
