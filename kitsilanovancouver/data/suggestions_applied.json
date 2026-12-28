@@ -1096,6 +1096,19 @@
      "https://www.vancitylookout.com/p/vancouver-chinatown-changes-downtown"
     ]
    }
+  },
+  {
+   "target": "Kit + Ace",
+   "target_address": "2233 West 4th Ave",
+   "fields": {
+    "start": 2024,
+    "approx": true,
+    "links": [
+     "https://kitandace.com/pages/stores/west-4th-vancouver",
+     "https://squamishchief.com/retail-manufacturing/new-brands-global-names-adding-life-to-vancouvers-west-4th-avenue-9707538",
+     "https://www.westerninvestor.com/retail-manufacturing/why-bc-clothing-retailers-are-rapidly-opening-new-stores-11330902"
+    ]
+   }
   }
  ]
 }

@@ -4946,15 +4946,28 @@
  {
   "name": "Kit + Ace",
   "address": "2233 West 4th Ave",
-  "start": 2026,
+  "start": 2024,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2683396,
-  "lng": -123.1561252
+  "lng": -123.1561252,
+  "links": [
+   {
+    "url": "https://kitandace.com/pages/stores/west-4th-vancouver",
+    "kind": "Article"
+   },
+   {
+    "url": "https://squamishchief.com/retail-manufacturing/new-brands-global-names-adding-life-to-vancouvers-west-4th-avenue-9707538",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.westerninvestor.com/retail-manufacturing/why-bc-clothing-retailers-are-rapidly-opening-new-stores-11330902",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Gravity Pope",
