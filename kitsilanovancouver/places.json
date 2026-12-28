@@ -1226,6 +1226,24 @@
   ]
  },
  {
+  "name": "Robba da Matti",
+  "address": "1898 West 1st Ave",
+  "start": 2022,
+  "end": 2024,
+  "category": "food",
+  "approx": true,
+  "note": "Kitsilano Italian restaurant opened May 2022; closure announced February 17, 2024.",
+  "lat": 49.2712115,
+  "lng": -123.1781123,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://nomsmagazine.com/vancouvers-italian-spot-shuts-down-kitsilano/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
