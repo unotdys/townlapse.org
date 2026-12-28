@@ -756,7 +756,7 @@
   ]
  },
  {
-  "name": "The Hut",
+  "name": "Newton Centre Field House",
   "address": "69 Tyler Terrace",
   "start": 1916,
   "end": null,
@@ -773,6 +773,10 @@
    },
    {
     "url": "https://www.newtonma.gov/Home/Components/Calendar/Event/5937/280?npage=11&toggle=allupcoming",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.newtonma.gov/home/showpublisheddocument/92120/638016346687800000#page=111",
     "kind": "History"
    }
   ]

@@ -1012,6 +1012,20 @@
      "https://www.ucc.org/andover_newton_yale_divinity_school_partnership/"
     ]
    }
+  },
+  {
+   "target": "The Hut",
+   "target_address": "69 Tyler Terrace",
+   "fields": {
+    "name": "Newton Centre Field House",
+    "start": 1916,
+    "approx": true,
+    "links": [
+     "https://newtonconservators.org/wp-content/uploads/2024/11/Newsletter-2025-Winter-History-of-Newton-Parks.pdf",
+     "https://www.newtonma.gov/Home/Components/Calendar/Event/5937/280?npage=11&toggle=allupcoming",
+     "https://www.newtonma.gov/home/showpublisheddocument/92120/638016346687800000#page=111"
+    ]
+   }
   }
  ]
 }
