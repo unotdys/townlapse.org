@@ -3499,6 +3499,18 @@
      "https://nomsmagazine.com/new-unveil-coffee-greektown-open/"
     ]
    }
+  },
+  {
+   "target": "Beautiful Bunches",
+   "target_address": "2823 West Broadway",
+   "fields": {
+    "start": 1998,
+    "approx": true,
+    "links": [
+     "http://www.beautifulbunches.ca/",
+     "https://www.beautifulbunches.ca/"
+    ]
+   }
   }
  ]
 }
