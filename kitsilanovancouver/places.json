@@ -280,6 +280,28 @@
   ]
  },
  {
+  "name": "Heal Wellness",
+  "address": "2169 West 4th Ave",
+  "start": 2024,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Heal Wellness opened its Kitsilano location on October 5, 2024.",
+  "lat": 49.2682871,
+  "lng": -123.1542458,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.nasdaq.com/press-release/happy-bellys-heal-wellness-qsr-announces-opening-its-newest-location-vancouvers",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.shopwest4th.com/neighbourhood",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -10450,19 +10472,6 @@
     "kind": "Article"
    }
   ]
- },
- {
-  "name": "Heal",
-  "address": "2169 West 4th Ave",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (fast food). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2682871,
-  "lng": -123.1542458
  },
  {
   "name": "Oddfish Restaurant",
