@@ -17564,15 +17564,24 @@
  {
   "name": "Ararat Carpets",
   "address": "2221 Granville St",
-  "start": 2026,
+  "start": 1930,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (carpet). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2658115,
-  "lng": -123.1388948
+  "lng": -123.1388948,
+  "links": [
+   {
+    "url": "https://bestofvancouverbc.ca/best-rug-stores-in-vancouver/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.guidedby.ca/businesses/ararat-oriental-rug",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Paul's Omelettery",

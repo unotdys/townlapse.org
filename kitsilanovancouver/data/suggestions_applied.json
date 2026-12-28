@@ -4794,6 +4794,18 @@
      "https://craftcouncilbc.ca/about/history/"
     ]
    }
+  },
+  {
+   "target": "Ararat Carpets",
+   "target_address": "2221 Granville St",
+   "fields": {
+    "start": 1930,
+    "approx": true,
+    "links": [
+     "https://bestofvancouverbc.ca/best-rug-stores-in-vancouver/",
+     "https://www.guidedby.ca/businesses/ararat-oriental-rug"
+    ]
+   }
   }
  ]
 }
