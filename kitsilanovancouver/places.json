@@ -16526,15 +16526,36 @@
  {
   "name": "Collective Fitness Kitsilano",
   "address": "1370 West 4th Ave",
-  "start": 2026,
+  "start": 2011,
   "end": null,
   "category": "fitness",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (fitness centre). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2665632,
-  "lng": -123.1356124
+  "lng": -123.1356124,
+  "links": [
+   {
+    "url": "https://ca.fitfit.fitness/en/i/14983-collective-fitness-kitsilano/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://opengovca.com/vancouver-business/26-111641",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.collectivefitness.ca/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.findglocal.com/CA/Unknown/213403225373021/Collective-Fitness-Kitsilano",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.localgymsandfitness.com/CA/Unknown/213403225373021/Collective-Fitness-Kitsilano",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "The Urban Puppy Shop",
