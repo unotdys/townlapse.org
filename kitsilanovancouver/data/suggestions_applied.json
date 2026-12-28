@@ -3095,6 +3095,17 @@
      "https://www.apparelnews.net/news/2021/sep/02/inside-industry/"
     ]
    }
+  },
+  {
+   "target": "Big League Sports Excellence",
+   "target_address": "2151 Burrard St",
+   "fields": {
+    "start": 1996,
+    "approx": true,
+    "links": [
+     "https://www.bigleaguesportsexcellence.ca/pages/about-us"
+    ]
+   }
   }
  ]
 }
