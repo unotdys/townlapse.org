@@ -16508,15 +16508,20 @@
  {
   "name": "Minit-Tune & Brake Auto Centres",
   "address": "1390 West 4th Ave",
-  "start": 2026,
+  "start": 2010,
   "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "category": "services",
+  "approx": true,
   "source": "osm",
   "note": "Open today (car repair). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2667182,
-  "lng": -123.1356925
+  "lng": -123.1356925,
+  "links": [
+   {
+    "url": "https://pagesarchive.blackpress.ca/BC/Processed/VAN/100617/VANN100617_A17.pdf",
+    "kind": "Ad / newspaper"
+   }
+  ]
  },
  {
   "name": "Collective Fitness Kitsilano",
