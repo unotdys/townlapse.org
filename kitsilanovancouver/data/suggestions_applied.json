@@ -4456,6 +4456,18 @@
      "https://www.shopwest4th.com/neighbourhood"
     ]
    }
+  },
+  {
+   "target": "Meet O Meat",
+   "target_address": "3235 West Broadway",
+   "fields": {
+    "start": 2025,
+    "approx": true,
+    "links": [
+     "https://us4.campaign-archive.com/?u=270d9e0134115bd2792bd1a8f&id=abf4334644",
+     "https://www.foodbevg.com/CA/Vancouver/201490059708457/Meet-O-Meat"
+    ]
+   }
   }
  ]
 }
