@@ -1262,15 +1262,28 @@
  {
   "name": "Pâtisserie Lebeau",
   "address": "1728 West 2nd Ave",
-  "start": 2026,
+  "start": 2000,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2696443,
-  "lng": -123.1439762
+  "lng": -123.1439762,
+  "links": [
+   {
+    "url": "https://coffeestainedstories.com/blog/you/agnes-lebeau/?utm_source=rss&utm_medium=rss&utm_campaign=agnes-lebeau",
+    "kind": "Article"
+   },
+   {
+    "url": "https://do604.com/p/best-bakeries-vancouver",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.grababetterwaffle.com/about-us",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Fullhouse Vintage Modern",

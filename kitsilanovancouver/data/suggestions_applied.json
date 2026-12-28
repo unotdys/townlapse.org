@@ -319,6 +319,19 @@
      "https://www.newswire.ca/news-releases/vancouver-independent-retailer-reckless-bike-stores-honoured-with-retail-council-of-canadas-independent-retail-ambassador-of-the-year-award-517705911.html"
     ]
    }
+  },
+  {
+   "target": "P\u00e2tisserie Lebeau",
+   "target_address": "1728 West 2nd Ave",
+   "fields": {
+    "start": 2000,
+    "approx": true,
+    "links": [
+     "https://coffeestainedstories.com/blog/you/agnes-lebeau/?utm_source=rss&utm_medium=rss&utm_campaign=agnes-lebeau",
+     "https://do604.com/p/best-bakeries-vancouver",
+     "https://www.grababetterwaffle.com/about-us"
+    ]
+   }
   }
  ]
 }
