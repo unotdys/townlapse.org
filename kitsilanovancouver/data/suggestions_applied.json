@@ -531,6 +531,19 @@
     "https://lasmargaritas.com",
     "https://lasmargaritas.com/"
    ]
+  },
+  {
+   "name": "Muffin Granny Caf\u00e9",
+   "address": "1689 Johnston St",
+   "note": "Original Granville Market store in 1979, at 1689 Johnston St.",
+   "start": 1979,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://granvilleisland.com/directory/muffin-granny",
+    "https://www.tripadvisor.ca/Restaurant_Review-g154943-d6914835-Reviews-Muffin_Granny_de_Paris_Crepes-Vancouver_British_Columbia.html"
+   ]
   }
  ],
  "corrections": [

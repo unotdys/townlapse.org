@@ -894,6 +894,28 @@
   ]
  },
  {
+  "name": "Muffin Granny Café",
+  "address": "1689 Johnston St",
+  "start": 1979,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Original Granville Market store in 1979, at 1689 Johnston St.",
+  "lat": 49.2727362,
+  "lng": -123.1352818,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://granvilleisland.com/directory/muffin-granny",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.tripadvisor.ca/Restaurant_Review-g154943-d6914835-Reviews-Muffin_Granny_de_Paris_Crepes-Vancouver_British_Columbia.html",
+    "kind": "Listing"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -16628,19 +16650,6 @@
   "note": "Open today (fabric). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2719321,
   "lng": -123.1342209
- },
- {
-  "name": "Muffin Granny Café",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2728382,
-  "lng": -123.1352869
  },
  {
   "name": "Kira Kira Nail Spa",
