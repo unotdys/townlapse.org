@@ -218,6 +218,24 @@
   ]
  },
  {
+  "name": "Monos",
+  "address": "2131 West 4th Ave",
+  "start": 2023,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "Monos opened its first permanent store on July 7, 2023 at 2131 West 4th Avenue.",
+  "lat": 49.2683689,
+  "lng": -123.1535824,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://retail-insider.com/retail-insider/2023/07/vancouvers-west-4th-retail-district-thriving-amidst-growing-popularity-and-upscale-competing-brands-feature/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -9240,19 +9258,6 @@
   "note": "Open today (beauty). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2639109,
   "lng": -123.1662851
- },
- {
-  "name": "Monos",
-  "address": "2131 West 4th Ave",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (bag). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2682709,
-  "lng": -123.153598
  },
  {
   "name": "ChouchHaus",
