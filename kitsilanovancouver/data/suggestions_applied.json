@@ -3255,6 +3255,18 @@
      "https://foodgressing.com/la-la-island-vancouver-bakery-cafe-west-broadway/"
     ]
    }
+  },
+  {
+   "target": "Caf\u00e9 au Clay Pottery Studio",
+   "target_address": "1612 West 3rd Ave",
+   "fields": {
+    "start": 2021,
+    "approx": true,
+    "links": [
+     "https://cafeauclay.com/?utm_source=kilnfox&utm_medium=catalog&utm_campaign=cafe-au-clay-studios-vancouver",
+     "https://www.mazahobbies.com/blog/cafe-au-clay-vancouver-pottery-studio-story"
+    ]
+   }
   }
  ]
 }

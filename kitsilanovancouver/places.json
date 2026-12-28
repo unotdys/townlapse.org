@@ -12467,15 +12467,24 @@
  {
   "name": "Café au Clay Pottery Studio",
   "address": "1612 West 3rd Ave",
-  "start": 2026,
+  "start": 2021,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (pottery). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2686856,
-  "lng": -123.141245
+  "lng": -123.141245,
+  "links": [
+   {
+    "url": "https://cafeauclay.com/?utm_source=kilnfox&utm_medium=catalog&utm_campaign=cafe-au-clay-studios-vancouver",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.mazahobbies.com/blog/cafe-au-clay-vancouver-pottery-studio-story",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Khatsahlano Kannabis",
