@@ -251,6 +251,20 @@
     "https://mailchi.mp/d437cb3d81a7/new-current-granville-island-tenant-announcements-4316816",
     "https://vancouverfoodster.com/2015/09/03/first-taste-of-bon-macaron/"
    ]
+  },
+  {
+   "name": "Jackson's Poultry",
+   "address": "1689 Johnston St",
+   "note": "Poultry stall in Granville Island Public Market at 1689 Johnston St, a division of the West 4th Avenue meat shop. Jackson's Poultry Co. on Granville Island followed in 2011.",
+   "start": 2011,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://granvilleisland.com/directory/jacksons-poultry",
+    "https://orignaletmarmelade.com/jacksons-poultry/",
+    "https://www.falsecreekvancouver.ca/christmas-dinner-shopping-granville-island/"
+   ]
   }
  ],
  "corrections": [

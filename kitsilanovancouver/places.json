@@ -408,6 +408,32 @@
   ]
  },
  {
+  "name": "Jackson's Poultry",
+  "address": "1689 Johnston St",
+  "start": 2011,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Poultry stall in Granville Island Public Market at 1689 Johnston St, a division of the West 4th Avenue meat shop. Jackson's Poultry Co. on Granville Island followed in 2011.",
+  "lat": 49.2727362,
+  "lng": -123.1352818,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://granvilleisland.com/directory/jacksons-poultry",
+    "kind": "Article"
+   },
+   {
+    "url": "https://orignaletmarmelade.com/jacksons-poultry/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.falsecreekvancouver.ca/christmas-dinner-shopping-granville-island/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -14956,19 +14982,6 @@
   "note": "Open today (fast food). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2723649,
   "lng": -123.1350263
- },
- {
-  "name": "Jackson's Poultry",
-  "address": "1689 Johnston St",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (butcher). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2723236,
-  "lng": -123.1349556
  },
  {
   "name": "The Nut Merchant",
