@@ -6303,15 +6303,32 @@
  {
   "name": "Santa Rosa City Hall",
   "address": "100 Santa Rosa Ave",
-  "start": 2026,
+  "start": 1969,
   "end": null,
   "category": "civic",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (townhall). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 38.4379088,
-  "lng": -122.711489
+  "lng": -122.711489,
+  "links": [
+   {
+    "url": "https://comstockhousehistory.blogspot.com/2017/01/our-forgotten-city-hall.html",
+    "kind": "History"
+   },
+   {
+    "url": "https://digital.sonomalibrary.org/documents/detail/56591",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.srcity.org/DocumentCenter/View/2586/Police-Department-History-PDF",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.downtownsantarosa.org/go/city-hall",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Santa Rosa Plaza Shopping Center",

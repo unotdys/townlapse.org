@@ -2455,6 +2455,20 @@
      "https://www.santarosametrochamber.com/directory/6th-street-playhouse-arts-culture-events-and-entertainment/"
     ]
    }
+  },
+  {
+   "target": "Santa Rosa City Hall",
+   "target_address": "100 Santa Rosa Ave",
+   "fields": {
+    "start": 1969,
+    "approx": true,
+    "links": [
+     "https://comstockhousehistory.blogspot.com/2017/01/our-forgotten-city-hall.html",
+     "https://digital.sonomalibrary.org/documents/detail/56591",
+     "https://www.downtownsantarosa.org/go/city-hall",
+     "https://www.srcity.org/DocumentCenter/View/2586/Police-Department-History-PDF"
+    ]
+   }
   }
  ]
 }
