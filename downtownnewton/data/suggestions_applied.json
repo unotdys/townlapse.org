@@ -387,6 +387,18 @@
     "https://archive.org/stream/newtonmiddlesexc1949rlpo/newtonmiddlesexc1949rlpo_djvu.txt",
     "https://archive.org/stream/newtonmiddlesexc1951rlpo/newtonmiddlesexc1951rlpo_djvu.txt"
    ]
+  },
+  {
+   "name": "Texaco Service Station",
+   "address": "739 Beacon St",
+   "note": "Listed at 739 Beacon St in the 1945 street guide.",
+   "start": 1945,
+   "end": 1945,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://archive.org/stream/newtonmiddlesexc1945rlpo/newtonmiddlesexc1945rlpo_djvu.txt"
+   ]
   }
  ],
  "corrections": [
