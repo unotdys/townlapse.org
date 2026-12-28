@@ -272,6 +272,32 @@
   ]
  },
  {
+  "name": "Ohlone College Newark Center for Health Sciences and Technology",
+  "address": "39399 Cherry Street, Newark, CA 94560",
+  "start": 2008,
+  "end": null,
+  "category": "civic",
+  "approx": true,
+  "note": "Ohlone College's Newark Center for Health Sciences and Technology opened for classes on January 28, 2008, at 39399 Cherry Street. The campus was designed to achieve LEED Platinum certification.",
+  "lat": 37.5172553,
+  "lng": -122.0046816,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.ohlone.edu/sites/default/files/groups/Business_Services/Budget_Committee_Meeting/2024-25/September/2025-26_final_budget_book_draft.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://19january2021snapshot.epa.gov/sites/static/files/2015-09/documents/ohlone08.pdf#page=1",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.epa.gov/archive/epapages/newsroom_archive/newsreleases/074e02e2f0c8a07d852573e1006c48ed.html",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Church of Christ",
   "address": "address not listed",
   "start": 2026,
