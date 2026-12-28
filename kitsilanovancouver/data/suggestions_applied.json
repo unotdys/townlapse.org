@@ -5120,6 +5120,18 @@
      "https://dhgardencentre.com/about-us/"
     ]
    }
+  },
+  {
+   "target": "Bento Cafe",
+   "target_address": "1822 West 1st Ave",
+   "fields": {
+    "start": 2025,
+    "approx": true,
+    "links": [
+     "https://nomsmagazine.com/new-bento-cafe-kerrisdale-spotted/",
+     "https://nomsmagazine.com/new-japanese-bento-cafe-opens-kits/"
+    ]
+   }
   }
  ]
 }
