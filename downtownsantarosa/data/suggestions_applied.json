@@ -975,6 +975,20 @@
     "https://6thstreetplayhouse.com/company-information/",
     "https://bohemian.com/west-side-story-1/"
    ]
+  },
+  {
+   "name": "Church of One Tree / Ripley Museum",
+   "address": "492 Sonoma Avenue, Santa Rosa, CA",
+   "note": "The 1873 Church of One Tree, moved beside Juilliard Park in 1957, housed the Ripley Memorial Museum from 1970 to 1998. A 1986 city agreement operated it at 492 Sonoma Avenue as a museum and historical center.",
+   "start": 1970,
+   "end": 1998,
+   "category": "landmark",
+   "approx": true,
+   "links": [
+    "https://blog.jonudell.net/2014/11/23/the-church-of-one-tree-a-civic-parable/",
+    "https://edms.srcity.org/WebLink/DocView.aspx?id=1212292&dbid=0&repo=LaserficheInternal",
+    "https://santa-rosa.legistar.com/LegislationDetail.aspx?G=B50F27F7-D674-4B6A-B219-1F40792100B6&GUID=E1AA0804-1204-40A8-A279-334AB0EABFB1&ID=2015502&Options=&Search="
+   ]
   }
  ],
  "corrections": [
