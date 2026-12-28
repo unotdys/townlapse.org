@@ -1737,15 +1737,28 @@
  {
   "name": "Judith & Charles",
   "address": "2207 West 4th Ave",
-  "start": 2026,
+  "start": 2014,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2683341,
-  "lng": -123.1557957
+  "lng": -123.1557957,
+  "links": [
+   {
+    "url": "https://bcliving.ca/shopping-style/fashion/judith-charles-open-their-third-store-in-vancouver/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://retail-insider.com/retail-insider/2018/03/judith-charles-embraces-street-front-retail-with-2-spring-2018-openings/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://retail-insider.com/retail-insider/2018/6/helen-siwak-brief-june-25-2018/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Miraj Hammam Spa",
