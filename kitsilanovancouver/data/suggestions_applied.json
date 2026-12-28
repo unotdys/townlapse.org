@@ -812,6 +812,18 @@
    "links": [
     "https://www.kitsilano.ca/2022/11/03/terra-breads-to-close-west-4th-location/"
    ]
+  },
+  {
+   "name": "Bishop's",
+   "address": "2183 West 4th Avenue",
+   "note": "Opened 1985 at this address; served final dinner Dec 31, 2021.",
+   "start": 1985,
+   "end": 2021,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://goodlifevancouver.com/bishops-to-close-after-35-years/"
+   ]
   }
  ],
  "corrections": [
