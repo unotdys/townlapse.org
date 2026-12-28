@@ -519,6 +519,18 @@
      "https://archpitt.org/place/ambridgepa-2/"
     ]
    }
+  },
+  {
+   "target": "Laughlin Memorial Library",
+   "target_address": "99 11th St",
+   "fields": {
+    "start": 1929,
+    "approx": true,
+    "links": [
+     "https://www.beaverlibraries.org/libraries/ambridge",
+     "https://www.pahouse.com/Matzie/InTheNews/NewsRelease/?id=122991"
+    ]
+   }
   }
  ]
 }

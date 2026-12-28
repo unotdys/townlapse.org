@@ -1314,15 +1314,24 @@
  {
   "name": "Laughlin Memorial Library",
   "address": "99 11th St",
-  "start": 2026,
+  "start": 1929,
   "end": null,
   "category": "civic",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (library). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 40.5930258,
-  "lng": -80.2318468
+  "lng": -80.2318468,
+  "links": [
+   {
+    "url": "https://www.beaverlibraries.org/libraries/ambridge",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.pahouse.com/Matzie/InTheNews/NewsRelease/?id=122991",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Huntington",
