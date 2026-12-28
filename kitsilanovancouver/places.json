@@ -1172,6 +1172,24 @@
   ]
  },
  {
+  "name": "Helly Hansen",
+  "address": "2231 West 4th Ave",
+  "start": 2024,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "Outdoor apparel store opened in October 2024 in a former bank branch on West 4th in Kitsilano; details checked December 2026.",
+  "lat": 49.2677862,
+  "lng": -123.137351,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://vancouver.page/business/helly-hansen-vancouver-west-4th/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
