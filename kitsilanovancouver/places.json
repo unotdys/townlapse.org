@@ -2228,15 +2228,32 @@
  {
   "name": "Bard On The Beach (Summer Only)",
   "address": "1695 Whyte Ave",
-  "start": 2026,
+  "start": 1990,
   "end": null,
   "category": "entertainment",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (theatre). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2766458,
-  "lng": -123.1421577
+  "lng": -123.1421577,
+  "links": [
+   {
+    "url": "https://bardonthebeach.org/about-us/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://bardonthebeach.org/about-us/accessibility/bard-on-the-beach-festival-site-visual-story/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://parkboardmeetings.vancouver.ca/2019/20190624/REPORT-VanierParkPumpTrackExpansion-20190624.pdf#page=2",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vancity.me/articles/venues/bard-on-the-beach",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Sophies Cosmic Cafe",

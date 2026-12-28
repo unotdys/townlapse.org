@@ -438,6 +438,20 @@
      "https://vancouvermix.com/posts/best-european-food-shops-metro-vancouver"
     ]
    }
+  },
+  {
+   "target": "Bard On The Beach (Summer Only)",
+   "target_address": "1695 Whyte Ave",
+   "fields": {
+    "start": 1990,
+    "approx": true,
+    "links": [
+     "https://bardonthebeach.org/about-us/",
+     "https://bardonthebeach.org/about-us/accessibility/bard-on-the-beach-festival-site-visual-story/",
+     "https://parkboardmeetings.vancouver.ca/2019/20190624/REPORT-VanierParkPumpTrackExpansion-20190624.pdf#page=2",
+     "https://vancity.me/articles/venues/bard-on-the-beach"
+    ]
+   }
   }
  ]
 }
