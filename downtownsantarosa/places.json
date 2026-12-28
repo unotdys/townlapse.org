@@ -1352,6 +1352,28 @@
   ]
  },
  {
+  "name": "A Street Gallery",
+  "address": "312 South A Street",
+  "start": 2000,
+  "end": 2008,
+  "category": "retail",
+  "approx": true,
+  "note": "Art gallery at 312 South A Street, shown operating in October 2002. A February 2008 report said its owner had run it for eight years and Becoming Independent would take over from March 1, 2008, giving c.2000-2008.",
+  "lat": 38.4336733,
+  "lng": -122.7148577,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://bohemian.com/a-street-gallery-1/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://bohemian.com/becoming-independent-takes-over-the-a-street-gallery-1/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
