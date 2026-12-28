@@ -186,6 +186,18 @@
      "https://www.familyfuncanada.com/vancouver/independent-toy-shops/"
     ]
    }
+  },
+  {
+   "target": "The Keg",
+   "target_address": "1499 Anderson St",
+   "fields": {
+    "start": 1973,
+    "approx": true,
+    "links": [
+     "https://www.gpsmycity.com/attractions/keg-steakhouse-and-bar-57875.html",
+     "https://www.opentable.com/the-keg-steakhouse-and-bar-granville-island?originId=ccf1e181-05af-43a5-91be-04cad1b4dc13&corrid=ccf1e181-05af-43a5-91be-04cad1b4dc13&avt=eyJ2IjoyLCJtIjoxLCJwIjowLCJzIjowLCJuIjowfQ"
+    ]
+   }
   }
  ]
 }
