@@ -2743,6 +2743,19 @@
      "https://www.sonomamag.com/california-restaurant-chains-that-became-an-instant-hit-in-sonoma-county/"
     ]
    }
+  },
+  {
+   "target": "Hotel La Rose",
+   "target_address": "308 Wilson St",
+   "fields": {
+    "address": "100 5th Street",
+    "start": 1907,
+    "approx": true,
+    "links": [
+     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/78000802_text",
+     "https://www.recreation.gov/camping/poi/231807"
+    ]
+   }
   }
  ]
 }

@@ -4564,18 +4564,22 @@
  },
  {
   "name": "Hotel La Rose",
-  "address": "308 Wilson St",
+  "address": "100 5th Street",
   "start": 1907,
   "end": null,
   "category": "hotel",
   "approx": true,
   "source": "osm",
   "note": "Open today (hotel). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 38.4379273,
-  "lng": -122.7209244,
+  "lat": 38.438049,
+  "lng": -122.720978,
   "links": [
    {
     "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/78000802_text",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.recreation.gov/camping/poi/231807",
     "kind": "History"
    },
    {
