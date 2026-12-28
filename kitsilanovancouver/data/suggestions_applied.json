@@ -837,6 +837,20 @@
     "https://scoutmagazine.ca/may-the-prettiest-restaurant-in-kitsilano-rest-in-peace/",
     "https://vanmag.com/taste/restaurants/review-mak-n-ming-ambition-yew-street/"
    ]
+  },
+  {
+   "name": "Burgoo",
+   "address": "2272 West 4th Avenue",
+   "note": "Comfort-food bistro at 2272 West 4th, reported newly opened in April 2012, closed December 2020 after nearly a decade.",
+   "start": 2012,
+   "end": 2020,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://nomsmagazine.com/burgoo-north-vancouver-lonsdale-closure/",
+    "https://www.kitsilano.ca/2017/05/30/7-kid-friendly-restaurants-in-kitsilano/",
+    "https://www.vancouvermom.ca/eats/vancouver-restaurant-burgoo/"
+   ]
   }
  ],
  "corrections": [

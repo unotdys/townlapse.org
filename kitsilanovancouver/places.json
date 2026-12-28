@@ -1402,6 +1402,32 @@
   ]
  },
  {
+  "name": "Burgoo",
+  "address": "2272 West 4th Avenue",
+  "start": 2012,
+  "end": 2020,
+  "category": "food",
+  "approx": true,
+  "note": "Comfort-food bistro at 2272 West 4th, reported newly opened in April 2012, closed December 2020 after nearly a decade.",
+  "lat": 49.2680363,
+  "lng": -123.156837,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://nomsmagazine.com/burgoo-north-vancouver-lonsdale-closure/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kitsilano.ca/2017/05/30/7-kid-friendly-restaurants-in-kitsilano/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.vancouvermom.ca/eats/vancouver-restaurant-burgoo/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
