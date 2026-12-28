@@ -9458,15 +9458,20 @@
  {
   "name": "Lily & Roo Nail Salon",
   "address": "2575 West Broadway",
-  "start": 2026,
+  "start": 2018,
   "end": null,
   "category": "services",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (beauty). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2641575,
-  "lng": -123.1641315
+  "lng": -123.1641315,
+  "links": [
+   {
+    "url": "https://www.sololisa.com/2019/02/review-lily-roo-vancouver-nail-salon.html",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Memory Express",
