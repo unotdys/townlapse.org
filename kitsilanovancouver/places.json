@@ -6108,15 +6108,24 @@
  {
   "name": "John Fluevog",
   "address": "2156 West 4th Ave",
-  "start": 2026,
+  "start": 2022,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (shoes). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2680269,
-  "lng": -123.154225
+  "lng": -123.154225,
+  "links": [
+   {
+    "url": "https://bestofvancouverbc.ca/best-sneaker-stores-in-vancouver/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.fluevog.com/blogs/flueblog/flummunity-fest-2022-vancouver",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Ming Wo",
