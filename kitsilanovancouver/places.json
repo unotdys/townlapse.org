@@ -648,6 +648,28 @@
   ]
  },
  {
+  "name": "The Latest Scoop",
+  "address": "2899 Granville St",
+  "start": 2026,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "First-shown at 2899 Granville St in 2026: business licence issued January 13, 2026 for this address, and listed at 2899 Granville Street in the 2026 GranVino South Granville walk.",
+  "lat": 49.2599697,
+  "lng": -123.1390616,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://opengovca.com/vancouver-business/17-141121",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vieamaggi.com/drink/granvino-south-granville-wine-walk/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -15317,19 +15339,6 @@
   "note": "Open today (furniture). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2593142,
   "lng": -123.139
- },
- {
-  "name": "The Latest Scoop",
-  "address": "address not listed",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2599705,
-  "lng": -123.1389632
  },
  {
   "name": "Saba Foods",

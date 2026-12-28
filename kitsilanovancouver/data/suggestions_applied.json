@@ -387,6 +387,19 @@
     "http://granvilleisland.com/directory/chilliwack-river-valley-natural-honey-ltd",
     "https://montecristomagazine.com/food-and-drink/chilliwack-river-valley-natural-honey"
    ]
+  },
+  {
+   "name": "The Latest Scoop",
+   "address": "2899 Granville St",
+   "note": "First-shown at 2899 Granville St in 2026: business licence issued January 13, 2026 for this address, and listed at 2899 Granville Street in the 2026 GranVino South Granville walk.",
+   "start": 2026,
+   "end": null,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://opengovca.com/vancouver-business/17-141121",
+    "https://vieamaggi.com/drink/granvino-south-granville-wine-walk/"
+   ]
   }
  ],
  "corrections": [
