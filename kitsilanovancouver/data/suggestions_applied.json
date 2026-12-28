@@ -5302,6 +5302,19 @@
      "https://www.kitsilano.ca/2026/01/28/kagura-brings-japanese-hand-roll-bar-experience-to-west-4th/"
     ]
    }
+  },
+  {
+   "target": "Aphrodite's Organic Cafe",
+   "target_address": "3605 West 4th Ave",
+   "fields": {
+    "start": 2003,
+    "end": 2025,
+    "approx": true,
+    "links": [
+     "https://nomsmagazine.com/vancouver-brunch-cafe-closure-aphroditescafe/",
+     "https://organiccafe.ca/pages/our-story"
+    ]
+   }
   }
  ]
 }
