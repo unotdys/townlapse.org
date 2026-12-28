@@ -1440,6 +1440,28 @@
   ]
  },
  {
+  "name": "Cristina Pasteles Bakery",
+  "address": "320 West 3rd Street",
+  "start": 1997,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Cake bakery located in Dave's Market at 320 West 3rd Street, listed as operating since 1997 with current hours.",
+  "lat": 38.4335764,
+  "lng": -122.7272775,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://threebestrated.com/cakes-in-santa-rosa-ca",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.restaurantji.com/ca/santa-rosa/cristina-pasteles-bakery-/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,

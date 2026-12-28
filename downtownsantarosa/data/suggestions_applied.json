@@ -833,6 +833,19 @@
     "https://bohemian.com/live-review-joni-davis-this-is-christmas-at-the-orchard-spotlight/",
     "https://bohemian.com/orchard-spotlight-goes-dim/"
    ]
+  },
+  {
+   "name": "Cristina Pasteles Bakery",
+   "address": "320 West 3rd Street",
+   "note": "Cake bakery located in Dave's Market at 320 West 3rd Street, listed as operating since 1997 with current hours.",
+   "start": 1997,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://threebestrated.com/cakes-in-santa-rosa-ca",
+    "https://www.restaurantji.com/ca/santa-rosa/cristina-pasteles-bakery-/"
+   ]
   }
  ],
  "corrections": [
