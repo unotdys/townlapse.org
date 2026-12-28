@@ -2402,6 +2402,19 @@
      "https://modernmixvancouver.com/2010/09/07/mousse-salon-interview-with-owner-hairstylist-donald-chu/"
     ]
    }
+  },
+  {
+   "target": "Body Pulse Fitness",
+   "target_address": "West 4th Ave",
+   "fields": {
+    "address": "2665 West 4th Ave",
+    "start": 2018,
+    "approx": true,
+    "links": [
+     "https://bodypulse.com/",
+     "https://bodypulse.com/the-science/"
+    ]
+   }
   }
  ]
 }

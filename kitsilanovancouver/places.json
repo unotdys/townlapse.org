@@ -9046,16 +9046,25 @@
  },
  {
   "name": "Body Pulse Fitness",
-  "address": "West 4th Ave",
-  "start": 2026,
+  "address": "2665 West 4th Ave",
+  "start": 2018,
   "end": null,
   "category": "fitness",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (fitness centre). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2684515,
-  "lng": -123.1657457
+  "lat": 49.2677862,
+  "lng": -123.137351,
+  "links": [
+   {
+    "url": "https://bodypulse.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://bodypulse.com/the-science/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Envision Optical Design",
