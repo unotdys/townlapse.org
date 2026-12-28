@@ -960,6 +960,24 @@
   ]
  },
  {
+  "name": "Mavi",
+  "address": "2128 West 4th Ave",
+  "start": 2013,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "Mavi's new store at 2128 West Fourth Avenue had its grand opening in November 2013.",
+  "lat": 49.2679354,
+  "lng": -123.1534988,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.notablelife.com/mavi-jeans-opens-stunning-new-space-in-kitsilano/?utm_source=rss&utm_medium=rss&utm_campaign=mavi-jeans-opens-stunning-new-space-in-kitsilano",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -17053,19 +17071,6 @@
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.27283,
   "lng": -123.1364869
- },
- {
-  "name": "Mavi",
-  "address": "2128 West 4th Ave",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2679354,
-  "lng": -123.1534989
  },
  {
   "name": "Petro-Canada",

@@ -570,6 +570,18 @@
     "https://nomsmagazine.com/new-charim-kitsilano-korean-open/",
     "https://www.shadesofyvr.ca/charim-korean-restaurant-kitsilano/"
    ]
+  },
+  {
+   "name": "Mavi",
+   "address": "2128 West 4th Ave",
+   "note": "Mavi's new store at 2128 West Fourth Avenue had its grand opening in November 2013.",
+   "start": 2013,
+   "end": null,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://www.notablelife.com/mavi-jeans-opens-stunning-new-space-in-kitsilano/?utm_source=rss&utm_medium=rss&utm_campaign=mavi-jeans-opens-stunning-new-space-in-kitsilano"
+   ]
   }
  ],
  "corrections": [
