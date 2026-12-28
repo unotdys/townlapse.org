@@ -1190,6 +1190,18 @@
      "https://karmaindianbistro.ca/about-us/"
     ]
    }
+  },
+  {
+   "target": "Sweet Barrel Creamery",
+   "target_address": "2729 Arbutus St",
+   "fields": {
+    "start": 2019,
+    "approx": true,
+    "links": [
+     "https://scoutmagazine.ca/vancouvers-best-ice-cream-ranked-2/",
+     "https://vancouver.foodiepulse.com/new-vancouver-restaurants-opened-in-march-2019/"
+    ]
+   }
   }
  ]
 }

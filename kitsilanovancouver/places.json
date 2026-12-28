@@ -4842,15 +4842,24 @@
  {
   "name": "Sweet Barrel Creamery",
   "address": "2729 Arbutus St",
-  "start": 2026,
+  "start": 2019,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2616159,
-  "lng": -123.1532497
+  "lng": -123.1532497,
+  "links": [
+   {
+    "url": "https://scoutmagazine.ca/vancouvers-best-ice-cream-ranked-2/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vancouver.foodiepulse.com/new-vancouver-restaurants-opened-in-march-2019/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Backstage Lounge",
