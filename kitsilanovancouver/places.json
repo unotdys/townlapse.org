@@ -15984,15 +15984,24 @@
  {
   "name": "Fresh is Best on Broadway",
   "address": "2908 West Broadway",
-  "start": 2026,
+  "start": 2019,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (supermarket). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2639592,
-  "lng": -123.1703399
+  "lng": -123.1703399,
+  "links": [
+   {
+    "url": "https://pagesarchive.blackpress.ca/BC/Processed/KTW/150227/KTWN150227_P13.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.kitsilano.ca/2019/01/17/where-were-eating-cacao-progressive-latin/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Rogers",
