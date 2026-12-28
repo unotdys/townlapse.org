@@ -5531,15 +5531,20 @@
  {
   "name": "Vivobarefoot",
   "address": "2190 West 4th Ave",
-  "start": 2026,
+  "start": 2023,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (shoes). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2680312,
-  "lng": -123.154639
+  "lng": -123.154639,
+  "links": [
+   {
+    "url": "https://retail-insider.com/retail-insider/2023/06/sustainable-footwear-brand-vivobarefoot-opens-first-north-american-store-in-vancouvers-kitsilano-interview-photos/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "49th Parallel & Lucky's Doughnuts Cafe",
