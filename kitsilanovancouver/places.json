@@ -14901,16 +14901,25 @@
  },
  {
   "name": "Batch Kitsilano",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "2305 Cornwall Ave",
+  "start": 2024,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (biergarten). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2731684,
-  "lng": -123.1577085
+  "lat": 49.2735888,
+  "lng": -123.1581965,
+  "links": [
+   {
+    "url": "https://604now.com/best-patios-in-kits-to-check-out-this-summer/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vancouver.ca/news-calendar/batch-kits-celebrates-first-anniversary-june-2025.aspx",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Nero Belgian Waffle Bar",
