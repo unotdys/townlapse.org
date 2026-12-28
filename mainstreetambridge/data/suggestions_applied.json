@@ -290,6 +290,18 @@
     "https://www.go-ohio.com/Fair-Oaks-Bowling-Lanes/",
     "https://www.yellowpages.com/ambridge-pa/mip/fair-oaks-lounge-465040715"
    ]
+  },
+  {
+   "name": "J. C. Penney",
+   "address": "601 Merchant St",
+   "note": "J. C. Penney's Ambridge department store was at 601 Merchant St at the corner of 6th Street by 1929 and operated through the 1940s, 1950s and 1960s. Ads listing both the Ambridge and Northern Lights stores stopped in 1968, the last year a source shows the Ambridge store.",
+   "start": 1929,
+   "end": 1968,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "http://ambridgememories.blogspot.com/2016/03/j-c-penney-1929.html"
+   ]
   }
  ],
  "corrections": [

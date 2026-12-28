@@ -510,6 +510,24 @@
   ]
  },
  {
+  "name": "J. C. Penney",
+  "address": "601 Merchant St",
+  "start": 1929,
+  "end": 1968,
+  "category": "retail",
+  "approx": true,
+  "note": "J. C. Penney's Ambridge department store was at 601 Merchant St at the corner of 6th Street by 1929 and operated through the 1940s, 1950s and 1960s. Ads listing both the Ambridge and Northern Lights stores stopped in 1968, the last year a source shows the Ambridge store.",
+  "lat": 40.586588,
+  "lng": -80.227484,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://ambridgememories.blogspot.com/2016/03/j-c-penney-1929.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Saint Johns Church",
   "address": "address not listed",
   "start": 2026,
