@@ -5707,15 +5707,28 @@
  {
   "name": "Jam Café",
   "address": "2153 West 4th Ave",
-  "start": 2026,
+  "start": 2018,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.268277,
-  "lng": -123.1540351
+  "lng": -123.1540351,
+  "links": [
+   {
+    "url": "https://jamcafes.com/about-us/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://jamcafes.com/jam-cafe-kitsilano/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vancouver.cafe/jam-cafe-kitsilano/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Core Community",
