@@ -3854,15 +3854,20 @@
  {
   "name": "Noah's Pet Ark",
   "address": "2886 West Broadway",
-  "start": 2026,
+  "start": 1981,
   "end": null,
   "category": "retail",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (pet). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2639564,
-  "lng": -123.169727
+  "lng": -123.169727,
+  "links": [
+   {
+    "url": "http://noahspetark.ca/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Chef's Flavour",

@@ -886,6 +886,17 @@
      "https://goodlifevancouver.com/staging/2138/neverland-tea-salon-opens-friday-september-20th-in-kits/"
     ]
    }
+  },
+  {
+   "target": "Noah's Pet Ark",
+   "target_address": "2886 West Broadway",
+   "fields": {
+    "start": 1981,
+    "approx": true,
+    "links": [
+     "http://noahspetark.ca/"
+    ]
+   }
   }
  ]
 }
