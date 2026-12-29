@@ -1456,6 +1456,19 @@
     "https://lims.leg.bc.ca/hdms/file/Debates/41st3rd/20181016am-Hansard-n158.html",
     "https://www.bcmag.ca/kitsilano-favourites/?utm_source=rss&utm_medium=rss&utm_campaign=kitsilano-favourites"
    ]
+  },
+  {
+   "name": "Jackson's Meats & Deli",
+   "address": "2214 West 4th Ave",
+   "note": "Family meat market first opened in Kitsilano in 1911 and, after a hiatus in the 2000s, reopened in the same West 4th spot in 2009. It was listed at 2214 West 4th Avenue in 2013 and continues as a butcher and deli.",
+   "start": 2009,
+   "end": null,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://vancouverfoodster.com/2013/09/24/tasting-plates-west-4th-on-october-6/",
+    "https://www.kitsilano.ca/2015/01/29/10-businesses-in-kits-that-are-older-than-10/"
+   ]
   }
  ],
  "corrections": [

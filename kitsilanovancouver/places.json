@@ -2512,6 +2512,28 @@
   ]
  },
  {
+  "name": "Jackson's Meats & Deli",
+  "address": "2214 West 4th Ave",
+  "start": 2009,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "Family meat market first opened in Kitsilano in 1911 and, after a hiatus in the 2000s, reopened in the same West 4th spot in 2009. It was listed at 2214 West 4th Avenue in 2013 and continues as a butcher and deli.",
+  "lat": 49.2680196,
+  "lng": -123.1557733,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://vancouverfoodster.com/2013/09/24/tasting-plates-west-4th-on-october-6/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kitsilano.ca/2015/01/29/10-businesses-in-kits-that-are-older-than-10/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -7940,28 +7962,6 @@
   "note": "Open today (beauty). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2680166,
   "lng": -123.1555813
- },
- {
-  "name": "Jackson's Resto Butcher",
-  "address": "2214 West 4th Ave",
-  "start": 1911,
-  "end": null,
-  "category": "food",
-  "approx": true,
-  "source": "osm",
-  "note": "Open today (deli). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2680196,
-  "lng": -123.1557733,
-  "links": [
-   {
-    "url": "https://purplechives.com/2023/09/20/fries-on-fourth-a-celebration-of-french-fries-on-west-4th-in-vancouver/",
-    "kind": "Article"
-   },
-   {
-    "url": "https://www.kitsilano.ca/2015/01/29/10-businesses-in-kits-that-are-older-than-10/",
-    "kind": "Article"
-   }
-  ]
  },
  {
   "name": "Maria's Taverna",
