@@ -1818,6 +1818,19 @@
     "https://placesthatmatter.ca/location/first-sikh-temple/",
     "https://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=22922"
    ]
+  },
+  {
+   "name": "St. Stephen's United Church",
+   "address": "1855 Vine Street",
+   "note": "United Church congregation in the former Kitsilano Presbyterian Church building at 1855 Vine Street; renamed St. Stephen's United after the 1925 church-union vote, it amalgamated with Crosby United in 1952 to become Kitsilano United at Second Avenue and Larch Street.",
+   "start": 1925,
+   "end": 1952,
+   "category": "worship",
+   "approx": true,
+   "links": [
+    "https://vanasitwas.wordpress.com/2015/05/22/old-kits-presbyterian-church-1911-1925/",
+    "https://www.tgucvan.com/background-history"
+   ]
   }
  ],
  "corrections": [

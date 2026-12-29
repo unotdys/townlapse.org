@@ -3198,6 +3198,28 @@
   ]
  },
  {
+  "name": "St. Stephen's United Church",
+  "address": "1855 Vine Street",
+  "start": 1925,
+  "end": 1952,
+  "category": "worship",
+  "approx": true,
+  "note": "United Church congregation in the former Kitsilano Presbyterian Church building at 1855 Vine Street; renamed St. Stephen's United after the 1925 church-union vote, it amalgamated with Crosby United in 1952 to become Kitsilano United at Second Avenue and Larch Street.",
+  "lat": 49.2694094,
+  "lng": -123.1579127,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.tgucvan.com/background-history",
+    "kind": "History"
+   },
+   {
+    "url": "https://vanasitwas.wordpress.com/2015/05/22/old-kits-presbyterian-church-1911-1925/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
