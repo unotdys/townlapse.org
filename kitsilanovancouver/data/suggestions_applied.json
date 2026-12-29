@@ -1568,6 +1568,19 @@
     "https://churchforvancouver.ca/around-town-st-barnabas-food-kits-lutheran-chaldeans-village-coquitlam/",
     "https://heritagevancouver.org/watch-list/"
    ]
+  },
+  {
+   "name": "St. James United Church",
+   "address": "3214 West 10th Avenue",
+   "note": "Church constructed in 1928 at West 10th Avenue and Trutch Street (the Trafalgar Road United congregation closed its old location March 25, 1928 and reopened here as St. James United); transformed into a non-profit community arts and gathering centre (St. James Community Square) in 1993.",
+   "start": 1928,
+   "end": 1993,
+   "category": "worship",
+   "approx": true,
+   "links": [
+    "https://musiclist.ca/org/mel-lehan-hall-at-st-james",
+    "https://www.tgucvan.com/background-history"
+   ]
   }
  ],
  "corrections": [
