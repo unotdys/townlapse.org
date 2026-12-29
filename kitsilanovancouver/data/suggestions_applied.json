@@ -6152,6 +6152,18 @@
      "https://museumofvancouver.ca/history"
     ]
    }
+  },
+  {
+   "target": "H. R. MacMillan Space Centre",
+   "target_address": "1100 Chestnut St",
+   "fields": {
+    "start": 1968,
+    "approx": true,
+    "links": [
+     "https://council.vancouver.ca/20160614/documents/RTS11461Report.pdf",
+     "https://www.spacecentre.ca/"
+    ]
+   }
   }
  ]
 }

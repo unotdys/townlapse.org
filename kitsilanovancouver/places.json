@@ -8687,15 +8687,24 @@
  {
   "name": "H. R. MacMillan Space Centre",
   "address": "1100 Chestnut St",
-  "start": 2026,
+  "start": 1968,
   "end": null,
   "category": "community",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (museum). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2763502,
-  "lng": -123.1449814
+  "lng": -123.1449814,
+  "links": [
+   {
+    "url": "https://council.vancouver.ca/20160614/documents/RTS11461Report.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.spacecentre.ca/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Simon's No Frills",
