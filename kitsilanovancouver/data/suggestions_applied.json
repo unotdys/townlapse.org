@@ -1159,6 +1159,21 @@
     "https://www.vancouveracademyofmusic.com/wp-content/uploads/2019/10/VAM-Brochure-web.pdf",
     "https://www.vancouveracademyofmusic.com/wp-content/uploads/2026/09/202627-Program-Brochure-Digital-Final_compressed.pdf"
    ]
+  },
+  {
+   "name": "Adesso Bistro",
+   "address": "2201 West 1st Avenue",
+   "note": "Italian/Ligurian bistro first opened in Kitsilano in winter 2005; ChefDb lists this address 2005-2006 before later West End location.",
+   "start": 2005,
+   "end": 2010,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://forums.egullet.org/topic/61335-adesso-bistro-and-lounge",
+    "https://scoutmagazine.ca/remembering-the-west-ends-charming-ligurian-restaurant-and-its-stunning-patio/",
+    "https://www.chefdb.com/Category:Province/4",
+    "https://www.straight.com/article-337032/vancouver/adesso-does-its-pasta-proud"
+   ]
   }
  ],
  "corrections": [

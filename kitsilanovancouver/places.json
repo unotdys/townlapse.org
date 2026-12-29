@@ -1952,6 +1952,36 @@
   ]
  },
  {
+  "name": "Adesso Bistro",
+  "address": "2201 West 1st Avenue",
+  "start": 2005,
+  "end": 2010,
+  "category": "food",
+  "approx": true,
+  "note": "Italian/Ligurian bistro first opened in Kitsilano in winter 2005; ChefDb lists this address 2005-2006 before later West End location.",
+  "lat": 49.2709545,
+  "lng": -123.1552415,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://forums.egullet.org/topic/61335-adesso-bistro-and-lounge",
+    "kind": "Article"
+   },
+   {
+    "url": "https://scoutmagazine.ca/remembering-the-west-ends-charming-ligurian-restaurant-and-its-stunning-patio/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.chefdb.com/Category:Province/4",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.straight.com/article-337032/vancouver/adesso-does-its-pasta-proud",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
