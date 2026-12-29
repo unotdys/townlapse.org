@@ -941,6 +941,19 @@
     "https://burrardbulletin.ca/19-vancouver-neighbourhood-secrets-only-longtime-locals-know/",
     "https://montecristomagazine.com/community/kitsilano-pool-salty-icon"
    ]
+  },
+  {
+   "name": "Farmer's Apprentice",
+   "address": "1535 West 6th Avenue",
+   "note": "My VanCity (June 6, 2019) says it launched in 2013 at 1535 W 6th Ave; a 2026 Star Wine List guide lists it at the same address, so still open.",
+   "start": 2013,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://myvancity.ca/2019/06/06/farmers-apprentice-grapes-soda-alumni-take-reins-of-award-winning-establishments-from-founder-david-gunawan/",
+    "https://starwinelist.com/wine-guide/great-wine-restaurants-and-wine-bars-in-vancouver"
+   ]
   }
  ],
  "corrections": [

@@ -1578,6 +1578,28 @@
   ]
  },
  {
+  "name": "Farmer's Apprentice",
+  "address": "1535 West 6th Avenue",
+  "start": 2013,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "My VanCity (June 6, 2019) says it launched in 2013 at 1535 W 6th Ave; a 2026 Star Wine List guide lists it at the same address, so still open.",
+  "lat": 49.2663456,
+  "lng": -123.1395464,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://myvancity.ca/2019/06/06/farmers-apprentice-grapes-soda-alumni-take-reins-of-award-winning-establishments-from-founder-david-gunawan/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://starwinelist.com/wine-guide/great-wine-restaurants-and-wine-bars-in-vancouver",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
