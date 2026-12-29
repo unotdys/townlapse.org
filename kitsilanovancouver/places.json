@@ -5637,18 +5637,30 @@
  },
  {
   "name": "Arbutus Coffee",
-  "address": "2200 West 6th Ave",
+  "address": "2200 Arbutus St",
   "start": 2002,
   "end": null,
   "category": "food",
   "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2663008,
-  "lng": -123.152679,
+  "lat": 49.2661451,
+  "lng": -123.1526018,
   "links": [
    {
+    "url": "https://www.heritagesitefinder.ca/location/2200-arbutus-st-vancouver-bc",
+    "kind": "History"
+   },
+   {
     "url": "https://www.arbutuscoffee.ca/arbutus-bumble-bees/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://homesalmanac.com/map/arbutus-coffee/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://us13.campaign-archive.com/?u=815afdc9147055dd3381ce5d7&id=56ba36686a",
     "kind": "Article"
    }
   ]

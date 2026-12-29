@@ -6686,6 +6686,20 @@
      "https://kitsbeachbeer.com/history-of-beer-in-kitsilano/"
     ]
    }
+  },
+  {
+   "target": "Arbutus Coffee",
+   "target_address": "2200 West 6th Ave",
+   "fields": {
+    "address": "2200 Arbutus St",
+    "start": 2002,
+    "approx": true,
+    "links": [
+     "https://homesalmanac.com/map/arbutus-coffee/",
+     "https://us13.campaign-archive.com/?u=815afdc9147055dd3381ce5d7&id=56ba36686a",
+     "https://www.heritagesitefinder.ca/location/2200-arbutus-st-vancouver-bc"
+    ]
+   }
   }
  ]
 }
