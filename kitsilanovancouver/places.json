@@ -2204,6 +2204,28 @@
   ]
  },
  {
+  "name": "Sixteenth Avenue Gospel Chapel",
+  "address": "2756 West 16th Avenue",
+  "start": 1947,
+  "end": null,
+  "category": "worship",
+  "approx": true,
+  "note": "Gospel chapel at 2756 W16th since hall moved there 1947, ESL outreach from 1992, still listed 2025.",
+  "lat": 49.2572913,
+  "lng": -123.1666873,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://brethrenpedia.org/index.php/British_Columbia_history",
+    "kind": "History"
+   },
+   {
+    "url": "https://cornerstonemagazine.org/report-esl-gospel-outreach-vancouver-bc-canada/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,

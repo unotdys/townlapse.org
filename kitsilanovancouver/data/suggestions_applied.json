@@ -1296,6 +1296,19 @@
     "https://www.straight.com/food/926136/vancouvers-trafalgars-bistro-closes-its-doors-after-almost-20-years-business",
     "https://www.suziethefoodie.com/farewell-trafalgars-bistro/"
    ]
+  },
+  {
+   "name": "Sixteenth Avenue Gospel Chapel",
+   "address": "2756 West 16th Avenue",
+   "note": "Gospel chapel at 2756 W16th since hall moved there 1947, ESL outreach from 1992, still listed 2025.",
+   "start": 1947,
+   "end": null,
+   "category": "worship",
+   "approx": true,
+   "links": [
+    "https://brethrenpedia.org/index.php/British_Columbia_history",
+    "https://cornerstonemagazine.org/report-esl-gospel-outreach-vancouver-bc-canada/"
+   ]
   }
  ],
  "corrections": [
