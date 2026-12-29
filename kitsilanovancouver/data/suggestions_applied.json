@@ -7375,6 +7375,20 @@
      "https://www.fairviewbaptistvancouver.ca/about/our-history"
     ]
    }
+  },
+  {
+   "target": "Kitsilano Branch Library",
+   "target_address": "2375 West 4th Avenue",
+   "fields": {
+    "start": 1927,
+    "end": 1963,
+    "approx": true,
+    "links": [
+     "https://epe.lac-bac.gc.ca/100/205/300/chinese_can_genealogy/08-11-19/www.vpl.ca/about/cat/C401/default.htm?nodisclaimer=1",
+     "https://www.kitsilano.ca/2019/02/21/celebrate-heritage-week-with-local-recollections-from-an-original-vancouverite/",
+     "https://www.vpl.ca/about/news/2026/short-history-vancouver-public-library"
+    ]
+   }
   }
  ]
 }
