@@ -2226,6 +2226,28 @@
   ]
  },
  {
+  "name": "Henry Hudson Elementary School",
+  "address": "1530 Maple Street",
+  "start": 1911,
+  "end": null,
+  "category": "civic",
+  "approx": true,
+  "note": "Established in 1911 in Kitsilano, Vancouver, and currently operating at 1530 Maple Street.",
+  "lat": 49.2720656,
+  "lng": -123.1490323,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://council.vancouver.ca/990706/TT1.HTM",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.vsb.bc.ca/henry-hudson/about-us",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,

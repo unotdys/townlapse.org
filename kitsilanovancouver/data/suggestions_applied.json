@@ -1309,6 +1309,19 @@
     "https://brethrenpedia.org/index.php/British_Columbia_history",
     "https://cornerstonemagazine.org/report-esl-gospel-outreach-vancouver-bc-canada/"
    ]
+  },
+  {
+   "name": "Henry Hudson Elementary School",
+   "address": "1530 Maple Street",
+   "note": "Established in 1911 in Kitsilano, Vancouver, and currently operating at 1530 Maple Street.",
+   "start": 1911,
+   "end": null,
+   "category": "civic",
+   "approx": true,
+   "links": [
+    "https://council.vancouver.ca/990706/TT1.HTM",
+    "https://www.vsb.bc.ca/henry-hudson/about-us"
+   ]
   }
  ],
  "corrections": [
