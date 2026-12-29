@@ -6631,6 +6631,20 @@
      "https://www.vsb.bc.ca/bayview/about-us"
     ]
    }
+  },
+  {
+   "target": "City of Vancouver Archives",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "1150 Chestnut Street",
+    "start": 1972,
+    "category": "civic",
+    "approx": true,
+    "links": [
+     "https://placesthatmatter.ca/location/major-matthews-house/",
+     "https://vancouver.ca/your-government/city-of-vancouver-archives.aspx"
+    ]
+   }
   }
  ]
 }

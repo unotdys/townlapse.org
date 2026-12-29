@@ -2895,16 +2895,25 @@
  },
  {
   "name": "City of Vancouver Archives",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "1150 Chestnut Street",
+  "start": 1972,
   "end": null,
-  "category": "community",
-  "approx": false,
-  "start_unknown": true,
+  "category": "civic",
+  "approx": true,
   "source": "osm",
   "note": "Open today (museum). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2759765,
-  "lng": -123.1427011
+  "lat": 49.2718014,
+  "lng": -123.1464182,
+  "links": [
+   {
+    "url": "https://placesthatmatter.ca/location/major-matthews-house/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vancouver.ca/your-government/city-of-vancouver-archives.aspx",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "fiore famiglia",
