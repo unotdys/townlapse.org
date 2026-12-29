@@ -1904,6 +1904,28 @@
   ]
  },
  {
+  "name": "Bayview Community Elementary",
+  "address": "2251 Collingwood Street",
+  "start": 1914,
+  "end": null,
+  "category": "civic",
+  "approx": true,
+  "note": "Heritage register text says school opened in 1914 at 2251 Collingwood; BC school page currently lists it as a public K-7 school there.",
+  "lat": 49.2346644,
+  "lng": -123.182028,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://heritageguide.ca/bayview-community-school-vancouver-british-columbia",
+    "kind": "History"
+   },
+   {
+    "url": "https://studentsuccess.gov.bc.ca/school/03939067",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
