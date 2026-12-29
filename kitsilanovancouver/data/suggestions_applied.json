@@ -6011,6 +6011,18 @@
      "https://www.opentable.ca/novo-pizzeria-and-wine-bar?corrid=9530823c-4bd6-484b-9bd5-ec756c75f484&"
     ]
    }
+  },
+  {
+   "target": "Sophies Cosmic Cafe",
+   "target_address": "2095 West 4th Ave",
+   "fields": {
+    "name": "Sophie's Cosmic Cafe",
+    "start": 1988,
+    "approx": true,
+    "links": [
+     "https://www.hunterrealestate.ca/blog/best-brunch-spots-kitsilano-vancouver/"
+    ]
+   }
   }
  ]
 }
