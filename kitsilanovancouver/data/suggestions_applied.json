@@ -6619,6 +6619,18 @@
      "https://www.heritagesitefinder.ca/location/1806-w-15th-ave-vancouver-bc"
     ]
    }
+  },
+  {
+   "target": "Bayview Community Elementary",
+   "target_address": "2251 Collingwood Street",
+   "fields": {
+    "start": 1914,
+    "approx": true,
+    "links": [
+     "https://heritageguide.ca/bayview-community-school-vancouver-british-columbia",
+     "https://www.vsb.bc.ca/bayview/about-us"
+    ]
+   }
   }
  ]
 }
