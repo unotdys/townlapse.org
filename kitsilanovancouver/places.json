@@ -1623,16 +1623,24 @@
  },
  {
   "name": "Kitsilano Secondary School",
-  "address": "2706 Trafalgar Street",
-  "start": 1920,
-  "end": null,
+  "address": "2550 West 10th Avenue",
+  "start": 1927,
+  "end": 2020,
   "category": "civic",
   "approx": true,
   "note": "Vancouver School Board says the school was founded in 1917 elsewhere, but its first structures at Trafalgar and 12th Avenue were built in 1920 (present building opened 1927); start uses 1920 for this site. The board's current page lists 2706 Trafalgar Street with school hours, so still open.",
-  "lat": 49.2621071,
-  "lng": -123.1636106,
+  "lat": 49.262936,
+  "lng": -123.1564579,
   "source": "suggestion",
   "links": [
+   {
+    "url": "https://council.vancouver.ca/20201006/documents/rr_5.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.heritagesitefinder.ca/location/2550-w-10th-ave-vancouver-bc",
+    "kind": "History"
+   },
    {
     "url": "https://www.vsb.bc.ca/kitsilano/about-us",
     "kind": "Article"

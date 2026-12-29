@@ -6061,6 +6061,20 @@
      "https://vancouver.cafe/the-naam-kitsilano/"
     ]
    }
+  },
+  {
+   "target": "Kitsilano Secondary School",
+   "target_address": "2706 Trafalgar Street",
+   "fields": {
+    "address": "2550 West 10th Avenue",
+    "start": 1927,
+    "end": 2020,
+    "approx": true,
+    "links": [
+     "https://council.vancouver.ca/20201006/documents/rr_5.pdf",
+     "https://www.heritagesitefinder.ca/location/2550-w-10th-ave-vancouver-bc"
+    ]
+   }
   }
  ]
 }
