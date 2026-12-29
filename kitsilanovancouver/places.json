@@ -3448,6 +3448,24 @@
   ]
  },
  {
+  "name": "Our Lady of Perpetual Help Church",
+  "address": "3425 West Broadway",
+  "start": 1923,
+  "end": 1925,
+  "category": "worship",
+  "approx": true,
+  "note": "Parish established in 1923; its original church occupied a former store at 3425 West Broadway until the replacement church at Crown Street and West 10th Avenue opened for services on 15 November 1925.",
+  "lat": 49.2638825,
+  "lng": -123.1559949,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://olphchurch.ca/welcome/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,

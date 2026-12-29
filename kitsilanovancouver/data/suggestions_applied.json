@@ -1974,6 +1974,18 @@
     "https://www.cibc.com/en/about-cibc/corporate-profile/history.html",
     "https://www.kitsilano.ca/2025/05/18/aritzia-2199-west-4th-avenue/"
    ]
+  },
+  {
+   "name": "Our Lady of Perpetual Help Church",
+   "address": "3425 West Broadway",
+   "note": "Parish established in 1923; its original church occupied a former store at 3425 West Broadway until the replacement church at Crown Street and West 10th Avenue opened for services on 15 November 1925.",
+   "start": 1923,
+   "end": 1925,
+   "category": "worship",
+   "approx": true,
+   "links": [
+    "https://olphchurch.ca/welcome/"
+   ]
   }
  ],
  "corrections": [
