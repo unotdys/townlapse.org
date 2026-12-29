@@ -1430,6 +1430,18 @@
     "https://vancouverfoodster.com/2012/09/05/tasting-plates-kitsilano-the-menu/",
     "https://www.kitsilano.ca/2016/01/23/dine-out-in-kits-7-restaurants-offering-three-course-meals-for-20/"
    ]
+  },
+  {
+   "name": "The Epicurean",
+   "address": "1898 West 1st Avenue",
+   "note": "Italian deli cafe at 1898 W1st, described 2016 as 23-year institution so start approx 1993, replaced 2016.",
+   "start": 1993,
+   "end": 2016,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://scoutmagazine.ca/diner-chef-jefferson-alvarez-to-serve-up-progressive-latin-fare-at-new-cacao-in-kits/"
+   ]
   }
  ],
  "corrections": [

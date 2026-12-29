@@ -2456,6 +2456,24 @@
   ]
  },
  {
+  "name": "The Epicurean",
+  "address": "1898 West 1st Avenue",
+  "start": 1993,
+  "end": 2016,
+  "category": "food",
+  "approx": true,
+  "note": "Italian deli cafe at 1898 W1st, described 2016 as 23-year institution so start approx 1993, replaced 2016.",
+  "lat": 49.2702317,
+  "lng": -123.1080289,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://scoutmagazine.ca/diner-chef-jefferson-alvarez-to-serve-up-progressive-latin-fare-at-new-cacao-in-kits/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
