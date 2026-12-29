@@ -2936,6 +2936,32 @@
   ]
  },
  {
+  "name": "Soft Rock Cafe",
+  "address": "1921 West 4th Avenue",
+  "start": 1978,
+  "end": 1980,
+  "category": "entertainment",
+  "approx": true,
+  "note": "Coffeehouse music venue. Years are first/last documented in opened sources, not a proven full lifespan: City Council minutes of October 3, 1978 deal with its restaurant licence at 1921 West 4th Avenue; a 1979 photo caption places it at 1925 West 4th; Radford University archives list a Bill Monroe performance at the Soft Rock Cafe, Vancouver, on November 3, 1980.",
+  "lat": 49.2677862,
+  "lng": -123.137351,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://evelazarus.com/photos-of-kitsilano-in-the-70s-and-80s-part-2/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://ia601801.us.archive.org/4/items/CVAN_1978-10-03/1978-10-03_djvu.txt",
+    "kind": "Article"
+   },
+   {
+    "url": "https://mozart.radford.edu/archives/findingaids/ButchRobins.htm",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
