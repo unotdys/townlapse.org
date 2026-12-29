@@ -6988,6 +6988,17 @@
      "https://www.eastindiacarpets.com/about"
     ]
    }
+  },
+  {
+   "target": "Kitsilano Showboat",
+   "target_address": "2300 Cornwall Ave",
+   "fields": {
+    "start": 1935,
+    "approx": true,
+    "links": [
+     "https://www.wbn.digital/kitsilano-showboat-turns-90-lets-celebrate/"
+    ]
+   }
   }
  ]
 }
