@@ -1895,6 +1895,20 @@
     "https://merrickarch.com/work/kogawa-house/",
     "https://www.kogawahouse.com/wp/blog/2020/07/02/canada-historic-places-day-july-4-through-august-31-2/"
    ]
+  },
+  {
+   "name": "St. Augustine School",
+   "address": "2154 West 7th Avenue",
+   "note": "Catholic elementary school whose history dates to 1911, when it shared the Arbutus and West 7th church-school building; the parish states it currently operates as a Kindergarten-to-Grade-7 school at 2154 West 7th Avenue, and City of Vancouver minutes describe the church, parish and school as on the site since 1911.",
+   "start": 1911,
+   "end": null,
+   "category": "civic",
+   "approx": true,
+   "links": [
+    "http://www.vancouver.ca/files/cov/committees/minutes-urban-design-panel-20130227.pdf",
+    "https://saug.ca/about/school",
+    "https://www.faithandfoundation.com/history"
+   ]
   }
  ],
  "corrections": [
