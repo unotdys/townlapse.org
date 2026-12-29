@@ -1472,6 +1472,28 @@
   ]
  },
  {
+  "name": "Oddfish",
+  "address": "1889 West 1st Avenue",
+  "start": 2017,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "First-shown 2017: named among best new Kitsilano restaurants in Dec 2017 at 1889 West 1st Avenue; current OpenTable listing shows it still operating there.",
+  "lat": 49.2708216,
+  "lng": -123.1476574,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.kitsilano.ca/2017/12/10/kitsilano-restaurants-named-best-new-in-2017/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.opentable.com/r/oddfish-restaurant-vancouver?corrid=081d9f96-83b0-4a8e-aa87-6fcd6599e58f",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
