@@ -5973,6 +5973,19 @@
      "https://www.laglace.ca/about"
     ]
    }
+  },
+  {
+   "target": "Pane From Heaven",
+   "target_address": "1670 Cypress St",
+   "fields": {
+    "start": 2001,
+    "approx": true,
+    "links": [
+     "https://www.doordash.com/en-CA/store/pane-from-heaven-vancouver-904148/",
+     "https://www.panefromheaven.com/hiring",
+     "https://www.panefromheaven.com/our-story"
+    ]
+   }
   }
  ]
 }
