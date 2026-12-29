@@ -2290,6 +2290,28 @@
   ]
  },
  {
+  "name": "Simpatico Ristorante",
+  "address": "2222 West 4th Avenue",
+  "start": 1969,
+  "end": 2026,
+  "category": "food",
+  "approx": true,
+  "note": "Greek and Italian restaurant at 2222 West 4th Avenue since 1969, closed summer 2026.",
+  "lat": 49.2680211,
+  "lng": -123.1558693,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://nomsmagazine.com/simpatico-kitsilano-closure/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://yourvancouverrealestate.ca/vancouver-blog/2016/05/31/simpatico/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,

@@ -1338,6 +1338,19 @@
     "https://opengovca.com/vancouver-business/15-120813",
     "https://www.velvetloungehair.com/david.html"
    ]
+  },
+  {
+   "name": "Simpatico Ristorante",
+   "address": "2222 West 4th Avenue",
+   "note": "Greek and Italian restaurant at 2222 West 4th Avenue since 1969, closed summer 2026.",
+   "start": 1969,
+   "end": 2026,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://nomsmagazine.com/simpatico-kitsilano-closure/",
+    "https://yourvancouverrealestate.ca/vancouver-blog/2016/05/31/simpatico/"
+   ]
   }
  ],
  "corrections": [
