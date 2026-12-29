@@ -6336,6 +6336,18 @@
      "https://www.kitsilano.ca/2009/11/16/thomas-haas-opens-on-west-broadway/"
     ]
    }
+  },
+  {
+   "target": "Choices Markets Kitsilano",
+   "target_address": "2627 West 16th Avenue",
+   "fields": {
+    "start": 1990,
+    "approx": true,
+    "links": [
+     "https://www.choicesmarkets.com/company/",
+     "https://www.choicesmarkets.com/store/kitsilano/"
+    ]
+   }
   }
  ]
 }

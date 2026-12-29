@@ -1764,7 +1764,7 @@
  {
   "name": "Choices Markets Kitsilano",
   "address": "2627 West 16th Avenue",
-  "start": 2006,
+  "start": 1990,
   "end": null,
   "category": "retail",
   "approx": true,
@@ -1779,6 +1779,10 @@
    },
    {
     "url": "https://www.choicesmarkets.com/store/kitsilano/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.choicesmarkets.com/company/",
     "kind": "Article"
    }
   ]
