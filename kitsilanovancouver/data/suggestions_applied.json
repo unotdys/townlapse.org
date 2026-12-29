@@ -6753,6 +6753,23 @@
      "https://vancouver.cafe/grounds-for-coffee-alma-kitsilano/"
     ]
    }
+  },
+  {
+   "target": "Parthenon Market",
+   "target_address": "3080 West Broadway",
+   "fields": {
+    "name": "Parthenon Supermarket",
+    "start": 1967,
+    "end": 2019,
+    "approx": true,
+    "links": [
+     "https://vancouvermix.com/posts/best-european-food-shops-metro-vancouver",
+     "https://vanmag.com/style/stores/our-fave-places-to-shop-in-kitsilano/",
+     "https://www.kitsilano.ca/2015/01/29/10-businesses-in-kits-that-are-older-than-10/",
+     "https://www.straight.com/food/olive-fix-head-parthenon-supermarket",
+     "https://www.tripadvisor.ca/Restaurant_Review-g154943-d7778487-Reviews-Parthenon_Supermarket_and_Deli-Vancouver_British_Columbia.html"
+    ]
+   }
   }
  ]
 }

@@ -2136,7 +2136,7 @@
   ]
  },
  {
-  "name": "Parthenon Market",
+  "name": "Parthenon Supermarket",
   "address": "3080 West Broadway",
   "start": 1967,
   "end": 2019,
@@ -2158,6 +2158,18 @@
    {
     "url": "https://www.kitsilano.ca/2015/01/29/10-businesses-in-kits-that-are-older-than-10/",
     "kind": "Article"
+   },
+   {
+    "url": "https://vancouvermix.com/posts/best-european-food-shops-metro-vancouver",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.straight.com/food/olive-fix-head-parthenon-supermarket",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.tripadvisor.ca/Restaurant_Review-g154943-d7778487-Reviews-Parthenon_Supermarket_and_Deli-Vancouver_British_Columbia.html",
+    "kind": "Listing"
    }
   ]
  },
