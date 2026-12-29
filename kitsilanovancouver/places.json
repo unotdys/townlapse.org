@@ -3690,15 +3690,24 @@
  {
   "name": "Tim Hortons",
   "address": "3463 Dunbar St",
-  "start": 2026,
+  "start": 2018,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2561422,
-  "lng": -123.1855168
+  "lng": -123.1855168,
+  "links": [
+   {
+    "url": "https://food96.com/place/tim-hortons-13835",
+    "kind": "Article"
+   },
+   {
+    "url": "https://locations.timhortons.ca/en/bc/vancouver/3463-dunbar-st/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "La Canapa Boutique Dunbar",
