@@ -3374,6 +3374,28 @@
   ]
  },
  {
+  "name": "Kitsilano Presbyterian Church",
+  "address": "1855 Vine Street",
+  "start": 1911,
+  "end": 1925,
+  "category": "worship",
+  "approx": true,
+  "note": "Presbyterian church building at 1855 Vine Street completed with first service in January 1911; after the 1925 church-union vote it was renamed St. Stephen's United Church.",
+  "lat": 49.2694094,
+  "lng": -123.1579127,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://heritageguide.ca/mckinnon-house-vancouver-british-columbia",
+    "kind": "History"
+   },
+   {
+    "url": "https://vanasitwas.wordpress.com/2015/05/22/old-kits-presbyterian-church-1911-1925/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,

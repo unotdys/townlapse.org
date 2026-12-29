@@ -1922,6 +1922,19 @@
     "https://epe.lac-bac.gc.ca/100/205/300/chinese_can_genealogy/08-11-19/www.vpl.ca/about/cat/C401/default.htm?nodisclaimer=1",
     "https://www.kitsilano.ca/2019/02/21/celebrate-heritage-week-with-local-recollections-from-an-original-vancouverite/"
    ]
+  },
+  {
+   "name": "Kitsilano Presbyterian Church",
+   "address": "1855 Vine Street",
+   "note": "Presbyterian church building at 1855 Vine Street completed with first service in January 1911; after the 1925 church-union vote it was renamed St. Stephen's United Church.",
+   "start": 1911,
+   "end": 1925,
+   "category": "worship",
+   "approx": true,
+   "links": [
+    "https://heritageguide.ca/mckinnon-house-vancouver-british-columbia",
+    "https://vanasitwas.wordpress.com/2015/05/22/old-kits-presbyterian-church-1911-1925/"
+   ]
   }
  ],
  "corrections": [
