@@ -1647,6 +1647,18 @@
     "https://canadaroast.com/museum-of-vancouver/",
     "https://council.vancouver.ca/20160614/documents/RTS11461Report.pdf"
    ]
+  },
+  {
+   "name": "David Hunter Garden Centre",
+   "address": "2084 West Broadway",
+   "note": "David Hunter took over the Broadway garden shop in 1960; the 2084 West Broadway store closed Christmas Eve 2009 after 49 years.",
+   "start": 1960,
+   "end": 2009,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://www.michaelkluckner.com/bciw1davidhunter.html"
+   ]
   }
  ],
  "corrections": [
