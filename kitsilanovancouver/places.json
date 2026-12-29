@@ -2130,6 +2130,28 @@
   ]
  },
  {
+  "name": "Kidsbooks",
+  "address": "3083 West Broadway",
+  "start": 2008,
+  "end": 2008,
+  "category": "retail",
+  "approx": true,
+  "note": "Children's bookstore opened Kitsilano 1983, listed at 3083 W Broadway in 2008; later moved to 2557 W Broadway, 2008 last shown at this address.",
+  "lat": 49.2637666,
+  "lng": -123.1463573,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://49thshelf.com/Blog/2011/02/21/Kidsbooks-Owner-Phyllis-Simon-on-Matching-Children-Up-With-the-Right-Books",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kitsilano.ca/2008/08/29/everything-baby/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
