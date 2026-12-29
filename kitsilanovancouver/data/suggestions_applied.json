@@ -1404,6 +1404,19 @@
     "https://council.vancouver.ca/20211116/documents/r3.pdf",
     "https://www.cityfarmer.eco/"
    ]
+  },
+  {
+   "name": "General Gordon Elementary School",
+   "address": "2896 West 6th Avenue",
+   "note": "Elementary school building at 2896 W6th from 1912, original building demolished 2015, replacement on Bayswater.",
+   "start": 1912,
+   "end": 2015,
+   "category": "civic",
+   "approx": true,
+   "links": [
+    "https://www.heritagesitefinder.ca/location/2896-w-6th-ave-vancouver-bc",
+    "https://www.veterans.gc.ca/en/remembrance/memorials/canada/general-gordon-elementary-school"
+   ]
   }
  ],
  "corrections": [

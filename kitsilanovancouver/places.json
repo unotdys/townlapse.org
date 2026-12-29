@@ -2404,6 +2404,28 @@
   ]
  },
  {
+  "name": "General Gordon Elementary School",
+  "address": "2896 West 6th Avenue",
+  "start": 1912,
+  "end": 2015,
+  "category": "civic",
+  "approx": true,
+  "note": "Elementary school building at 2896 W6th from 1912, original building demolished 2015, replacement on Bayswater.",
+  "lat": 49.2673571,
+  "lng": -123.2173542,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.heritagesitefinder.ca/location/2896-w-6th-ave-vancouver-bc",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.veterans.gc.ca/en/remembrance/memorials/canada/general-gordon-elementary-school",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
