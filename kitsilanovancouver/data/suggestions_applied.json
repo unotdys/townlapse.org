@@ -6036,6 +6036,18 @@
      "https://www.hunterrealestate.ca/blog/best-brunch-spots-kitsilano-vancouver/"
     ]
    }
+  },
+  {
+   "target": "The Naam",
+   "target_address": "2724 West 4th Ave",
+   "fields": {
+    "start": 1968,
+    "approx": true,
+    "links": [
+     "https://placesthatmatter.ca/location/the-naam/",
+     "https://vancouver.cafe/the-naam-kitsilano/"
+    ]
+   }
   }
  ]
 }
