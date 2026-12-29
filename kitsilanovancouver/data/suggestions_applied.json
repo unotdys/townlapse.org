@@ -6871,6 +6871,19 @@
      "https://www.canadianmemorial.org/contact-location"
     ]
    }
+  },
+  {
+   "target": "Zulu Records",
+   "target_address": "1972 West 4th Ave",
+   "fields": {
+    "start": 1999,
+    "approx": true,
+    "links": [
+     "https://vancouver.page/guide/bookstores-record-stores-vancouver/",
+     "https://www.straight.com/blogra/523096/lease-signs-zulu-records-signal-changes",
+     "https://www.vancouverlookout.com/blog/5-great-record-stores-in-vancouver"
+    ]
+   }
   }
  ]
 }
