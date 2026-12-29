@@ -1726,6 +1726,18 @@
     "https://council.vancouver.ca/20160614/documents/RTS11461Report.pdf",
     "https://museumofvancouver.ca/history"
    ]
+  },
+  {
+   "name": "Patagonia",
+   "address": "1994 West 4th Ave",
+   "note": "Vancouver Magazine described Patagonia's new Kitsilano flagship store at 1994 West 4th Ave in March 2015.",
+   "start": 2015,
+   "end": null,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://pressfolios-production.s3.amazonaws.com/uploads/story/story_pdf/136794/1367941430341790.pdf"
+   ]
   }
  ],
  "corrections": [

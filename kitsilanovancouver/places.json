@@ -3032,6 +3032,24 @@
   ]
  },
  {
+  "name": "Patagonia",
+  "address": "1994 West 4th Ave",
+  "start": 2015,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "Vancouver Magazine described Patagonia's new Kitsilano flagship store at 1994 West 4th Ave in March 2015.",
+  "lat": 49.2678717,
+  "lng": -123.1501228,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://pressfolios-production.s3.amazonaws.com/uploads/story/story_pdf/136794/1367941430341790.pdf",
+    "kind": "Ad / newspaper"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -19341,19 +19359,6 @@
   "note": "Open today (sports). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2682319,
   "lng": -123.1448602
- },
- {
-  "name": "Patagonia",
-  "address": "1994 West 4th Ave",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": false,
-  "start_unknown": true,
-  "source": "osm",
-  "note": "Open today (clothes). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2678485,
-  "lng": -123.1501238
  },
  {
   "name": "Kotn",
