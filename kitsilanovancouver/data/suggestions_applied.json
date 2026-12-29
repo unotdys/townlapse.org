@@ -1961,6 +1961,19 @@
     "https://vancouver.ca/parks-recreation-culture/kitsilano-beach.aspx",
     "https://www.bccourts.ca/jdb-txt/sc/04/04/2004bcsc0430.htm"
    ]
+  },
+  {
+   "name": "Canadian Bank of Commerce",
+   "address": "2199 West 4th Avenue",
+   "note": "Neoclassical heritage bank building at West 4th and Yew, constructed in 1912 for the Canadian Bank of Commerce. The bank merged with the Imperial Bank of Canada on June 1, 1961 to form CIBC, and the branch continued under CIBC; the building is now retail.",
+   "start": 1912,
+   "end": 1961,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://www.cibc.com/en/about-cibc/corporate-profile/history.html",
+    "https://www.kitsilano.ca/2025/05/18/aritzia-2199-west-4th-avenue/"
+   ]
   }
  ],
  "corrections": [

@@ -3426,6 +3426,28 @@
   ]
  },
  {
+  "name": "Canadian Bank of Commerce",
+  "address": "2199 West 4th Avenue",
+  "start": 1912,
+  "end": 1961,
+  "category": "services",
+  "approx": true,
+  "note": "Neoclassical heritage bank building at West 4th and Yew, constructed in 1912 for the Canadian Bank of Commerce. The bank merged with the Imperial Bank of Canada on June 1, 1961 to form CIBC, and the branch continued under CIBC; the building is now retail.",
+  "lat": 49.2684087,
+  "lng": -123.1548949,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.cibc.com/en/about-cibc/corporate-profile/history.html",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.kitsilano.ca/2025/05/18/aritzia-2199-west-4th-avenue/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
