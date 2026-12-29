@@ -5695,6 +5695,19 @@
      "https://www.straight.com/food/1328616/kitsilanos-chocolate-arts-will-be-closing-down-2020-owner-grateful-longtime-support"
     ]
    }
+  },
+  {
+   "target": "Casereccio Foods",
+   "target_address": "2480 Vine St",
+   "fields": {
+    "start": 2020,
+    "approx": true,
+    "links": [
+     "https://vancouverfoodster.com/2020/10/08/vancouver-pasta-challenge-2/",
+     "https://www.destinationvancouver.com/inspirations/food-and-drink/where-to-enjoy-ice-cream-in-vancouver",
+     "https://www.linkedin.com/company/casereccio-foods-ltd"
+    ]
+   }
   }
  ]
 }
