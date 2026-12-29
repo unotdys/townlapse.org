@@ -6188,6 +6188,19 @@
      "https://www.veterans.gc.ca/en/remembrance/memorials/canada/kitsilano-war-memorial-community-centre"
     ]
    }
+  },
+  {
+   "target": "The Ellis",
+   "target_address": "2204 York Ave",
+   "fields": {
+    "start": 2017,
+    "end": 2025,
+    "approx": true,
+    "links": [
+     "https://nomsmagazine.com/heartbreak-kitsilano-the-ellis-closing/",
+     "https://vancouverfoodster.com/2017/10/19/vancouver-foodster-4th-annual-burger-challenge/"
+    ]
+   }
   }
  ]
 }
