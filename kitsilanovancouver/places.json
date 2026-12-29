@@ -1600,6 +1600,28 @@
   ]
  },
  {
+  "name": "Tony's Fish & Oyster Cafe",
+  "address": "1511 Anderson Street",
+  "start": 2002,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Official About page says it opened in 2002 at the entrance to Granville Island; a current listing gives 1511 Anderson St with daily hours, so still open.",
+  "lat": 49.2707436,
+  "lng": -123.1363777,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.restaurantmenus.ca/restaurant-menu/tonys-fish-oyster-cafe-vancouver/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.tonysfishandoystercafe.com/about",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -2414,28 +2436,6 @@
   "links": [
    {
     "url": "https://vanfish.com/",
-    "kind": "Article"
-   },
-   {
-    "url": "https://www.yellowpages.ca/pl/great-spots-for-a-beer-on-vancouver-s-granville-island-P4377/",
-    "kind": "Listing"
-   }
-  ]
- },
- {
-  "name": "Tony's Fish and Oyster Café",
-  "address": "1511 Anderson St",
-  "start": 2002,
-  "end": null,
-  "category": "food",
-  "approx": true,
-  "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2707436,
-  "lng": -123.1363777,
-  "links": [
-   {
-    "url": "https://www.tonysfishandoystercafe.com/about",
     "kind": "Article"
    },
    {

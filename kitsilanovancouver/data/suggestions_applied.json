@@ -954,6 +954,19 @@
     "https://myvancity.ca/2019/06/06/farmers-apprentice-grapes-soda-alumni-take-reins-of-award-winning-establishments-from-founder-david-gunawan/",
     "https://starwinelist.com/wine-guide/great-wine-restaurants-and-wine-bars-in-vancouver"
    ]
+  },
+  {
+   "name": "Tony's Fish & Oyster Cafe",
+   "address": "1511 Anderson Street",
+   "note": "Official About page says it opened in 2002 at the entrance to Granville Island; a current listing gives 1511 Anderson St with daily hours, so still open.",
+   "start": 2002,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.restaurantmenus.ca/restaurant-menu/tonys-fish-oyster-cafe-vancouver/",
+    "https://www.tonysfishandoystercafe.com/about"
+   ]
   }
  ],
  "corrections": [
