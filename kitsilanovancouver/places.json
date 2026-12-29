@@ -2684,6 +2684,32 @@
   ]
  },
  {
+  "name": "Seaforth Armoury",
+  "address": "1650 Burrard Street",
+  "start": 1936,
+  "end": null,
+  "category": "landmark",
+  "approx": true,
+  "note": "Historic armoury built 1935-1936 and opened August 26, 1936; Parks Canada records it at 1650 Burrard Street continuing its intended function, and a December 2026-checked listing describes it as an active Canadian Armed Forces facility.",
+  "lat": 49.2711276,
+  "lng": -123.1448253,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://pc.gc.ca/apps/dfhd/page_fhbro_eng.aspx?id=7996",
+    "kind": "Article"
+   },
+   {
+    "url": "https://pc.gc.ca/apps/dfhd/page_fhbro_eng.aspx?id=7996",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vancouver.page/place/seaforth-armoury/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
