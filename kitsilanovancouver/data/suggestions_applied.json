@@ -1882,6 +1882,19 @@
     "https://placesthatmatter.ca/location/first-sikh-temple/",
     "https://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=22922"
    ]
+  },
+  {
+   "name": "Japanese Church of Ascension",
+   "address": "1701 West 3rd Avenue",
+   "note": "Japanese Canadian congregation's church at 1701 West 3rd Avenue opened April 7, 1935 and was closed in 1942 after internment and dispossession.",
+   "start": 1935,
+   "end": 1942,
+   "category": "worship",
+   "approx": true,
+   "links": [
+    "https://merrickarch.com/work/kogawa-house/",
+    "https://www.kogawahouse.com/wp/blog/2020/07/02/canada-historic-places-day-july-4-through-august-31-2/"
+   ]
   }
  ],
  "corrections": [
