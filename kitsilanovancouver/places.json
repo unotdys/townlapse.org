@@ -1684,6 +1684,28 @@
   ]
  },
  {
+  "name": "The Boathouse Restaurant",
+  "address": "1305 Arbutus Street",
+  "start": 2010,
+  "end": 2025,
+  "category": "food",
+  "approx": true,
+  "note": "Beachfront restaurant at Kits Beach; took over the former Watermark lease and operated at the site from 2010, with closure scheduled for late September 2025 ahead of a Hawksworth takeover.",
+  "lat": 49.274204,
+  "lng": -123.153753,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.destinationvancouver.com/vancouver-restaurants/listings/the-boathouse-restaurant-kitsilano",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kitsilano.ca/2025/07/04/hawksworth-to-take-over-boathouse-space-at-kits-beach/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,

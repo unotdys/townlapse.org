@@ -1005,6 +1005,19 @@
     "https://elysiancoffee.com/pages/about-us",
     "https://elysiancoffee.com/pages/locations"
    ]
+  },
+  {
+   "name": "The Boathouse Restaurant",
+   "address": "1305 Arbutus Street",
+   "note": "Beachfront restaurant at Kits Beach; took over the former Watermark lease and operated at the site from 2010, with closure scheduled for late September 2025 ahead of a Hawksworth takeover.",
+   "start": 2010,
+   "end": 2025,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.destinationvancouver.com/vancouver-restaurants/listings/the-boathouse-restaurant-kitsilano",
+    "https://www.kitsilano.ca/2025/07/04/hawksworth-to-take-over-boathouse-space-at-kits-beach/"
+   ]
   }
  ],
  "corrections": [
