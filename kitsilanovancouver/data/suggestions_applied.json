@@ -6739,6 +6739,20 @@
      "https://www.kitsilano.ca/2020/03/05/bishops-restaurant-to-close/"
     ]
    }
+  },
+  {
+   "target": "Grounds For Coffee",
+   "target_address": "2565 Alma St",
+   "fields": {
+    "start": 1993,
+    "approx": true,
+    "links": [
+     "https://dailyhive.com/vancouver/local-gems-kitsilano-block",
+     "https://groundsforcoffee.ca/about/faqs/",
+     "https://scoutmagazine.ca/grounds-for-coffee-is-celebrating-30-years-this-week-may-10th/",
+     "https://vancouver.cafe/grounds-for-coffee-alma-kitsilano/"
+    ]
+   }
   }
  ]
 }
