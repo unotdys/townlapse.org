@@ -5708,6 +5708,17 @@
      "https://www.linkedin.com/company/casereccio-foods-ltd"
     ]
    }
+  },
+  {
+   "target": "AnnaLena",
+   "target_address": "1809 West 1st Ave",
+   "fields": {
+    "start": 2015,
+    "approx": true,
+    "links": [
+     "https://www.annalena.ca/aboutus"
+    ]
+   }
   }
  ]
 }
