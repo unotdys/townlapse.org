@@ -2590,6 +2590,36 @@
   ]
  },
  {
+  "name": "Mon Bella Bistoria",
+  "address": "1809 West 1st Avenue",
+  "start": 2008,
+  "end": 2009,
+  "category": "food",
+  "approx": true,
+  "note": "Italian/French small-plates restaurant announced for 1809 West 1st in Aug 2008; ChefDb lists 2008-2009 at this address.",
+  "lat": 49.2708255,
+  "lng": -123.1467646,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://alumnius.net/george_brown_college-9979-year-1988",
+    "kind": "Article"
+   },
+   {
+    "url": "https://scoutmagazine.ca/the-curse-of-1809-west-1st-continues-as-monbella-closes/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.chefdb.com/prov/4/900",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kitsilano.ca/2008/08/15/industry-tanks-in-yorkville/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
