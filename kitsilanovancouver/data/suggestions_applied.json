@@ -1510,6 +1510,24 @@
     "https://www.chefdb.com/prov/4/900",
     "https://www.kitsilano.ca/2008/08/15/industry-tanks-in-yorkville/"
    ]
+  },
+  {
+   "name": "West Side Family Place",
+   "address": "2819 West 11th Avenue",
+   "note": "Family resource centre established in 1973, with one of its first playroom coordinators in the early 1980s; it still offers drop-in and parenting programs at 2819 West 11th Avenue.",
+   "start": 1973,
+   "end": null,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "https://kindredphotography.ca/west-side-family-place/",
+    "https://www.vancouverfamilyconnections.org/organizations/",
+    "https://www.westsidefamilyplace.com/",
+    "https://www.westsidefamilyplace.com/aboutus/",
+    "https://www.westsidefamilyplace.com/aboutus/ourstory/",
+    "https://www.westsidefamilyplace.com/our-50-year-history/",
+    "https://www.wstcoast.org/application/files/4716/8686/8918/Vancouver_Early_Years_Programs_-_June_2023.pdf#page=5"
+   ]
   }
  ],
  "corrections": [

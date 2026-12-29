@@ -2620,6 +2620,48 @@
   ]
  },
  {
+  "name": "West Side Family Place",
+  "address": "2819 West 11th Avenue",
+  "start": 1973,
+  "end": null,
+  "category": "community",
+  "approx": true,
+  "note": "Family resource centre established in 1973, with one of its first playroom coordinators in the early 1980s; it still offers drop-in and parenting programs at 2819 West 11th Avenue.",
+  "lat": 49.262519,
+  "lng": -123.1688402,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.westsidefamilyplace.com/our-50-year-history/",
+    "kind": "History"
+   },
+   {
+    "url": "https://kindredphotography.ca/west-side-family-place/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.vancouverfamilyconnections.org/organizations/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.westsidefamilyplace.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.westsidefamilyplace.com/aboutus/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.westsidefamilyplace.com/aboutus/ourstory/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.wstcoast.org/application/files/4716/8686/8918/Vancouver_Early_Years_Programs_-_June_2023.pdf#page=5",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
