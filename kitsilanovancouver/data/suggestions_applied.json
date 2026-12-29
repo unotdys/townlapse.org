@@ -1869,6 +1869,19 @@
     "https://www.heritagesitefinder.ca/location/2390-w-10th-ave-vancouver-bc",
     "https://www.meraloma.com/field-hockey"
    ]
+  },
+  {
+   "name": "Khalsa Diwan Society Sikh Gurdwara",
+   "address": "1866 West 2nd Avenue",
+   "note": "Built in 1908 for the Khalsa Diwan Society at 1866 West 2nd Avenue in Kitsilano, the gurdwara served the community for over sixty years, including a 1949 visit by Nehru, before the congregation moved to Ross Street in 1970.",
+   "start": 1908,
+   "end": 1970,
+   "category": "worship",
+   "approx": true,
+   "links": [
+    "https://placesthatmatter.ca/location/first-sikh-temple/",
+    "https://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=22922"
+   ]
   }
  ],
  "corrections": [

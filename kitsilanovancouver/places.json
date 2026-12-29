@@ -3282,6 +3282,28 @@
   ]
  },
  {
+  "name": "Khalsa Diwan Society Sikh Gurdwara",
+  "address": "1866 West 2nd Avenue",
+  "start": 1908,
+  "end": 1970,
+  "category": "worship",
+  "approx": true,
+  "note": "Built in 1908 for the Khalsa Diwan Society at 1866 West 2nd Avenue in Kitsilano, the gurdwara served the community for over sixty years, including a 1949 visit by Nehru, before the congregation moved to Ross Street in 1970.",
+  "lat": 49.2714525,
+  "lng": -123.2179387,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=22922",
+    "kind": "History"
+   },
+   {
+    "url": "https://placesthatmatter.ca/location/first-sikh-temple/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
