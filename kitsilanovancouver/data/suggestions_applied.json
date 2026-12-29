@@ -915,6 +915,19 @@
     "https://saug.ca/about/history",
     "https://www.catholicconnect.io/parish/st-augustine-vancouver-vancouver-bc"
    ]
+  },
+  {
+   "name": "Kitsilano Neighbourhood House",
+   "address": "2305 West 7th Avenue",
+   "note": "Official about page: moved to current location and renamed Kitsilano Neighbourhood House in 1972 and still operating; UBC page gives address 2305-2325 West 7th Avenue.",
+   "start": 1972,
+   "end": null,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "https://uefs.arts.ubc.ca/kitsilano-neighbourhood-house/",
+    "https://www.kitshouse.org/about/"
+   ]
   }
  ],
  "corrections": [

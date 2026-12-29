@@ -1534,6 +1534,28 @@
   ]
  },
  {
+  "name": "Kitsilano Neighbourhood House",
+  "address": "2305 West 7th Avenue",
+  "start": 1972,
+  "end": null,
+  "category": "community",
+  "approx": true,
+  "note": "Official about page: moved to current location and renamed Kitsilano Neighbourhood House in 1972 and still operating; UBC page gives address 2305-2325 West 7th Avenue.",
+  "lat": 49.2658964,
+  "lng": -123.1578372,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://uefs.arts.ubc.ca/kitsilano-neighbourhood-house/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kitshouse.org/about/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
