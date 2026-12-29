@@ -6429,6 +6429,18 @@
      "https://www.heritagesitefinder.ca/location/1900-w-12th-ave-vancouver-bc"
     ]
    }
+  },
+  {
+   "target": "Las Margaritas",
+   "target_address": "1999 West 4th Ave",
+   "fields": {
+    "start": 1994,
+    "approx": true,
+    "links": [
+     "https://lasmargaritas.com",
+     "https://www.destinationvancouver.com/vancouver-restaurants/listings/las-margaritas-restaurante"
+    ]
+   }
   }
  ]
 }
