@@ -3260,6 +3260,28 @@
   ]
  },
  {
+  "name": "Meraloma Club",
+  "address": "2390 West 10th Avenue",
+  "start": 1930,
+  "end": null,
+  "category": "fitness",
+  "approx": true,
+  "note": "Amateur athletic club based at the Connaught Park fieldhouse; the Meraloma Club was given use of the fields and fieldhouse in 1930, sharing with the public into the 1970s, and its current site lists 2390 West 10th Avenue with a 2026-27 season.",
+  "lat": 49.2627694,
+  "lng": -123.1597044,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.heritagesitefinder.ca/location/2390-w-10th-ave-vancouver-bc",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.meraloma.com/field-hockey",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
