@@ -7117,6 +7117,18 @@
      "https://www.kitsilano.ca/2024/12/21/biminis-pub-to-reopen-with-a-fresh-look-and-classic-charm/"
     ]
    }
+  },
+  {
+   "target": "VPL: Kitsilano Branch",
+   "target_address": "2425 Macdonald St",
+   "fields": {
+    "start": 1963,
+    "approx": true,
+    "links": [
+     "https://epe.lac-bac.gc.ca/100/205/300/chinese_can_genealogy/08-11-19/www.vpl.ca/about/cat/C401/default.htm?nodisclaimer=1",
+     "https://www.vpl.ca/about/news/2026/short-history-vancouver-public-library"
+    ]
+   }
   }
  ]
 }

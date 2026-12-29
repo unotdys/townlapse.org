@@ -3292,15 +3292,24 @@
  {
   "name": "VPL: Kitsilano Branch",
   "address": "2425 Macdonald St",
-  "start": 2026,
+  "start": 1963,
   "end": null,
   "category": "civic",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (library). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2647206,
-  "lng": -123.168715
+  "lng": -123.168715,
+  "links": [
+   {
+    "url": "https://www.vpl.ca/about/news/2026/short-history-vancouver-public-library",
+    "kind": "History"
+   },
+   {
+    "url": "https://epe.lac-bac.gc.ca/100/205/300/chinese_can_genealogy/08-11-19/www.vpl.ca/about/cat/C401/default.htm?nodisclaimer=1",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Broadway Beer Wine & Spirits",
