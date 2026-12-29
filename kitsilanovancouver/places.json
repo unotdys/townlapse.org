@@ -3050,6 +3050,28 @@
   ]
  },
  {
+  "name": "Quattro on Fourth",
+  "address": "2611 West 4th Avenue",
+  "start": 1994,
+  "end": 2012,
+  "category": "food",
+  "approx": true,
+  "note": "Italian restaurant at 2611 W4th 1994, relocated to W Broadway May 2012.",
+  "lat": 49.2684837,
+  "lng": -123.1647936,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://scoutmagazine.ca/in-case-youre-wondering-where-we-think-you-should-go-tonight/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vancouverscape.com/quattro-to-move-to-feenies-old-space/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,

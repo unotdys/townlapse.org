@@ -1738,6 +1738,19 @@
    "links": [
     "https://pressfolios-production.s3.amazonaws.com/uploads/story/story_pdf/136794/1367941430341790.pdf"
    ]
+  },
+  {
+   "name": "Quattro on Fourth",
+   "address": "2611 West 4th Avenue",
+   "note": "Italian restaurant at 2611 W4th 1994, relocated to W Broadway May 2012.",
+   "start": 1994,
+   "end": 2012,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://scoutmagazine.ca/in-case-youre-wondering-where-we-think-you-should-go-tonight/",
+    "https://vancouverscape.com/quattro-to-move-to-feenies-old-space/"
+   ]
   }
  ],
  "corrections": [
