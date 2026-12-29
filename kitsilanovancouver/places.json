@@ -2806,6 +2806,32 @@
   ]
  },
  {
+  "name": "Arbutus Grocery",
+  "address": "2096 West 6th Avenue",
+  "start": 1907,
+  "end": 2002,
+  "category": "retail",
+  "approx": true,
+  "note": "Corner grocery store built in 1907 at 2096 West 6th Avenue (originally Eureka Grocery per Scout; the Arbutus Grocery name was in use by the 1960s and shown at West 6th and Arbutus in a 1979 photo). The address has since changed in the books to 2200 Arbutus Street, and the store transformed into Arbutus Coffee, which opened in its current incarnation in 2002.",
+  "lat": 49.2662832,
+  "lng": -123.1526151,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://scoutmagazine.ca/dig-it-sipping-history-in-delamont-park-kitsilanos-forgotten-micro-neighbourhood/",
+    "kind": "History"
+   },
+   {
+    "url": "https://evelazarus.com/arbutus-grocery/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://homesalmanac.com/map/arbutus-coffee/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
