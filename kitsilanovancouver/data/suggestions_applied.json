@@ -6298,6 +6298,18 @@
      "https://vancouverfoodster.com/2017/10/19/vancouver-foodster-4th-annual-burger-challenge/"
     ]
    }
+  },
+  {
+   "target": "Thomas Haas Chocolates",
+   "target_address": "2539 West Broadway",
+   "fields": {
+    "start": 2009,
+    "approx": true,
+    "links": [
+     "https://scoutmagazine.ca/thomas-haas-chocolates-patisserie/",
+     "https://www.kitsilano.ca/2009/11/16/thomas-haas-opens-on-west-broadway/"
+    ]
+   }
   }
  ]
 }
