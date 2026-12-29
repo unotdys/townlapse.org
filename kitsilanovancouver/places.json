@@ -20088,7 +20088,15 @@
   "lng": -123.1463403,
   "links": [
    {
+    "url": "https://fw2.s3.us-west-2.amazonaws.com/customers/f3c5e4ba-831a-11e9-a5cb-0614187498c1/sites/f3d102f0-831a-11e9-a4db-0614187498c1/files/286a5430-f476-11ef-a38e-bfe3091b660f/original/file.pdf?t=1760996005#page=6",
+    "kind": "Ad / newspaper"
+   },
+   {
     "url": "https://www.heritagesitefinder.ca/location/1806-w-15th-ave-vancouver-bc",
+    "kind": "History"
+   },
+   {
+    "url": "https://council.vancouver.ca/20120611/documents/phea3-1828West15thAvenue-TheBeaddieHouse-HeritageDesignation.pdf#page=2",
     "kind": "History"
    },
    {
@@ -20097,6 +20105,14 @@
    },
    {
     "url": "https://www.canadianmemorial.org/attend-worship",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vancouver.page/place/canadian-memorial-united-church/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.canadianmemorial.org/contact-location",
     "kind": "Article"
    }
   ]

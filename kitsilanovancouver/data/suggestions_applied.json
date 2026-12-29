@@ -6829,6 +6829,21 @@
      "https://www.tripadvisor.ca/Restaurant_Review-g154943-d7778487-Reviews-Parthenon_Supermarket_and_Deli-Vancouver_British_Columbia.html"
     ]
    }
+  },
+  {
+   "target": "Canadian Memorial United Church",
+   "target_address": "1806 West 15th Ave",
+   "fields": {
+    "address": "1806 West 15th Ave",
+    "start": 1928,
+    "approx": true,
+    "links": [
+     "https://council.vancouver.ca/20120611/documents/phea3-1828West15thAvenue-TheBeaddieHouse-HeritageDesignation.pdf#page=2",
+     "https://fw2.s3.us-west-2.amazonaws.com/customers/f3c5e4ba-831a-11e9-a5cb-0614187498c1/sites/f3d102f0-831a-11e9-a4db-0614187498c1/files/286a5430-f476-11ef-a38e-bfe3091b660f/original/file.pdf?t=1760996005#page=6",
+     "https://vancouver.page/place/canadian-memorial-united-church/",
+     "https://www.canadianmemorial.org/contact-location"
+    ]
+   }
   }
  ]
 }
