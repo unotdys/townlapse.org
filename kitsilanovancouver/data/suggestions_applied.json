@@ -1831,6 +1831,19 @@
     "https://vanasitwas.wordpress.com/2015/05/22/old-kits-presbyterian-church-1911-1925/",
     "https://www.tgucvan.com/background-history"
    ]
+  },
+  {
+   "name": "Sicks' Capilano Brewery",
+   "address": "1550 Burrard Street",
+   "note": "Brewery plant at the south end of the Burrard Bridge; Vancouver Archives says Sick's operated the new 1550 Burrard Street brewery by itself from 1953 until Molson's purchased it in 1958.",
+   "start": 1953,
+   "end": 1958,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://staging.bcaletrail.ca/the-breweries-of-kitsilano/",
+    "https://www.vancouverarchives.ca/2012/05/17/beer-in-vancouver/"
+   ]
   }
  ],
  "corrections": [
