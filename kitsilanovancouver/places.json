@@ -8701,7 +8701,7 @@
  {
   "name": "Blenz Coffee",
   "address": "2502 Maple St",
-  "start": 2009,
+  "start": 2017,
   "end": null,
   "category": "food",
   "approx": true,
@@ -8711,11 +8711,19 @@
   "lng": -123.1502875,
   "links": [
    {
+    "url": "https://Vancouver.Ca/files/cov/2021-468-release.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
     "url": "https://vancouver.cafe/blenz-coffee-locations-vancouver/",
     "kind": "Article"
    },
    {
     "url": "https://www.newswire.com/newsroom/en/blenz-coffee-opens-at-pulse-as-a-beacon-of-welcome-and-warmth-1265432",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.restaurantji.com/bc/vancouver/blenz-coffee-6/",
     "kind": "Article"
    }
   ]

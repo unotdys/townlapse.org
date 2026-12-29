@@ -5808,6 +5808,18 @@
      "https://www.opentable.com.au/r/lucky-taco-vancouver?corrid=7ca5161b-3bba-4d72-934a-f818895b30ab&avt=eyJ2IjoyLCJtIjoxLCJwIjowLCJzIjowLCJuIjowfQ"
     ]
    }
+  },
+  {
+   "target": "Blenz Coffee",
+   "target_address": "2502 Maple St",
+   "fields": {
+    "start": 2017,
+    "approx": true,
+    "links": [
+     "https://Vancouver.Ca/files/cov/2021-468-release.pdf",
+     "https://www.restaurantji.com/bc/vancouver/blenz-coffee-6/"
+    ]
+   }
   }
  ]
 }
