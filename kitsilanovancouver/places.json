@@ -1790,6 +1790,28 @@
   ]
  },
  {
+  "name": "Jam Cafe Kitsilano",
+  "address": "2153 West 4th Avenue",
+  "start": 2018,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Brunch cafe; the chain's history says Jam Cafe Kitsilano opened in fall 2018, and it is still operating at this address.",
+  "lat": 49.268277,
+  "lng": -123.1540351,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://jamcafes.com/about-us/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hunterrealestate.ca/blog/best-brunch-spots-kitsilano-vancouver/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
