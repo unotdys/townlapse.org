@@ -1765,6 +1765,20 @@
     "https://www.kitshouse.org/history/st-georges-church/",
     "https://www.kitshouse.org/rentals/"
    ]
+  },
+  {
+   "name": "Canadian Memorial Hall",
+   "address": "1811 West 16th Avenue",
+   "note": "Memorial hall with gymnasium and one of Vancouver's first indoor pools, opened February 18, 1923 as the first project of Canadian Memorial Church; a city heritage report lists the Memorial Hall at 1811 West 16th Avenue, and the building was converted to Cedar Mews lofts in 1997/98.",
+   "start": 1923,
+   "end": 1997,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "https://council.vancouver.ca/20120611/documents/phea3-1828West15thAvenue-TheBeaddieHouse-HeritageDesignation.pdf",
+    "https://elliotfunt.ca/vancouver-blog/vancouver-loft-buildings",
+    "https://www.veterans.gc.ca/eng/remembrance/memorials/national-inventory-canadian-memorials/details/11092"
+   ]
   }
  ],
  "corrections": [

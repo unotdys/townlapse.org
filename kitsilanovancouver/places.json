@@ -3098,6 +3098,32 @@
   ]
  },
  {
+  "name": "Canadian Memorial Hall",
+  "address": "1811 West 16th Avenue",
+  "start": 1923,
+  "end": 1997,
+  "category": "community",
+  "approx": true,
+  "note": "Memorial hall with gymnasium and one of Vancouver's first indoor pools, opened February 18, 1923 as the first project of Canadian Memorial Church; a city heritage report lists the Memorial Hall at 1811 West 16th Avenue, and the building was converted to Cedar Mews lofts in 1997/98.",
+  "lat": 49.2574536,
+  "lng": -123.1463255,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://council.vancouver.ca/20120611/documents/phea3-1828West15thAvenue-TheBeaddieHouse-HeritageDesignation.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://elliotfunt.ca/vancouver-blog/vancouver-loft-buildings",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.veterans.gc.ca/eng/remembrance/memorials/national-inventory-canadian-memorials/details/11092",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
