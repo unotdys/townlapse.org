@@ -10791,16 +10791,25 @@
  },
  {
   "name": "Kitsilano Community Centre",
-  "address": "address not listed",
-  "start": 2026,
+  "address": "2690 Larch Street",
+  "start": 1950,
   "end": null,
-  "category": "fitness",
-  "approx": false,
-  "start_unknown": true,
+  "category": "community",
+  "approx": true,
   "source": "osm",
   "note": "Open today (fitness centre). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2618303,
-  "lng": -123.161797
+  "lat": 49.2615255,
+  "lng": -123.1620902,
+  "links": [
+   {
+    "url": "https://vancouver.ca/parks-recreation-culture/community-and-cultural-centres.aspx",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.veterans.gc.ca/en/remembrance/memorials/canada/kitsilano-war-memorial-community-centre",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Bento Cafe",

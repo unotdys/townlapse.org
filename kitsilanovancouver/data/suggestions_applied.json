@@ -6645,6 +6645,20 @@
      "https://vancouver.ca/your-government/city-of-vancouver-archives.aspx"
     ]
    }
+  },
+  {
+   "target": "Kitsilano Community Centre",
+   "target_address": "address not listed",
+   "fields": {
+    "address": "2690 Larch Street",
+    "start": 1950,
+    "category": "community",
+    "approx": true,
+    "links": [
+     "https://vancouver.ca/parks-recreation-culture/community-and-cultural-centres.aspx",
+     "https://www.veterans.gc.ca/en/remembrance/memorials/canada/kitsilano-war-memorial-community-centre"
+    ]
+   }
   }
  ]
 }
