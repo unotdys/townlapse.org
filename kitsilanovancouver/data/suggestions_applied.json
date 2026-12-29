@@ -1581,6 +1581,19 @@
     "https://musiclist.ca/org/mel-lehan-hall-at-st-james",
     "https://www.tgucvan.com/background-history"
    ]
+  },
+  {
+   "name": "Cafe Zen on Yew",
+   "address": "1631 Yew Street",
+   "note": "Breakfast cafe opened in 1989 on Yew Street near Kits Beach; a current (2026) guide says it remains on Yew Street today at 1631 Yew Street, and an April 2025-updated brunch list also lists it operating there.",
+   "start": 1989,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://do604.com/p/brunch-in-vancouver",
+    "https://www.hunterrealestate.ca/blog/best-brunch-spots-kitsilano-vancouver/"
+   ]
   }
  ],
  "corrections": [

@@ -2762,6 +2762,28 @@
   ]
  },
  {
+  "name": "Cafe Zen on Yew",
+  "address": "1631 Yew Street",
+  "start": 1989,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Breakfast cafe opened in 1989 on Yew Street near Kits Beach; a current (2026) guide says it remains on Yew Street today at 1631 Yew Street, and an April 2025-updated brunch list also lists it operating there.",
+  "lat": 49.2711366,
+  "lng": -123.1552312,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://do604.com/p/brunch-in-vancouver",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hunterrealestate.ca/blog/best-brunch-spots-kitsilano-vancouver/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -9735,28 +9757,6 @@
   "note": "Open today (fitness centre). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.267954,
   "lng": -123.1859778
- },
- {
-  "name": "Cafe Zen",
-  "address": "1631 Yew St",
-  "start": 1989,
-  "end": null,
-  "category": "food",
-  "approx": true,
-  "source": "osm",
-  "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2711366,
-  "lng": -123.1552312,
-  "links": [
-   {
-    "url": "https://www.hunterrealestate.ca/blog/best-brunch-spots-kitsilano-vancouver/",
-    "kind": "Article"
-   },
-   {
-    "url": "https://www.pointgreynow.com/blog/four-kitsilano-cafes-for-a-sunday-brunch/",
-    "kind": "Article"
-   }
-  ]
  },
  {
   "name": "Randonnée Tours",
