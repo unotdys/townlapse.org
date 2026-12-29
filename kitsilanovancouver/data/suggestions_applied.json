@@ -1282,6 +1282,20 @@
     "https://heritagevancouver.org/top10-watch-list/2012/2-vancouver-movie-theatres/?utm_source=rss&utm_medium=rss&utm_campaign=2-vancouver-movie-theatres",
     "https://www.kitsilano.ca/2013/01/24/ridge-theatre-closing-dont-miss-their-grand-finale-film-fest-starting-january-25/"
    ]
+  },
+  {
+   "name": "Trafalgars Bistro",
+   "address": "2603 West 16th Avenue",
+   "note": "Neighbourhood bistro at 2603 W16th, closed 2017 near 20th anniversary.",
+   "start": 1997,
+   "end": 2017,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.opentable.ca/r/trafalgars-bistro",
+    "https://www.straight.com/food/926136/vancouvers-trafalgars-bistro-closes-its-doors-after-almost-20-years-business",
+    "https://www.suziethefoodie.com/farewell-trafalgars-bistro/"
+   ]
   }
  ],
  "corrections": [

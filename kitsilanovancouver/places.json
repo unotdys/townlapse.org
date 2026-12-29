@@ -2178,6 +2178,32 @@
   ]
  },
  {
+  "name": "Trafalgars Bistro",
+  "address": "2603 West 16th Avenue",
+  "start": 1997,
+  "end": 2017,
+  "category": "food",
+  "approx": true,
+  "note": "Neighbourhood bistro at 2603 W16th, closed 2017 near 20th anniversary.",
+  "lat": 49.2578811,
+  "lng": -123.1651713,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.opentable.ca/r/trafalgars-bistro",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.straight.com/food/926136/vancouvers-trafalgars-bistro-closes-its-doors-after-almost-20-years-business",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.suziethefoodie.com/farewell-trafalgars-bistro/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
