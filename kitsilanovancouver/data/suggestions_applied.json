@@ -1594,6 +1594,19 @@
     "https://do604.com/p/brunch-in-vancouver",
     "https://www.hunterrealestate.ca/blog/best-brunch-spots-kitsilano-vancouver/"
    ]
+  },
+  {
+   "name": "Lord Tennyson Elementary School",
+   "address": "2650 Maple Street",
+   "note": "Public elementary school built 1909-1910 and continuously used as an elementary school; its historic main facade and heritage-register address face West 10th Avenue (1936 West 10th Avenue), while the Vancouver School Board's current (April 2026) contact address for the operating French immersion school is 2650 Maple Street.",
+   "start": 1910,
+   "end": null,
+   "category": "civic",
+   "approx": true,
+   "links": [
+    "https://heritageguide.ca/lord-tennyson-elementary-school-vancouver-british-columbia",
+    "https://www.vsb.bc.ca/lord-tennyson/about-us"
+   ]
   }
  ],
  "corrections": [
