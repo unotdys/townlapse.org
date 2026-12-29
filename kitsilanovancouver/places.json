@@ -3146,6 +3146,24 @@
   ]
  },
  {
+  "name": "Russian Community Centre",
+  "address": "2114 West 4th Avenue",
+  "start": 1958,
+  "end": null,
+  "category": "community",
+  "approx": true,
+  "note": "Russian cultural centre that acquired the former Kitsilano Theatre at 2114 West 4th Avenue in 1958; by the late 1960s it was renting its hall, including for 1966 Afterthought concerts, and the heritage foundation says it continues to hold public concerts, dance classes and food fairs there.",
+  "lat": 49.2679438,
+  "lng": -123.1533369,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://placesthatmatter.ca/location/russian-community-centre/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,

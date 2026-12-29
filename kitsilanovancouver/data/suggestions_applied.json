@@ -1792,6 +1792,18 @@
     "http://www.bcdairyhistory.ca/milk-break/magazine/1982-fraser-valley-milk-break.pdf",
     "https://www.kitsilano.ca/2019/02/21/celebrate-heritage-week-with-local-recollections-from-an-original-vancouverite/"
    ]
+  },
+  {
+   "name": "Russian Community Centre",
+   "address": "2114 West 4th Avenue",
+   "note": "Russian cultural centre that acquired the former Kitsilano Theatre at 2114 West 4th Avenue in 1958; by the late 1960s it was renting its hall, including for 1966 Afterthought concerts, and the heritage foundation says it continues to hold public concerts, dance classes and food fairs there.",
+   "start": 1958,
+   "end": null,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "https://placesthatmatter.ca/location/russian-community-centre/"
+   ]
   }
  ],
  "corrections": [
