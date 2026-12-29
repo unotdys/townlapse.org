@@ -3352,6 +3352,28 @@
   ]
  },
  {
+  "name": "Kitsilano Branch Library",
+  "address": "2375 West 4th Avenue",
+  "start": 1927,
+  "end": 1963,
+  "category": "civic",
+  "approx": true,
+  "note": "Vancouver Public Library's Kitsilano branch opened at 2375 West 4th Avenue in February 1927 and served the neighbourhood through the 1940s; it was replaced by a new branch at 2425 Macdonald Street that opened in November 1963, and the West 4th site later became a Safeway parking lot.",
+  "lat": 49.2677862,
+  "lng": -123.137351,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.kitsilano.ca/2019/02/21/celebrate-heritage-week-with-local-recollections-from-an-original-vancouverite/",
+    "kind": "History"
+   },
+   {
+    "url": "https://epe.lac-bac.gc.ca/100/205/300/chinese_can_genealogy/08-11-19/www.vpl.ca/about/cat/C401/default.htm?nodisclaimer=1",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,

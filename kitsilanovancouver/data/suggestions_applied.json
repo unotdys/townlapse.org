@@ -1909,6 +1909,19 @@
     "https://saug.ca/about/school",
     "https://www.faithandfoundation.com/history"
    ]
+  },
+  {
+   "name": "Kitsilano Branch Library",
+   "address": "2375 West 4th Avenue",
+   "note": "Vancouver Public Library's Kitsilano branch opened at 2375 West 4th Avenue in February 1927 and served the neighbourhood through the 1940s; it was replaced by a new branch at 2425 Macdonald Street that opened in November 1963, and the West 4th site later became a Safeway parking lot.",
+   "start": 1927,
+   "end": 1963,
+   "category": "civic",
+   "approx": true,
+   "links": [
+    "https://epe.lac-bac.gc.ca/100/205/300/chinese_can_genealogy/08-11-19/www.vpl.ca/about/cat/C401/default.htm?nodisclaimer=1",
+    "https://www.kitsilano.ca/2019/02/21/celebrate-heritage-week-with-local-recollections-from-an-original-vancouverite/"
+   ]
   }
  ],
  "corrections": [
