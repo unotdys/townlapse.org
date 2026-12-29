@@ -1494,6 +1494,24 @@
   ]
  },
  {
+  "name": "Kitsilano Yacht Club",
+  "address": "2401 Point Grey Road",
+  "start": 1934,
+  "end": null,
+  "category": "community",
+  "approx": true,
+  "note": "Official site: founded 1934, clubhouse on Point Grey Road at 2401 Point Grey Rd, lessons/camps open today.",
+  "lat": 49.2740019,
+  "lng": -123.160813,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.kitsilanoyachtclub.com/content.aspx?club_id=125850&page_id=0",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,

@@ -890,6 +890,18 @@
     "https://www.kitsilano.ca/2017/12/10/kitsilano-restaurants-named-best-new-in-2017/",
     "https://www.opentable.com/r/oddfish-restaurant-vancouver?corrid=081d9f96-83b0-4a8e-aa87-6fcd6599e58f"
    ]
+  },
+  {
+   "name": "Kitsilano Yacht Club",
+   "address": "2401 Point Grey Road",
+   "note": "Official site: founded 1934, clubhouse on Point Grey Road at 2401 Point Grey Rd, lessons/camps open today.",
+   "start": 1934,
+   "end": null,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "https://www.kitsilanoyachtclub.com/content.aspx?club_id=125850&page_id=0"
+   ]
   }
  ],
  "corrections": [
