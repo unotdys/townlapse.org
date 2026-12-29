@@ -5783,6 +5783,18 @@
      "https://www.annalena.ca/aboutus"
     ]
    }
+  },
+  {
+   "target": "Viva Cafe & Bakery",
+   "target_address": "1555 Yew St",
+   "fields": {
+    "start": 2002,
+    "approx": true,
+    "links": [
+     "http://vivacafe.ca/",
+     "https://www.vivacafe.ca/"
+    ]
+   }
   }
  ]
 }

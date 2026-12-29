@@ -12611,15 +12611,24 @@
  {
   "name": "Viva Cafe & Bakery",
   "address": "1555 Yew St",
-  "start": 2026,
+  "start": 2002,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2720193,
-  "lng": -123.1551831
+  "lng": -123.1551831,
+  "links": [
+   {
+    "url": "http://vivacafe.ca/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.vivacafe.ca/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Della Optique",
