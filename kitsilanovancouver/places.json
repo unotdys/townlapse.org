@@ -2152,6 +2152,28 @@
   ]
  },
  {
+  "name": "Ridge Theatre",
+  "address": "3131 Arbutus Street",
+  "start": 1950,
+  "end": 2013,
+  "category": "entertainment",
+  "approx": true,
+  "note": "Single-screen cinema opened Apr 13, 1950 at Arbutus/W16th, closed Feb 3, 2013.",
+  "lat": 49.2565899,
+  "lng": -123.1528813,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://heritagevancouver.org/top10-watch-list/2012/2-vancouver-movie-theatres/?utm_source=rss&utm_medium=rss&utm_campaign=2-vancouver-movie-theatres",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.kitsilano.ca/2013/01/24/ridge-theatre-closing-dont-miss-their-grand-finale-film-fest-starting-january-25/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
