@@ -1528,6 +1528,19 @@
     "https://www.westsidefamilyplace.com/our-50-year-history/",
     "https://www.wstcoast.org/application/files/4716/8686/8918/Vancouver_Early_Years_Programs_-_June_2023.pdf#page=5"
    ]
+  },
+  {
+   "name": "Bayview Community School",
+   "address": "2251 Collingwood St",
+   "note": "Kitsilano elementary school opened in 1914 facing Collingwood Street, expanded in 1929, and designated Vancouver's first community school in 1973. It remains a public K-7 school at the same address.",
+   "start": 1914,
+   "end": null,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "https://heritageguide.ca/bayview-community-school-vancouver-british-columbia",
+    "https://studentsuccess.gov.bc.ca/school/03939067"
+   ]
   }
  ],
  "corrections": [

@@ -2662,6 +2662,28 @@
   ]
  },
  {
+  "name": "Bayview Community School",
+  "address": "2251 Collingwood St",
+  "start": 1914,
+  "end": null,
+  "category": "community",
+  "approx": true,
+  "note": "Kitsilano elementary school opened in 1914 facing Collingwood Street, expanded in 1929, and designated Vancouver's first community school in 1973. It remains a public K-7 school at the same address.",
+  "lat": 49.2500681,
+  "lng": -123.1818426,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://heritageguide.ca/bayview-community-school-vancouver-british-columbia",
+    "kind": "History"
+   },
+   {
+    "url": "https://studentsuccess.gov.bc.ca/school/03939067",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
