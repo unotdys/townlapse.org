@@ -6507,6 +6507,18 @@
      "https://vanmag.com/taste/restaurants/top-stops-for-eating-your-way-down-yew-street/"
     ]
    }
+  },
+  {
+   "target": "The King's Head Public House",
+   "target_address": "1618 Yew St",
+   "fields": {
+    "start": 1973,
+    "approx": true,
+    "links": [
+     "https://www.kitsilano.ca/2013/01/29/an-inside-look-at-the-return-of-the-kings-head-on-yew/",
+     "https://www.paintnite.com/venues/the-kings-head-public-house"
+    ]
+   }
   }
  ]
 }
