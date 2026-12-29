@@ -7210,6 +7210,17 @@
      "https://saug.ca/about/history"
     ]
    }
+  },
+  {
+   "target": "Henry Hudson Elementary School",
+   "target_address": "1530 Maple Street",
+   "fields": {
+    "start": 1911,
+    "approx": true,
+    "links": [
+     "https://www.vsb.bc.ca/henry-hudson/about-us"
+    ]
+   }
   }
  ]
 }
