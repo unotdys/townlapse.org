@@ -6976,6 +6976,18 @@
      "https://www.vsb.bc.ca/bayview/about-us"
     ]
    }
+  },
+  {
+   "target": "East India Carpets",
+   "target_address": "1606 West 2nd Ave",
+   "fields": {
+    "start": 1962,
+    "approx": true,
+    "links": [
+     "https://placesthatmatter.ca/location/first-sikh-temple/",
+     "https://www.eastindiacarpets.com/about"
+    ]
+   }
   }
  ]
 }
