@@ -6570,6 +6570,18 @@
      "https://www.pointgreynow.com/blog/four-kitsilano-cafes-for-a-sunday-brunch/"
     ]
    }
+  },
+  {
+   "target": "Siegel's Bagels",
+   "target_address": "1883 Cornwall Ave",
+   "fields": {
+    "start": 1990,
+    "approx": true,
+    "links": [
+     "https://threebestrated.ca/bagel-shops-in-vancouver-bc",
+     "https://zoomeboshi.com/2016/12/01/bite-of-montreal-in-vancouver-poutine-and-bagels/"
+    ]
+   }
   }
  ]
 }

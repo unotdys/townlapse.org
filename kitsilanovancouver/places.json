@@ -7150,15 +7150,24 @@
  {
   "name": "Siegel's Bagels",
   "address": "1883 Cornwall Ave",
-  "start": 2026,
+  "start": 1990,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (fast food). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2726994,
-  "lng": -123.147278
+  "lng": -123.147278,
+  "links": [
+   {
+    "url": "https://threebestrated.ca/bagel-shops-in-vancouver-bc",
+    "kind": "Article"
+   },
+   {
+    "url": "https://zoomeboshi.com/2016/12/01/bite-of-montreal-in-vancouver-poutine-and-bagels/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Thai Basil",
