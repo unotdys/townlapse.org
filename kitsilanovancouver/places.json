@@ -1640,6 +1640,28 @@
   ]
  },
  {
+  "name": "Soffee Café",
+  "address": "1426 West 8th Avenue",
+  "start": 2016,
+  "end": 2017,
+  "category": "food",
+  "approx": true,
+  "note": "Years are first-shown/last-shown in opened sources, not proven opening/closing: an Oct. 17, 2016 review and an Aug. 29, 2017 West Coast Food article both place Soffee Café at 1426 West 8th Avenue. No later non-Yelp source was opened, so no closing year is claimed beyond last-shown 2017.",
+  "lat": 49.264347,
+  "lng": -123.136712,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://westcoastfood.ca/vancouvers-soffee-cafe-serves-up-afternoon-tea-with-a-difference/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.indulgewithmimi.com/afternoon-tea-at-soffee-cafe-in-south-granville/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
