@@ -6659,6 +6659,19 @@
      "https://www.veterans.gc.ca/en/remembrance/memorials/canada/kitsilano-war-memorial-community-centre"
     ]
    }
+  },
+  {
+   "target": "The Sunset Grill",
+   "target_address": "2204 York Avenue",
+   "fields": {
+    "start": 1989,
+    "end": 2017,
+    "approx": true,
+    "links": [
+     "https://council.vancouver.ca/20150325/documents/ptec4.pdf",
+     "https://kitsbeachbeer.com/history-of-beer-in-kitsilano/"
+    ]
+   }
   }
  ]
 }
