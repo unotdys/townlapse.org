@@ -7234,6 +7234,17 @@
      "https://www.vsb.bc.ca/henry-hudson/about-us"
     ]
    }
+  },
+  {
+   "target": "Fairview Baptist Church",
+   "target_address": "1708 West 16th Ave",
+   "fields": {
+    "start": 1951,
+    "approx": true,
+    "links": [
+     "https://www.fairviewbaptistvancouver.ca/about/our-history"
+    ]
+   }
   }
  ]
 }
