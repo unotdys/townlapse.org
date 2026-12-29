@@ -1982,6 +1982,32 @@
   ]
  },
  {
+  "name": "Malone's Bar & Grill",
+  "address": "2210 Cornwall Avenue",
+  "start": 1994,
+  "end": 2008,
+  "category": "food",
+  "approx": true,
+  "note": "Beachside sports bar/restaurant installed at Cornwall/Yew site in 1994, closed November 1, 2008.",
+  "lat": 49.2723629,
+  "lng": -123.1554565,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://heritagevancouver.org/top10-watch-list/2004/5-imperial-oil-service-station/",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.kitsilano.ca/2008/10/17/malones-going-out-with-a-bang/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.opentable.com/r/local-public-eatery-kitsilano-vancouver",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,

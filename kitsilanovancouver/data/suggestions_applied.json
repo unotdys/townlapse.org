@@ -1174,6 +1174,20 @@
     "https://www.chefdb.com/Category:Province/4",
     "https://www.straight.com/article-337032/vancouver/adesso-does-its-pasta-proud"
    ]
+  },
+  {
+   "name": "Malone's Bar & Grill",
+   "address": "2210 Cornwall Avenue",
+   "note": "Beachside sports bar/restaurant installed at Cornwall/Yew site in 1994, closed November 1, 2008.",
+   "start": 1994,
+   "end": 2008,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://heritagevancouver.org/top10-watch-list/2004/5-imperial-oil-service-station/",
+    "https://www.kitsilano.ca/2008/10/17/malones-going-out-with-a-bang/",
+    "https://www.opentable.com/r/local-public-eatery-kitsilano-vancouver"
+   ]
   }
  ],
  "corrections": [
