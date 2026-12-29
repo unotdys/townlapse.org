@@ -1779,6 +1779,19 @@
     "https://elliotfunt.ca/vancouver-blog/vancouver-loft-buildings",
     "https://www.veterans.gc.ca/eng/remembrance/memorials/national-inventory-canadian-memorials/details/11092"
    ]
+  },
+  {
+   "name": "Jersey Farms",
+   "address": "2256 West Broadway",
+   "note": "Dairy plant at Broadway and Vine remembered at 2256 West Broadway, now an IGA/London Drugs site; Jersey Farms Limited began operations December 16, 1931, expanded through the mid-1960s, and its name passed into history January 5, 1966 after Silverwood bought it.",
+   "start": 1931,
+   "end": 1966,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "http://www.bcdairyhistory.ca/milk-break/magazine/1982-fraser-valley-milk-break.pdf",
+    "https://www.kitsilano.ca/2019/02/21/celebrate-heritage-week-with-local-recollections-from-an-original-vancouverite/"
+   ]
   }
  ],
  "corrections": [
