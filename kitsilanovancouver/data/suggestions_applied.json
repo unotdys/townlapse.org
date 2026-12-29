@@ -6937,6 +6937,19 @@
      "https://www.vancouverlookout.com/blog/5-great-record-stores-in-vancouver"
     ]
    }
+  },
+  {
+   "target": "Bayview Community Elementary",
+   "target_address": "2251 Collingwood Street",
+   "fields": {
+    "start": 1914,
+    "approx": true,
+    "links": [
+     "https://heritageguide.ca/bayview-community-school-vancouver-british-columbia",
+     "https://heritagevancouver.org/top10-watch-list/2016/1-bayview-school/",
+     "https://www.vsb.bc.ca/bayview/about-us"
+    ]
+   }
   }
  ]
 }
