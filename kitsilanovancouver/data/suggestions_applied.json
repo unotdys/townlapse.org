@@ -1108,6 +1108,19 @@
     "https://council.vancouver.ca/20151201/documents/RTS11217-Incamerarelease-REFM-AdministrativeReport_Redacted.pdf",
     "https://kitsonbroadway.com/2026/07/24/st-james-community-square-a-gathering-place-in-the-heart-of-kitsilano/"
    ]
+  },
+  {
+   "name": "Serano Greek Pastry",
+   "address": "3185 West Broadway",
+   "note": "Greek bakery listed at 3185 West Broadway since 1992; relocated after 30 years at that site to 3141 West Broadway in April 2023, so end is for this address.",
+   "start": 1992,
+   "end": 2023,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.foodserviceandhospitality.com/the-crepe-spot-prepares-to-open-first-brick-and-mortar-location/",
+    "https://www.tripadvisor.ca/Restaurant_Review-g154943-d11331350-Reviews-Serano_Greek_Pastry-Vancouver_British_Columbia.html"
+   ]
   }
  ],
  "corrections": [
