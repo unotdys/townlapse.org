@@ -7182,6 +7182,20 @@
      "https://www.vpl.ca/about/news/2026/short-history-vancouver-public-library"
     ]
    }
+  },
+  {
+   "target": "St. Augustine's Church",
+   "target_address": "2028 West 7th Avenue",
+   "fields": {
+    "address": "2028 West 7th Avenue",
+    "start": 1932,
+    "approx": true,
+    "links": [
+     "https://council.vancouver.ca/960312/phmin.htm",
+     "https://saug.ca/",
+     "https://saug.ca/about/history"
+    ]
+   }
   }
  ]
 }
