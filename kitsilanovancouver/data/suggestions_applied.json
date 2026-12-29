@@ -928,6 +928,19 @@
     "https://uefs.arts.ubc.ca/kitsilano-neighbourhood-house/",
     "https://www.kitshouse.org/about/"
    ]
+  },
+  {
+   "name": "Kitsilano Pool",
+   "address": "2305 Cornwall Avenue",
+   "note": "Saltwater pool opened 1931, reopened after renovation May 2018; current guide lists 2305 Cornwall Avenue, summer-only operation.",
+   "start": 1931,
+   "end": null,
+   "category": "fitness",
+   "approx": true,
+   "links": [
+    "https://burrardbulletin.ca/19-vancouver-neighbourhood-secrets-only-longtime-locals-know/",
+    "https://montecristomagazine.com/community/kitsilano-pool-salty-icon"
+   ]
   }
  ],
  "corrections": [

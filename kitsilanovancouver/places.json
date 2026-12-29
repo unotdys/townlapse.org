@@ -1556,6 +1556,28 @@
   ]
  },
  {
+  "name": "Kitsilano Pool",
+  "address": "2305 Cornwall Avenue",
+  "start": 1931,
+  "end": null,
+  "category": "fitness",
+  "approx": true,
+  "note": "Saltwater pool opened 1931, reopened after renovation May 2018; current guide lists 2305 Cornwall Avenue, summer-only operation.",
+  "lat": 49.2735888,
+  "lng": -123.1581965,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://burrardbulletin.ca/19-vancouver-neighbourhood-secrets-only-longtime-locals-know/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://montecristomagazine.com/community/kitsilano-pool-salty-icon",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
