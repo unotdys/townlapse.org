@@ -2858,6 +2858,28 @@
   ]
  },
  {
+  "name": "H.R. MacMillan Planetarium",
+  "address": "1100 Chestnut Street",
+  "start": 1968,
+  "end": 1997,
+  "category": "entertainment",
+  "approx": true,
+  "note": "Planetarium sharing the Vanier Park building at 1100 Chestnut Street with the museum; a City of Vancouver report says it occupied the building continuously from its 1968 public opening and operated as the H.R. MacMillan Planetarium from 1968 to 1997 before later renames.",
+  "lat": 49.2763502,
+  "lng": -123.1449814,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://council.vancouver.ca/20160614/documents/RTS11461Report.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://canadaroast.com/museum-of-vancouver/",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
