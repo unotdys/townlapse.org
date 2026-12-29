@@ -1804,6 +1804,20 @@
    "links": [
     "https://placesthatmatter.ca/location/russian-community-centre/"
    ]
+  },
+  {
+   "name": "Second Avenue Gurdwara",
+   "address": "1866 West 2nd Avenue",
+   "note": "Sikh temple built for the Khalsa Diwan Society and inaugurated 19 January 1908 at 1866 West 2nd Avenue in Kitsilano; it served the community for over sixty years until the congregation and Guru Granth Sahib moved to the new Ross Street gurdwara in 1970.",
+   "start": 1908,
+   "end": 1970,
+   "category": "worship",
+   "approx": true,
+   "links": [
+    "https://kdsross.com/khalsa-diwan-society/",
+    "https://placesthatmatter.ca/location/first-sikh-temple/",
+    "https://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=22922"
+   ]
   }
  ],
  "corrections": [
