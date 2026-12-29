@@ -2312,6 +2312,28 @@
   ]
  },
  {
+  "name": "Bimini's",
+  "address": "2010 West 4th Avenue",
+  "start": 1975,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Neighbourhood pub since 1975 at 2010 W4th, rebuilt after 2007 fire, still open.",
+  "lat": 49.2678874,
+  "lng": -123.1508522,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://biminis1975.ca/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kitsilano.ca/2011/12/09/inside-scoop-on-the-biminis-rebuilding-and-new-menus/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,

@@ -1351,6 +1351,19 @@
     "https://nomsmagazine.com/simpatico-kitsilano-closure/",
     "https://yourvancouverrealestate.ca/vancouver-blog/2016/05/31/simpatico/"
    ]
+  },
+  {
+   "name": "Bimini's",
+   "address": "2010 West 4th Avenue",
+   "note": "Neighbourhood pub since 1975 at 2010 W4th, rebuilt after 2007 fire, still open.",
+   "start": 1975,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://biminis1975.ca/",
+    "https://www.kitsilano.ca/2011/12/09/inside-scoop-on-the-biminis-rebuilding-and-new-menus/"
+   ]
   }
  ],
  "corrections": [
