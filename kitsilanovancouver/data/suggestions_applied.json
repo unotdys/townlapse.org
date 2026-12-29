@@ -1378,6 +1378,19 @@
     "https://sjs.ca/about/history/",
     "https://www.isabc.ca/school/st-johns-school/"
    ]
+  },
+  {
+   "name": "Urban Well",
+   "address": "1516 Yew Street",
+   "note": "Restaurant/bar at 1516 Yew since early 1997, shut Oct 2006.",
+   "start": 1997,
+   "end": 2006,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://eatvancouver.net/2006/10/",
+    "https://www2.gov.bc.ca/assets/gov/employment-business-and-economic-development/business-management/liquor-regulation-licensing/pdf/2004/eh03-055.pdf"
+   ]
   }
  ],
  "corrections": [

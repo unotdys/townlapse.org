@@ -2360,6 +2360,28 @@
   ]
  },
  {
+  "name": "Urban Well",
+  "address": "1516 Yew Street",
+  "start": 1997,
+  "end": 2006,
+  "category": "food",
+  "approx": true,
+  "note": "Restaurant/bar at 1516 Yew since early 1997, shut Oct 2006.",
+  "lat": 49.272287,
+  "lng": -123.1547868,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www2.gov.bc.ca/assets/gov/employment-business-and-economic-development/business-management/liquor-regulation-licensing/pdf/2004/eh03-055.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://eatvancouver.net/2006/10/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
