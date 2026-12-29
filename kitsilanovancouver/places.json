@@ -1728,6 +1728,28 @@
   ]
  },
  {
+  "name": "Sweet Barrel Creamery and Coffee Roasters",
+  "address": "2729 Arbutus Street",
+  "start": 2019,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Ice-cream and coffee-roastery cafe just off West Broadway; start year is first-shown (listed at this address in an April 2019 Kitsilano coffee guide; it was a rebrand of Tangram Creamery). Still operating with daily hours in late 2026 listings.",
+  "lat": 49.2616159,
+  "lng": -123.1532497,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://curiocity.com/guide-coffee-in-kitsilano/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.restaurantji.com/bc/vancouver/sweet-barrel-creamery-and-coffee-roasters-/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -6446,28 +6468,6 @@
   "links": [
    {
     "url": "https://karmaindianbistro.ca/about-us/",
-    "kind": "Article"
-   }
-  ]
- },
- {
-  "name": "Sweet Barrel Creamery",
-  "address": "2729 Arbutus St",
-  "start": 2019,
-  "end": null,
-  "category": "food",
-  "approx": true,
-  "source": "osm",
-  "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2616159,
-  "lng": -123.1532497,
-  "links": [
-   {
-    "url": "https://scoutmagazine.ca/vancouvers-best-ice-cream-ranked-2/",
-    "kind": "Article"
-   },
-   {
-    "url": "https://vancouver.foodiepulse.com/new-vancouver-restaurants-opened-in-march-2019/",
     "kind": "Article"
    }
   ]

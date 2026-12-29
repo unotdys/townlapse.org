@@ -1031,6 +1031,19 @@
     "https://eatvancouver.net/2009/07/gramercy-grill-%e2%80%93-an-exercise-in-customer-service/",
     "https://www.opentable.com/r/gramercy-grill?ref=8101"
    ]
+  },
+  {
+   "name": "Sweet Barrel Creamery and Coffee Roasters",
+   "address": "2729 Arbutus Street",
+   "note": "Ice-cream and coffee-roastery cafe just off West Broadway; start year is first-shown (listed at this address in an April 2019 Kitsilano coffee guide; it was a rebrand of Tangram Creamery). Still operating with daily hours in late 2026 listings.",
+   "start": 2019,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://curiocity.com/guide-coffee-in-kitsilano/",
+    "https://www.restaurantji.com/bc/vancouver/sweet-barrel-creamery-and-coffee-roasters-/"
+   ]
   }
  ],
  "corrections": [
