@@ -1450,6 +1450,28 @@
   ]
  },
  {
+  "name": "Olive + Ruby",
+  "address": "2839 West Broadway",
+  "start": 2016,
+  "end": 2020,
+  "category": "food",
+  "approx": true,
+  "note": "Cafe at 2839 West Broadway, first shown as Kitsilano's latest cafe in late 2016, closed June 2020.",
+  "lat": 49.2642344,
+  "lng": -123.1693468,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.vancouvercoffeesnob.com/kitsilano/olive-ruby/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.wbn.digital/from-farewell-to-fresh-start-kitsilanos-culinary-shifts-in-full-view/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,

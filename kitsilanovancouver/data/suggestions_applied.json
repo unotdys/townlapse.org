@@ -864,6 +864,19 @@
     "http://www.laurelles.com/",
     "https://www.acooknotmad.com/2020/01/savoring-vancouver-with-context-travel.html"
    ]
+  },
+  {
+   "name": "Olive + Ruby",
+   "address": "2839 West Broadway",
+   "note": "Cafe at 2839 West Broadway, first shown as Kitsilano's latest cafe in late 2016, closed June 2020.",
+   "start": 2016,
+   "end": 2020,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.vancouvercoffeesnob.com/kitsilano/olive-ruby/",
+    "https://www.wbn.digital/from-farewell-to-fresh-start-kitsilanos-culinary-shifts-in-full-view/"
+   ]
   }
  ],
  "corrections": [
