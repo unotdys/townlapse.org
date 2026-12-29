@@ -9351,15 +9351,24 @@
  {
   "name": "Cafe Zen",
   "address": "1631 Yew St",
-  "start": 2026,
+  "start": 1989,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2711366,
-  "lng": -123.1552312
+  "lng": -123.1552312,
+  "links": [
+   {
+    "url": "https://www.hunterrealestate.ca/blog/best-brunch-spots-kitsilano-vancouver/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.pointgreynow.com/blog/four-kitsilano-cafes-for-a-sunday-brunch/",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "Randonnée Tours",

@@ -6519,6 +6519,18 @@
      "https://www.paintnite.com/venues/the-kings-head-public-house"
     ]
    }
+  },
+  {
+   "target": "Cafe Zen",
+   "target_address": "1631 Yew St",
+   "fields": {
+    "start": 1989,
+    "approx": true,
+    "links": [
+     "https://www.hunterrealestate.ca/blog/best-brunch-spots-kitsilano-vancouver/",
+     "https://www.pointgreynow.com/blog/four-kitsilano-cafes-for-a-sunday-brunch/"
+    ]
+   }
   }
  ]
 }
