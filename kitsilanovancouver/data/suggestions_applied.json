@@ -1146,6 +1146,19 @@
     "https://heritageguide.ca/bayview-community-school-vancouver-british-columbia",
     "https://studentsuccess.gov.bc.ca/school/03939067"
    ]
+  },
+  {
+   "name": "Vancouver Academy of Music",
+   "address": "1270 Chestnut Street",
+   "note": "Academy brochure: renamed Vancouver Academy of Music with 1976 opening at Vanier Park, address 1270 Chestnut; 2026/27 brochure shows it still operating there.",
+   "start": 1976,
+   "end": null,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "https://www.vancouveracademyofmusic.com/wp-content/uploads/2019/10/VAM-Brochure-web.pdf",
+    "https://www.vancouveracademyofmusic.com/wp-content/uploads/2026/09/202627-Program-Brochure-Digital-Final_compressed.pdf"
+   ]
   }
  ],
  "corrections": [
