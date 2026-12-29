@@ -2334,6 +2334,32 @@
   ]
  },
  {
+  "name": "St. John's School",
+  "address": "2215 West 10th Avenue",
+  "start": 1996,
+  "end": null,
+  "category": "civic",
+  "approx": true,
+  "note": "School welcomed students at Yew/W10th building 1996, still open.",
+  "lat": 49.2631569,
+  "lng": -123.1561309,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://sjs.ca/about/history/",
+    "kind": "History"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/St._John%27s_School_%28Vancouver%29",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.isabc.ca/school/st-johns-school/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,

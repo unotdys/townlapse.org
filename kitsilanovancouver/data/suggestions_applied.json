@@ -1364,6 +1364,20 @@
     "https://biminis1975.ca/",
     "https://www.kitsilano.ca/2011/12/09/inside-scoop-on-the-biminis-rebuilding-and-new-menus/"
    ]
+  },
+  {
+   "name": "St. John's School",
+   "address": "2215 West 10th Avenue",
+   "note": "School welcomed students at Yew/W10th building 1996, still open.",
+   "start": 1996,
+   "end": null,
+   "category": "civic",
+   "approx": true,
+   "links": [
+    "https://en.wikipedia.org/wiki/St._John%27s_School_%28Vancouver%29",
+    "https://sjs.ca/about/history/",
+    "https://www.isabc.ca/school/st-johns-school/"
+   ]
   }
  ],
  "corrections": [
