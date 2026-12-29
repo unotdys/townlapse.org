@@ -2568,6 +2568,28 @@
   ]
  },
  {
+  "name": "Lumière",
+  "address": "2551 West Broadway",
+  "start": 1995,
+  "end": 2011,
+  "category": "food",
+  "approx": true,
+  "note": "High-end fine-dining restaurant co-founded by chef Rob Feenie in 1995; closed for good in 2011.",
+  "lat": 49.2647824,
+  "lng": -123.1918718,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://scoutmagazine.ca/vancouver-lexicon-the-west-broadway-icon-that-put-vancouver-on-the-culinary-map/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://scoutmagazine.ca/vancouvers-restaurant-graveyard/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
