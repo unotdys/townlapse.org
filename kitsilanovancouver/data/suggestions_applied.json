@@ -1621,6 +1621,19 @@
     "https://homesalmanac.com/map/arbutus-coffee/",
     "https://scoutmagazine.ca/dig-it-sipping-history-in-delamont-park-kitsilanos-forgotten-micro-neighbourhood/"
    ]
+  },
+  {
+   "name": "Vancouver Museum",
+   "address": "1100 Chestnut Street",
+   "note": "Civic history museum in Vanier Park; its present building at 1100 Chestnut Street opened in 1968 as the Centennial Museum, became the Vancouver Museum in 1981, and still operates there today as the Museum of Vancouver.",
+   "start": 1968,
+   "end": null,
+   "category": "landmark",
+   "approx": true,
+   "links": [
+    "https://canadaroast.com/museum-of-vancouver/",
+    "https://council.vancouver.ca/20160614/documents/RTS11461Report.pdf"
+   ]
   }
  ],
  "corrections": [

@@ -2836,6 +2836,28 @@
   ]
  },
  {
+  "name": "Vancouver Museum",
+  "address": "1100 Chestnut Street",
+  "start": 1968,
+  "end": null,
+  "category": "landmark",
+  "approx": true,
+  "note": "Civic history museum in Vanier Park; its present building at 1100 Chestnut Street opened in 1968 as the Centennial Museum, became the Vancouver Museum in 1981, and still operates there today as the Museum of Vancouver.",
+  "lat": 49.2763502,
+  "lng": -123.1449814,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://council.vancouver.ca/20160614/documents/RTS11461Report.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://canadaroast.com/museum-of-vancouver/",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -20560,31 +20582,5 @@
   "note": "Open today (sports centre). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2585148,
   "lng": -123.1417314
- },
- {
-  "name": "Museum of Vancouver",
-  "address": "1100 Chestnut St",
-  "start": 1968,
-  "end": null,
-  "category": "landmark",
-  "approx": true,
-  "source": "osm",
-  "note": "Open today (museum). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2763555,
-  "lng": -123.1444446,
-  "links": [
-   {
-    "url": "https://museumofvancouver.ca/about-us",
-    "kind": "History"
-   },
-   {
-    "url": "https://museumofvancouver.ca/directions-to-mov",
-    "kind": "History"
-   },
-   {
-    "url": "https://museumofvancouver.ca/history",
-    "kind": "History"
-   }
-  ]
  }
 ]
