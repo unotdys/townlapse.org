@@ -1057,6 +1057,18 @@
     "https://pagesarchive.blackpress.ca/BC/Processed/PAN/061118/PANN061118_A15.pdf",
     "https://www.choicesmarkets.com/store/kitsilano/"
    ]
+  },
+  {
+   "name": "Fable Kitchen",
+   "address": "1944 West 4th Avenue",
+   "note": "Farm-to-table restaurant opened May 31, 2012; served its last plates September 20, 2026 after 14 years.",
+   "start": 2012,
+   "end": 2026,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://nomsmagazine.com/fable-kitchen-kitsilano-closure/"
+   ]
   }
  ],
  "corrections": [
