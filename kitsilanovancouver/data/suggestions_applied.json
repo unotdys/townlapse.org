@@ -1986,6 +1986,19 @@
    "links": [
     "https://olphchurch.ca/welcome/"
    ]
+  },
+  {
+   "name": "St. James Church",
+   "address": "2627 Trafalgar Road",
+   "note": "Congregational church established at 2627 Trafalgar Road for First Congregational Church; United Church archives hold its Kitsilano Congregational baptism register from 1913, it reopened after a financial closure on May 16, 1920, and as Trafalgar Road United Church it closed at this location March 25, 1928 to move to West 10th and Trutch.",
+   "start": 1912,
+   "end": 1928,
+   "category": "worship",
+   "approx": true,
+   "links": [
+    "https://www.memorybc.ca/downloads/st-james-united-church-vancouver-b-c-fonds.pdf",
+    "https://www.tgucvan.com/background-history"
+   ]
   }
  ],
  "corrections": [
