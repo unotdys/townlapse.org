@@ -2988,6 +2988,28 @@
   ]
  },
  {
+  "name": "The King's Head",
+  "address": "1618 Yew Street",
+  "start": 1973,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Neighbourhood pub opened in 1973; its own site gives 1618 Yew Street and current opening hours.",
+  "lat": 49.2713039,
+  "lng": -123.1548459,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://thekingsheadkits.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kitsilano.ca/2015/01/29/10-businesses-in-kits-that-are-older-than-10/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
