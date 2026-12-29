@@ -1417,6 +1417,19 @@
     "https://www.heritagesitefinder.ca/location/2896-w-6th-ave-vancouver-bc",
     "https://www.veterans.gc.ca/en/remembrance/memorials/canada/general-gordon-elementary-school"
    ]
+  },
+  {
+   "name": "Thai House",
+   "address": "1766 West 7th Avenue",
+   "note": "Thai restaurant in Kitsilano that opened about thirty years before a January 2016 local roundup, which still listed it at this address. The end year is the last year a source opened here shows it operating.",
+   "start": 1986,
+   "end": 2016,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://vancouverfoodster.com/2012/09/05/tasting-plates-kitsilano-the-menu/",
+    "https://www.kitsilano.ca/2016/01/23/dine-out-in-kits-7-restaurants-offering-three-course-meals-for-20/"
+   ]
   }
  ],
  "corrections": [

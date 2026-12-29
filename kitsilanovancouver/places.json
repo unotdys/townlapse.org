@@ -2426,6 +2426,28 @@
   ]
  },
  {
+  "name": "Thai House",
+  "address": "1766 West 7th Avenue",
+  "start": 1986,
+  "end": 2016,
+  "category": "food",
+  "approx": true,
+  "note": "Thai restaurant in Kitsilano that opened about thirty years before a January 2016 local roundup, which still listed it at this address. The end year is the last year a source opened here shows it operating.",
+  "lat": 49.2652958,
+  "lng": -123.1449311,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://vancouverfoodster.com/2012/09/05/tasting-plates-kitsilano-the-menu/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kitsilano.ca/2016/01/23/dine-out-in-kits-7-restaurants-offering-three-course-meals-for-20/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
