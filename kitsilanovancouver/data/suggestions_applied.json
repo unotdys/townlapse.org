@@ -6582,6 +6582,19 @@
      "https://zoomeboshi.com/2016/12/01/bite-of-montreal-in-vancouver-poutine-and-bagels/"
     ]
    }
+  },
+  {
+   "target": "Malone's Bar & Grill",
+   "target_address": "2210 Cornwall Avenue",
+   "fields": {
+    "start": 1994,
+    "end": 2008,
+    "approx": true,
+    "links": [
+     "https://www.bccourts.ca/Jdb-txt/SC/08/07/2008BCSC0704.htm",
+     "https://www.kitsilano.ca/2009/11/20/local-public-eatery-opens-today/"
+    ]
+   }
   }
  ]
 }
