@@ -1428,6 +1428,28 @@
   ]
  },
  {
+  "name": "Laurelle's Fine Foods",
+  "address": "1689 Johnston St",
+  "start": 1990,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Bakery-deli in Granville Island Public Market, family owned and operated since 1990.",
+  "lat": 49.2727362,
+  "lng": -123.1352818,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://www.laurelles.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.acooknotmad.com/2020/01/savoring-vancouver-with-context-travel.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,

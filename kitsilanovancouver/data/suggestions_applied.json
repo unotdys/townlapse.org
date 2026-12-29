@@ -851,6 +851,19 @@
     "https://www.kitsilano.ca/2017/05/30/7-kid-friendly-restaurants-in-kitsilano/",
     "https://www.vancouvermom.ca/eats/vancouver-restaurant-burgoo/"
    ]
+  },
+  {
+   "name": "Laurelle's Fine Foods",
+   "address": "1689 Johnston St",
+   "note": "Bakery-deli in Granville Island Public Market, family owned and operated since 1990.",
+   "start": 1990,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "http://www.laurelles.com/",
+    "https://www.acooknotmad.com/2020/01/savoring-vancouver-with-context-travel.html"
+   ]
   }
  ],
  "corrections": [
