@@ -1706,6 +1706,28 @@
   ]
  },
  {
+  "name": "Gramercy Grill",
+  "address": "2685 Arbutus Street",
+  "start": 2001,
+  "end": 2021,
+  "category": "food",
+  "approx": true,
+  "note": "Neighbourhood bistro at Arbutus and West 11th, around since 2001; end year is last-shown (verified diners on OpenTable as late as December 24, 2021), after which the space later became another restaurant.",
+  "lat": 49.2621248,
+  "lng": -123.1532374,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://eatvancouver.net/2009/07/gramercy-grill-%e2%80%93-an-exercise-in-customer-service/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.opentable.com/r/gramercy-grill?ref=8101",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
