@@ -9640,7 +9640,7 @@
  },
  {
   "name": "La Glace",
-  "address": "2785 West 16th Ave",
+  "address": "2785 West 16th Avenue",
   "start": 2017,
   "end": null,
   "category": "food",
@@ -9652,6 +9652,10 @@
   "links": [
    {
     "url": "https://myvancity.ca/2017/07/20/hearts-melt-vancouvers-newest-ice-cream-parlour/?utm_source=rss&utm_medium=rss&utm_campaign=hearts-melt-vancouvers-newest-ice-cream-parlour",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.laglace.ca/about",
     "kind": "Article"
    }
   ]

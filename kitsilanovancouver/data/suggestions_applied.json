@@ -5961,6 +5961,18 @@
      "https://www.straight.com/listings/venues/106651"
     ]
    }
+  },
+  {
+   "target": "La Glace",
+   "target_address": "2785 West 16th Ave",
+   "fields": {
+    "address": "2785 West 16th Avenue",
+    "start": 2017,
+    "approx": true,
+    "links": [
+     "https://www.laglace.ca/about"
+    ]
+   }
   }
  ]
 }
