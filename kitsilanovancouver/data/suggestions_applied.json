@@ -902,6 +902,19 @@
    "links": [
     "https://www.kitsilanoyachtclub.com/content.aspx?club_id=125850&page_id=0"
    ]
+  },
+  {
+   "name": "St. Augustine's Church",
+   "address": "2028 West 7th Avenue",
+   "note": "Parish history: current church completed 1932 at Maple and West 7th; listing gives 2028 West 7th Avenue with current Mass times.",
+   "start": 1932,
+   "end": null,
+   "category": "worship",
+   "approx": true,
+   "links": [
+    "https://saug.ca/about/history",
+    "https://www.catholicconnect.io/parish/st-augustine-vancouver-vancouver-bc"
+   ]
   }
  ],
  "corrections": [

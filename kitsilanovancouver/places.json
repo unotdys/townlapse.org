@@ -1512,6 +1512,28 @@
   ]
  },
  {
+  "name": "St. Augustine's Church",
+  "address": "2028 West 7th Avenue",
+  "start": 1932,
+  "end": null,
+  "category": "worship",
+  "approx": true,
+  "note": "Parish history: current church completed 1932 at Maple and West 7th; listing gives 2028 West 7th Avenue with current Mass times.",
+  "lat": 49.2652987,
+  "lng": -123.1510952,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://saug.ca/about/history",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.catholicconnect.io/parish/st-augustine-vancouver-vancouver-bc",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -18739,36 +18761,6 @@
    },
    {
     "url": "https://sofiascompass.ca/community-help-vancouver-places-of-worship",
-    "kind": "Article"
-   }
-  ]
- },
- {
-  "name": "St. Augustine's",
-  "address": "2028 West 7th Ave",
-  "start": 1932,
-  "end": null,
-  "category": "worship",
-  "approx": true,
-  "source": "osm",
-  "note": "Open today (place of worship). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2651319,
-  "lng": -123.1510952,
-  "links": [
-   {
-    "url": "https://saug.ca/about/history",
-    "kind": "History"
-   },
-   {
-    "url": "https://files.tilmaplatform.com/system/resources/W1siZiIsIjIwMjQvMDQvMTUvNjBqZWFsdXpjOV9UcmVhc3VyZXNvZlN0LkF1Z3VzdGluZXNfMDQxNDI0LnBkZiJdXQ/TreasuresofSt.Augustines_041424.pdf#page=1",
-    "kind": "Article"
-   },
-   {
-    "url": "https://staugustineschurch.ca/system/resources/W1siZiIsIjIwMjQvMDUvMTEvdjQ1NWtmejFrX1Byb2plY3RBZHZhbmNlX05ld3NfTWF5LjI0LnBkZiJdXQ/ProjectAdvance_News_May.24.pdf#page=1",
-    "kind": "Article"
-   },
-   {
-    "url": "https://www.catholicconnect.io/parish/st-augustine-vancouver-vancouver-bc",
     "kind": "Article"
    }
   ]
