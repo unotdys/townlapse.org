@@ -1750,6 +1750,28 @@
   ]
  },
  {
+  "name": "Choices Markets Kitsilano",
+  "address": "2627 West 16th Avenue",
+  "start": 2006,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "Grocery store; start year is first-shown (a November 18, 2006 newspaper ad lists the Kitsilano location at 2627 W. 16th Ave.). Still operating at this address per the chain's current store page.",
+  "lat": 49.25791,
+  "lng": -123.1656706,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://pagesarchive.blackpress.ca/BC/Processed/PAN/061118/PANN061118_A15.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.choicesmarkets.com/store/kitsilano/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,

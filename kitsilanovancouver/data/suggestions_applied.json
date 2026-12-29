@@ -1044,6 +1044,19 @@
     "https://curiocity.com/guide-coffee-in-kitsilano/",
     "https://www.restaurantji.com/bc/vancouver/sweet-barrel-creamery-and-coffee-roasters-/"
    ]
+  },
+  {
+   "name": "Choices Markets Kitsilano",
+   "address": "2627 West 16th Avenue",
+   "note": "Grocery store; start year is first-shown (a November 18, 2006 newspaper ad lists the Kitsilano location at 2627 W. 16th Ave.). Still operating at this address per the chain's current store page.",
+   "start": 2006,
+   "end": null,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://pagesarchive.blackpress.ca/BC/Processed/PAN/061118/PANN061118_A15.pdf",
+    "https://www.choicesmarkets.com/store/kitsilano/"
+   ]
   }
  ],
  "corrections": [
