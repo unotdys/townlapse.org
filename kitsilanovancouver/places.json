@@ -1662,6 +1662,28 @@
   ]
  },
  {
+  "name": "Elysian Coffee",
+  "address": "1778 West 5th Avenue",
+  "start": 2004,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Elysian's official About page heads its history '5th Avenue, 2004' and says the founder opened a small cafe on 5th (the Elysian Room sign followed a couple of years later); its official locations page lists the Kitsilano cafe at 1778 West 5th Ave with current hours, so still open.",
+  "lat": 49.2670223,
+  "lng": -123.1451203,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://elysiancoffee.com/pages/about-us",
+    "kind": "Article"
+   },
+   {
+    "url": "https://elysiancoffee.com/pages/locations",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,

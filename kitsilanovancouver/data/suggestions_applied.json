@@ -992,6 +992,19 @@
     "https://westcoastfood.ca/vancouvers-soffee-cafe-serves-up-afternoon-tea-with-a-difference/",
     "https://www.indulgewithmimi.com/afternoon-tea-at-soffee-cafe-in-south-granville/"
    ]
+  },
+  {
+   "name": "Elysian Coffee",
+   "address": "1778 West 5th Avenue",
+   "note": "Elysian's official About page heads its history '5th Avenue, 2004' and says the founder opened a small cafe on 5th (the Elysian Room sign followed a couple of years later); its official locations page lists the Kitsilano cafe at 1778 West 5th Ave with current hours, so still open.",
+   "start": 2004,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://elysiancoffee.com/pages/about-us",
+    "https://elysiancoffee.com/pages/locations"
+   ]
   }
  ],
  "corrections": [
