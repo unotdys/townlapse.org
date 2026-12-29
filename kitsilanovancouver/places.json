@@ -2054,15 +2054,28 @@
  {
   "name": "Olympia Pizza",
   "address": "3205 West Broadway",
-  "start": 2026,
+  "start": 1967,
   "end": null,
   "category": "food",
-  "approx": false,
-  "start_unknown": true,
+  "approx": true,
   "source": "osm",
   "note": "Open today (restaurant). Listed in OpenStreetMap; the year it opened isn't known yet.",
   "lat": 49.2643413,
-  "lng": -123.1760619
+  "lng": -123.1760619,
+  "links": [
+   {
+    "url": "https://greekworldmedia.com/2017/04/22/the-olympia-pizza-saga-from-a-small-greek-island-to-a-vancouver-institution/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://olympiapizzakits.com/about-us/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vancouvermix.com/posts/best-greek-restaurants-vancouver",
+    "kind": "Article"
+   }
+  ]
  },
  {
   "name": "East is East",

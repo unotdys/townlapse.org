@@ -6101,6 +6101,19 @@
      "https://www.heritagesitefinder.ca/location/2550-w-10th-ave-vancouver-bc"
     ]
    }
+  },
+  {
+   "target": "Olympia Pizza",
+   "target_address": "3205 West Broadway",
+   "fields": {
+    "start": 1967,
+    "approx": true,
+    "links": [
+     "https://greekworldmedia.com/2017/04/22/the-olympia-pizza-saga-from-a-small-greek-island-to-a-vancouver-institution/",
+     "https://olympiapizzakits.com/about-us/",
+     "https://vancouvermix.com/posts/best-greek-restaurants-vancouver"
+    ]
+   }
   }
  ]
 }
