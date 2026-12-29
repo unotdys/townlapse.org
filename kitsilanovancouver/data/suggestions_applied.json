@@ -1935,6 +1935,18 @@
     "https://heritageguide.ca/mckinnon-house-vancouver-british-columbia",
     "https://vanasitwas.wordpress.com/2015/05/22/old-kits-presbyterian-church-1911-1925/"
    ]
+  },
+  {
+   "name": "Trafalgar Road United Church",
+   "address": "2627 Trafalgar Road",
+   "note": "Originally St. James Church at 2627 Trafalgar Road, established for the First Congregational Church; after a financial closure it reopened May 16, 1920, and as Trafalgar Road United Church it closed March 25, 1928 to move to 10th Avenue and Trutch as St. James United Church. Start year is the documented 1920 reopening.",
+   "start": 1920,
+   "end": 1928,
+   "category": "worship",
+   "approx": true,
+   "links": [
+    "https://www.tgucvan.com/background-history"
+   ]
   }
  ],
  "corrections": [
