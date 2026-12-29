@@ -1202,6 +1202,19 @@
     "https://www.heritagesitefinder.ca/location/2025-w-11th-ave-vancouver-bc/",
     "https://www.pc.gc.ca/apps/dfhd/page_fhbro_eng.aspx?id=8245"
    ]
+  },
+  {
+   "name": "Kitsilano Farmers Market",
+   "address": "2690 Larch Street",
+   "note": "Sunday farmers market at Kitsilano Community Centre lot, 2690 Larch, growing since 2006; listed for 2026 season.",
+   "start": 2006,
+   "end": null,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://bcfarmersmarkettrail.com/market/kitsilano-farmers-market/",
+    "https://eatlocal.org/markets/kitsilano/"
+   ]
   }
  ],
  "corrections": [

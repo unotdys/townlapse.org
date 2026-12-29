@@ -2034,6 +2034,28 @@
   ]
  },
  {
+  "name": "Kitsilano Farmers Market",
+  "address": "2690 Larch Street",
+  "start": 2006,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "Sunday farmers market at Kitsilano Community Centre lot, 2690 Larch, growing since 2006; listed for 2026 season.",
+  "lat": 49.2615255,
+  "lng": -123.1620902,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://bcfarmersmarkettrail.com/market/kitsilano-farmers-market/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://eatlocal.org/markets/kitsilano/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
