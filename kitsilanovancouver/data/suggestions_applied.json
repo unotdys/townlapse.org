@@ -6481,6 +6481,19 @@
      "https://www.destinationvancouver.com/vancouver-restaurants/listings/las-margaritas-restaurante"
     ]
    }
+  },
+  {
+   "target": "Kibune Sushi",
+   "target_address": "1508 Yew St",
+   "fields": {
+    "start": 1982,
+    "end": 2025,
+    "approx": true,
+    "links": [
+     "https://nomsmagazine.com/vancouvers-oldest-japanese-restaurants-closes-kibune/",
+     "https://vanmag.com/taste/restaurants/top-stops-for-eating-your-way-down-yew-street/"
+    ]
+   }
   }
  ]
 }
