@@ -1215,6 +1215,19 @@
     "https://bcfarmersmarkettrail.com/market/kitsilano-farmers-market/",
     "https://eatlocal.org/markets/kitsilano/"
    ]
+  },
+  {
+   "name": "The Sunset Grill",
+   "address": "2204 York Avenue",
+   "note": "Restaurant at York and Yew opened May 20, 1989 and closed 2017 after 28 years.",
+   "start": 1989,
+   "end": 2017,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://council.vancouver.ca/010726/pe3.htm",
+    "https://kitsbeachbeer.com/history-of-beer-in-kitsilano/"
+   ]
   }
  ],
  "corrections": [

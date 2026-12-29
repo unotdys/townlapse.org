@@ -2056,6 +2056,28 @@
   ]
  },
  {
+  "name": "The Sunset Grill",
+  "address": "2204 York Avenue",
+  "start": 1989,
+  "end": 2017,
+  "category": "food",
+  "approx": true,
+  "note": "Restaurant at York and Yew opened May 20, 1989 and closed 2017 after 28 years.",
+  "lat": 49.2715914,
+  "lng": -123.155409,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://kitsbeachbeer.com/history-of-beer-in-kitsilano/",
+    "kind": "History"
+   },
+   {
+    "url": "https://council.vancouver.ca/010726/pe3.htm",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
