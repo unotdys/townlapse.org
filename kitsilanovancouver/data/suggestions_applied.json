@@ -1844,6 +1844,18 @@
     "https://staging.bcaletrail.ca/the-breweries-of-kitsilano/",
     "https://www.vancouverarchives.ca/2012/05/17/beer-in-vancouver/"
    ]
+  },
+  {
+   "name": "Kitsilano Theatre",
+   "address": "2114 West 4th Avenue",
+   "note": "1000-seat neighbourhood theatre west of Arbutus Street, built in 1913 and remodelled in 1922, showing live performance, movies and cartoons; Famous Players operated it in its suburban cinema chain until it shut its doors by 1955.",
+   "start": 1913,
+   "end": 1955,
+   "category": "entertainment",
+   "approx": true,
+   "links": [
+    "https://www.heritagesitefinder.ca/location/2114-w-4th-ave-vancouver-bc"
+   ]
   }
  ],
  "corrections": [
