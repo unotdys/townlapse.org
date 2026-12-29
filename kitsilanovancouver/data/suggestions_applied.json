@@ -5986,6 +5986,19 @@
      "https://www.panefromheaven.com/our-story"
     ]
    }
+  },
+  {
+   "target": "Novo Pizzeria & Wine Bar",
+   "target_address": "2118 Burrard St",
+   "fields": {
+    "start": 2011,
+    "approx": true,
+    "links": [
+     "https://scoutmagazine.ca/novo-set-to-bring-neapolitan-pizza-to-kitsilano-this-august/",
+     "https://www.novoitalian.com/contact",
+     "https://www.opentable.ca/novo-pizzeria-and-wine-bar?corrid=9530823c-4bd6-484b-9bd5-ec756c75f484&"
+    ]
+   }
   }
  ]
 }
