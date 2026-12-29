@@ -1886,6 +1886,24 @@
   ]
  },
  {
+  "name": "Kitsilano Neighbourhood House Seniors Resource Centre",
+  "address": "2425 Vine Street",
+  "start": 2018,
+  "end": 2018,
+  "category": "community",
+  "approx": true,
+  "note": "First/last shown in opened source: June 2018 Kits House guide lists its Seniors Resource Centre at 2425 Vine Street.",
+  "lat": 49.2643487,
+  "lng": -123.1576565,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.kitshouse.org/wp-content/uploads/2018/07/2018-07-10-KNH-SPS-AND-IR-VOL-GUIDE.pdf",
+    "kind": "Ad / newspaper"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
