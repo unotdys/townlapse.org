@@ -1555,6 +1555,19 @@
     "https://pc.gc.ca/apps/dfhd/page_fhbro_eng.aspx?id=7996",
     "https://vancouver.page/place/seaforth-armoury/"
    ]
+  },
+  {
+   "name": "Kitsilano Lutheran Church",
+   "address": "2715 West 12th Avenue",
+   "note": "Church building dated 1948 at 2715 West 12th Avenue (designed 1947); end year 2019 is last-shown standing, when redevelopment of the site was approved on April 2, 2019 after a period of vacancy/developer ownership, not a proven congregation closure date.",
+   "start": 1948,
+   "end": 2019,
+   "category": "worship",
+   "approx": true,
+   "links": [
+    "https://churchforvancouver.ca/around-town-st-barnabas-food-kits-lutheran-chaldeans-village-coquitlam/",
+    "https://heritagevancouver.org/watch-list/"
+   ]
   }
  ],
  "corrections": [

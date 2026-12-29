@@ -2710,6 +2710,28 @@
   ]
  },
  {
+  "name": "Kitsilano Lutheran Church",
+  "address": "2715 West 12th Avenue",
+  "start": 1948,
+  "end": 2019,
+  "category": "worship",
+  "approx": true,
+  "note": "Church building dated 1948 at 2715 West 12th Avenue (designed 1947); end year 2019 is last-shown standing, when redevelopment of the site was approved on April 2, 2019 after a period of vacancy/developer ownership, not a proven congregation closure date.",
+  "lat": 49.2605112,
+  "lng": -123.1220699,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://heritagevancouver.org/watch-list/",
+    "kind": "History"
+   },
+   {
+    "url": "https://churchforvancouver.ca/around-town-st-barnabas-food-kits-lutheran-chaldeans-village-coquitlam/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
