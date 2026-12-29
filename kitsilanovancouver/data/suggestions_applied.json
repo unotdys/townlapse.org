@@ -6139,6 +6139,19 @@
      "https://vancouvermix.com/posts/best-greek-restaurants-vancouver"
     ]
    }
+  },
+  {
+   "target": "Museum of Vancouver",
+   "target_address": "1100 Chestnut St",
+   "fields": {
+    "start": 1968,
+    "category": "landmark",
+    "approx": true,
+    "links": [
+     "https://museumofvancouver.ca/directions-to-mov",
+     "https://museumofvancouver.ca/history"
+    ]
+   }
   }
  ]
 }
