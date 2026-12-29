@@ -3010,6 +3010,28 @@
   ]
  },
  {
+  "name": "Centennial Museum",
+  "address": "1100 Chestnut Street",
+  "start": 1968,
+  "end": 1981,
+  "category": "landmark",
+  "approx": true,
+  "note": "Civic history museum in Vanier Park; the city museum moved into its current building at 1100 Chestnut Street in 1968 and became the Centennial Museum, renamed the Vancouver Museum in 1981 (now Museum of Vancouver, still at that address).",
+  "lat": 49.2763502,
+  "lng": -123.1449814,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://council.vancouver.ca/20160614/documents/RTS11461Report.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://museumofvancouver.ca/history",
+    "kind": "History"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
