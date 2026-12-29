@@ -6404,6 +6404,19 @@
      "https://www.choicesmarkets.com/store/kitsilano/"
     ]
    }
+  },
+  {
+   "target": "Darby's Pub",
+   "target_address": "2001 Macdonald Street, Vancouver, BC",
+   "fields": {
+    "start": 1981,
+    "end": 2025,
+    "approx": true,
+    "links": [
+     "https://nomsmagazine.com/darbys-kits-building-vancouver-demolished/",
+     "https://www.kitsilano.ca/2015/01/29/10-businesses-in-kits-that-are-older-than-10/"
+    ]
+   }
   }
  ]
 }
