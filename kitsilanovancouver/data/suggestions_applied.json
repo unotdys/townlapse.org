@@ -6595,6 +6595,18 @@
      "https://www.kitsilano.ca/2009/11/20/local-public-eatery-opens-today/"
     ]
    }
+  },
+  {
+   "target": "Canadian Memorial United Church",
+   "target_address": "1806 West 15th Ave",
+   "fields": {
+    "start": 1928,
+    "approx": true,
+    "links": [
+     "https://www.canadianmemorial.org/attend-worship",
+     "https://www.heritagesitefinder.ca/location/1806-w-15th-ave-vancouver-bc"
+    ]
+   }
   }
  ]
 }
