@@ -1095,6 +1095,19 @@
     "https://scoutmagazine.ca/new-restaurant-beehive-kitchen-bar-to-launch-in-kitsilano-this-summer/",
     "https://scoutmagazine.ca/remembering-one-of-the-best-restaurants-to-ever-rise-and-fall-in-kitsilano/"
    ]
+  },
+  {
+   "name": "St. James Community Square",
+   "address": "3214 West 10th Avenue",
+   "note": "Non-profit community hub in a former church; start year is first-shown (a November 2015 City of Vancouver report says the society had operated the facility for 21 years, i.e. since about 1994). Still operating at this address in 2026.",
+   "start": 1994,
+   "end": null,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "https://council.vancouver.ca/20151201/documents/RTS11217-Incamerarelease-REFM-AdministrativeReport_Redacted.pdf",
+    "https://kitsonbroadway.com/2026/07/24/st-james-community-square-a-gathering-place-in-the-heart-of-kitsilano/"
+   ]
   }
  ],
  "corrections": [

@@ -1842,6 +1842,28 @@
   ]
  },
  {
+  "name": "St. James Community Square",
+  "address": "3214 West 10th Avenue",
+  "start": 1994,
+  "end": null,
+  "category": "community",
+  "approx": true,
+  "note": "Non-profit community hub in a former church; start year is first-shown (a November 2015 City of Vancouver report says the society had operated the facility for 21 years, i.e. since about 1994). Still operating at this address in 2026.",
+  "lat": 49.2630352,
+  "lng": -123.1764376,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://council.vancouver.ca/20151201/documents/RTS11217-Incamerarelease-REFM-AdministrativeReport_Redacted.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://kitsonbroadway.com/2026/07/24/st-james-community-square-a-gathering-place-in-the-heart-of-kitsilano/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
