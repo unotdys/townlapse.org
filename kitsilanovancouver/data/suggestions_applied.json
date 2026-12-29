@@ -1082,6 +1082,19 @@
     "https://jamcafes.com/about-us/",
     "https://www.hunterrealestate.ca/blog/best-brunch-spots-kitsilano-vancouver/"
    ]
+  },
+  {
+   "name": "The Oakwood Canadian Bistro",
+   "address": "2741 West 4th Avenue",
+   "note": "Casual Canadian bistro opened by Mike Shea in 2011; closed in spring 2019 after an eight-year run.",
+   "start": 2011,
+   "end": 2019,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://scoutmagazine.ca/new-restaurant-beehive-kitchen-bar-to-launch-in-kitsilano-this-summer/",
+    "https://scoutmagazine.ca/remembering-one-of-the-best-restaurants-to-ever-rise-and-fall-in-kitsilano/"
+   ]
   }
  ],
  "corrections": [
