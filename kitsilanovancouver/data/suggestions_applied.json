@@ -1391,6 +1391,19 @@
     "https://eatvancouver.net/2006/10/",
     "https://www2.gov.bc.ca/assets/gov/employment-business-and-economic-development/business-management/liquor-regulation-licensing/pdf/2004/eh03-055.pdf"
    ]
+  },
+  {
+   "name": "Vancouver Compost Demonstration Garden",
+   "address": "2150 Maple Street",
+   "note": "City Farmer public compost demonstration garden at 2150 Maple since about 1987, still operating.",
+   "start": 1987,
+   "end": null,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "https://council.vancouver.ca/20211116/documents/r3.pdf",
+    "https://www.cityfarmer.eco/"
+   ]
   }
  ],
  "corrections": [

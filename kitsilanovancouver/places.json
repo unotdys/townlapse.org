@@ -2382,6 +2382,28 @@
   ]
  },
  {
+  "name": "Vancouver Compost Demonstration Garden",
+  "address": "2150 Maple Street",
+  "start": 1987,
+  "end": null,
+  "category": "community",
+  "approx": true,
+  "note": "City Farmer public compost demonstration garden at 2150 Maple since about 1987, still operating.",
+  "lat": 49.2666766,
+  "lng": -123.1500113,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://council.vancouver.ca/20211116/documents/r3.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.cityfarmer.eco/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
