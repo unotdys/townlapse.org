@@ -2104,6 +2104,32 @@
   ]
  },
  {
+  "name": "Parthenon Market",
+  "address": "3080 West Broadway",
+  "start": 1967,
+  "end": 2019,
+  "category": "retail",
+  "approx": true,
+  "note": "Greek grocery/deli on W Broadway from 1967 at 3080, moved across street to 3089 in 2019.",
+  "lat": 49.2638952,
+  "lng": -123.1734279,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://dailyhive.com/vancouver/3048-3080-west-broadway-vancouver-jim-pattison-grocery-store",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vanmag.com/style/stores/our-fave-places-to-shop-in-kitsilano/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.kitsilano.ca/2015/01/29/10-businesses-in-kits-that-are-older-than-10/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
