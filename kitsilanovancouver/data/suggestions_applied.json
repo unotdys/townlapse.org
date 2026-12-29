@@ -1322,6 +1322,22 @@
     "https://council.vancouver.ca/990706/TT1.HTM",
     "https://www.vsb.bc.ca/henry-hudson/about-us"
    ]
+  },
+  {
+   "name": "Rattee Hairstyling",
+   "address": "2455 Burrard Street",
+   "note": "Hair salon at 2455 Burrard, Kitsilano, annual licences 1997-2014; years first/last shown in licence data.",
+   "start": 1997,
+   "end": 2014,
+   "category": "services",
+   "approx": true,
+   "links": [
+    "https://opendata.vancouver.ca/api/explore/v2.1/catalog/datasets/business-licences-1997-to-2012/records?where=businessname%20like%20%27Rattee%25%27&limit=50",
+    "https://opendata.vancouver.ca/api/explore/v2.1/catalog/datasets/business-licences-2013-to-2024/records?where=businessname%20like%20%27Rattee%25%27&limit=50",
+    "https://opendata.vancouver.ca/api/explore/v2.1/catalog/datasets/business-licences/records?where=house%3D%272455%27%20and%20street%3D%27BURRARD%20ST%27",
+    "https://opengovca.com/vancouver-business/15-120813",
+    "https://www.velvetloungehair.com/david.html"
+   ]
   }
  ],
  "corrections": [

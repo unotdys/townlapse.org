@@ -2248,6 +2248,40 @@
   ]
  },
  {
+  "name": "Rattee Hairstyling",
+  "address": "2455 Burrard Street",
+  "start": 1997,
+  "end": 2014,
+  "category": "services",
+  "approx": true,
+  "note": "Hair salon at 2455 Burrard, Kitsilano, annual licences 1997-2014; years first/last shown in licence data.",
+  "lat": 49.2874275,
+  "lng": -123.116547,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://opendata.vancouver.ca/api/explore/v2.1/catalog/datasets/business-licences-1997-to-2012/records?where=businessname%20like%20%27Rattee%25%27&limit=50",
+    "kind": "Article"
+   },
+   {
+    "url": "https://opendata.vancouver.ca/api/explore/v2.1/catalog/datasets/business-licences-2013-to-2024/records?where=businessname%20like%20%27Rattee%25%27&limit=50",
+    "kind": "Article"
+   },
+   {
+    "url": "https://opendata.vancouver.ca/api/explore/v2.1/catalog/datasets/business-licences/records?where=house%3D%272455%27%20and%20street%3D%27BURRARD%20ST%27",
+    "kind": "Article"
+   },
+   {
+    "url": "https://opengovca.com/vancouver-business/15-120813",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.velvetloungehair.com/david.html",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
