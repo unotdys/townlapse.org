@@ -1686,6 +1686,20 @@
     "https://ia601801.us.archive.org/4/items/CVAN_1978-10-03/1978-10-03_djvu.txt",
     "https://mozart.radford.edu/archives/findingaids/ButchRobins.htm"
    ]
+  },
+  {
+   "name": "Lord Tennyson Elementary School",
+   "address": "1936 West 10th Avenue",
+   "note": "Opened January 1911; heritage register text describes its 1960s-1970s operation and continuous use as an elementary school at 1936 West 10th Avenue. BC's school directory still lists it operating at this address.",
+   "start": 1911,
+   "end": null,
+   "category": "civic",
+   "approx": true,
+   "links": [
+    "https://heritageguide.ca/lord-tennyson-elementary-school-vancouver-british-columbia",
+    "https://studentsuccess.gov.bc.ca/school/03939047",
+    "https://www.lordtennyson.ca/history.html"
+   ]
   }
  ],
  "corrections": [

@@ -2962,6 +2962,32 @@
   ]
  },
  {
+  "name": "Lord Tennyson Elementary School",
+  "address": "1936 West 10th Avenue",
+  "start": 1911,
+  "end": null,
+  "category": "civic",
+  "approx": true,
+  "note": "Opened January 1911; heritage register text describes its 1960s-1970s operation and continuous use as an elementary school at 1936 West 10th Avenue. BC's school directory still lists it operating at this address.",
+  "lat": 49.2623451,
+  "lng": -123.1493672,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://heritageguide.ca/lord-tennyson-elementary-school-vancouver-british-columbia",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.lordtennyson.ca/history.html",
+    "kind": "History"
+   },
+   {
+    "url": "https://studentsuccess.gov.bc.ca/school/03939047",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
