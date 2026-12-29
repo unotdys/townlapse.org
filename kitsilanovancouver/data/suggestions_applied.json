@@ -1188,6 +1188,20 @@
     "https://www.kitsilano.ca/2008/10/17/malones-going-out-with-a-bang/",
     "https://www.opentable.com/r/local-public-eatery-kitsilano-vancouver"
    ]
+  },
+  {
+   "name": "Bessborough Armoury",
+   "address": "2025 West 11th Avenue",
+   "note": "Art Deco armoury built 1932-33 and officially opened 27 March 1934; Parks Canada notes current use as armoury and community centre.",
+   "start": 1934,
+   "end": null,
+   "category": "landmark",
+   "approx": true,
+   "links": [
+    "https://www.heritagesitefinder.ca/location/2025-w-11th-ave-vancouver-bc",
+    "https://www.heritagesitefinder.ca/location/2025-w-11th-ave-vancouver-bc/",
+    "https://www.pc.gc.ca/apps/dfhd/page_fhbro_eng.aspx?id=8245"
+   ]
   }
  ],
  "corrections": [

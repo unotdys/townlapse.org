@@ -2008,6 +2008,32 @@
   ]
  },
  {
+  "name": "Bessborough Armoury",
+  "address": "2025 West 11th Avenue",
+  "start": 1934,
+  "end": null,
+  "category": "landmark",
+  "approx": true,
+  "note": "Art Deco armoury built 1932-33 and officially opened 27 March 1934; Parks Canada notes current use as armoury and community centre.",
+  "lat": 49.2621515,
+  "lng": -123.1515063,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.heritagesitefinder.ca/location/2025-w-11th-ave-vancouver-bc",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.heritagesitefinder.ca/location/2025-w-11th-ave-vancouver-bc/",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.pc.gc.ca/apps/dfhd/page_fhbro_eng.aspx?id=8245",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
