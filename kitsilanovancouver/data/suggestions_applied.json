@@ -1469,6 +1469,19 @@
     "https://vancouverfoodster.com/2013/09/24/tasting-plates-west-4th-on-october-6/",
     "https://www.kitsilano.ca/2015/01/29/10-businesses-in-kits-that-are-older-than-10/"
    ]
+  },
+  {
+   "name": "Vancouver Indian Centre",
+   "address": "1855 Vine St",
+   "note": "Friendship Centre serving Indigenous people transitioning to urban life, in the former Kitsilano Presbyterian Church building at 1855 Vine Street. It moved there in 1970 and served the community until relocating in 1979.",
+   "start": 1970,
+   "end": 1979,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "https://placesthatmatter.ca/location/vancouver-aboriginal-friendship-centre-society/",
+    "https://vafcs.org/about-1"
+   ]
   }
  ],
  "corrections": [

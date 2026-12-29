@@ -2534,6 +2534,28 @@
   ]
  },
  {
+  "name": "Vancouver Indian Centre",
+  "address": "1855 Vine St",
+  "start": 1970,
+  "end": 1979,
+  "category": "community",
+  "approx": true,
+  "note": "Friendship Centre serving Indigenous people transitioning to urban life, in the former Kitsilano Presbyterian Church building at 1855 Vine Street. It moved there in 1970 and served the community until relocating in 1979.",
+  "lat": 49.2694094,
+  "lng": -123.1579127,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://placesthatmatter.ca/location/vancouver-aboriginal-friendship-centre-society/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vafcs.org/about-1",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
