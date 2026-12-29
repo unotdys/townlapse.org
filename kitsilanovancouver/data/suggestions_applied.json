@@ -1228,6 +1228,20 @@
     "https://council.vancouver.ca/010726/pe3.htm",
     "https://kitsbeachbeer.com/history-of-beer-in-kitsilano/"
    ]
+  },
+  {
+   "name": "Rogers Plus",
+   "address": "2200 York Avenue",
+   "note": "Rogers Video/Plus DVD rental at 2200 York, first shown 2007 beside Sunset Grill and listed in Jan 27, 2009 ad; years are first/last shown.",
+   "start": 2007,
+   "end": 2009,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://archive.org/stream/metro-vancouver-2009-01-27/metro-vancouver-2009-01-27_djvu.txt",
+    "https://hummingbird604.com/2007/07/17/restaurant-review-the-sunset-grill/",
+    "https://www.expatinfodesk.com/destinations/vancouver/entertainment/culture/"
+   ]
   }
  ],
  "corrections": [
