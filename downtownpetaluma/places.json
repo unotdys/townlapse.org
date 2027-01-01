@@ -4771,6 +4771,28 @@
   ]
  },
  {
+  "name": "Palmetto Superfoods",
+  "address": "140 2nd St",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Build-your-own acai bowl and smoothie shop, part of a Bay Area chain, that opened in late 2026 in the Theatre Square complex on Second Street.",
+  "lat": 38.233272,
+  "lng": -122.637436,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://wisevoter.com/world/us/ca/petaluma/2026/11/11/palmetto-superfoods-opens-petaluma-store",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/petalumas-restaurant-boom-continues-with-7-new-openings/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
