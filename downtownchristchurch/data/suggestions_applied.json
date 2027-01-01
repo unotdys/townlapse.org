@@ -368,6 +368,19 @@
     "https://find-and-update.company-information.service.gov.uk/company/02938378/charges",
     "https://pubwiki.co.uk/Hampshire/Hampshire1927/Hampshire1927MN.shtml"
    ]
+  },
+  {
+   "name": "Priory View Fish and Chips",
+   "address": "113 Bargates",
+   "note": "Fish and chip takeaway opened in August 2026 as a new business with Ray Bayati, formerly of Priory Fryer on High Street, as head chef.",
+   "start": 2026,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.christchurchchamber.co.uk/s/Chamber-Chat-August-26-lo-res-1.pdf",
+    "https://www.christchurchlifestyle.co.uk/info/fish-chip-favourite-in-christchurch"
+   ]
   }
  ],
  "corrections": [

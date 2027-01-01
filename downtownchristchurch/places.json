@@ -626,6 +626,28 @@
   ]
  },
  {
+  "name": "Priory View Fish and Chips",
+  "address": "113 Bargates",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Fish and chip takeaway opened in August 2026 as a new business with Ray Bayati, formerly of Priory Fryer on High Street, as head chef.",
+  "lat": 50.7386418,
+  "lng": -1.7819731,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.christchurchchamber.co.uk/s/Chamber-Chat-August-26-lo-res-1.pdf",
+    "kind": "Ad / newspaper"
+   },
+   {
+    "url": "https://www.christchurchlifestyle.co.uk/info/fish-chip-favourite-in-christchurch",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Bailey Bridge",
   "address": "Bailey Dr",
   "start": 2026,
