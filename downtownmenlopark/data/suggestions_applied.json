@@ -1442,6 +1442,19 @@
     "https://www.mphistory.org/exhibits/buildings-over-100-years-old/",
     "https://www.mphistory.org/exhibits/historic-menlo-park-businesses/"
    ]
+  },
+  {
+   "name": "Causwells",
+   "address": "550 Oak Grove Avenue",
+   "note": "American bistro and bar opening April 2, 2026 in former Canteen space at Springline; restaurant site currently lists Menlo Park hours at this address.",
+   "start": 2026,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://causwells.com/menlo-park-brunch/",
+    "https://www.paloaltoonline.com/menlo-park/2026/04/01/causwells-opens-in-menlo-park/"
+   ]
   }
  ],
  "corrections": [

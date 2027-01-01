@@ -2672,6 +2672,28 @@
   ]
  },
  {
+  "name": "Causwells",
+  "address": "550 Oak Grove Avenue",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "American bistro and bar opening April 2, 2026 in former Canteen space at Springline; restaurant site currently lists Menlo Park hours at this address.",
+  "lat": 37.4549526,
+  "lng": -122.1841372,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://causwells.com/menlo-park-brunch/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/menlo-park/2026/04/01/causwells-opens-in-menlo-park/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
