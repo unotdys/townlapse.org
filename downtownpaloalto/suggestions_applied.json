@@ -4493,6 +4493,19 @@
      "https://www.loc.gov/item/ca0957/"
     ]
    }
+  },
+  {
+   "target": "T4",
+   "target_address": "165 University Ave",
+   "fields": {
+    "note": "Milk tea shop that Palo Alto Online's Peninsula Foodist reported opening in 2014. It ran downtown for about 12 years and closed in August 2026, and TeaByDo took over the space that December.",
+    "end": 2026,
+    "links": [
+     "https://lavozdeanza.com/ane/food/boba/2026/12/27/teabydo-drinks-pricey-but-tasty/",
+     "https://paloaltowire.com/news/milk-tea-chain-teabydo-opens-its-second-peninsula-storefront-in-downtown-palo-alto-after-t4-closed-in-august",
+     "https://pos.chowbus.com/online-ordering/store/TeaByDo-Palo-Alto/50607"
+    ]
+   }
   }
  ]
 }
