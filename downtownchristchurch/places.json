@@ -670,6 +670,32 @@
   ]
  },
  {
+  "name": "Home-Start Wessex Family Charity Shop",
+  "address": "11 Saxon Square",
+  "start": 2026,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "Family charity shop and support hub opened in Saxon Square in February 2026 and was still open six days a week in November 2026.",
+  "lat": 50.7355908,
+  "lng": -1.7777449,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://charityretail.org.uk/news/home-start-wessexs-first-ever-family-charity-shop-now-open",
+    "kind": "Article"
+   },
+   {
+    "url": "https://homestartwessex.org.uk/home-start-wessex-family-charity-shop-wins-best-retail-business-at-christchurch-business-awards-2026/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://homestartwessex.org.uk/home-start-wessex-shop/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Bailey Bridge",
   "address": "Bailey Dr",
   "start": 2026,
