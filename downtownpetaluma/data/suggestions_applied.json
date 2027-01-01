@@ -4139,6 +4139,19 @@
      "https://www.petinsurancereview.com/find-a-vet/ca/petaluma/central-animal-hospital"
     ]
    }
+  },
+  {
+   "target": "Luma Bar & Eatery",
+   "target_address": "50 E Washington St",
+   "fields": {
+    "note": "Plant-focused riverfront restaurant and cocktail bar in the former Dempsey's brewpub space. It opened in December 2022, and at the end of 2026 its sister restaurant The Shuckery took over the space, with the menus combined under The Shuckery name.",
+    "end": 2026,
+    "approx": true,
+    "links": [
+     "https://patch.com/california/petaluma/shuckery-reveals-new-petaluma-plans",
+     "https://www.petalumavoice.org/talk-of-p-town-seven-more-news-stories/"
+    ]
+   }
   }
  ]
 }
