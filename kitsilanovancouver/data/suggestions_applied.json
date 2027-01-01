@@ -7517,6 +7517,18 @@
      "https://www.shopwest4th.com/neighbourhood"
     ]
    }
+  },
+  {
+   "target": "Mandy's Gourmet Salads",
+   "target_address": "2202 West 4th Ave",
+   "fields": {
+    "start": 2026,
+    "approx": true,
+    "links": [
+     "https://nomsmagazine.com/report-mandys-kitsilano-open/",
+     "https://www.shopwest4th.com/neighbourhood"
+    ]
+   }
   }
  ]
 }
