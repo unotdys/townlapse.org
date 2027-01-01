@@ -1999,6 +1999,18 @@
     "https://www.memorybc.ca/downloads/st-james-united-church-vancouver-b-c-fonds.pdf",
     "https://www.tgucvan.com/background-history"
    ]
+  },
+  {
+   "name": "Be Fresh Market",
+   "address": "2475 Alma Street",
+   "note": "Organic grocery market that opened in late October 2026 on the ground floor of The Raven at West Broadway and Alma.",
+   "start": 2026,
+   "end": null,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://nomsmagazine.com/new-befresh-market-kitsilano-open/"
+   ]
   }
  ],
  "corrections": [

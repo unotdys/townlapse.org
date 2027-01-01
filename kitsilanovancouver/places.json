@@ -3466,6 +3466,24 @@
   ]
  },
  {
+  "name": "Be Fresh Market",
+  "address": "2475 Alma Street",
+  "start": 2026,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "Organic grocery market that opened in late October 2026 on the ground floor of The Raven at West Broadway and Alma.",
+  "lat": 49.2645933,
+  "lng": -123.1861077,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://nomsmagazine.com/new-befresh-market-kitsilano-open/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -19440,24 +19458,6 @@
   "links": [
    {
     "url": "https://nomsmagazine.com/new-burdy-granville-island-open/",
-    "kind": "Article"
-   }
-  ]
- },
- {
-  "name": "Be Fresh",
-  "address": "2475 Alma St",
-  "start": 2026,
-  "end": null,
-  "category": "retail",
-  "approx": true,
-  "source": "osm",
-  "note": "Open today (supermarket). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.2645933,
-  "lng": -123.1861077,
-  "links": [
-   {
-    "url": "https://nomsmagazine.com/new-befresh-market-kitsilano-open/",
     "kind": "Article"
    }
   ]
