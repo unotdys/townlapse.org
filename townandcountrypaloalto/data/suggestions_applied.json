@@ -1508,6 +1508,20 @@
     "https://www.morningstar.com/news/business-wire/20261120889737/greenrow-opens-new-store-in-palo-alto",
     "https://www.paloaltoonline.com/real-estate/2026/11/23/greenrow-brings-vintage-inspired-home-goods-to-palo-alto/"
    ]
+  },
+  {
+   "name": "Meze Kebab",
+   "address": "632 Emerson St",
+   "note": "All-you-can-eat Turkish kebab and meze restaurant from the team behind neighboring Meyhouse. It opened in January 2026 in the former Tacolicious space.",
+   "start": 2026,
+   "end": null,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://www.aaa.com/tripcanvas/restaurant/meze-kebab-AA88615",
+    "https://www.modernluxury.com/silicon-valley-new-restaurants-october-2026/",
+    "https://www.paloaltoonline.com/palo-alto/2026/01/13/review-meyhouse-owners-debut-all-you-can-eat-kebab-restaurant-in-downtown-palo-alto/"
+   ]
   }
  ],
  "corrections": [

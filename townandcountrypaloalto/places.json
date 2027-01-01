@@ -2447,6 +2447,32 @@
   ]
  },
  {
+  "name": "Meze Kebab",
+  "address": "632 Emerson St",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "All-you-can-eat Turkish kebab and meze restaurant from the team behind neighboring Meyhouse. It opened in January 2026 in the former Tacolicious space.",
+  "lat": 37.4433758,
+  "lng": -122.1611589,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.aaa.com/tripcanvas/restaurant/meze-kebab-AA88615",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.modernluxury.com/silicon-valley-new-restaurants-october-2026/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/palo-alto/2026/01/13/review-meyhouse-owners-debut-all-you-can-eat-kebab-restaurant-in-downtown-palo-alto/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "18 | 8 Fine Men’s Salons",
   "address": "Town and Country Village",
   "start": 2026,
