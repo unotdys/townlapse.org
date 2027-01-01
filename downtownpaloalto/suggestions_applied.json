@@ -4634,6 +4634,20 @@
      "https://www.paloaltoonline.com/social-services/2026/06/03/la-comida-launches-its-next-chapter-in-new-bryant-street-home"
     ]
    }
+  },
+  {
+   "target": "Like! Hair Salon",
+   "target_address": "444 Kipling St",
+   "fields": {
+    "note": "Full-service hair salon, open today. A local business directory says it opened around 2017, and its own website lists current hours at this address.",
+    "start": 2017,
+    "approx": true,
+    "links": [
+     "https://likehairsalon.com/faq/",
+     "https://paloalto.org/directory/beauty-and-wellness/like-hair-salon-kipling-street/",
+     "https://www.checkbook.org/ca/palo-alto/salons/like-hair-salon/5c4xs"
+    ]
+   }
   }
  ]
 }
