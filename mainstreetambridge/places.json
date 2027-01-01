@@ -652,6 +652,24 @@
   ]
  },
  {
+  "name": "Assisted Goals Foundation",
+  "address": "828 Merchant Street",
+  "start": 2026,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "Used hockey equipment storefront held its grand opening October 17-18, 2026, selling discounted equipment to fund youth hockey scholarships.",
+  "lat": 40.5894764,
+  "lng": -80.2292366,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.assistedgoals.org/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Saint Johns Church",
   "address": "address not listed",
   "start": 2026,
