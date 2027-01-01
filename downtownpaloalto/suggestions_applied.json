@@ -4549,6 +4549,20 @@
      "https://pos.chowbus.com/online-ordering/store/TeaByDo-Palo-Alto/50607"
     ]
    }
+  },
+  {
+   "target": "Joe & The Juice",
+   "target_address": "240 Hamilton Ave",
+   "fields": {
+    "note": "Juice and coffee cafe, one of three Palo Alto locations the chain announced in 2018, built out that year and open by about 2019. It closed permanently on December 21, 2026, while the University Avenue location stayed open.",
+    "end": 2026,
+    "approx": true,
+    "links": [
+     "https://www.paloaltoonline.com/newsletter/these-restaurant-openings-and-closings-made-a-big-impact-this-year/",
+     "https://www.paloaltoonline.com/peninsula-foodist/2018/06/19/joe-the-juice-to-open-third-palo-alto-location/",
+     "https://www.paloaltoonline.com/peninsula-foodist/2018/07/02/joe-the-juice-opens-first-palo-alto-location/"
+    ]
+   }
   }
  ]
 }

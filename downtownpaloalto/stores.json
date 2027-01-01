@@ -1788,6 +1788,36 @@
   ]
  },
  {
+  "name": "Joe & The Juice",
+  "address": "240 Hamilton Ave",
+  "start": 2018,
+  "end": 2026,
+  "category": "food",
+  "approx": true,
+  "source": "osm",
+  "note": "Juice and coffee cafe, one of three Palo Alto locations the chain announced in 2018, built out that year and open by about 2019. It closed permanently on December 21, 2026, while the University Avenue location stayed open.",
+  "lat": 37.4443528,
+  "lng": -122.1609464,
+  "links": [
+   {
+    "url": "https://www.paloaltoonline.com/peninsula-foodist/2017/08/03/joe-the-juice-is-headed-to-palo-alto/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/newsletter/these-restaurant-openings-and-closings-made-a-big-impact-this-year/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/peninsula-foodist/2018/06/19/joe-the-juice-to-open-third-palo-alto-location/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/peninsula-foodist/2018/07/02/joe-the-juice-opens-first-palo-alto-location/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Sephora",
   "address": "200 Hamilton Ave",
   "start": 2020,
@@ -11127,24 +11157,6 @@
   "note": "Open today (fast food). Listed in OpenStreetMap; first mapped in 2018, which is roughly when it opened.",
   "lat": 37.4442586,
   "lng": -122.1623028
- },
- {
-  "name": "Joe & The Juice",
-  "address": "240 Hamilton Ave",
-  "start": 2018,
-  "end": null,
-  "category": "food",
-  "approx": false,
-  "source": "osm",
-  "note": "Open today (cafe). Listed in OpenStreetMap; first mapped in 2019, which is roughly when it opened. Palo Alto Online's Peninsula Foodist reported it opening in 2018.",
-  "lat": 37.4443528,
-  "lng": -122.1609464,
-  "links": [
-   {
-    "url": "https://www.paloaltoonline.com/peninsula-foodist/2017/08/03/joe-the-juice-is-headed-to-palo-alto/",
-    "kind": "Article"
-   }
-  ]
  },
  {
   "name": "Salt & Straw",
