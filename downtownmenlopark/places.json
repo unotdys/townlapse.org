@@ -2716,6 +2716,28 @@
   ]
  },
  {
+  "name": "Alisios",
+  "address": "550 Oak Grove Avenue",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Modern Mexican restaurant in unit E of the Springline development, which had its soft opening in June 2026. Its website currently lists hours at this address.",
+  "lat": 37.4549526,
+  "lng": -122.1841372,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.7x7.com/alisios-menlo-park-burma-love-2677060385.html",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.alisiosrestaurant.com/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
