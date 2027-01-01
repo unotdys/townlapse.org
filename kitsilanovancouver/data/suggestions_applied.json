@@ -2077,6 +2077,20 @@
     "https://nomsmagazine.com/new-charim-kitsilano-korean-open/",
     "https://www.shopwest4th.com/neighbourhood"
    ]
+  },
+  {
+   "name": "The Hungry Duck",
+   "address": "1835 West 4th Avenue",
+   "note": "The Hungry Duck opened in February 2026 at 1835 West 4th Avenue in Kitsilano and closed December 30, 2026.",
+   "start": 2026,
+   "end": 2026,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://nomsmagazine.com/hungry-duck-kitsilano-closure",
+    "https://nomsmagazine.com/hungry-duck-kitsilano-closure/",
+    "https://www.shopwest4th.com/neighbourhood"
+   ]
   }
  ],
  "corrections": [
