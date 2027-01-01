@@ -2738,6 +2738,36 @@
   ]
  },
  {
+  "name": "AXIS Personal Trainers",
+  "address": "550 Ravenswood Avenue",
+  "start": 1996,
+  "end": 2026,
+  "category": "fitness",
+  "approx": true,
+  "note": "One-on-one personal training gym near the Menlo Park train station from 1996. When its lease ran out in 2026, it moved to the former CVS space at Menlo Station.",
+  "lat": 37.4537445,
+  "lng": -122.1804425,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://lynjasoncobb.com/blog/the-empty-storefronts-on-santa-cruz-avenue-finally-make-sense",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.almanacnews.com/?p=517770",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.datanyze.com/companies/axis-personal-trainers/11375737",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.podash.com/podcast/6853736/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Peet's Coffee",
   "address": "899 Santa Cruz Ave",
   "start": 1971,
