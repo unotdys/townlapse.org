@@ -3484,6 +3484,24 @@
   ]
  },
  {
+  "name": "Sen̓áḵw Welcome Centre",
+  "address": "1320 Chestnut Street",
+  "start": 2026,
+  "end": null,
+  "category": "community",
+  "approx": true,
+  "note": "Squamish Nation announced the Welcome Centre was officially open in a post published July 29, 2026, at 1320 Chestnut Street, with visitor hours and exhibits about Senakw.",
+  "lat": 49.2718014,
+  "lng": -123.1464182,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.squamish.net/our-sen%CC%93a%E1%B8%B5w-welcome-centre-is-officially-open/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
