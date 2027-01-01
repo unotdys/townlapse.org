@@ -4326,6 +4326,28 @@
   ]
  },
  {
+  "name": "Casa Española",
+  "address": "1001 Webster Avenue",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Spanish restaurant serving tapas, paella, seafood, cocktails and sangria. It held its grand opening on December 26, 2026 at 1001 Webster Avenue.",
+  "lat": 31.549522,
+  "lng": -97.132578,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://texasnewssource.com/stories/jds-waco-cafe-closes-new-restaurants-open-waco-bellmead",
+    "kind": "Article"
+   },
+   {
+    "url": "https://thepassbrief.com/articles/3m-waco-project-joins-seven-central-texas-openings",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
