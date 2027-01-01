@@ -2608,6 +2608,28 @@
   ]
  },
  {
+  "name": "Capriciano Osteria",
+  "address": "505 Mendocino Avenue",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Italian osteria that opened July 17, 2026 in downtown Santa Rosa, in the former Tipsy Taco space. It serves dinner six nights a week.",
+  "lat": 38.4423688,
+  "lng": -122.7159471,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://capriciano.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/santa-rosas-new-capriciano-osteria-is-already-packed-with-diners-eager-for-italian-classics/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,

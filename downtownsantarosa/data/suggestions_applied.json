@@ -1480,6 +1480,19 @@
     "https://www.baylink.us/en/guides/bay-area-new-openings-2026-09",
     "https://www.thepassdoor.net/events"
    ]
+  },
+  {
+   "name": "Capriciano Osteria",
+   "address": "505 Mendocino Avenue",
+   "note": "Italian osteria that opened July 17, 2026 in downtown Santa Rosa, in the former Tipsy Taco space. It serves dinner six nights a week.",
+   "start": 2026,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://capriciano.com/",
+    "https://www.sonomamag.com/santa-rosas-new-capriciano-osteria-is-already-packed-with-diners-eager-for-italian-classics/"
+   ]
   }
  ],
  "corrections": [
