@@ -1521,6 +1521,20 @@
     "https://thelostchurch.org/srmove/",
     "https://www.krcb.org/20260326100608/news-feed/the-lost-church-santa-rosa-reopens-in-new-downtown-venue"
    ]
+  },
+  {
+   "name": "Kalimera Bakery",
+   "address": "458 B Street",
+   "note": "Turkish pastry shop in Brickyard Center, in soft opening when reported 17 November 2026.",
+   "start": 2026,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://kalimerabarandgrill.com/turkish-restaurant-santa-rosa/",
+    "https://www.diningandcooking.com/restaurants/59260/",
+    "https://www.sonomamag.com/seven-new-sonoma-county-restaurants-now-open/"
+   ]
   }
  ],
  "corrections": [

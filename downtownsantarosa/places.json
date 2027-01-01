@@ -2656,6 +2656,32 @@
   ]
  },
  {
+  "name": "Kalimera Bakery",
+  "address": "458 B Street",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Turkish pastry shop in Brickyard Center, in soft opening when reported 17 November 2026.",
+  "lat": 38.4420327,
+  "lng": -122.7169463,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://kalimerabarandgrill.com/turkish-restaurant-santa-rosa/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.diningandcooking.com/restaurants/59260/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/seven-new-sonoma-county-restaurants-now-open/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
