@@ -902,6 +902,28 @@
   ]
  },
  {
+  "name": "Lockheart",
+  "address": "70 Union Street",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Southwestern-style restaurant opened by September 30, 2026 in the historic former Newton Centre train station; current listing shows daily dinner hours.",
+  "lat": 42.3295477,
+  "lng": -71.1924866,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://robinallenboston.com/blog/newton-centres-old-train-station-is-lit-again-what-else-is-new-around-union-street-this-winter",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.opentable.com/restaurant/profile/1529995?ref=19219",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Newton Fire Department - Station 3",
   "address": "31 Willow St",
   "start": 2017,

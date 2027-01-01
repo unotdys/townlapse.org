@@ -510,6 +510,19 @@
     "https://www.diningandcooking.com/restaurants/36350/",
     "https://www.figcitynews.com/2026/08/what-opened-what-closed-and-whats-next-among-newtons-places-to-eat/"
    ]
+  },
+  {
+   "name": "Lockheart",
+   "address": "70 Union Street",
+   "note": "Southwestern-style restaurant opened by September 30, 2026 in the historic former Newton Centre train station; current listing shows daily dinner hours.",
+   "start": 2026,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://robinallenboston.com/blog/newton-centres-old-train-station-is-lit-again-what-else-is-new-around-union-street-this-winter",
+    "https://www.opentable.com/restaurant/profile/1529995?ref=19219"
+   ]
   }
  ],
  "corrections": [
