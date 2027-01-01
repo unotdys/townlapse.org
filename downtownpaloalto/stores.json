@@ -1756,7 +1756,7 @@
  {
   "name": "Gong Cha",
   "address": "439 Waverley St",
-  "start": 2017,
+  "start": 2015,
   "end": 2024,
   "category": "food",
   "approx": true,
@@ -1765,6 +1765,10 @@
   "lat": 37.4477131,
   "lng": -122.1607332,
   "links": [
+   {
+    "url": "https://www.paloaltoonline.com/peninsula-foodist/2015/01/06/another-milk-tea-chain-setting-up-shop-in-palo-alto/",
+    "kind": "Article"
+   },
    {
     "url": "https://wanderlog.com/place/details/3807655/gong-cha",
     "kind": "Article"
@@ -7326,6 +7330,29 @@
   ]
  },
  {
+  "name": "Fireclay Tile",
+  "address": "261 Hamilton Ave",
+  "start": 2026,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "Showroom for handmade tile from a California tile maker, open today on weekdays. It opened recently; the exact opening date is not confirmed.",
+  "lat": 37.4448243,
+  "lng": -122.160873,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://recordsportal.paloalto.gov/WebLink/DocView.aspx?id=887051&dbid=0&repo=PaloAlto",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.fireclaytile.com/pages/palo-alto-showroom",
+    "kind": "Article"
+   }
+  ],
+  "start_unknown": true
+ },
+ {
   "name": "The Prolific Oven",
   "address": "550 Waverley St",
   "start": 1980,
@@ -7748,24 +7775,6 @@
    }
   ],
   "note": "Coffee shop. Palo Alto Online's Peninsula Foodist reported it opening in 2015. Later status unknown."
- },
- {
-  "name": "Gong Cha",
-  "address": "429 Waverley St",
-  "start": 2015,
-  "end": 2015,
-  "category": "food",
-  "approx": true,
-  "source": "news",
-  "lat": 37.4476333,
-  "lng": -122.1610727,
-  "links": [
-   {
-    "url": "https://www.paloaltoonline.com/peninsula-foodist/2015/01/06/another-milk-tea-chain-setting-up-shop-in-palo-alto/",
-    "kind": "Article"
-   }
-  ],
-  "note": "Milk tea shop. Palo Alto Online's Peninsula Foodist reported it opening in 2015. Later status unknown."
  },
  {
   "name": "B+B",
