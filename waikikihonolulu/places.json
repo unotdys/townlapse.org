@@ -6936,6 +6936,36 @@
   ]
  },
  {
+  "name": "Ten Seconds Waikiki Express",
+  "address": "342 Lewers St",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Counter-service express branch of the Ten Seconds Yunnan rice noodle brand inside the Pineapple County food court on Lewers Street. A local newspaper reviewed it as newly opened in July 2026.",
+  "lat": 21.281154,
+  "lng": -157.829006,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.honolulucoupon.com/post/new-openings-in-honolulu-september-2026/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.staradvertiser.com/2026/07/15/food/hot-and-new/worth-the-slurp/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.staradvertiser.com/2026/07/15/hawaii-news/worth-the-slurp/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.thebeallcorporation.com/?p=11883",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,

@@ -3806,6 +3806,21 @@
     "https://www.iloque.com/",
     "https://www.waikiki.info/restaurants/japanese/"
    ]
+  },
+  {
+   "name": "Ten Seconds Waikiki Express",
+   "address": "342 Lewers St",
+   "note": "Counter-service express branch of the Ten Seconds Yunnan rice noodle brand inside the Pineapple County food court on Lewers Street. A local newspaper reviewed it as newly opened in July 2026.",
+   "start": 2026,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.honolulucoupon.com/post/new-openings-in-honolulu-september-2026/",
+    "https://www.staradvertiser.com/2026/07/15/food/hot-and-new/worth-the-slurp/",
+    "https://www.staradvertiser.com/2026/07/15/hawaii-news/worth-the-slurp/",
+    "https://www.thebeallcorporation.com/?p=11883"
+   ]
   }
  ],
  "corrections": [
