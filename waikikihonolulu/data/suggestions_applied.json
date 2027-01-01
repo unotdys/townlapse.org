@@ -3708,6 +3708,22 @@
     "https://www.marriott.com/en-us/hotels/hnlws-sheraton-waikiki/dining",
     "https://www.travelweekly.com/Hawaii-Travel/Oahu-Sheraton-Waikiki-opens-oceanfront-restaurant"
    ]
+  },
+  {
+   "name": "Ka Haku, a Hilton Club",
+   "address": "133 Kaiulani Ave",
+   "note": "Hilton Grand Vacations resort tower that opened on October 2, 2026, as the first Hilton Club property in Hawaii. It stands on the former King's Village shopping center site, which was torn down in 2019.",
+   "start": 2026,
+   "end": null,
+   "category": "hotel",
+   "approx": false,
+   "links": [
+    "https://alohastatedaily.com/2026/10/09/waikiki-timeshare-welcomes-first-guests/",
+    "https://corporate.hgv.com/news/news-details/2026/Hilton-Grand-Vacations-Opens-Ka-Haku-a-Hilton-Club-in-Waikiki/default.aspx",
+    "https://files.hawaii.gov/dbedt/erp/EA_EIS_Library/2015-08-08-OA-FEA-133-Kaiulani-Condo-Hotel-Project.pdf",
+    "https://www.hiltongrandvacations.com/en/resorts-and-destinations/hawaii/ka-haku-a-hilton-club",
+    "https://www.staradvertiser.com/2026/10/04/hawaii-news/hawaiis-first-hilton-club-property-debuts-on-kaiulani-avenue/"
+   ]
   }
  ],
  "corrections": [
