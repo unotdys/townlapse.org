@@ -4883,6 +4883,28 @@
   ]
  },
  {
+  "name": "Taste Petaluma",
+  "address": "120 Washington Street",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Tasting collective in a historic downtown warehouse that houses the Barber Lee Spirits distillery. It opened in July 2026 and combines Barber Cellars wines, Petaluma Cheese Shop, Barber Lee Spirits and Nightcap Dessert Bar.",
+  "lat": 38.2354656,
+  "lng": -122.6422681,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://wineindustryadvisor.com/2026/06/01/barber-cellars-and-petaluma-cheese-shop-to-join-barber-lee-spirits-distillery/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/taste-petaluma-is-a-new-hub-for-local-wine-food-and-drinks/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

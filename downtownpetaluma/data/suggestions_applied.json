@@ -2882,6 +2882,19 @@
     "https://www.nuestrorinconpetaluma.com/about.html",
     "https://www.sonomamag.com/petalumas-restaurant-boom-continues-with-7-new-openings/"
    ]
+  },
+  {
+   "name": "Taste Petaluma",
+   "address": "120 Washington Street",
+   "note": "Tasting collective in a historic downtown warehouse that houses the Barber Lee Spirits distillery. It opened in July 2026 and combines Barber Cellars wines, Petaluma Cheese Shop, Barber Lee Spirits and Nightcap Dessert Bar.",
+   "start": 2026,
+   "end": null,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://wineindustryadvisor.com/2026/06/01/barber-cellars-and-petaluma-cheese-shop-to-join-barber-lee-spirits-distillery/",
+    "https://www.sonomamag.com/taste-petaluma-is-a-new-hub-for-local-wine-food-and-drinks/"
+   ]
   }
  ],
  "corrections": [
