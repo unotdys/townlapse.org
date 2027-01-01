@@ -4931,6 +4931,40 @@
   ]
  },
  {
+  "name": "Bool Wine and Spritz Bar",
+  "address": "112 Washington Street",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Wine and spritz bar from Bool Wines, a maker of low-alcohol sparkling wines, in the Hotel Petaluma building. It opened around late 2026 in the space Barber Cellars' tasting room left that June.",
+  "lat": 38.2354397,
+  "lng": -122.6423523,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://cawineandbeer.com/cities/petaluma/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://thepartyhotline.com/events/meet-your-valentine-wine-tasting-party-40/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hilton.com/en-gb/hotels/stsbbup-hotel-petaluma/dining/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hilton.com/en/hotels/stsbbup-hotel-petaluma",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.porches.app/petaluma/posts/don-laborde-wants-you-to-relax-bool-wines-comes-to-downtown-petaluma-izh6",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
