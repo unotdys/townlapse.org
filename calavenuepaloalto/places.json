@@ -2249,6 +2249,32 @@
   ]
  },
  {
+  "name": "LFBA Studios",
+  "address": "388 Cambridge Avenue",
+  "start": 2026,
+  "end": null,
+  "category": "fitness",
+  "approx": true,
+  "note": "Reformer Pilates studio on the ground floor of the new mixed-use building at 388 Cambridge Avenue, one of its first retail tenants. It signed in late 2025 and opened in 2026.",
+  "lat": 37.4273627,
+  "lng": -122.1453989,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://sf.urbanize.city/node/27710",
+    "kind": "Article"
+   },
+   {
+    "url": "https://sunainaarora.com/blog/cal-ave-was-supposed-to-get-two-croissant-bakeries-at-once-heres-why-it-wont",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.mannpublications.com/mannreport/2025/11/18/lfba-studios-and-arsicault-baker-sign-at-388-cambridge-in-palo-alto-ca/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Rara",
   "address": "201 South California Ave",
   "start": 2023,
