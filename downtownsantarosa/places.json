@@ -2564,6 +2564,28 @@
   ]
  },
  {
+  "name": "Abyssinia Ethiopian Restaurant",
+  "address": "913 4th Street",
+  "start": 2008,
+  "end": 2026,
+  "category": "food",
+  "approx": true,
+  "note": "Opened in 2008 on Fourth Street; permanently closed in 2026 after 18 years, per Press Democrat reporting.",
+  "lat": 38.4434667,
+  "lng": -122.7077465,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://edition.pagesuite.com/popovers/dynamic_article_popover.aspx?guid=3f4177a8-b2ac-4a06-82b0-be239805cef6",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/black-owned-businesses-in-sonoma-county/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,

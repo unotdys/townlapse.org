@@ -1454,6 +1454,19 @@
     "https://www.sonomamag.com/cafe-carrusel-brings-barbiecore-brunch-to-downtown-santa-rosa/",
     "https://www.sonomamag.com/inside-carrusel-santa-rosas-over-the-top-pink-bruncheria/"
    ]
+  },
+  {
+   "name": "Abyssinia Ethiopian Restaurant",
+   "address": "913 4th Street",
+   "note": "Opened in 2008 on Fourth Street; permanently closed in 2026 after 18 years, per Press Democrat reporting.",
+   "start": 2008,
+   "end": 2026,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://edition.pagesuite.com/popovers/dynamic_article_popover.aspx?guid=3f4177a8-b2ac-4a06-82b0-be239805cef6",
+    "https://www.sonomamag.com/black-owned-businesses-in-sonoma-county/"
+   ]
   }
  ],
  "corrections": [
