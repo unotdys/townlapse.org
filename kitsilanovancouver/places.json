@@ -3550,6 +3550,32 @@
   ]
  },
  {
+  "name": "Herschel's Deli and Schmeer",
+  "address": "1500 West 2nd Avenue",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "New York-style Jewish deli at 1500 West 2nd Avenue at the entrance to Granville Island, grand opened December 15, 2026 in the former Tru Cafe space.",
+  "lat": 49.2694103,
+  "lng": -123.1385626,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://dailyhive.com/vancouver/herschels-deli-vancouver",
+    "kind": "Article"
+   },
+   {
+    "url": "https://nowopenweekly.com/vancouver/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.vancouveralmanac.com/news/new-restaurants-coming-to-vancouver/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
