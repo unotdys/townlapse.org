@@ -3609,6 +3609,20 @@
     "https://www.hawaiinewsnow.com/2026/12/25/new-waikiki-luau-takes-audiences-journey-across-polynesia/",
     "https://www.to-hawaii.com/blog/wai-tapu-luau-waikiki-kalia-theatre/"
    ]
+  },
+  {
+   "name": "Denny's",
+   "address": "1972 Kalakaua Ave",
+   "note": "A 24-hour Denny's diner that opened around 2026 in the former Tony Roma's space on Kalakaua Avenue. Denny's location directory lists it as a separate restaurant from its Lewers Street and Kapahulu Avenue locations.",
+   "start": 2026,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://dennys.com/news/dennys-opens-its-newest-hawaii-location-waikiki-ready-welcome-record-breaking-ocean-rower",
+    "https://locations.dennys.com/hi/honolulu",
+    "https://locations.dennys.com/hi/honolulu/9682-breakfast"
+   ]
   }
  ],
  "corrections": [
