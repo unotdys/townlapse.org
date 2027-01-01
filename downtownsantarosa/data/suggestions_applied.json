@@ -1467,6 +1467,19 @@
     "https://edition.pagesuite.com/popovers/dynamic_article_popover.aspx?guid=3f4177a8-b2ac-4a06-82b0-be239805cef6",
     "https://www.sonomamag.com/black-owned-businesses-in-sonoma-county/"
    ]
+  },
+  {
+   "name": "The Passdoor",
+   "address": "1160 4th Street",
+   "note": "Jewelry, art and home-design business relocated to 1160 4th Street, with October 1-3, 2026 opening celebration.",
+   "start": 2026,
+   "end": null,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://www.baylink.us/en/guides/bay-area-new-openings-2026-09",
+    "https://www.thepassdoor.net/events"
+   ]
   }
  ],
  "corrections": [

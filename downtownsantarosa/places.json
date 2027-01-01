@@ -2586,6 +2586,28 @@
   ]
  },
  {
+  "name": "The Passdoor",
+  "address": "1160 4th Street",
+  "start": 2026,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "Jewelry, art and home-design business relocated to 1160 4th Street, with October 1-3, 2026 opening celebration.",
+  "lat": 38.4454263,
+  "lng": -122.7036361,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.baylink.us/en/guides/bay-area-new-openings-2026-09",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.thepassdoor.net/events",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
