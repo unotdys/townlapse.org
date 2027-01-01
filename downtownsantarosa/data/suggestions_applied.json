@@ -1493,6 +1493,20 @@
     "https://capriciano.com/",
     "https://www.sonomamag.com/santa-rosas-new-capriciano-osteria-is-already-packed-with-diners-eager-for-italian-classics/"
    ]
+  },
+  {
+   "name": "Sonoma Spice Queen",
+   "address": "404 Mendocino Avenue, Suite D",
+   "note": "Spice shop that opened a second location in early September 2026 at 404 Mendocino Avenue Suite D in downtown Santa Rosa. It sells organic spice blends, rubs, chiles and salts.",
+   "start": 2026,
+   "end": null,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://www.downtownsantarosa.org/go/sonoma-spice-queen",
+    "https://www.sonomamag.com/whats-new-on-the-sonoma-county-dining-scene-this-fall/",
+    "https://www.sonomaspicequeen.com/post/sonoma-spice-queen-opens-second-store-in-santa-rosa-with-organic-spices-and-local-gifts"
+   ]
   }
  ],
  "corrections": [
