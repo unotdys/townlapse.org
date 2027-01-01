@@ -6910,6 +6910,32 @@
   ]
  },
  {
+  "name": "Wagyuya Sizzle",
+  "address": "342 Lewers St",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Yakiniku (Japanese grilled beef) counter in the Pineapple County Market food court on Lewers Street, opened around early 2026.",
+  "lat": 21.281154,
+  "lng": -157.829006,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.honolulucoupon.com/post/new-cafe-restaurant-openings-in-hawaii-january-2026/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.iloque.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.waikiki.info/restaurants/japanese/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
