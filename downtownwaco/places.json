@@ -4194,6 +4194,24 @@
   ]
  },
  {
+  "name": "Fox and Co.",
+  "address": "601 Franklin Ave",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Book-inspired bakery that grew out of home baking and local market stands and officially opened its storefront at 601 Franklin Ave. in April 2026. It sells pastries such as lemon cake and pistachio croissants, along with gluten-free options.",
+  "lat": 31.555121,
+  "lng": -97.131947,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://baylorlariat.com/2026/04/23/fun-fresh-fox-and-co-celebrates-grand-opening/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,

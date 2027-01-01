@@ -2332,6 +2332,18 @@
     "https://www.encorewaco.com/about",
     "https://www.encorewaco.com/restaurant"
    ]
+  },
+  {
+   "name": "Fox and Co.",
+   "address": "601 Franklin Ave",
+   "note": "Book-inspired bakery that grew out of home baking and local market stands and officially opened its storefront at 601 Franklin Ave. in April 2026. It sells pastries such as lemon cake and pistachio croissants, along with gluten-free options.",
+   "start": 2026,
+   "end": null,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://baylorlariat.com/2026/04/23/fun-fresh-fox-and-co-celebrates-grand-opening/"
+   ]
   }
  ],
  "corrections": [
