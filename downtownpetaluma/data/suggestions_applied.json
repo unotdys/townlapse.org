@@ -2925,6 +2925,20 @@
     "https://www.hilton.com/en/hotels/stsbbup-hotel-petaluma",
     "https://www.porches.app/petaluma/posts/don-laborde-wants-you-to-relax-bool-wines-comes-to-downtown-petaluma-izh6"
    ]
+  },
+  {
+   "name": "Happy Trails Bazaar",
+   "address": "15 Western Avenue",
+   "note": "Independent store selling secondhand outdoor gear and clothing. It held its grand opening at 15 Western Avenue in December 2026.",
+   "start": 2026,
+   "end": null,
+   "category": "retail",
+   "approx": false,
+   "links": [
+    "https://www.eventbrite.com/e/happy-trails-bazaar-grand-opening-tickets-2005230197500",
+    "https://www.happytrailsbazaar.com/company-description",
+    "https://www.porches.app/petaluma/posts/7d30a634-6b20-42c4-a045-0faca697a430"
+   ]
   }
  ],
  "corrections": [

@@ -4965,6 +4965,32 @@
   ]
  },
  {
+  "name": "Happy Trails Bazaar",
+  "address": "15 Western Avenue",
+  "start": 2026,
+  "end": null,
+  "category": "retail",
+  "approx": false,
+  "note": "Independent store selling secondhand outdoor gear and clothing. It held its grand opening at 15 Western Avenue in December 2026.",
+  "lat": 38.2339079,
+  "lng": -122.6409534,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.eventbrite.com/e/happy-trails-bazaar-grand-opening-tickets-2005230197500",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.happytrailsbazaar.com/company-description",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.porches.app/petaluma/posts/7d30a634-6b20-42c4-a045-0faca697a430",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
