@@ -367,6 +367,36 @@
   "note": "Ground-floor cafe and bar in the Graduate hotel, the former Hotel President, named for Herbert and Lou Henry Hoover. It opened with the hotel in January 2023 and serves coffee and breakfast by day and dinner and cocktails in the evening."
  },
  {
+  "name": "La Comida",
+  "address": "429 Bryant St",
+  "start": 2026,
+  "end": null,
+  "category": "community",
+  "approx": false,
+  "source": "news",
+  "lat": 37.4465596,
+  "lng": -122.162491,
+  "links": [
+   {
+    "url": "https://www.paloalto.gov/News-Articles/City-Manager/Bryant-Street-Community-Center-Grand-Opening-Set-June-3",
+    "kind": "History"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/palo-alto/2026/08/26/avenidas-and-la-comida-to-host-foodie-fundraiser-to-support-older-adults/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/community/2026/03/01/around-town-stanfords-electric-farm-palo-altos-new-community-center/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/social-services/2026/06/03/la-comida-launches-its-next-chapter-in-new-bryant-street-home",
+    "kind": "Article"
+   }
+  ],
+  "note": "Nonprofit senior lunch program that moved into a permanent downtown dining room in the Bryant Street Community Center, serving its first lunch there on May 11, 2026. It continued weekday meal service after the center's June 2026 grand opening."
+ },
+ {
   "name": "Indian Bowl",
   "address": "735 Emerson St",
   "start": 1941,
@@ -7464,6 +7494,32 @@
   ]
  },
  {
+  "name": "Bonbon Matcha",
+  "address": "439 Waverley St",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Matcha drink and dessert cafe that soft-opened on October 20, 2026, in the former Gong Cha space. It is the second location of a cafe that started in Cupertino in June 2026.",
+  "lat": 37.4476925,
+  "lng": -122.1607537,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://karinfreiman.com/blog/downtown-palo-altos-matcha-shops-split-the-day-between-them",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/food/roundup-food/2026/09/15/heres-when-these-10-highly-anticipated-cafes-and-bakeries-plan-to-open-along-the-peninsula/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/newsletter/heres-what-to-do-with-all-those-persimmons/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "The Prolific Oven",
   "address": "550 Waverley St",
   "start": 1980,
@@ -8465,9 +8521,9 @@
   "name": "The Redwood by Chef Julien",
   "address": "450 Bryant St",
   "start": 2022,
-  "end": 2026,
+  "end": 2022,
   "category": "food",
-  "approx": false,
+  "approx": true,
   "source": "news",
   "lat": 37.4461771,
   "lng": -122.1624215,
@@ -8477,7 +8533,7 @@
     "kind": "Article"
    }
   ],
-  "note": "French cafe. Palo Alto Online's Peninsula Foodist reported it opening in 2022."
+  "note": "French cafe. Palo Alto Online's Peninsula Foodist reported it opening in 2022. Later status unknown."
  },
  {
   "name": "Lima Ruby",
@@ -8877,24 +8933,6 @@
    }
   ],
   "note": "Hot chicken burgers. Palo Alto Online's Peninsula Foodist reported it opening in 2026."
- },
- {
-  "name": "La Comida",
-  "address": "450 Bryant St",
-  "start": 2026,
-  "end": 2026,
-  "category": "food",
-  "approx": false,
-  "source": "news",
-  "lat": 37.4461771,
-  "lng": -122.1624215,
-  "links": [
-   {
-    "url": "https://www.paloaltoonline.com/palo-alto/2026/08/26/avenidas-and-la-comida-to-host-foodie-fundraiser-to-support-older-adults/",
-    "kind": "Article"
-   }
-  ],
-  "note": "Senior meal nonprofit. Palo Alto Online's Peninsula Foodist reported it opening in 2026 and closing in 2026."
  },
  {
   "name": "Yiaya Greek Yogurt",
