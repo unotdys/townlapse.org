@@ -3113,6 +3113,19 @@
     "https://recordsportal.paloalto.gov/WebLink/DocView.aspx?id=887051&dbid=0&repo=PaloAlto",
     "https://www.fireclaytile.com/pages/palo-alto-showroom"
    ]
+  },
+  {
+   "name": "Sovereign",
+   "address": "541 Emerson St",
+   "note": "Small cocktail bar in the former Goldsmith jewelry store space. It opened in late November 2026 and shares a kitchen with The Rose & Crown next door.",
+   "start": 2026,
+   "end": null,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://paloaltowire.com/news/brothers-kasim-and-sikandar-syed-open-30-seat-sovereign-cocktail-bar-at-541-emerson-street-in-downtown-palo-alto",
+    "https://www.paloaltoonline.com/palo-alto/2026/12/15/sovereign-cocktail-bar-opens-in-downtown-palo-alto/"
+   ]
   }
  ],
  "corrections": [
