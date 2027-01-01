@@ -4168,6 +4168,32 @@
   ]
  },
  {
+  "name": "Encore Restaurant",
+  "address": "724 Austin Ave",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Street-level restaurant in the historic Hippodrome building, part of the Encore venue that also has a lounge and rooftop bar upstairs. It opened in late 2026 after an expansion that began from Encore's third-floor bar, with Cayman Colunga as executive chef.",
+  "lat": 31.5544765,
+  "lng": -97.1339288,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://baylorlariat.com/2026/09/16/rooftop-bar-in-downtown-waco-plans-to-be-next-big-thing/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.encorewaco.com/about",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.encorewaco.com/restaurant",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
