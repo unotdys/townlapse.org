@@ -6992,6 +6992,36 @@
   ]
  },
  {
+  "name": "The Kini Room",
+  "address": "223 Saratoga Rd",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "An 86-seat open-air restaurant serving modern Hawaiian and Pacific Rim food. It opened in 2026 as the signature restaurant of the renovated Ka Laʻi Waikīkī Beach, LXR Hotels & Resorts.",
+  "lat": 21.2794259,
+  "lng": -157.832077,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://alohastatedaily.com/2026/09/28/the-kini-room-is-open-in-this-redesigned-waikiki-resort/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.honolulucoupon.com/post/new-openings-in-honolulu-september-2026/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.opentable.com/r/the-kini-room-honolulu",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.staradvertiser.com/2026/10/21/tgif/quick-bites/fresh-taste-in-waikiki/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
