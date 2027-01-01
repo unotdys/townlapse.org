@@ -2037,6 +2037,19 @@
     "https://vanhere.com/en/news/7182-plant-based-eatery-shuts-down-its-longstanding-kitsilano-outpost",
     "https://vanmag.com/taste/restaurants/plant-based-eatery-kokomo-has-a-new-location-and-new-dishes/"
    ]
+  },
+  {
+   "name": "Veda",
+   "address": "2209 West 1st Avenue",
+   "note": "South Indian restaurant at 2209 West 1st Avenue in Kitsilano, opened in 2026 under the name Benne before settling into Veda.",
+   "start": 2026,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://vancouver.page/guide/new-restaurants-vancouver/",
+    "https://www.letsgocanada.co/now-entering/things-to-do-in-vancouver/vancouver/eat-and-drink/best-new-restaurant-openings-of-2026"
+   ]
   }
  ],
  "corrections": [

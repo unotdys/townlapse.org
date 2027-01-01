@@ -3528,6 +3528,28 @@
   ]
  },
  {
+  "name": "Veda",
+  "address": "2209 West 1st Avenue",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "South Indian restaurant at 2209 West 1st Avenue in Kitsilano, opened in 2026 under the name Benne before settling into Veda.",
+  "lat": 49.2709497,
+  "lng": -123.1554915,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://vancouver.page/guide/new-restaurants-vancouver/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.letsgocanada.co/now-entering/things-to-do-in-vancouver/vancouver/eat-and-drink/best-new-restaurant-openings-of-2026",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
