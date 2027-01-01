@@ -4260,6 +4260,28 @@
   ]
  },
  {
+  "name": "Moonlight Court",
+  "address": "214 South 11th Street",
+  "start": 2026,
+  "end": null,
+  "category": "community",
+  "approx": true,
+  "note": "Event room with exposed brick and a courtyard, run by Sunroom Studio. It was formerly The Den, which Ramble & Co. ran before closing its Waco location.",
+  "lat": 31.5510962,
+  "lng": -97.1359893,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.sunroomstudio.co/blog/the-den-waco-moonlight-court",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.zola.com/wedding-vendors/wedding-venues/sunroom-studio",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
