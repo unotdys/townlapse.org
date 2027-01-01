@@ -3555,6 +3555,19 @@
     "https://wiki.radioreference.com/index.php/Honolulu_County_(HI)_Fire",
     "https://www.countyoffice.org/hi-honolulu-county-fire-departments/"
    ]
+  },
+  {
+   "name": "Side Street Inn Waikiki",
+   "address": "280 Beach Walk",
+   "note": "Waikiki location of the local Side Street Inn restaurant, known for its family-style dishes, in the former Westman Cafe and Bills Waikiki space. It opened in September 2026 after the restaurant closed its Kapahulu location that April.",
+   "start": 2026,
+   "end": null,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://alohastatedaily.com/2026/09/26/side-street-inns-new-location-is-open/",
+    "https://www.honolulumagazine.com/side-street-inn-waikiki/"
+   ]
   }
  ],
  "corrections": [

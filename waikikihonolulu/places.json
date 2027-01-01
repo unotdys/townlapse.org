@@ -6472,6 +6472,28 @@
   ]
  },
  {
+  "name": "Side Street Inn Waikiki",
+  "address": "280 Beach Walk",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Waikiki location of the local Side Street Inn restaurant, known for its family-style dishes, in the former Westman Cafe and Bills Waikiki space. It opened in September 2026 after the restaurant closed its Kapahulu location that April.",
+  "lat": 21.2809178,
+  "lng": -157.830803,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://alohastatedaily.com/2026/09/26/side-street-inns-new-location-is-open/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.honolulumagazine.com/side-street-inn-waikiki/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
