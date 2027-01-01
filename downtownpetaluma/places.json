@@ -4831,6 +4831,28 @@
   ]
  },
  {
+  "name": "Petaluma Animal Shelter (Humane Society of Sonoma County)",
+  "address": "840 Hopper Street",
+  "start": 2026,
+  "end": null,
+  "category": "community",
+  "approx": false,
+  "note": "The city's animal shelter on Hopper Street came under the Humane Society of Sonoma County on September 1, 2026, replacing temporary operator Marin Humane. It held a public open house on November 14, 2026, and is still open.",
+  "lat": 38.2338718,
+  "lng": -122.62384,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://cityofpetaluma.org/community-update-for-october-30-2026",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.petalumavoice.org/two-new-players-animal-shelter/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,

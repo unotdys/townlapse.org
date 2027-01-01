@@ -2841,6 +2841,19 @@
     "https://robsullivanhomes.com/blog/the-empty-corner-on-petalumas-river-just-filled-in",
     "https://www.yelp.com/biz/adobe-road-wines-petaluma"
    ]
+  },
+  {
+   "name": "Petaluma Animal Shelter (Humane Society of Sonoma County)",
+   "address": "840 Hopper Street",
+   "note": "The city's animal shelter on Hopper Street came under the Humane Society of Sonoma County on September 1, 2026, replacing temporary operator Marin Humane. It held a public open house on November 14, 2026, and is still open.",
+   "start": 2026,
+   "end": null,
+   "category": "community",
+   "approx": false,
+   "links": [
+    "https://cityofpetaluma.org/community-update-for-october-30-2026",
+    "https://www.petalumavoice.org/two-new-players-animal-shelter/"
+   ]
   }
  ],
  "corrections": [
