@@ -3043,6 +3043,19 @@
     "https://www.oliversmarket.com/mission-esop/",
     "https://www.oliversmarket.com/store/cotati/"
    ]
+  },
+  {
+   "name": "NODE",
+   "address": "180 University Ave",
+   "note": "Nonprofit digital art exhibition space with free admission, opened in late January 2026. It is still open with regular public gallery hours.",
+   "start": 2026,
+   "end": null,
+   "category": "entertainment",
+   "approx": false,
+   "links": [
+    "https://nodefoundation.com/nodes/palo-alto",
+    "https://www.paloaltoonline.com/ae/features/2026/05/28/downtown-palo-altos-node-is-dedicated-to-digital-art/"
+   ]
   }
  ],
  "corrections": [
