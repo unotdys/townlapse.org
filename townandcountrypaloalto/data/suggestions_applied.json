@@ -1494,6 +1494,20 @@
     "https://paloalto.org/directory/restaurants/hatched/",
     "https://www.paloaltoonline.com/palo-alto/2026/01/06/roost-and-roast-owners-open-fast-casual-breakfast-spot-in-palo-alto/"
    ]
+  },
+  {
+   "name": "GreenRow",
+   "address": "855 El Camino Real",
+   "note": "Home furnishings store from Williams-Sonoma's GreenRow brand, selling new and vintage-inspired pieces, that opened at Town & Country Village on November 20, 2026. It was the brand's second store, after its SoHo flagship in New York.",
+   "start": 2026,
+   "end": null,
+   "category": "retail",
+   "approx": false,
+   "links": [
+    "https://www.businesswire.com/news/home/20261120889737/en/GREENROW-OPENS-NEW-STORE-IN-PALO-ALTO",
+    "https://www.morningstar.com/news/business-wire/20261120889737/greenrow-opens-new-store-in-palo-alto",
+    "https://www.paloaltoonline.com/real-estate/2026/11/23/greenrow-brings-vintage-inspired-home-goods-to-palo-alto/"
+   ]
   }
  ],
  "corrections": [

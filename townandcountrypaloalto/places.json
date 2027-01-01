@@ -2421,6 +2421,32 @@
   ]
  },
  {
+  "name": "GreenRow",
+  "address": "855 El Camino Real",
+  "start": 2026,
+  "end": null,
+  "category": "retail",
+  "approx": false,
+  "note": "Home furnishings store from Williams-Sonoma's GreenRow brand, selling new and vintage-inspired pieces, that opened at Town & Country Village on November 20, 2026. It was the brand's second store, after its SoHo flagship in New York.",
+  "lat": 37.4384554,
+  "lng": -122.1576876,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.businesswire.com/news/home/20261120889737/en/GREENROW-OPENS-NEW-STORE-IN-PALO-ALTO",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.morningstar.com/news/business-wire/20261120889737/greenrow-opens-new-store-in-palo-alto",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/real-estate/2026/11/23/greenrow-brings-vintage-inspired-home-goods-to-palo-alto/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "18 | 8 Fine Men’s Salons",
   "address": "Town and Country Village",
   "start": 2026,
