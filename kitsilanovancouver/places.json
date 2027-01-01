@@ -3624,6 +3624,28 @@
   ]
  },
  {
+  "name": "Goldie's",
+  "address": "2017 West 4th Avenue",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Goldie's Korean cream-filled brioche donut shop opened in February 2026 at 2017 West 4th Avenue in Kitsilano.",
+  "lat": 49.2682195,
+  "lng": -123.1508793,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://nomsmagazine.com/kitsilano-pizza-hut-west-4th-closure/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.shopwest4th.com/neighbourhood",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
