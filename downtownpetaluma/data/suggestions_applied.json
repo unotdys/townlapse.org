@@ -2826,6 +2826,21 @@
     "https://wisevoter.com/world/us/ca/petaluma/2026/11/11/palmetto-superfoods-opens-petaluma-store",
     "https://www.sonomamag.com/petalumas-restaurant-boom-continues-with-7-new-openings/"
    ]
+  },
+  {
+   "name": "Adobe Road Winery",
+   "address": "1 C Street",
+   "note": "Winery tasting room in a new riverfront building at 1 C Street, approved by the city in 2018 and opened in 2026 after long construction delays. It is still open today.",
+   "start": 2026,
+   "end": null,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://adoberoadwines.com/visit/",
+    "https://poppydreamhomes.com/blog/the-wine-festival-ends-at-4-pm-this-year-petaluma-has-somewhere-to-go-next",
+    "https://robsullivanhomes.com/blog/the-empty-corner-on-petalumas-river-just-filled-in",
+    "https://www.yelp.com/biz/adobe-road-wines-petaluma"
+   ]
   }
  ],
  "corrections": [

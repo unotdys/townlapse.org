@@ -4793,6 +4793,36 @@
   ]
  },
  {
+  "name": "Adobe Road Winery",
+  "address": "1 C Street",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Winery tasting room in a new riverfront building at 1 C Street, approved by the city in 2018 and opened in 2026 after long construction delays. It is still open today.",
+  "lat": 38.234479,
+  "lng": -122.636969,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://adoberoadwines.com/visit/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://poppydreamhomes.com/blog/the-wine-festival-ends-at-4-pm-this-year-petaluma-has-somewhere-to-go-next",
+    "kind": "Article"
+   },
+   {
+    "url": "https://robsullivanhomes.com/blog/the-empty-corner-on-petalumas-river-just-filled-in",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.yelp.com/biz/adobe-road-wines-petaluma",
+    "kind": "Listing"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
