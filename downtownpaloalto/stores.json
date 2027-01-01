@@ -7255,6 +7255,32 @@
   ]
  },
  {
+  "name": "TeaByDo",
+  "address": "165 University Ave",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Milk tea shop in the former T4 storefront, which closed in August 2026. It soft-opened first and held its grand opening December 11-13, 2026.",
+  "lat": 37.4444816,
+  "lng": -122.1632285,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://lavozdeanza.com/ane/food/boba/2026/12/27/teabydo-drinks-pricey-but-tasty/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://paloaltowire.com/news/milk-tea-chain-teabydo-opens-its-second-peninsula-storefront-in-downtown-palo-alto-after-t4-closed-in-august",
+    "kind": "Article"
+   },
+   {
+    "url": "https://pos.chowbus.com/online-ordering/store/TeaByDo-Palo-Alto/50607",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "The Prolific Oven",
   "address": "550 Waverley St",
   "start": 1980,
