@@ -3821,6 +3821,20 @@
     "https://www.staradvertiser.com/2026/07/15/hawaii-news/worth-the-slurp/",
     "https://www.thebeallcorporation.com/?p=11883"
    ]
+  },
+  {
+   "name": "Ali'i Coffee Co. Diamond Head",
+   "address": "3045 Monsarrat Ave",
+   "note": "Diamond Head cafe of the Honolulu coffee company Ali'i Coffee Co., in the Monsarrat Avenue strip mall. It opened on September 1, 2026 in the former Gecko Girlz shave ice space.",
+   "start": 2026,
+   "end": null,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://alohastatedaily.com/2026/09/01/alii-coffee-co-opens-on-monsarrat-avenue/",
+    "https://tracyallenhawaii.com/blog/shave-ice-is-back-at-monsarrat-and-campbell-20-years-after-the-market-gave-up-its-coffee-bar",
+    "https://www.staradvertiser.com/2026/09/09/food/hot-and-new/my-second-office/"
+   ]
   }
  ],
  "corrections": [
