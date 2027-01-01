@@ -2630,6 +2630,32 @@
   ]
  },
  {
+  "name": "The Lost Church",
+  "address": "545 Mendocino Avenue",
+  "start": 2026,
+  "end": null,
+  "category": "entertainment",
+  "approx": true,
+  "note": "Intimate live-music venue that reopened in April 2026 at 545 Mendocino Avenue after closing its earlier Santa Rosa location in November 2024. It hosts listening-room concerts with a capacity of about 75.",
+  "lat": 38.443326,
+  "lng": -122.7163848,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://thelostchurch.org/santa-rosa/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://thelostchurch.org/srmove/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.krcb.org/20260326100608/news-feed/the-lost-church-santa-rosa-reopens-in-new-downtown-venue",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,

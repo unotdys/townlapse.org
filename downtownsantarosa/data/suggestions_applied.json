@@ -1507,6 +1507,20 @@
     "https://www.sonomamag.com/whats-new-on-the-sonoma-county-dining-scene-this-fall/",
     "https://www.sonomaspicequeen.com/post/sonoma-spice-queen-opens-second-store-in-santa-rosa-with-organic-spices-and-local-gifts"
    ]
+  },
+  {
+   "name": "The Lost Church",
+   "address": "545 Mendocino Avenue",
+   "note": "Intimate live-music venue that reopened in April 2026 at 545 Mendocino Avenue after closing its earlier Santa Rosa location in November 2024. It hosts listening-room concerts with a capacity of about 75.",
+   "start": 2026,
+   "end": null,
+   "category": "entertainment",
+   "approx": true,
+   "links": [
+    "https://thelostchurch.org/santa-rosa/",
+    "https://thelostchurch.org/srmove/",
+    "https://www.krcb.org/20260326100608/news-feed/the-lost-church-santa-rosa-reopens-in-new-downtown-venue"
+   ]
   }
  ],
  "corrections": [
