@@ -648,6 +648,28 @@
   ]
  },
  {
+  "name": "Premier Convenience Store",
+  "address": "24 Church Street",
+  "start": 2026,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "New convenience store incorporating Christchurch Post Office, taking over former Loch & Quay restaurant premises in 2026; food-hygiene inspection at this address 15 October 2026.",
+  "lat": 50.7334328,
+  "lng": -1.7758649,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://news.bournemouthone.com/85904/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://ratings.food.gov.uk/business/1351776",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Bailey Bridge",
   "address": "Bailey Dr",
   "start": 2026,

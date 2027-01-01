@@ -381,6 +381,19 @@
     "https://www.christchurchchamber.co.uk/s/Chamber-Chat-August-26-lo-res-1.pdf",
     "https://www.christchurchlifestyle.co.uk/info/fish-chip-favourite-in-christchurch"
    ]
+  },
+  {
+   "name": "Premier Convenience Store",
+   "address": "24 Church Street",
+   "note": "New convenience store incorporating Christchurch Post Office, taking over former Loch & Quay restaurant premises in 2026; food-hygiene inspection at this address 15 October 2026.",
+   "start": 2026,
+   "end": null,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "https://news.bournemouthone.com/85904/",
+    "https://ratings.food.gov.uk/business/1351776"
+   ]
   }
  ],
  "corrections": [
