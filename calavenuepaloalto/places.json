@@ -2275,6 +2275,28 @@
   ]
  },
  {
+  "name": "The Rendezvous",
+  "address": "195 Page Mill Road",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "French-Italian bistro and wine bar reported open June 10, 2026; December 2026 guide still lists it serving food at this address.",
+  "lat": 37.4264022,
+  "lng": -122.1389959,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://underlemontree.com/blog/whats-actually-open-south-of-page-mill-new-places-to-eat-along-palo-altos-el-camino-and-cal-ave-this-fall",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.paloaltoonline.com/palo-alto/2026/06/10/french-italian-bistro-and-wine-bar-the-rendezvous-opens-in-palo-alto/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Rara",
   "address": "201 South California Ave",
   "start": 2023,
