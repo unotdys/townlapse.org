@@ -307,6 +307,20 @@
     "https://tricityvoice.com/editorial-newark-updates/",
     "https://www.newarkca.gov/Home/Components/News/News/164/324"
    ]
+  },
+  {
+   "name": "Shibam Coffee",
+   "address": "34903 Newark Boulevard",
+   "note": "Yemeni coffee shop that soft opened August 2, 2026; current listing checked December 26, 2026 shows it still operating at this address.",
+   "start": 2026,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.leftnews.net/swiss-chocolate-giant-new-vietnamese-afghan-and-salvadoran-options-mark-august-openings-2026/",
+    "https://www.localbean.com/shop/shibam-coffee-newark-california",
+    "https://yemeni.coffee/cafe/shibam-newark"
+   ]
   }
  ],
  "corrections": [

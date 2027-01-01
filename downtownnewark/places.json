@@ -538,6 +538,32 @@
   ]
  },
  {
+  "name": "Shibam Coffee",
+  "address": "34903 Newark Boulevard",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Yemeni coffee shop that soft opened August 2, 2026; current listing checked December 26, 2026 shows it still operating at this address.",
+  "lat": 37.5509527,
+  "lng": -122.0506821,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.leftnews.net/swiss-chocolate-giant-new-vietnamese-afghan-and-salvadoran-options-mark-august-openings-2026/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.localbean.com/shop/shibam-coffee-newark-california",
+    "kind": "Article"
+   },
+   {
+    "url": "https://yemeni.coffee/cafe/shibam-newark",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Church of Christ",
   "address": "address not listed",
   "start": 2026,
