@@ -4563,6 +4563,21 @@
      "https://www.paloaltoonline.com/peninsula-foodist/2018/07/02/joe-the-juice-opens-first-palo-alto-location/"
     ]
    }
+  },
+  {
+   "target": "Coupa Caf\u00e9",
+   "target_address": "111 Lytton Ave",
+   "fields": {
+    "note": "Cafe in the Lytton Gateway building near the Caltrain station, opened in January 2016 as Coupa's second downtown Palo Alto location. Still open today.",
+    "start": 2016,
+    "approx": false,
+    "links": [
+     "https://n2v.paloaltoonline.com/blogs/p/2016/01/26/now-open-second-coupa-cafe-in-palo-alto",
+     "https://www.coupacafe.com/Locations/",
+     "https://www.coupacafe.com/Locations/palo-alto-lytton",
+     "https://www.paloaltoonline.com/news/print/2016/03/03/celebrate-with-coupa"
+    ]
+   }
   }
  ]
 }
