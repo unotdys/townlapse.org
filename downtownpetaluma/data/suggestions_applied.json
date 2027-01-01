@@ -2854,6 +2854,21 @@
     "https://cityofpetaluma.org/community-update-for-october-30-2026",
     "https://www.petalumavoice.org/two-new-players-animal-shelter/"
    ]
+  },
+  {
+   "name": "Blanton's Boot and Hat",
+   "address": "216 Petaluma Boulevard North",
+   "note": "Western-wear shop selling boots, hats and outerwear, with an in-store hat-shaping bar. It opened in a built-out storefront at 216 Petaluma Blvd. N around summer 2026.",
+   "start": 2026,
+   "end": null,
+   "category": "retail",
+   "approx": true,
+   "links": [
+    "http://blantonsbootandhat.com/",
+    "https://jenbirmingham.com/blog/petalumas-storefronts-are-finally-filling-in-just-not-downtown",
+    "https://www.sonomacounty.com/shopping/blantons-boot-hat/",
+    "https://www.sonomamag.com/taste-petaluma-is-a-new-hub-for-local-wine-food-and-drinks/"
+   ]
   }
  ],
  "corrections": [

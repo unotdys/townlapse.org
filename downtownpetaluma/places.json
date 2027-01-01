@@ -4853,6 +4853,36 @@
   ]
  },
  {
+  "name": "Blanton's Boot and Hat",
+  "address": "216 Petaluma Boulevard North",
+  "start": 2026,
+  "end": null,
+  "category": "retail",
+  "approx": true,
+  "note": "Western-wear shop selling boots, hats and outerwear, with an in-store hat-shaping bar. It opened in a built-out storefront at 216 Petaluma Blvd. N around summer 2026.",
+  "lat": 38.2371431,
+  "lng": -122.6419763,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "http://blantonsbootandhat.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://jenbirmingham.com/blog/petalumas-storefronts-are-finally-filling-in-just-not-downtown",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomacounty.com/shopping/blantons-boot-hat/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/taste-petaluma-is-a-new-hub-for-local-wine-food-and-drinks/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Evangelical Free Church",
   "address": "address not listed",
   "start": 2026,
