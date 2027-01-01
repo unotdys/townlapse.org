@@ -6818,6 +6818,28 @@
   ]
  },
  {
+  "name": "The Daley Waikiki",
+  "address": "Lemon Rd",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Waikiki food truck of The Daley, the Chinatown smash-burger restaurant. It opened around June 2026 in front of a hostel on Lemon Road behind the Queen Kapiolani Hotel, with the same burgers-and-fries menu.",
+  "lat": 21.2723981,
+  "lng": -157.821796,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.honolulucoupon.com/post/whats-new-in-hawaii-june-2026-restaurant-cafe-openings/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.yelp.com/biz/the-daley-honolulu",
+    "kind": "Listing"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,

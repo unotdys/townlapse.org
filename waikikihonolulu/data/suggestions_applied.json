@@ -3739,6 +3739,19 @@
     "https://www.mapquest.com/us/hawaii/banh-mi-paradise-818684321",
     "https://www.yelp.com/biz/banh-mi-paradise-honolulu-3"
    ]
+  },
+  {
+   "name": "The Daley Waikiki",
+   "address": "Lemon Rd",
+   "note": "Waikiki food truck of The Daley, the Chinatown smash-burger restaurant. It opened around June 2026 in front of a hostel on Lemon Road behind the Queen Kapiolani Hotel, with the same burgers-and-fries menu.",
+   "start": 2026,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.honolulucoupon.com/post/whats-new-in-hawaii-june-2026-restaurant-cafe-openings/",
+    "https://www.yelp.com/biz/the-daley-honolulu"
+   ]
   }
  ],
  "corrections": [
