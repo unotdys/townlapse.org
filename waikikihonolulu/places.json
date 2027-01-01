@@ -6676,6 +6676,32 @@
   ]
  },
  {
+  "name": "Jalapeños 808",
+  "address": "2201 Kalakaua Ave",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "A family-owned Mexican restaurant that started as a Waimānalo food truck in 2020. Its third Hawaii location opened in early 2026 in the Pāʻina Lānai Food Court at Royal Hawaiian Center.",
+  "lat": 21.2783485,
+  "lng": -157.8286924,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://alohastatedaily.com/2025/12/29/new-restaurants-opening-on-oahu-in-2026",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.royalhawaiiancenter.com/jalapenos808",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.royalhawaiiancenter.com/press-releases/royal-hawaiian-center-two-new-dining-additions-paina-lanai",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
