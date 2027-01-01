@@ -6646,6 +6646,36 @@
   ]
  },
  {
+  "name": "Waikiki Brisket",
+  "address": "2201 Kalakaua Ave",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Fast-casual smoked-meat barbecue counter in Royal Hawaiian Center's Pāʻina Lānai Food Court, run by the company behind TEX 808 and Teddy's Bigger Burgers. It opened in January 2026.",
+  "lat": 21.2783485,
+  "lng": -157.8286924,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.hinowdaily.com/2026/01/09/waikiki-brisket-opens-royal-hawaiian-shopping-center-with-must-try-mac-bowls-bbq-melts",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.honolulucoupon.com/post/new-cafe-restaurant-openings-in-hawaii-january-2026/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.royalhawaiiancenter.com/press-releases/royal-hawaiian-center-two-new-dining-additions-paina-lanai",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.royalhawaiiancenter.com/waikikibrisket",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
