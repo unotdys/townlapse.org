@@ -1441,6 +1441,19 @@
     "http://santarosahistory.com/wordpress/category/1909/page/17/",
     "https://comstockhousehistory.blogspot.com/2012/06/"
    ]
+  },
+  {
+   "name": "Caf\u00e9 Carrusel",
+   "address": "630 3rd Street",
+   "note": "All-day Mexi-brunch restaurant opened June 23, 2026 in the former La Fondita downtown space at 630 Third St.",
+   "start": 2026,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.sonomamag.com/cafe-carrusel-brings-barbiecore-brunch-to-downtown-santa-rosa/",
+    "https://www.sonomamag.com/inside-carrusel-santa-rosas-over-the-top-pink-bruncheria/"
+   ]
   }
  ],
  "corrections": [

@@ -2542,6 +2542,28 @@
   ]
  },
  {
+  "name": "Café Carrusel",
+  "address": "630 3rd Street",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "All-day Mexi-brunch restaurant opened June 23, 2026 in the former La Fondita downtown space at 630 Third St.",
+  "lat": 38.4399974,
+  "lng": -122.7122116,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.sonomamag.com/cafe-carrusel-brings-barbiecore-brunch-to-downtown-santa-rosa/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.sonomamag.com/inside-carrusel-santa-rosas-over-the-top-pink-bruncheria/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,
