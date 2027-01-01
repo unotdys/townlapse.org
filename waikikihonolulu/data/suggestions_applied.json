@@ -3568,6 +3568,20 @@
     "https://alohastatedaily.com/2026/09/26/side-street-inns-new-location-is-open/",
     "https://www.honolulumagazine.com/side-street-inn-waikiki/"
    ]
+  },
+  {
+   "name": "Genki Diner",
+   "address": "280 Beach Walk",
+   "note": "A Genki Sushi spin-off serving made-to-order hand rolls, small plates and cocktails at a counter, instead of conveyor-belt sushi. It soft-opened in November 2026 and held its grand opening on November 25, 2026.",
+   "start": 2026,
+   "end": null,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://alohastatedaily.com/2026/11/18/genki-diner-is-now-open-in-honolulu/",
+    "https://www.hawaiinewsnow.com/2026/11/19/new-genki-sushi-dining-concept-opening-waikiki/",
+    "https://www.hawaiinewsnow.com/2026/11/29/genki-diner-brings-made-to-order-sushi-island-flavors-waikiki/"
+   ]
   }
  ],
  "corrections": [

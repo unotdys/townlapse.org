@@ -6494,6 +6494,32 @@
   ]
  },
  {
+  "name": "Genki Diner",
+  "address": "280 Beach Walk",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "A Genki Sushi spin-off serving made-to-order hand rolls, small plates and cocktails at a counter, instead of conveyor-belt sushi. It soft-opened in November 2026 and held its grand opening on November 25, 2026.",
+  "lat": 21.2809178,
+  "lng": -157.830803,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://alohastatedaily.com/2026/11/18/genki-diner-is-now-open-in-honolulu/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hawaiinewsnow.com/2026/11/19/new-genki-sushi-dining-concept-opening-waikiki/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hawaiinewsnow.com/2026/11/29/genki-diner-brings-made-to-order-sushi-island-flavors-waikiki/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
