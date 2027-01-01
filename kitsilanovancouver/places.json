@@ -3646,6 +3646,28 @@
   ]
  },
  {
+  "name": "Nomad Coffee",
+  "address": "2143 Yew Street",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Nomad Coffee opened its Kitsilano location on March 14, 2026 at 2143 Yew Street, a zero single-use cup cafe and bakery.",
+  "lat": 49.266589,
+  "lng": -123.155343,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://nomsmagazine.com/new-nomad-coffee-kitsilano/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vancouver.page/business/nomad-coffee-kitsilano/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
@@ -6872,24 +6894,6 @@
    },
    {
     "url": "https://www.straight.com/food/1328616/kitsilanos-chocolate-arts-will-be-closing-down-2020-owner-grateful-longtime-support",
-    "kind": "Article"
-   }
-  ]
- },
- {
-  "name": "Nomad",
-  "address": "2143 Yew St",
-  "start": 2026,
-  "end": null,
-  "category": "food",
-  "approx": true,
-  "source": "osm",
-  "note": "Open today (cafe). Listed in OpenStreetMap; the year it opened isn't known yet.",
-  "lat": 49.266589,
-  "lng": -123.155343,
-  "links": [
-   {
-    "url": "https://dailycoffeenews.com/2026/04/06/nomad-bringing-no-waste-mission-to-more-vancouver-area-cafes/",
     "kind": "Article"
    }
   ]

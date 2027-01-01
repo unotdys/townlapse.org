@@ -2104,6 +2104,19 @@
     "https://nomsmagazine.com/kitsilano-pizza-hut-west-4th-closure/",
     "https://www.shopwest4th.com/neighbourhood"
    ]
+  },
+  {
+   "name": "Nomad Coffee",
+   "address": "2143 Yew Street",
+   "note": "Nomad Coffee opened its Kitsilano location on March 14, 2026 at 2143 Yew Street, a zero single-use cup cafe and bakery.",
+   "start": 2026,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://nomsmagazine.com/new-nomad-coffee-kitsilano/",
+    "https://vancouver.page/business/nomad-coffee-kitsilano/"
+   ]
   }
  ],
  "corrections": [
