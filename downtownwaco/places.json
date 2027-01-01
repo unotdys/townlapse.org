@@ -4282,6 +4282,28 @@
   ]
  },
  {
+  "name": "254Kicks",
+  "address": "319 South 4th Street",
+  "start": 2026,
+  "end": null,
+  "category": "retail",
+  "approx": false,
+  "note": "This locally owned sneaker resale and streetwear shop opened its first storefront in December 2026 inside The Shops at Hotel Herringbone. It sells new and used Nike, Jordan, Yeezy and New Balance sneakers.",
+  "lat": 31.5551683,
+  "lng": -97.1286826,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.254kicks.com/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.thewacobuzz.com/articles/2026-12-15-buzzworthy-news/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
