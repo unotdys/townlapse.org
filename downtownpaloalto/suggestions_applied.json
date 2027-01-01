@@ -4604,6 +4604,22 @@
      "https://www.paloaltoonline.com/news/print/2016/03/03/celebrate-with-coupa"
     ]
    }
+  },
+  {
+   "target": "La Comida",
+   "target_address": "429 Bryant St",
+   "fields": {
+    "note": "Nonprofit senior lunch program that moved into a permanent downtown dining room in the Bryant Street Community Center, serving its first lunch there on May 11, 2026. It continued weekday meal service after the center's June 2026 grand opening.",
+    "end": null,
+    "category": "community",
+    "approx": false,
+    "links": [
+     "https://www.paloalto.gov/News-Articles/City-Manager/Bryant-Street-Community-Center-Grand-Opening-Set-June-3",
+     "https://www.paloaltoonline.com/community/2026/03/01/around-town-stanfords-electric-farm-palo-altos-new-community-center/",
+     "https://www.paloaltoonline.com/palo-alto/2026/08/26/avenidas-and-la-comida-to-host-foodie-fundraiser-to-support-older-adults/",
+     "https://www.paloaltoonline.com/social-services/2026/06/03/la-comida-launches-its-next-chapter-in-new-bryant-street-home"
+    ]
+   }
   }
  ]
 }
