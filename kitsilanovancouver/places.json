@@ -3502,6 +3502,32 @@
   ]
  },
  {
+  "name": "Kokomo Kitsilano",
+  "address": "2028 Vine Street",
+  "start": 2018,
+  "end": 2026,
+  "category": "food",
+  "approx": true,
+  "note": "Plant-based cafe permanently closed its Kitsilano Vine Street store in 2026 after eight years; opened in 2018 at 2028 Vine Street.",
+  "lat": 49.2678633,
+  "lng": -123.1573493,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://burnabyhouse.com/news/7-vancouver-restaurants-that-announced-closures/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vanhere.com/en/news/7182-plant-based-eatery-shuts-down-its-longstanding-kitsilano-outpost",
+    "kind": "Article"
+   },
+   {
+    "url": "https://vanmag.com/taste/restaurants/plant-based-eatery-kokomo-has-a-new-location-and-new-dishes/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,
