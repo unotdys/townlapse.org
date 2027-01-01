@@ -6788,6 +6788,36 @@
   ]
  },
  {
+  "name": "Banh Mi Paradise Waikiki",
+  "address": "2463 Kuhio Ave",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Vietnamese sandwich shop at Aqua Kuhio Village, a Waikiki branch of Banh Mi Paradise that opened in 2026 in the unit once used by Banh Mi Street Cafe. It serves banh mi, pho and Vietnamese coffee.",
+  "lat": 21.2759419,
+  "lng": -157.8231052,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.doordash.com/store/banh-mi-paradise-honolulu-35674403/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.honolulucoupon.com/post/new-restaurants-cafes-that-opened-in-hawaii-in-august/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.mapquest.com/us/hawaii/banh-mi-paradise-818684321",
+    "kind": "Listing"
+   },
+   {
+    "url": "https://www.yelp.com/biz/banh-mi-paradise-honolulu-3",
+    "kind": "Listing"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
