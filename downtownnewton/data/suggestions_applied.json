@@ -493,6 +493,23 @@
     "https://archive.org/stream/newtonmassachuse1909samp/newtonmassachuse1909samp_djvu.txt",
     "https://ldsgenealogy.com/MA/books/Newton-Massachusetts-city-directory-1909-part-16.htm"
    ]
+  },
+  {
+   "name": "Tea22",
+   "address": "212 Sumner Street",
+   "note": "Tea house serving Thai tea, Thai coffee, bubble teas and slushes; soft-opened June 2026 in former Pon de Joy space and still operating in late 2026 source.",
+   "start": 2026,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://alexandrahaueisen.com/blog/newtons-new-restaurants-moved-into-its-oldest-rooms",
+    "https://jamiegrossmanrealestate.com/blog/a-newton-centre-october-the-old-depot-reopens-the-harvest-fair-takes-the-green-and-the-plaza-waits-on-a-decision",
+    "https://rachelliebermanrealtor.com/blog/newton-centres-old-train-station-is-serving-dinner-again",
+    "https://toast.app/r/tea22/order?diningOption=pickup",
+    "https://www.diningandcooking.com/restaurants/36350/",
+    "https://www.figcitynews.com/2026/08/what-opened-what-closed-and-whats-next-among-newtons-places-to-eat/"
+   ]
   }
  ],
  "corrections": [

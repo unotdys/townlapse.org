@@ -864,6 +864,44 @@
   ]
  },
  {
+  "name": "Tea22",
+  "address": "212 Sumner Street",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Tea house serving Thai tea, Thai coffee, bubble teas and slushes; soft-opened June 2026 in former Pon de Joy space and still operating in late 2026 source.",
+  "lat": 42.3308802,
+  "lng": -71.1921205,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://alexandrahaueisen.com/blog/newtons-new-restaurants-moved-into-its-oldest-rooms",
+    "kind": "Article"
+   },
+   {
+    "url": "https://jamiegrossmanrealestate.com/blog/a-newton-centre-october-the-old-depot-reopens-the-harvest-fair-takes-the-green-and-the-plaza-waits-on-a-decision",
+    "kind": "Article"
+   },
+   {
+    "url": "https://rachelliebermanrealtor.com/blog/newton-centres-old-train-station-is-serving-dinner-again",
+    "kind": "Article"
+   },
+   {
+    "url": "https://toast.app/r/tea22/order?diningOption=pickup",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.diningandcooking.com/restaurants/36350/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.figcitynews.com/2026/08/what-opened-what-closed-and-whats-next-among-newtons-places-to-eat/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Newton Fire Department - Station 3",
   "address": "31 Willow St",
   "start": 2017,
