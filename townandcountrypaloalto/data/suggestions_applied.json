@@ -1481,6 +1481,19 @@
     "https://paloalto.org/shopping/town-and-country-village/",
     "https://www.einpresswire.com/article/650143697/town-country-village-celebrates-70-years-as-palo-alto-s-hometown-retail-center"
    ]
+  },
+  {
+   "name": "Hatched",
+   "address": "855 El Camino Real",
+   "note": "Takeout breakfast and brunch spot focused on egg dishes, opened January 6, 2026 in Town & Country Village at Suite 161, the former Roost & Roast space. A current Palo Alto directory still lists it there.",
+   "start": 2026,
+   "end": null,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://paloalto.org/directory/restaurants/hatched/",
+    "https://www.paloaltoonline.com/palo-alto/2026/01/06/roost-and-roast-owners-open-fast-casual-breakfast-spot-in-palo-alto/"
+   ]
   }
  ],
  "corrections": [
