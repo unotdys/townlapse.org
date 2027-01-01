@@ -3695,6 +3695,19 @@
     "https://www.hawaiinewsnow.com/2026/12/26/los-angeles-italian-restaurant-osteria-mamma-brings-family-recipes-waikiki/",
     "https://www.staradvertiser.com/2026/11/25/food/hot-and-new/theres-no-place-like-mammas/"
    ]
+  },
+  {
+   "name": "Hinahina on the Beach",
+   "address": "2255 Kalakaua Ave",
+   "note": "All-day oceanfront restaurant at the Sheraton Waikiki serving island-influenced food, with buffets on Friday and Saturday evenings. It opened in fall 2026 in the former Kai Market space and reportedly also replaced the Edge of Waikiki bar.",
+   "start": 2026,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://www.marriott.com/en-us/hotels/hnlws-sheraton-waikiki/dining",
+    "https://www.travelweekly.com/Hawaii-Travel/Oahu-Sheraton-Waikiki-opens-oceanfront-restaurant"
+   ]
   }
  ],
  "corrections": [

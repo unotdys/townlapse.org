@@ -6732,6 +6732,28 @@
   ]
  },
  {
+  "name": "Hinahina on the Beach",
+  "address": "2255 Kalakaua Ave",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "All-day oceanfront restaurant at the Sheraton Waikiki serving island-influenced food, with buffets on Friday and Saturday evenings. It opened in fall 2026 in the former Kai Market space and reportedly also replaced the Edge of Waikiki bar.",
+  "lat": 21.27762,
+  "lng": -157.8302445,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.marriott.com/en-us/hotels/hnlws-sheraton-waikiki/dining",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.travelweekly.com/Hawaii-Travel/Oahu-Sheraton-Waikiki-opens-oceanfront-restaurant",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
