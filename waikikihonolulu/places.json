@@ -6702,6 +6702,36 @@
   ]
  },
  {
+  "name": "Osteria Mamma",
+  "address": "2490 Kalākaua Ave",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Waikīkī branch of a Los Angeles Italian restaurant known for housemade pastas, in the lobby of the 'Alohilani Resort Waikiki Beach. It had a soft opening in fall 2026 and served dinner at first.",
+  "lat": 21.2746924,
+  "lng": -157.8232236,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://alohastatedaily.com/2026/12/03/osteria-mamma-is-a-new-italian-restaurant-in-honolulu/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://oahulocal.com/new-restaurants-oahu-november-2026/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hawaiinewsnow.com/2026/12/26/los-angeles-italian-restaurant-osteria-mamma-brings-family-recipes-waikiki/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.staradvertiser.com/2026/11/25/food/hot-and-new/theres-no-place-like-mammas/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
