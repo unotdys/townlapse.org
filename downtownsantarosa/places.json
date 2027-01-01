@@ -2682,6 +2682,28 @@
   ]
  },
  {
+  "name": "Business One Stop Shop",
+  "address": "350 E Street",
+  "start": 2026,
+  "end": null,
+  "category": "community",
+  "approx": true,
+  "note": "Public small-business resource/community hub officially opened at 350 E Street on June 26, 2026, with first-floor event space and workshops.",
+  "lat": 38.4426531,
+  "lng": -122.7108644,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://sonomacleanpower.org/espanol/news/powering-local-small-businesses",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.b-oss.org/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Apostolic Bible Church",
   "address": "address not listed",
   "start": 2026,

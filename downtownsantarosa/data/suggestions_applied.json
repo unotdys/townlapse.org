@@ -1535,6 +1535,21 @@
     "https://www.diningandcooking.com/restaurants/59260/",
     "https://www.sonomamag.com/seven-new-sonoma-county-restaurants-now-open/"
    ]
+  },
+  {
+   "name": "Business One Stop Shop",
+   "address": "350 E Street",
+   "note": "Public small-business resource/community hub officially opened at 350 E Street on June 26, 2026, with first-floor event space and workshops.",
+   "start": 2026,
+   "end": null,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "https://sonomacleanpower.org/espanol/news/powering-local-small-businesses",
+    "https://www.b-oss.org/",
+    "https://www.linkedin.com/company/theeconomiclaunchpadhub",
+    "https://www.linkedin.com/posts/theeconomiclaunchpadhub_business-one-stop-shop-officially-opened-activity-7476404073093545984-BzLh"
+   ]
   }
  ],
  "corrections": [
