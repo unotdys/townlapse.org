@@ -6620,6 +6620,32 @@
   ]
  },
  {
+  "name": "Oakberry Acai",
+  "address": "2586 Kalākaua Ave",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Açaí bowl shop in the Park Shore Waikīkī hotel, in the space Tucker & Bevvy left. It opened on May 9, 2026, as the brand's second store on Oʻahu.",
+  "lat": 21.2719973,
+  "lng": -157.822408,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://alohastatedaily.com/2026/05/07/oakberry-hawaii-is-opening-in-honolulu/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.honolulucoupon.com/post/whats-new-in-hawaii-may-2026-restaurant-cafe-openings/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.staradvertiser.com/2026/05/13/tgif/quick-bites/surf-sun-and-acai/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
