@@ -4234,6 +4234,32 @@
   ]
  },
  {
+  "name": "Casa Monarca Mexican Cantina",
+  "address": "123 North 12th Street",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": false,
+  "note": "Mexican restaurant from Bryan, Texas that opened a downtown Waco location at 12th Street and Washington Avenue in December 2026. It serves regional Mexican dishes, including birria.",
+  "lat": 31.5514923,
+  "lng": -97.1383823,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.hausrealty.co/post/new-downtown-waco-restaurants-december-2026",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.texasmonthly.com/restaurant/casa-monarca-mexican-cantina-bryan/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.thewacobuzz.com/articles/2026-12-15-buzzworthy-news/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ninfa's",
   "address": "220 South 3rd St",
   "start": 1996,
