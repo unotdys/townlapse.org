@@ -292,6 +292,21 @@
     "https://history.newarkca.gov/places/newark-garage",
     "https://museumoflocalhistory.org/wp-content/uploads/2022/09/Newark-Walking-Tour.pdf"
    ]
+  },
+  {
+   "name": "Newark Resource Center",
+   "address": "37365 Ash Street",
+   "note": "New community resource hub in renovated former Head Start building; ribbon cutting Jan. 29, 2026 and opened in August 2026.",
+   "start": 2026,
+   "end": null,
+   "category": "community",
+   "approx": true,
+   "links": [
+    "https://nextdoor.com/agency-post/ca/newark/city-of-newark-2/the-newark-resource-center-is-officially-open-and-connecting-newark-residents-with-services-and-support-available-right-here-in-our-community-505620853/",
+    "https://resources.finalsite.net/images/v1779141895/newarkunifiedorg/wbipafkfcecvmkre81im/42825Minutes_2.pdf#page=3",
+    "https://tricityvoice.com/editorial-newark-updates/",
+    "https://www.newarkca.gov/Home/Components/News/News/164/324"
+   ]
   }
  ],
  "corrections": [

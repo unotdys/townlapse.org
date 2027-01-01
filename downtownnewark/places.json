@@ -508,6 +508,36 @@
   ]
  },
  {
+  "name": "Newark Resource Center",
+  "address": "37365 Ash Street",
+  "start": 2026,
+  "end": null,
+  "category": "community",
+  "approx": true,
+  "note": "New community resource hub in renovated former Head Start building; ribbon cutting Jan. 29, 2026 and opened in August 2026.",
+  "lat": 37.5249675,
+  "lng": -122.0390613,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://www.newarkca.gov/Home/Components/News/News/164/324",
+    "kind": "History"
+   },
+   {
+    "url": "https://nextdoor.com/agency-post/ca/newark/city-of-newark-2/the-newark-resource-center-is-officially-open-and-connecting-newark-residents-with-services-and-support-available-right-here-in-our-community-505620853/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://resources.finalsite.net/images/v1779141895/newarkunifiedorg/wbipafkfcecvmkre81im/42825Minutes_2.pdf#page=3",
+    "kind": "Article"
+   },
+   {
+    "url": "https://tricityvoice.com/editorial-newark-updates/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Church of Christ",
   "address": "address not listed",
   "start": 2026,
