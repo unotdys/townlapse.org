@@ -3085,6 +3085,21 @@
     "https://recordsportal.paloalto.gov/WebLink/DocView.aspx?id=85280&dbid=0&repo=PaloAlto",
     "https://wellhub.com/en-us/search/partners/solidcore-palo-alto-ca-downtown-north/"
    ]
+  },
+  {
+   "name": "Hauser & Wirth",
+   "address": "201 Hamilton Ave",
+   "note": "Art gallery with a bookshop, a branch of the international gallery Hauser & Wirth. It opened on October 3, 2026 with an exhibition on Alexander Calder and Georgia O'Keeffe.",
+   "start": 2026,
+   "end": null,
+   "category": "entertainment",
+   "approx": false,
+   "links": [
+    "https://ocula.com/art-galleries/hauser-wirth/exhibitions/calder-okeeffe/",
+    "https://www.paloaltoonline.com/ae/features/2026/10/15/upwardly-mobiles-hauser-wirth-makes-grand-entrance-in-palo-alto-with-calder-okeeffe/",
+    "https://www.paloaltoonline.com/peninsula/2026/10/01/palo-alto-gallery-to-open-with-show-highlighting-two-art-giants-day-of-special-events/",
+    "https://www.shelf-awareness.com/theshelf/2026-10-19/hauser_wirth_gallery_and_bookstore_opens_in_palo_alto_calif..html"
+   ]
   }
  ],
  "corrections": [
