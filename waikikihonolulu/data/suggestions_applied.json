@@ -3623,6 +3623,20 @@
     "https://locations.dennys.com/hi/honolulu",
     "https://locations.dennys.com/hi/honolulu/9682-breakfast"
    ]
+  },
+  {
+   "name": "Goofy Cafe & Dine - Waikiki Beach",
+   "address": "2570 Kalakaua Ave",
+   "note": "The second location of the Goofy Caf\u00e9 & Dine restaurant, on the first floor of The Twin Fin Hotel across from the beach. It held its grand opening on May 29, 2026.",
+   "start": 2026,
+   "end": null,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://alohastatedaily.com/2026/05/28/goofy-cafe-dine-opens-second-location/",
+    "https://www.aaa.com/tripcanvas/restaurant/goofy-cafe-%26-dine-waikiki-beach-AA92587",
+    "https://www.honolulucoupon.com/post/whats-new-in-hawaii-may-2026-restaurant-cafe-openings/"
+   ]
   }
  ],
  "corrections": [
