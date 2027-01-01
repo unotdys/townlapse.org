@@ -2423,6 +2423,19 @@
     "https://texasnewssource.com/stories/jds-waco-cafe-closes-new-restaurants-open-waco-bellmead",
     "https://thepassbrief.com/articles/3m-waco-project-joins-seven-central-texas-openings"
    ]
+  },
+  {
+   "name": "SAS Mart",
+   "address": "429 W Waco Dr",
+   "note": "Neighborhood convenience store reported opened in December 2026, open until midnight.",
+   "start": 2026,
+   "end": null,
+   "category": "retail",
+   "approx": false,
+   "links": [
+    "https://texasnewssource.com/stories/jds-waco-cafe-closes-new-restaurants-open-waco-bellmead",
+    "https://www.hausrealty.co/post/new-downtown-waco-restaurants-december-2026"
+   ]
   }
  ],
  "corrections": [
