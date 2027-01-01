@@ -3576,6 +3576,28 @@
   ]
  },
  {
+  "name": "Charim",
+  "address": "1944 West 4th Avenue",
+  "start": 2026,
+  "end": null,
+  "category": "food",
+  "approx": true,
+  "note": "Charim Korean restaurant soft opened in early November 2026 at 1944 West 4th Avenue in Kitsilano, in the former Fable Kitchen space.",
+  "lat": 49.2678697,
+  "lng": -123.1490165,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://nomsmagazine.com/new-charim-kitsilano-korean-open/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.shopwest4th.com/neighbourhood",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Ride On Again",
   "address": "2255 West Broadway",
   "start": 1996,

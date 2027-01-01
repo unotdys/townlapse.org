@@ -2064,6 +2064,19 @@
     "https://nowopenweekly.com/vancouver/",
     "https://www.vancouveralmanac.com/news/new-restaurants-coming-to-vancouver/"
    ]
+  },
+  {
+   "name": "Charim",
+   "address": "1944 West 4th Avenue",
+   "note": "Charim Korean restaurant soft opened in early November 2026 at 1944 West 4th Avenue in Kitsilano, in the former Fable Kitchen space.",
+   "start": 2026,
+   "end": null,
+   "category": "food",
+   "approx": true,
+   "links": [
+    "https://nomsmagazine.com/new-charim-kitsilano-korean-open/",
+    "https://www.shopwest4th.com/neighbourhood"
+   ]
   }
  ],
  "corrections": [
