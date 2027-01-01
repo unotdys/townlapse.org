@@ -6542,6 +6542,32 @@
   ]
  },
  {
+  "name": "Kālia Theatre",
+  "address": "2055 Kalākaua Avenue",
+  "start": 2026,
+  "end": null,
+  "category": "entertainment",
+  "approx": false,
+  "note": "A two-story, open-air theater with about 680 seats, built on the long-vacant former Kyo-ya Restaurant site. It opened December 26, 2026 as the home of Tihati Productions' nightly Wai Tapu Lūʻau show.",
+  "lat": 21.2836123,
+  "lng": -157.831829,
+  "source": "suggestion",
+  "links": [
+   {
+    "url": "https://alohastatedaily.com/2026/12/18/new-venue-set-to-open-in-waikiki/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.hawaiinewsnow.com/2026/12/25/new-waikiki-luau-takes-audiences-journey-across-polynesia/",
+    "kind": "Article"
+   },
+   {
+    "url": "https://www.to-hawaii.com/blog/wai-tapu-luau-waikiki-kalia-theatre/",
+    "kind": "Article"
+   }
+  ]
+ },
+ {
   "name": "Damien and Marianne of Molokaʻi Education Center",
   "address": "2512 Kalākaua Ave",
   "start": 2026,
