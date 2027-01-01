@@ -2869,6 +2869,19 @@
     "https://www.sonomacounty.com/shopping/blantons-boot-hat/",
     "https://www.sonomamag.com/taste-petaluma-is-a-new-hub-for-local-wine-food-and-drinks/"
    ]
+  },
+  {
+   "name": "Nuestro Rinc\u00f3n",
+   "address": "5 Petaluma Blvd South, Suite C",
+   "note": "Mexican restaurant known for handmade corn tortillas, which had its grand opening in November 2026 in the former Tortilla Real space.",
+   "start": 2026,
+   "end": null,
+   "category": "food",
+   "approx": false,
+   "links": [
+    "https://www.nuestrorinconpetaluma.com/about.html",
+    "https://www.sonomamag.com/petalumas-restaurant-boom-continues-with-7-new-openings/"
+   ]
   }
  ],
  "corrections": [
