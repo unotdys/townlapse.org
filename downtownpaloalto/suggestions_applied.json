@@ -3126,6 +3126,19 @@
     "https://paloaltowire.com/news/brothers-kasim-and-sikandar-syed-open-30-seat-sovereign-cocktail-bar-at-541-emerson-street-in-downtown-palo-alto",
     "https://www.paloaltoonline.com/palo-alto/2026/12/15/sovereign-cocktail-bar-opens-in-downtown-palo-alto/"
    ]
+  },
+  {
+   "name": "Bryant Street Community Center",
+   "address": "429 Bryant St",
+   "note": "City community center in the former Form Fitness building at Bryant and Lytton, with a teen center, classes and a senior lunch program. It opened in phases in early 2026 and the city announced its grand opening on June 3, 2026.",
+   "start": 2026,
+   "end": null,
+   "category": "community",
+   "approx": false,
+   "links": [
+    "https://www.paloalto.gov/News-Articles/City-Manager/Downtown-Hub-Opens-as-New-Destination-for-Teens-Seniors-and-Community",
+    "https://www.paloaltoonline.com/community/2026/03/01/around-town-stanfords-electric-farm-palo-altos-new-community-center/"
+   ]
   }
  ],
  "corrections": [
