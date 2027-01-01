@@ -1055,6 +1055,19 @@
      "https://www.newtonma.gov/home/showpublisheddocument/92120/638016346687800000#page=111"
     ]
    }
+  },
+  {
+   "target": "Newton Asian Mart",
+   "target_address": "22 Langley Rd",
+   "fields": {
+    "start": 2026,
+    "approx": true,
+    "links": [
+     "https://www.figcitynews.com/2026/12/newtons-year-in-review-2026/",
+     "https://www.marketreportblog.com/2026/08/special-report-newton-asian-mart-newton.html",
+     "https://www.newtonbeacon.org/column-eating-around-the-world-without-leaving-newton/"
+    ]
+   }
   }
  ]
 }
